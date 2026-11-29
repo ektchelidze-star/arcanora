@@ -133,3 +133,6 @@ Credit usage cannot be read from inside the session, so: work in small, complete
    - Opening page: no focus trap or Escape; sky still rotates under reduced motion (600s). Fix: reuse the focus logic from `ui/Sheet.tsx`; Escape = go Home; stop rotation under reduced motion.
    - `saveSettings`: DELETE then INSERT. Fix: `INSERT … ON CONFLICT (key) DO UPDATE` (works in Postgres and SQLite).
    - Privacy page: add a direct mailto contact (needs the owner's contact email).
+4. Images (owner 2026-11-30):
+   - Lenormand: the owner says the photos are still missing. All 36 files exist in `web/public/lenormand/`. Find where they are not shown (spread/tableau cells, card list?) and fix it. Remember the BnF scans need a paid licence for commercial use; replace them with another public-domain or self-made deck before launch.
+   - Runes: there are no images yet; Unicode glyphs only. Option: draw our own SVG rune staves/stones (free, no licence issue). Ask the owner which style they want.
