@@ -120,6 +120,7 @@ input[type="date"].input, input[type="time"].input { color-scheme: dark light; }
   background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--text) 10%, transparent), transparent 60%), var(--surface-raised);
   border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); box-shadow: inset 0 -3px 8px rgb(0 0 0 / .35); transition: transform .4s; }
 .rune-stone[data-big] { width: 5rem; height: 6.4rem; font-size: 3.2rem; }
+.rune-glyph { height: 1.5em; width: auto; display: block; filter: drop-shadow(0 0 3px color-mix(in srgb, var(--accent) 35%, transparent)); }
 .rune-table { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .rune-table--single { grid-template-columns: minmax(0, 24rem); justify-content: center; }
 .rune-card { display: grid; gap: var(--space-2); justify-items: start; padding: var(--space-5); border-radius: 16px; border: 1px solid var(--divider);

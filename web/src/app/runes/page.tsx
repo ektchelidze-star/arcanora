@@ -7,6 +7,7 @@ import type { Lang } from "@/lib/i18n";
 import { ALPHABETS, ELDER, toElderFuthark, type AlphabetId } from "@/lib/engines/runes/alphabets";
 import { SPREADS, type SpreadId } from "@/lib/engines/runes/spreads";
 import { BLANK_RUNE, RUNE_MEANINGS } from "@/data/runes";
+import { RuneGlyph } from "@/components/runes/RuneGlyph";
 
 type Casting = { spread: SpreadId; mode: "physical"; reversals: boolean; blank: boolean; method: string; runes: { position: string; runeId: string; reversed: boolean }[] };
 type Tab = "cast" | "alphabets" | "translit";
@@ -54,7 +55,7 @@ const T = {
 };
 
 function RuneStone({ char, reversed, big }: { char: string; reversed?: boolean; big?: boolean }) {
-  return <span className="rune-stone" data-big={big || undefined} aria-hidden style={{ transform: reversed ? "rotate(180deg)" : undefined }}>{char}</span>;
+  return <span className="rune-stone" data-big={big || undefined} aria-hidden style={{ transform: reversed ? "rotate(180deg)" : undefined }}><RuneGlyph char={char} /></span>;
 }
 
 export default function RunesPage() {
