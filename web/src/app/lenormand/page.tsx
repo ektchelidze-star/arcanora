@@ -92,7 +92,7 @@ function Reading({ lang }: { lang: Lang }) {
         </div>
         <p className="caption" style={{ margin: 0 }}>{T.pickHelp[lang]}</p>
         <div className="len-picker">
-          {LENORMAND.map((c) => <button key={c.n} type="button" disabled={nums.includes(c.n)} onClick={() => add(c.n)}><b>{c.n}</b> {c.name[lang]}</button>)}
+          {LENORMAND.map((c) => <button key={c.n} type="button" disabled={nums.includes(c.n)} onClick={() => add(c.n)} aria-label={`${c.n} ${c.name[lang]}`}><Image src={c.image.replace("/lenormand/", "/lenormand/thumb/")} alt="" width={160} height={236} sizes="72px" /><span><b>{c.n}</b> {c.name[lang]}</span></button>)}
         </div>
         <div><button type="button" className="btn btn--ghost btn--sm" onClick={() => { setText(""); setSel(null); }}>{T.clear[lang]}</button></div>
       </div>

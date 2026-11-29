@@ -307,9 +307,10 @@ input.visually-hidden:focus-visible + label.btn { box-shadow: var(--focus-ring);
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Lenormand ---------- */
-.len-picker { display: flex; flex-wrap: wrap; gap: 6px; }
-.len-picker button { border: 1px solid var(--border); background: var(--bg-sunken); color: var(--text-muted); border-radius: 999px; padding: 4px 10px; font: inherit; font-size: var(--fs-caption); cursor: pointer; }
-.len-picker button:hover:not(:disabled) { border-color: var(--accent); color: var(--text); }
+.len-picker { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
+.len-picker button { display: grid; gap: 4px; justify-items: center; border: 1px solid var(--border); background: var(--bg-sunken); color: var(--text-muted); border-radius: 10px; padding: 5px; font: inherit; font-size: .7rem; line-height: 1.2; text-align: center; cursor: pointer; transition: border-color .15s, transform .15s; }
+.len-picker button img { width: 100%; height: auto; border-radius: 5px; display: block; }
+.len-picker button:hover:not(:disabled) { border-color: var(--accent); color: var(--text); transform: translateY(-2px); }
 .len-picker button:disabled { opacity: .3; cursor: default; }
 .len-picker b { color: var(--accent); }
 .len-table { display: grid; gap: 6px; overflow-x: auto; }
