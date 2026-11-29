@@ -123,3 +123,13 @@ Credit usage cannot be read from inside the session, so: work in small, complete
 - Thoth image licence (rights holder), or keep typographic Thoth faces.
 - ~~Privacy policy~~ (`/privacy`, standard; add a contact email).
 - Real copy of Joey Yap, "The Power of X: Enter the 10 Gods" (current file is spam).
+
+## Next session (after credit renewal) — owner's order
+1. Google Cloud Run deployment, step by step with the owner.
+2. Pre-AI chart texts (must-have): per section 150–300 words for main parts (Sun/Moon/ASC), 60–120 for details; bullet list (strengths, challenges, advice); "გაიგე მეტი — სრულიად უფასოდ" link to the library at the bottom. Built from blocks (planet/sign/house/aspect) written from the KB. Order: Western Big Three → planets in signs/houses → aspects → Jyotish/BaZi/numerology.
+3. Fixes from the external audit (all 5 confirmed true):
+   - AI quota counts `readings` rows: deleting history resets it, and parallel requests race. Fix: separate `ai_usage` table with an atomic reserve before the provider call.
+   - The admin module switch is client-side only (SiteState). Fix: check `getSettings()` in each module API route (tarot, coffee, …) and return 503 when off.
+   - Opening page: no focus trap or Escape; sky still rotates under reduced motion (600s). Fix: reuse the focus logic from `ui/Sheet.tsx`; Escape = go Home; stop rotation under reduced motion.
+   - `saveSettings`: DELETE then INSERT. Fix: `INSERT … ON CONFLICT (key) DO UPDATE` (works in Postgres and SQLite).
+   - Privacy page: add a direct mailto contact (needs the owner's contact email).
