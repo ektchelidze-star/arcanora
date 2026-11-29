@@ -412,4 +412,4 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 @keyframes bubble-rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .55; } 70% { opacity: .35; } 100% { transform: translateY(-70vh) translateX(12px); opacity: 0; } }
 .home .home-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 var(--space-6); }
 .home .home-grid > * { padding-block: var(--space-4); border-bottom: 1px solid var(--border); }
-@media (prefers-reduced-motion: reduce) { .bubbles { display: none; } .opening__orbit { animation-duration: 600s; } }
+@media (prefers-reduced-motion: reduce) { .bubbles { display: none; } .opening__orbit { animation: none; } }

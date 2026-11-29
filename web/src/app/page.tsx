@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useLang } from "@/components/LangProvider";
 import { fmt, type Key } from "@/lib/i18n";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { SIGN_IDS } from "@/data/correspondences";
 import { BODY_NAME, SIGN_NAME } from "@/data/names";
 import { OpeningPage } from "@/components/home/OpeningPage";
@@ -54,7 +54,8 @@ export default function Home() {
     try { seen = localStorage.getItem(OPEN_KEY) === today(); localStorage.setItem(OPEN_KEY, today()); } catch { seen = true; }
     setState(seen ? "home" : "opening");
   }, []);
-  if (state === "opening") return <OpeningPage onHome={() => { setState("home"); window.scrollTo(0, 0); }} />;
+  const goHome = useCallback(() => { setState("home"); window.scrollTo(0, 0); }, []);
+  if (state === "opening") return <OpeningPage onHome={goHome} />;
   return <div style={{ visibility: state === "check" ? "hidden" : undefined }}><HomeContent /></div>;
 }
 

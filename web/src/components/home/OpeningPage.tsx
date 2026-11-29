@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useEffect, useRef } from "react";
 import { LANGS, type Lang } from "@/lib/i18n";
 import { useLang } from "@/components/LangProvider";
 import { LogoMark, Wordmark } from "@/components/brand/Logo";
@@ -17,8 +18,27 @@ const ITEMS = [
 
 export function OpeningPage({ onHome }: { onHome: () => void }) {
   const { t, lang, setLang } = useLang();
+  const box = useRef<HTMLDivElement>(null);
+  const homeBtn = useRef<HTMLButtonElement>(null);
+  // Modal behaviour (audit 2026-11-30): focus starts on "Go to Home", Tab stays inside, Escape goes Home.
+  useEffect(() => {
+    homeBtn.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { e.preventDefault(); onHome(); return; }
+      if (e.key !== "Tab" || !box.current) return;
+      const f = Array.from(box.current.querySelectorAll<HTMLElement>("a[href], button:not([disabled])"));
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (!box.current.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow; document.body.style.overflow = "hidden";
+    return () => { document.removeEventListener("keydown", onKey); document.body.style.overflow = prev; };
+  }, [onHome]);
   return (
-    <div className="opening" role="dialog" aria-modal="true" aria-label="ARCANORA">
+    <div ref={box} className="opening" role="dialog" aria-modal="true" aria-label="ARCANORA">
       <svg className="opening__sky" viewBox="0 0 1000 1000" aria-hidden>
         <g className="opening__orbit">
           {[470, 380, 290, 200, 110].map((r, i) => <circle key={r} cx="500" cy="500" r={r} fill="none" stroke="var(--accent)" strokeOpacity={i % 2 ? 0.12 : 0.22} strokeDasharray={i === 2 ? "2 7" : undefined} />)}
@@ -43,7 +63,7 @@ export function OpeningPage({ onHome }: { onHome: () => void }) {
         <section className="opening__hero">
           <h1 className="opening__title">{H[lang]}</h1>
           <div className="opening__actions">
-            <button type="button" className="btn btn--primary btn--lg" onClick={onHome}>{HOME[lang]}</button>
+            <button ref={homeBtn} type="button" className="btn btn--primary btn--lg" onClick={onHome}>{HOME[lang]}</button>
             <Link href="/astrology" className="opening__link">{SAMPLE[lang]} ↗</Link>
           </div>
         </section>

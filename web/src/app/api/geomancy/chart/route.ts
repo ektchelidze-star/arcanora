@@ -1,3 +1,4 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { errorResponse } from "@/lib/http";
@@ -13,6 +14,7 @@ const Body = z.union([
 ]);
 
 export async function POST(req: Request) {
+  const closed = await moduleClosed("geomancy"); if (closed) return closed;
   try {
     const body = Body.parse(await req.json());
     const mothers: Figure[] = "counts" in body

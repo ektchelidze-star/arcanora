@@ -1,3 +1,4 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { BirthSchema } from "@/lib/validation";
@@ -11,6 +12,7 @@ const Body = z.object({ birth: BirthSchema });
 
 /** Jyotish chart. Guests: D1 + Panchanga (general layer). Members: vargas, dashas, yogas, dignities. */
 export async function POST(req: Request) {
+  const closed = await moduleClosed("jyotish"); if (closed) return closed;
   try {
     const { birth: b } = Body.parse(await req.json());
     const [y, m, d] = b.date.split("-").map(Number);

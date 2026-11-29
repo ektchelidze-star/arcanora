@@ -1,3 +1,4 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { errorResponse } from "@/lib/http";
@@ -17,6 +18,7 @@ const Body = z.object({
  * the site never draws. The entry is validated, then shown and explained.
  */
 export async function POST(req: Request) {
+  const closed = await moduleClosed("runes"); if (closed) return closed;
   try {
     const b = Body.parse(await req.json());
     const casting = physicalCast(b.spread, b.entered, { reversals: b.reversals, blank: b.blank });

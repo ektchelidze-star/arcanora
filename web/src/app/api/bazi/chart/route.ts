@@ -1,3 +1,4 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { BirthSchema } from "@/lib/validation";
@@ -16,6 +17,7 @@ const Body = z.object({
 
 /** BaZi chart. Guests: four pillars, Day Master, element count. Members: hidden stems, Ten Gods, interactions, stars, luck. */
 export async function POST(req: Request) {
+  const closed = await moduleClosed("bazi"); if (closed) return closed;
   try {
     const { birth: b, sex, timeMode, dayBoundary } = Body.parse(await req.json());
     const [y, m, d] = b.date.split("-").map(Number);

@@ -1,5 +1,6 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
-import { overQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
 import { IMAGE_TYPES, LangSchema, MAX_CUP_IMAGES, MAX_IMAGE_BYTES, QuestionSchema } from "@/lib/validation";
 import { aiConfigured, interpret } from "@/lib/ai/reader";
 import { aiUnavailable, errorResponse, loginRequired, sameOrigin } from "@/lib/http";
@@ -18,13 +19,16 @@ function sniff(buf: Buffer): (typeof IMAGE_TYPES)[number] | null {
 }
 
 export async function POST(req: Request) {
+  const closed = await moduleClosed("coffee"); if (closed) return closed;
+  let reserved: string | null = null;
   try {
     if (!sameOrigin(req)) return NextResponse.json({ error: "bad_origin" }, { status: 403 });
     const user = await currentUser();
     if (!user) return loginRequired();
     // Reject early, before reading the photos (audit fix).
     if (!aiConfigured()) return aiUnavailable();
-    if (await overQuota(user.id)) return quotaResponse();
+    if (!(await reserveQuota(user.id))) return quotaResponse();
+    reserved = user.id;
     const form = await req.formData();
     const language = LangSchema.parse(form.get("language"));
     const question = QuestionSchema.parse(form.get("question") || undefined);
@@ -49,6 +53,7 @@ export async function POST(req: Request) {
     const saved = await safeSave(() => saveReading(user.id, "coffee", question?.slice(0, 120) ?? "", { photoCount: images.length, question }, reading.text));
     return NextResponse.json({ reading, saved });
   } catch (e) {
+    if (reserved) await releaseQuota(reserved);
     return errorResponse(e);
   }
 }

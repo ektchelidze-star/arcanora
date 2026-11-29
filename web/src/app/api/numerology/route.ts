@@ -1,5 +1,6 @@
+import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
-import { overQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
 import { z } from "zod";
 import { LangSchema, NumerologySchema } from "@/lib/validation";
 import { lifePath, nameNumber } from "@/lib/engines/numerology/georgian";
@@ -14,6 +15,8 @@ export const maxDuration = 300;
 const Body = NumerologySchema.extend({ language: LangSchema, withReading: z.boolean().default(false) });
 
 export async function POST(req: Request) {
+  const closed = await moduleClosed("numerology"); if (closed) return closed;
+  let reserved: string | null = null;
   try {
     if (!sameOrigin(req)) return NextResponse.json({ error: "bad_origin" }, { status: 403 });
     const b = Body.parse(await req.json());
@@ -31,11 +34,13 @@ export async function POST(req: Request) {
     if (!b.withReading) return NextResponse.json({ result, access: user ? "member" : "guest" });
     if (!user) return loginRequired();
     if (!aiConfigured()) return aiUnavailable();
-    if (await overQuota(user.id)) return quotaResponse();
+    if (!(await reserveQuota(user.id))) return quotaResponse();
+    reserved = user.id;
     const reading = await interpret({ role: "numerology", language: b.language, verifiedData: result });
     const saved = await safeSave(() => saveReading(user.id, "numerology", b.name, result, reading.text));
     return NextResponse.json({ result, reading, access: "member", saved });
   } catch (e) {
+    if (reserved) await releaseQuota(reserved);
     return errorResponse(e);
   }
 }

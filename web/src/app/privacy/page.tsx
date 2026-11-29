@@ -39,7 +39,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "8. Children", p: ["The site is not intended for children under 16."] },
       { h: "9. Changes", p: ["We may update this policy. The date above shows the latest version."] },
-      { h: "10. Contact", p: ["Questions about privacy: write to us through the contact address shown on arcanora.com."] },
+      { h: "10. Contact", p: ["Questions about privacy, requests for a copy of your data or for deletion: write to us at"] },
     ],
   },
   ka: {
@@ -74,7 +74,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "8. ბავშვები", p: ["საიტი არ არის განკუთვნილი 16 წლამდე პირებისთვის."] },
       { h: "9. ცვლილებები", p: ["პოლიტიკა შეიძლება განახლდეს. ზემოთ მითითებული თარიღი ბოლო ვერსიას აჩვენებს."] },
-      { h: "10. კონტაქტი", p: ["კონფიდენციალურობასთან დაკავშირებული კითხვებისთვის მოგვწერეთ arcanora.com-ზე მითითებულ საკონტაქტო მისამართზე."] },
+      { h: "10. კონტაქტი", p: ["კონფიდენციალურობასთან დაკავშირებული კითხვებისთვის, მონაცემების ასლის ან წაშლის მოთხოვნით მოგვწერეთ:"] },
     ],
   },
   ru: {
@@ -109,10 +109,13 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "8. Дети", p: ["Сайт не предназначен для лиц младше 16 лет."] },
       { h: "9. Изменения", p: ["Политика может обновляться. Дата выше указывает последнюю версию."] },
-      { h: "10. Контакты", p: ["По вопросам конфиденциальности пишите нам по контактному адресу, указанному на arcanora.com."] },
+      { h: "10. Контакты", p: ["По вопросам конфиденциальности, для получения копии или удаления данных пишите нам:"] },
     ],
   },
 };
+
+/** Privacy contact (audit 2026-11-30): set NEXT_PUBLIC_CONTACT_EMAIL; until then the fallback mailbox on the domain is shown. */
+const CONTACT = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "privacy@arcanora.com";
 
 export default function PrivacyPage() {
   const { lang } = useLang();
@@ -127,7 +130,7 @@ export default function PrivacyPage() {
       {x.sections.map((s) => (
         <section key={s.h}>
           <h2 style={{ fontSize: "var(--fs-h4, 1.15rem)" }}>{s.h}</h2>
-          {s.p.map((p, i) => <p key={i}>{p}</p>)}
+          {s.p.map((p, i) => <p key={i}>{p}{s.h.startsWith("10.") && <> <a href={`mailto:${CONTACT}`}>{CONTACT}</a></>}</p>)}
         </section>
       ))}
     </article>

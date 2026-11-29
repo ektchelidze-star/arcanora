@@ -1,5 +1,6 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
+import { NextResponse } from "next/server";
 import { q } from "@/lib/db";
 
 /** Site settings controlled from /admin (2026-11-30): announcement banner and module switches; plus the admin log. */
@@ -29,8 +30,8 @@ export async function saveSettings(next: Partial<SiteSettings>, adminEmail: stri
   for (const [key, value] of Object.entries(next)) {
     if (value === undefined) continue;
     const json = JSON.stringify(value);
-    await q("DELETE FROM site_settings WHERE key = $1", [key]);
-    await q("INSERT INTO site_settings (key, value, updated_at, updated_by) VALUES ($1, $2, $3, $4)", [key, json, now, adminEmail]);
+    await q(`INSERT INTO site_settings (key, value, updated_at, updated_by) VALUES ($1, $2, $3, $4)
+      ON CONFLICT (key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at, updated_by = excluded.updated_by`, [key, json, now, adminEmail]);
   }
   cache = null;
   await logAdmin(adminEmail, "settings", Object.keys(next).join(","));
@@ -46,4 +47,10 @@ export const adminLog = (limit = 200) =>
 export function moduleOf(pathname: string): ModuleId | null {
   const seg = pathname.split("/")[1] ?? "";
   return (MODULES as readonly string[]).includes(seg) ? (seg as ModuleId) : null;
+}
+
+/** Server-side module switch: API routes of a module the admin turned off answer 503. Fails open if settings can't be read. */
+export async function moduleClosed(id: ModuleId): Promise<NextResponse | null> {
+  try { return (await getSettings()).disabled.includes(id) ? NextResponse.json({ error: "module_disabled" }, { status: 503 }) : null; }
+  catch { return null; }
 }
