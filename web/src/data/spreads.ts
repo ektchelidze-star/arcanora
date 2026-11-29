@@ -1,0 +1,130 @@
+/**
+ * Spread definitions — one object holds the draw rules (pools) AND the board layout (DIAGRAMS-SPEC §2).
+ * Only spreads whose positions are explicitly defined in the knowledge base are included; the source
+ * of every position list is cited. Coordinates are on a 0–100 grid. Texts are i18n keys (spread-texts.ts).
+ */
+
+export type PoolKind = "full" | "majors" | "minors" | "suit";
+
+export interface LayoutSlot { x: number; y: number; rotate?: 0 | 90 }
+
+export interface SpreadDef {
+  id: string;
+  source: string;
+  reversals: boolean;
+  requiresSuit?: boolean;
+  /** Papus elaborate: the querent's significator card is placed in the centre, not drawn. */
+  significator?: { choices: string[]; slot: LayoutSlot };
+  /** Approximate reading time shown in the spread chooser. */
+  minutes: number;
+  groups: { pool: PoolKind; positions: string[] }[];
+  /** One slot per drawn card, in draw order. */
+  layout: LayoutSlot[];
+  /** Order in which positions are read, if different from draw order (1-based). */
+  readingOrder?: number[];
+  /** Cards that belong to the same pile (Seven Star). */
+  piles?: number[][];
+  /** Position labels are generated (year ahead: months). */
+  dynamicLabels?: "months";
+  aspect: number; // board height/width ratio
+}
+
+const ring = (count: number, r: number, startDeg: number, stepDeg: number, cx = 50, cy = 50): LayoutSlot[] =>
+  Array.from({ length: count }, (_, k) => {
+    const a = ((startDeg + k * stepDeg) * Math.PI) / 180;
+    return { x: round(cx + r * Math.cos(a)), y: round(cy - r * Math.sin(a)) };
+  });
+const round = (v: number) => Math.round(v * 10) / 10;
+
+const pos = (prefix: string, n: number) => Array.from({ length: n }, (_, i) => `${prefix}-${i + 1}`);
+
+const SPREADS_RAW = {
+  single: {
+    id: "single", minutes: 2, reversals: true, aspect: 0.6,
+    source: "tarot-reading-protocol.md — yes/no: one card (Reed)",
+    groups: [{ pool: "full", positions: ["answer"] }],
+    layout: [{ x: 50, y: 50 }],
+  },
+  "past-present-future": {
+    id: "past-present-future", minutes: 5, reversals: true, aspect: 0.5,
+    source: "buckland-romani-tarot-method.md §3.4 (compact form: one card per pile)",
+    groups: [{ pool: "full", positions: ["past", "present", "future"] }],
+    layout: [{ x: 20, y: 50 }, { x: 50, y: 50 }, { x: 80, y: 50 }],
+  },
+  "past-present-future-surprises": {
+    id: "past-present-future-surprises", minutes: 7, reversals: true, aspect: 0.8,
+    source: "buckland-romani-tarot-method.md §3.4 — past, present, future + top & bottom card as 2 surprises",
+    groups: [{ pool: "full", positions: ["past", "present", "future", "surprise-1", "surprise-2"] }],
+    layout: [{ x: 20, y: 32 }, { x: 50, y: 32 }, { x: 80, y: 32 }, { x: 35, y: 76 }, { x: 65, y: 76 }],
+  },
+  "papus-quick": {
+    id: "papus-quick", minutes: 8, reversals: true, requiresSuit: true, aspect: 1,
+    source: "papus-tarot-of-the-bohemians.md §B — 4 of the question's suit as a cross (4 top, 1 left, 3 right, 2 bottom) + 3 majors as a triangle in the centre",
+    groups: [
+      { pool: "suit", positions: ["papus-beginning", "papus-apogee", "papus-obstacle", "papus-fall"] },
+      // Papus: querent picks 7 majors, the top 3 are laid out. Uniform 3 of the majors has the same distribution.
+      { pool: "majors", positions: ["papus-influence-past", "papus-influence-present", "papus-influence-future"] },
+    ],
+    layout: [{ x: 14, y: 50 }, { x: 50, y: 88 }, { x: 86, y: 50 }, { x: 50, y: 12 }, { x: 50, y: 40 }, { x: 38, y: 60 }, { x: 62, y: 60 }],
+  },
+  "celtic-cross-buckland": {
+    id: "celtic-cross-buckland", minutes: 12, reversals: true, aspect: 0.85,
+    source: "buckland-romani-tarot-method.md §3.3 (positions); geometry: standard Waite layout (dean-ultimate-guide-tarot.md)",
+    groups: [{ pool: "full", positions: pos("cc-buckland", 10) }],
+    layout: [
+      { x: 32, y: 50 }, { x: 32, y: 50, rotate: 90 }, { x: 32, y: 18 }, { x: 32, y: 82 }, { x: 10, y: 50 }, { x: 54, y: 50 },
+      { x: 84, y: 88 }, { x: 84, y: 63 }, { x: 84, y: 38 }, { x: 84, y: 13 },
+    ],
+  },
+  "celtic-cross-reed": {
+    id: "celtic-cross-reed", minutes: 12, reversals: true, aspect: 0.85,
+    source: "reed-witches-tarot-qabalistic-method.md §6.3 — 1 centre, 2 across, 3 below, 4 left, 5 above, 6 right, 7–10 right column bottom→top",
+    groups: [{ pool: "full", positions: pos("cc-reed", 10) }],
+    layout: [
+      { x: 32, y: 50 }, { x: 32, y: 50, rotate: 90 }, { x: 32, y: 82 }, { x: 10, y: 50 }, { x: 32, y: 18 }, { x: 54, y: 50 },
+      { x: 84, y: 88 }, { x: 84, y: 63 }, { x: 84, y: 38 }, { x: 84, y: 13 },
+    ],
+  },
+  "reed-four-seasons": {
+    id: "reed-four-seasons", minutes: 10, reversals: true, aspect: 1,
+    source: "reed-witches-tarot-qabalistic-method.md §6.4 — 8 in a circle, 1 left then clockwise; read 1→8→3→2→5→4→7→6",
+    groups: [{ pool: "full", positions: pos("seasons", 8) }],
+    // 1 left, 2 upper-left, 3 top, 4 upper-right, 5 right, 6 lower-right, 7 bottom, 8 lower-left (clockwise on screen)
+    layout: ring(8, 36, 180, -45),
+    readingOrder: [1, 8, 3, 2, 5, 4, 7, 6],
+  },
+  "buckland-seven-star": {
+    id: "buckland-seven-star", minutes: 15, reversals: true, aspect: 1,
+    source: "buckland-romani-tarot-method.md §3.1 — 21 cards in 7 piles of 3, clockwise from top-right",
+    groups: [{ pool: "full", positions: Array.from({ length: 21 }, (_, i) => `star-pile-${Math.floor(i / 3) + 1}`) }],
+    layout: ring(7, 37, 90 - 360 / 14, -360 / 7).flatMap((c) => [
+      { x: round(c.x - 2.2), y: round(c.y - 2.2) }, { x: c.x, y: c.y }, { x: round(c.x + 2.2), y: round(c.y + 2.2) },
+    ]),
+    piles: Array.from({ length: 7 }, (_, p) => [p * 3 + 1, p * 3 + 2, p * 3 + 3]),
+  },
+  "papus-elaborate": {
+    id: "papus-elaborate", minutes: 20, reversals: true, aspect: 1,
+    source: "papus-tarot-of-the-bohemians.md §C — 12 minors in a circle (1 left, counter-clockwise like the houses), 4 majors facing 1/10/7/4, 3 majors as a central triangle, significator in the centre",
+    significator: { choices: ["major-magician", "major-high-priestess"], slot: { x: 50, y: 50 } },
+    groups: [
+      { pool: "minors", positions: pos("papus-house", 12) },
+      { pool: "majors", positions: ["papus-character-beginning", "papus-character-apogee", "papus-character-fall", "papus-character-end", "papus-past", "papus-present", "papus-future"] },
+    ],
+    layout: [
+      ...ring(12, 43, 180, 30), // houses 1..12: 1 left, 4 bottom, 7 right, 10 top
+      { x: 24, y: 50 }, { x: 50, y: 24 }, { x: 76, y: 50 }, { x: 50, y: 76 }, // I↔1, II↔10, III↔7, IV↔4
+      { x: 50, y: 39 }, { x: 39, y: 58 }, { x: 61, y: 58 },
+    ],
+  },
+  "year-ahead": {
+    id: "year-ahead", minutes: 15, reversals: true, aspect: 1, dynamicLabels: "months",
+    source: "tarot-reading-protocol.md — Dean: year ahead, 12 months starting from the current month",
+    groups: [{ pool: "full", positions: pos("month", 12) }],
+    layout: ring(12, 40, 60, -30), // position k at k o'clock
+  },
+} satisfies Record<string, SpreadDef>;
+
+export type SpreadId = keyof typeof SPREADS_RAW;
+export const SPREADS: Record<SpreadId, SpreadDef> = SPREADS_RAW;
+export const SPREAD_IDS = Object.keys(SPREADS) as SpreadId[];
+export const getSpread = (id: SpreadId): SpreadDef => SPREADS[id];

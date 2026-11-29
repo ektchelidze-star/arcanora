@@ -1,0 +1,21 @@
+{
+  "id": "sefer-yetzirah-kaplan",
+  "file": "the-book-of-creation_compress.pdf",
+  "title": "Sefer Yetzirah: The Book of Creation",
+  "author": "trans. & comm. Aryeh Kaplan",
+  "published": "1990",
+  "subject": "kabbalah",
+  "period": "ancient text; modern commentary",
+  "tradition": "Jewish Kabbalah",
+  "language": "en",
+  "pages": 423,
+  "textLayer": "partial",
+  "copyright": "modern — internal use only",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md",
+    "knowledge/correspondence-synthesis.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/sefer-yetzirah-kaplan"
+}

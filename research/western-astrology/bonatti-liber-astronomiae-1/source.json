@@ -1,0 +1,19 @@
+{
+  "id": "bonatti-liber-astronomiae-1",
+  "file": "guido-bonatti-liber-astronomiae-part-1-pdf_compress.pdf",
+  "title": "Liber Astronomiae, Part I",
+  "author": "Guido Bonatti",
+  "published": "13th c.; modern English translation",
+  "subject": "astrology",
+  "period": "medieval",
+  "tradition": "Western traditional",
+  "language": "en",
+  "pages": 104,
+  "textLayer": "scan",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-western.md"
+  ],
+  "domain": "western-astrology",
+  "researchFolder": "research/western-astrology/bonatti-liber-astronomiae-1"
+}

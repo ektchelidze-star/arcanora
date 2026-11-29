@@ -1,0 +1,404 @@
+# The Book of Zohar (Laitman / Ashlag commentary)
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: THE ZOHAR
+- p. 1: LAIT M A N
+- p. 1: KA BBA LAH P UBLISHERS
+- p. 2: THE ZOHAR
+- p. 2: ISBN 978-1-897448-09-0
+- p. 2: FIRST EDITION: FEBRUARY 2009
+- p. 3: TABLE OF CONTENTS
+- p. 7: PROLOGUE
+- p. 8: 8                                 THE ZOHAR
+- p. 8: STUDYING WITH RABBI AKIVA
+- p. 8: THE CAVE AT PEQI’IN
+- p. 9: PROLOGUE                                       9
+- p. 10: 10                               THE ZOHAR
+- p. 10: THE REINCARNATION OF A UNIQUE SOUL
+- p. 10: RASHBI’S DEPARTURE
+- p. 11: PROLOGUE                                      11
+- p. 11: ABOUT THE BOOK OF ZOHAR
+- p. 12: 12                                  THE ZOHAR
+- p. 12: REMOVING THE COVERS
+- p. 13: PROLOGUE                                                  13
+- p. 13: ACCELERATING THE SPREAD OF THE WISDOM
+- p. 15: INTRODUCTION
+- p. 16: 16                               THE ZOHAR
+- p. 17: INTRODUCTION                                    17
+- p. 17: THE BOOK OF ZOHAR CONTAINS:
+- p. 18: 18                                THE ZOHAR
+- p. 19: INTRODUCTION                                    19
+- p. 21: LIST OF ABBREVIATIONS AND EXPLANATIONS
+- p. 22: 22                               THE ZOHAR
+- p. 22: SEFIROT                        THE CREATOR’S NAMES
+- p. 23: LIST OF ABBREVIATIONS AND EXPLANATIONS                           23
+- p. 24: 24                                 THE ZOHAR
+- p. 25: LIST OF ABBREVIATIONS AND EXPLANATIONS                           25
+- p. 26: 26                                 THE ZOHAR
+- p. 27: LIST OF ABBREVIATIONS AND EXPLANATIONS                     27
+- p. 27: ORIGINAL NAMES AND THEIR
+- p. 28: 28                             THE ZOHAR
+- p. 28: ORIGINAL TITLES AND THEIR
+- p. 29: AN EXAMPLE OF THE ORIGINAL
+- p. 29: TEXT OF THE ZOHAR
+- p. 30: 30   THE ZOHAR
+- p. 31: AN EXAMPLE OF THE ORIGINAL TEXT OF THE ZOHAR   31
+- p. 32: 32   THE ZOHAR
+- p. 33: AN EXAMPLE OF THE ORIGINAL TEXT OF THE ZOHAR   33
+- p. 34: 34   THE ZOHAR
+- p. 35: AN EXAMPLE OF THE ORIGINAL TEXT OF THE ZOHAR   35
+- p. 36: 36                                          THE ZOHAR
+- p. 36: INTO ENGLISH3
+- p. 38: 38                                THE ZOHAR
+- p. 41: THE ROSE
+- p. 41: HEAVEN, AND-THE, EARTH, AND-THE EARTH, WAS, EMPTY, AND-
+- p. 41: CHAOTIC, AND-THE DARKNESS, OVER, THE FACE, OF THE ABYSS,
+- p. 42: 42                                 THE ZOHAR
+- p. 43: THE ROSE                                       43
+- p. 44: 44                                  THE ZOHAR
+- p. 44: WORLDS             SEFIROT                       PARTZUFIM
+- p. 45: THE ROSE                                      45
+- p. 45: THE GOAL OF CREATION
+- p. 46: 46                                 THE ZOHAR
+- p. 46: SEFIROT
+- p. 47: THE ROSE                                    47
+- p. 48: 48                                 THE ZOHAR
+- p. 48: SCREEN
+- p. 48: PARTZUF
+- p. 49: THE ROSE                                   49
+- p. 50: 50                                   THE ZOHAR
+- p. 50: THE INVERSE PROPORTION BETWEEN THE VESSEL
+- p. 50: AND THE LIGHT
+- p. 50: LIGHT
+- p. 50: SEFIRA                          SEFIRA           LIGHT
+- p. 51: THE ROSE                                       51
+- p. 52: 52                                  THE ZOHAR
+- p. 52: LIGHT
+- p. 53: THE ROSE                                             53
+- p. 53: THE CREATOR
+- p. 53: THE WORLD OF AK
+- p. 54: 54                                 THE ZOHAR
+- p. 54: ASCENT OF THE LOWER ONE TO THE UPPER ONE
+- p. 55: THE ROSE                                     55
+- p. 55: THE LIGHT OF ZON IS THE LIGHT OF THE WORLDS BYA
+- p. 56: 56                                 THE ZOHAR
+- p. 56: CORRECTION IN THREE LINES
+- p. 57: THE ROSE                                      57
+- p. 58: 58                                 THE ZOHAR
+- p. 59: THE ROSE                                       59
+- p. 59: ARETZ, VEARETZ, HAITA, TOHU, VABOHU, VECHOSHECH, AL, PNEI,
+- p. 60: 60                                 THE ZOHAR
+- p. 61: THE ROSE                                      61
+- p. 62: 62                                 THE ZOHAR
+- p. 63: FLOWER BUDS
+- p. 64: 64                                 THE ZOHAR
+- p. 65: FLOWER BUDS                             65
+- p. 65: LINES                     NAME           THE LIGHT
+- p. 66: 66                                 THE ZOHAR
+- p. 66: LET US MAKE MAN, FOR IN THE FUTURE HE SHALL PUT ACTION
+- p. 67: FLOWER BUDS                                 67
+- p. 68: 68                                 THE ZOHAR
+- p. 69: FLOWER BUDS                                     69
+- p. 69: THESE FATHERS ENTERED THE SUPERNAL MIND AND
+- p. 70: 70                                 THE ZOHAR
+- p. 70: part—Sefirot HBD, in which he first receives the Light of Nefesh.
+- p. 70: WHEN YOSEF ENTERED THE HOLY LAND AND ERECTED THEM
+- p. 71: FLOWER BUDS                                    71
+- p. 71: AND HAD THEY NOT APPEARED, THERE WOULD BE NO
+- p. 72: 72                                 THE ZOHAR
+- p. 73: WHO CREATED THESE
+- p. 74: 74                                  THE ZOHAR
+- p. 75: WHO CREATED THESE                                   75
+- p. 76: 76                                THE ZOHAR
+- p. 77: WHO CREATED THESE                                    77
+- p. 78: 78                                  THE ZOHAR
+- p. 79: WHO CREATED THESE                                  79
+- p. 80: 80                                 THE ZOHAR
+- p. 81: WHO CREATED THESE                                     81
+- p. 82: 82                                 THE ZOHAR
+- p. 83: WHO CREATED THESE                                        83
+- p. 84: 84                                 THE ZOHAR
+- p. 85: WHO CREATED THESE                                    85
+- p. 86: 86                                   THE ZOHAR
+- p. 87: WHO CREATED THESE                                      87
+- p. 87: LIGHT
+- p. 87: SEFIRA
+- p. 87: BARAH     –     CREATED
+- p. 87: ELEH      –     THIS
+- p. 88: 88                                    THE ZOHAR
+- p. 88: YESHSUT
+- p. 89: WHO CREATED THESE                                   89
+- p. 92: 92                                 THE ZOHAR
+- p. 94: 94                                THE ZOHAR
+- p. 96: 96                                  THE ZOHAR
+- p. 97: IN HER HE SHAPED ALL THE CREATURES, AND IN HER
+- p. 98: 98                                THE ZOHAR
+- p. 100: 100                              THE ZOHAR
+- p. 101: THE MOTHER LENDS HER CLOTHES
+- p. 101: TO HER DAUGHTER
+- p. 102: 102                                THE ZOHAR
+- p. 104: 104                               THE ZOHAR
+- p. 106: 106                                THE ZOHAR
+- p. 106: THE CREATOR
+- p. 106: THE WORLD OF ATZILUT
+- p. 108: 108                               THE ZOHAR
+- p. 110: 110                               THE ZOHAR
+- p. 110: A WORD IS WORTH A GOLD COIN, BUT SILENCE IS WORTH
+- p. 112: 112                               THE ZOHAR
+- p. 114: 114                             THE ZOHAR
+- p. 116: 116                               THE ZOHAR
+- p. 117: THE LETTERS OF RABBI HAMNUNA-SABA
+- p. 118: 118                                THE ZOHAR
+- p. 119: THE LETTERS OF RABBI HAMNUNA-SABA                                 119
+- p. 120: 120                                 THE ZOHAR
+- p. 121: THE LETTERS OF RABBI HAMNUNA-SABA                             121
+- p. 122: 122                                 THE ZOHAR
+- p. 123: THE LETTERS OF RABBI HAMNUNA-SABA                              123
+- p. 124: 124                                THE ZOHAR
+- p. 125: THE LETTERS OF RABBI HAMNUNA-SABA                            125
+- p. 126: 126                                 THE ZOHAR
+- p. 127: THE LETTERS OF RABBI HAMNUNA-SABA                              127
+- p. 128: 128                                   THE ZOHAR
+- p. 129: THE LETTERS OF RABBI HAMNUNA-SABA                            129
+- p. 130: 130                                 THE ZOHAR
+- p. 131: THE LETTERS OF RABBI HAMNUNA-SABA         131
+- p. 131: THE LETTERS
+- p. 131: OF THE HEBREW ALPHABET
+- p. 131: LETTERS      NAME PRONUNCIATION GEMATRIA
+- p. 132: 132                                THE ZOHAR
+- p. 133: THE LETTERS OF RABBI HAMNUNA-SABA                               133
+- p. 134: 134                                   THE ZOHAR
+- p. 134: IN THE HEBREW ALPHABET
+- p. 135: THE LETTERS OF RABBI HAMNUNA-SABA                              135
+- p. 135: IN THE EXTREMITIES
+- p. 136: 136                               THE ZOHAR
+- p. 137: THE LETTERS OF RABBI HAMNUNA-SABA                             137
+- p. 138: 138                                THE ZOHAR
+- p. 139: THE LETTERS OF RABBI HAMNUNA-SABA                            139
+- p. 140: 140                                 THE ZOHAR
+- p. 141: THE LETTERS OF RABBI HAMNUNA-SABA                               141
+- p. 142: 142                                THE ZOHAR
+- p. 143: THE LETTERS OF RABBI HAMNUNA-SABA                              143
+- p. 144: 144                                THE ZOHAR
+- p. 145: THE LETTERS OF RABBI HAMNUNA-SABA                            145
+- p. 146: 146                                THE ZOHAR
+- p. 148: 148                                 THE ZOHAR
+- p. 148: THE LETTER SHIN
+- p. 149: THE LETTERS OF RABBI HAMNUNA-SABA                              149
+- p. 150: 150                                THE ZOHAR
+- p. 151: THE LETTERS OF RABBI HAMNUNA-SABA                              151
+- p. 151: PARTZUF         SEFIROT    LETTERS
+- p. 151: BODY
+- p. 152: 152                                THE ZOHAR
+- p. 153: THE LETTERS OF RABBI HAMNUNA-SABA                            153
+- p. 153: THE LETTERS KUF AND REISH
+- p. 154: 154                                THE ZOHAR
+- p. 154: THE LETTER TZADIK
+- p. 155: THE LETTERS OF RABBI HAMNUNA-SABA                             155
+- p. 156: 156                                THE ZOHAR
+- p. 156: THE LETTER PEH
+- p. 157: THE LETTERS OF RABBI HAMNUNA-SABA                             157
+- p. 158: 158                                THE ZOHAR
+- p. 159: THE LETTERS OF RABBI HAMNUNA-SABA                             159
+- p. 159: THE LETTER SAMECH
+- p. 160: 160                               THE ZOHAR
+- p. 161: THE LETTERS OF RABBI HAMNUNA-SABA                            161
+- p. 161: THE LETTER NUN
+- p. 162: 162                                THE ZOHAR
+- p. 163: THE LETTERS OF RABBI HAMNUNA-SABA                            163
+- p. 163: THE LETTERS MEM AND LAMED
+- p. 164: 164                                THE ZOHAR
+- p. 164: THE LETTER CHAF
+- p. 165: THE LETTERS OF RABBI HAMNUNA-SABA                              165
+- p. 166: 166                                THE ZOHAR
+- p. 166: THE LETTER YOD
+- p. 167: THE LETTERS OF RABBI HAMNUNA-SABA                              167
+- p. 168: 168                                THE ZOHAR
+- p. 168: THE LETTER TET
+- p. 169: THE LETTERS OF RABBI HAMNUNA-SABA                            169
+- p. 170: 170                                THE ZOHAR
+- p. 171: THE LETTERS OF RABBI HAMNUNA-SABA                              171
+- p. 172: 172                                THE ZOHAR
+- p. 173: THE LETTERS OF RABBI HAMNUNA-SABA                                 173
+- p. 173: THE LETTERS DALET AND GIMEL
+- p. 174: 174                                THE ZOHAR
+- p. 174: THE LETTER BET
+- p. 175: THE LETTERS OF RABBI HAMNUNA-SABA                             175
+- p. 175: THE LETTER ALEPH
+- p. 176: 176                                THE ZOHAR
+- p. 177: THE LETTERS OF RABBI HAMNUNA-SABA                                177
+- p. 178: 178                                THE ZOHAR
+- p. 179: SUPERNAL WISDOM
+- p. 180: 180                                THE ZOHAR
+- p. 181: THE LOCK AND THE KEY
+- p. 182: 182                                THE ZOHAR
+- p. 183: THE LOCK AND THE KEY                                183
+- p. 184: 184                               THE ZOHAR
+- p. 185: THE LOCK AND THE KEY                                  185
+- p. 186: 186                                THE ZOHAR
+- p. 187: THE LOCK AND THE KEY                                 187
+- p. 189: AVRAHAM
+- p. 190: 190                                    THE ZOHAR
+- p. 190: WORLD OF AK
+- p. 190: WORLD OF BERIA
+- p. 190: WORLD OR ASSIYA
+- p. 190: OUR EGOISTIC WORLD
+- p. 190: PARTZUF ZA
+- p. 191: AVRAHAM                                     191
+- p. 192: 192                               THE ZOHAR
+- p. 193: THE VISION OF RABBI CHIYA
+- p. 194: 194                                THE ZOHAR
+- p. 195: THE VISION OF RABBI CHIYA                               195
+- p. 196: 196                                THE ZOHAR
+- p. 197: THE VISION OF RABBI CHIYA                              197
+- p. 198: 198                                THE ZOHAR
+- p. 199: THE VISION OF RABBI CHIYA                              199
+- p. 200: 200                                 THE ZOHAR
+- p. 201: THE VISION OF RABBI CHIYA                               201
+- p. 202: 202                                  THE ZOHAR
+- p. 203: THE VISION OF RABBI CHIYA                                203
+- p. 204: 204                                 THE ZOHAR
+- p. 205: THE VISION OF RABBI CHIYA                             205
+- p. 206: 206                               THE ZOHAR
+- p. 207: THE VISION OF RABBI CHIYA                              207
+- p. 208: 208                               THE ZOHAR
+- p. 210: 210                                 THE ZOHAR
+- p. 210: DURING ASCENT              PERMANENT STATE
+- p. 212: 212                                    THE ZOHAR
+- p. 214: 214                                THE ZOHAR
+- p. 216: 216                               THE ZOHAR
+- p. 218: 218                                THE ZOHAR
+- p. 220: 220                                THE ZOHAR
+- p. 222: 222                              THE ZOHAR
+- p. 223: THE DONKEY DRIVER
+- p. 224: 224                                THE ZOHAR
+- p. 225: THE DONKEY DRIVER                                 225
+- p. 226: 226                                THE ZOHAR
+- p. 227: THE DONKEY DRIVER                                 227
+- p. 228: 228                               THE ZOHAR
+- p. 229: THE DONKEY DRIVER                                 229
+- p. 230: 230                                THE ZOHAR
+- p. 231: THE DONKEY DRIVER                                  231
+- p. 232: 232                                THE ZOHAR
+- p. 233: THE DONKEY DRIVER                                    233
+- p. 234: 234                               THE ZOHAR
+- p. 235: THE DONKEY DRIVER                                   235
+- p. 236: 236                                THE ZOHAR
+- p. 237: THE DONKEY DRIVER                                 237
+- p. 238: 238                                THE ZOHAR
+- p. 239: THE DONKEY DRIVER                                   239
+- p. 240: 240                                THE ZOHAR
+- p. 241: THE DONKEY DRIVER                                  241
+- p. 242: 242                                THE ZOHAR
+- p. 243: THE DONKEY DRIVER                                 243
+- p. 243: IT MUST CORRECT, AND THUS CANNOT NO LONGER SIN. AND IT
+- p. 243: NO LONGER NEEDS TO SIN TO CORRECT THE NEXT PORTION OF
+- p. 244: 244                                THE ZOHAR
+- p. 245: THE DONKEY DRIVER                                 245
+- p. 246: 246                                THE ZOHAR
+- p. 247: THE DONKEY DRIVER                                 247
+- p. 248: 248                                THE ZOHAR
+- p. 249: THE DONKEY DRIVER                                   249
+- p. 250: 250                                 THE ZOHAR
+- p. 251: THE DONKEY DRIVER                                  251
+- p. 252: 252                                THE ZOHAR
+- p. 253: THE DONKEY DRIVER                                     253
+- p. 254: 254                               THE ZOHAR
+- p. 255: THE DONKEY DRIVER                                 255
+- p. 256: 256                                THE ZOHAR
+- p. 257: THE DONKEY DRIVER                                   257
+- p. 258: 258                                THE ZOHAR
+- p. 259: THE DONKEY DRIVER                               259
+- p. 260: 260                                THE ZOHAR
+- p. 261: THE DONKEY DRIVER                                  261
+- p. 262: 262                                 THE ZOHAR
+- p. 263: THE DONKEY DRIVER                                 263
+- p. 263: TO A PROPHET.
+- p. 264: 264                                THE ZOHAR
+- p. 265: THE DONKEY DRIVER                                    265
+- p. 266: 266                              THE ZOHAR
+- p. 267: THE DONKEY DRIVER                                 267
+- p. 268: 268                                THE ZOHAR
+- p. 269: THE DONKEY DRIVER                                   269
+- p. 271: THE TWO POINTS
+- p. 272: 272                                THE ZOHAR
+- p. 273: THE TWO POINTS                                   273
+- p. 274: 274                               THE ZOHAR
+- p. 275: THE TWO POINTS                                   275
+- p. 275: HOWEVER, ONE IS CONCEALED, WHILE THE OTHER IS
+- p. 276: 276                                THE ZOHAR
+- p. 277: THE TWO POINTS                                   277
+- p. 278: 278                                 THE ZOHAR
+- p. 279: THE TWO POINTS                                  279
+- p. 281: THE NIGHT OF THE BRIDE
+- p. 282: 282                               THE ZOHAR
+- p. 282: ALL THE FRIENDS, THE SONS OF THE BRIDE’S JOY, ARE CALLED
+- p. 282: THOSE WHO KEEP THE TORAH.
+- p. 283: THE NIGHT OF THE BRIDE                                283
+- p. 284: 284                               THE ZOHAR
+- p. 285: THE NIGHT OF THE BRIDE                              285
+- p. 286: 286                                 THE ZOHAR
+- p. 287: THE NIGHT OF THE BRIDE                               287
+- p. 288: 288                                THE ZOHAR
+- p. 289: THE NIGHT OF THE BRIDE                               289
+- p. 289: WORK OF OUR HANDS.
+- p. 289: THE SACRED FLESH, WHICH BEARS THE MARK OF THE HOLY
+- p. 290: 290                                THE ZOHAR
+- p. 291: THE NIGHT OF THE BRIDE                              291
+- p. 292: 292                                THE ZOHAR
+- p. 293: THE NIGHT OF THE BRIDE                               293
+- p. 294: 294                               THE ZOHAR
+- p. 294: SEPARATES ME FROM THE IMPURE FORCE.
+- p. 294: SOUL TO HELL FOR IT.
+- p. 295: THE NIGHT OF THE BRIDE                               295
+- p. 295: THE DISPUTE AGAINST DOMEH.
+- p. 296: 296                                THE ZOHAR
+- p. 296: DESTROYED THE WORK OF YOUR HANDS, THE SACRED FLESH,
+- p. 296: THE HOLY COVENANT, WHICH YOU HAVE VIOLATED, AND ARE
+- p. 296: THEREFORE TO BE DRAGGED TO HELL BY THE ANGEL DOMEH.
+- p. 297: THE NIGHT OF THE BRIDE                               297
+- p. 298: 298                               THE ZOHAR
+- p. 299: THE NIGHT OF THE BRIDE                              299
+- p. 300: 300                                THE ZOHAR
+- p. 301: THE NIGHT OF THE BRIDE                                301
+- p. 302: 302                                THE ZOHAR
+- p. 303: THE NIGHT OF THE BRIDE                                303
+- p. 304: 304                                 THE ZOHAR
+- p. 305: THE NIGHT OF THE BRIDE                                305
+- p. 305: THOSE THAT RESIDE ABOVE AND THOSE THAT RESIDE BELOW
+- p. 306: 306                               THE ZOHAR
+- p. 307: THE NIGHT OF THE BRIDE                                307
+- p. 308: 308                                THE ZOHAR
+- p. 308: LIKE THE BRIDEGROOM EMERGING FROM UNDER THE HUPPAH,
+- p. 309: THE NIGHT OF THE BRIDE                             309
+- p. 309: CONCEALED FROM THAT PHASE OF THE SUN THAT REVOLVES IN
+- p. 309: ALL DIRECTIONS.
+- p. 310: 310                              THE ZOHAR
+- p. 310: CONCEALED IN CONSEQUENCE OF HIM.
+- p. 310: THE HEAVENS AND THE EARTH.
+- p. 311: THE NIGHT OF THE BRIDE                              311
+- p. 312: 312                                THE ZOHAR
+- p. 313: THE NIGHT OF THE BRIDE                                313
+- p. 314: 314                               THE ZOHAR
+- p. 315: HEAVEN AND EARTH
+- p. 316: 316                                THE ZOHAR
+- p. 317: HEAVEN AND EARTH                                    317
+- p. 318: 318                                THE ZOHAR
+- p. 319: HEAVEN AND EARTH                                    319
+- p. 320: 320                                THE ZOHAR
+- p. 321: HEAVEN AND EARTH                                 321
+- p. 322: 322                               THE ZOHAR
+- p. 323: HEAVEN AND EARTH                                 323
+- p. 324: 324                                 THE ZOHAR
+- p. 325: HEAVEN AND EARTH                                  325
+- p. 326: 326                              THE ZOHAR
+- p. 327: HEAVEN AND EARTH                                 327
+- p. 328: 328                               THE ZOHAR
+- p. 329: HEAVEN AND EARTH                                   329
+- p. 330: 330                                THE ZOHAR
+- p. 331: HEAVEN AND EARTH                                 331
+- p. 332: 332                                THE ZOHAR
+- p. 333: HEAVEN AND EARTH                                 333
+- p. 334: 334                                 THE ZOHAR
+- p. 335: HEAVEN AND EARTH                                 335

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "year-start",
+    "choice": "Li Chun",
+    "alternatives": [
+      "Chinese New Year (lunar)"
+    ],
+    "source": "Yap, PDF p. 46"
+  },
+  {
+    "id": "rat-hour",
+    "choice": "late-rat (day changes at midnight; 23:00–24:00 takes next day's Rat stem)",
+    "alternatives": [
+      "23:00 new day",
+      "plain midnight"
+    ],
+    "source": "Yap, PDF p. 75"
+  },
+  {
+    "id": "time",
+    "choice": "local mean solar time from longitude",
+    "alternatives": [
+      "clock time"
+    ],
+    "source": "ARCANORA choice; Yap does not specify (searched)"
+  },
+  {
+    "id": "luck-start",
+    "choice": "days to next/previous jie ÷ 3",
+    "alternatives": [],
+    "source": "Yap, PDF pp. 102–103"
+  },
+  {
+    "id": "element-count",
+    "choice": "8 visible characters; hidden stems shown, not weighted",
+    "alternatives": [
+      "weighted hidden-stem scoring"
+    ],
+    "source": "ARCANORA interim choice; strength method pending study"
+  }
+]

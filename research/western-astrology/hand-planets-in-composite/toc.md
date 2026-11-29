@@ -1,0 +1,46 @@
+# Planets in Composite: Analyzing Human Relationships
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 9: Chapter One: Casting the Chart      9
+- p. 9: Chapter Two: Reading the Chart       29
+- p. 9: Chapter Three : Case Studies    39
+- p. 9: Chapter Four: Houses     69
+- p. 9: Chapter Five : Sun   81
+- p. 9: Chapter Six: Moon       119
+- p. 9: Chapter Seven : Mercury      159
+- p. 9: Chapter Eight Venus       191
+- p. 9: Chapter Nine : Mars     223
+- p. 9: Chapter Ten: Jupiter     253
+- p. 9: Chapter Eleven: Saturn      277
+- p. 9: Chapter Twelve \ Uranus      301
+- p. 9: Chapter Thirteen: Neptune 319
+- p. 9: Chapter Fourteen : Pluto 335
+- p. 9: Chapter Fifteen : Moon's Nodes      351
+- p. 19: book. For our purposes, we need only establish some simple points.
+- p. 20: book, you should not have to consult any other source, except for
+- p. 20: book, the meanings of the planets in aspect and in the houses are not
+- p. 23: Chapter One
+- p. 43: Chapter Two
+- p. 53: Chapter Three
+- p. 83: Chapter Four
+- p. 85: Chapter One. it is stated that there are always two midpoint
+- p. 95: Chapter Five
+- p. 133: Chapter Six
+- p. 173: Chapter Seven
+- p. 190: part.
+- p. 205: Chapter Eight
+- p. 237: Chapter Nine
+- p. 267: Chapter Ten
+- p. 291: Chapter Eleven
+- p. 315: Chapter Twelve
+- p. 333: Chapter Thirteen
+- p. 349: Chapter Fourteen
+- p. 365: Chapter Fifteen
+- p. 384: ASTROLOGY            INSIDE OUT
+- p. 384: ASTROLOGICAL              INSIGHTS INTO PERSONALITY
+- p. 384: book to grow as an astrologer and as a person. Paper, $9.95.
+- p. 384: COMPLETE          RELAXATION
+- p. 385: GRAPHOLOGY              HANDBOOK
+- p. 385: HOROSCOPE            SYMBOLS
+- p. 385: NUMEROLOGY AND THE DIVINE TRIANGLE

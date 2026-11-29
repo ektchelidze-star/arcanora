@@ -1,0 +1,19 @@
+{
+  "id": "emerald-tablet",
+  "file": "The Emerald Tablet of Hermes.pdf",
+  "title": "The Emerald Tablet of Hermes",
+  "author": "attributed to Hermes Trismegistus",
+  "published": "medieval Arabic/Latin; modern compilation",
+  "subject": "hermeticism",
+  "period": "medieval",
+  "tradition": "Hermetic / alchemical",
+  "language": "en",
+  "pages": 21,
+  "textLayer": "text",
+  "researchStatus": "partial",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/emerald-tablet"
+}

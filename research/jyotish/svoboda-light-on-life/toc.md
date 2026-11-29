@@ -1,0 +1,404 @@
+# Light on Life: An Introduction to the Astrology of India
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 2: LIGHT ON LIFE
+- p. 2: HART DEFOUW AND
+- p. 2: ROBERT SVOBODA
+- p. 2: ARKANA
+- p. 2: PENGUIN BOOKS
+- p. 4: CONTENTS
+- p. 4: CHAPTER ONE
+- p. 4: T H E ORIGINS O F JYOTISH                         I
+- p. 4: ORAL VERSUS W R I T T E N                                    I
+- p. 4: VEDA, VEDANGA, VIDYA                                         2
+- p. 4: T H E ETERNAL FAITH                                         4
+- p. 4: T E A C H I N G TALES                                        7
+- p. 4: CHAPTER TWO
+- p. 4: T H E PHILOSOPHY O F JYOTISH                        20
+- p. 4: SANSKRIT
+- p. 5: CHAPTER THREE
+- p. 5: ESSENTIAL, ASTRONOMY F O R
+- p. 5: JYOTISI1                           39
+- p. 5: PLANLTARY AIOTION
+- p. 5: LIAPPIWG A H O R O S C O P E
+- p. 5: CHAPTER FOUR
+- p. 6: 'SHE DIVISIONS O F A CONSI'ELLATION:
+- p. 6: CHAPI'ER SIX
+- p. 6: DUSSTHANAS
+- p. 6: LJPACHAYAS
+- p. 6: MARAKAS
+- p. 6: D E R I V A ' I ' I O N S O F HOUSI', M E A N I N G S :
+- p. 7: C H A P T E R SEVEN
+- p. 7: SOLI-LUNAR JYOTISH                                                I73
+- p. 7: T H E KARANAS                                                     793
+- p. 7: CHAPTER EIGHT
+- p. 7: GANDANTA                                                          203
+- p. 8: CHAPTER NINE
+- p. 8: INTERPRETATION O F T H E
+- p. 8: HOROSCOPE                                   248
+- p. 8: Chapter Fifteen of Phuladipika                         253
+- p. 8: AVASTHA
+- p. 8: APPLIED INTERPRETATIONS
+- p. 8: CHAP1'1:R 'I'EN
+- p. 8: G R A H A YOGAS                                279
+- p. 9: KALA SARPA YOGA                                  3O3
+- p. 9: BHANGA                                           301
+- p. 9: CHAPTER ELEVEN
+- p. 9: DASHAS A N D GOCHARAS                   307
+- p. 9: DASHAS                                           3O7
+- p. 9: VIMSHOTTARI DASHA                                3O 9
+- p. 9: RAHU-KETU                                        3 29
+- p. 9: TRANSITS FROM T H E CHANDRA LAGNA                3 34
+- p. 9: SADE SATI                                        331
+- p. 9: C H A P T E R TWELVE
+- p. 9: EXAMPLE CHARTS                     338
+- p. 9: PARAMAHAMSA YOGANANDA
+- p. 9: MARILYN MONROE
+- p. 9: INDIRA GANDHI
+- p. 9: ALBERT EINSTEIN
+- p. 9: RAMAKRISI-INA PARAMAHAMSA
+- p. 9: ANAYS   NIN
+- p. 10: AFTERWORD
+- p. 10: APPENDIX
+- p. 10: BIB1,IOGRAPHY
+- p. 10: INDEX
+- p. 11: LIST O F TABLES
+- p. 13: LIST OF F I G U R E S
+- p. 14: LIST O F F I G U R E S   XV
+- p. 15: DEDICATION
+- p. 16: ACKNOWLEDGEMENTS
+- p. 17: NOTE
+- p. 18: FOREWORD
+- p. 19: XX   FOREWORD
+- p. 20: FOREWORD      XX1
+- p. 21: INTRODUCTION
+- p. 22: JYOTISH FOR EXPORT
+- p. 22: book is to try to assist those many students who are frustrated by
+- p. 24: CHAPTER ONE
+- p. 24: T H E O R I G I N S O F JYOTISH
+- p. 24: O R A L VERSUS W R I T T E N
+- p. 25: 2   LIGHT ON LIFE
+- p. 25: VEDA, VEDANGA, VIDYA
+- p. 27: 4   LIGHT ON LIFE
+- p. 27: THE ETERNAL FAITH
+- p. 28: TIIE ORIGINS OF JYOTISH      J
+- p. 28: MYTH AND OBSERVATION
+- p. 29: 6   LIGHT ON LIFE
+- p. 30: THE ORIGINS OF JYOTISII       7
+- p. 30: TEACHING TALES
+- p. 31: 8   LIGHT ON LIFE
+- p. 32: T H E ORIGINS O F JYOTISH   9
+- p. 33: 10   LIGHT ON LIFE
+- p. 33: TABLE 1 . 2
+- p. 34: THE ORIGINS O F JYOTISH       I1
+- p. 37: I4    LIGHT ON LIFE
+- p. 37: STYLES OF JYOTISH
+- p. 38: T H E O R I G I N S O F JYOTISH   IJ
+- p. 40: THE ORIGINS OF JYOTISH        17
+- p. 41: 18   LIGHT ON LIFE
+- p. 43: CHAPTER TWO
+- p. 43: T H E PHILOSOPHY O F
+- p. 43: JYOTISH
+- p. 43: SANSKRIT
+- p. 44: T H E PHILOSOPHY O F JYOTISH      21
+- p. 45: 22   LIGHT ON LIFE
+- p. 45: T H E SANKHYA PHILOSOPHY
+- p. 46: THE PHILOSOPHY OF JYOTISH         23
+- p. 47: 24   LIGHT ON LIFE
+- p. 47: KARMA AND JYOTISH
+- p. 48: THE PHILOSOPHY OF JYOTISH        25
+- p. 50: T H E P H I L O S O P H Y O F JYOTISH   27
+- p. 51: 28   LIGHT ON LIFE
+- p. 51: KARMIC INTRICACIES
+- p. 52: THE PHILOSOPHY OF JYOTISH        29
+- p. 53: 30   LIGHT ON LIFE
+- p. 54: REMEDIES
+- p. 55: 32    LIGHT ON LIFE
+- p. 56: THE GRAHAS
+- p. 57: 34   LIGHT ON LIFE
+- p. 57: T H E I S H T A DEVATA
+- p. 58: THE PHILOSOPHY O F JYOTISH        35
+- p. 59: JYOTISH IN ACTION
+- p. 60: THE PHILOSOPHY OF JYOTISH        37
+- p. 62: CHAPTER THREE
+- p. 62: ESSENTIAL ASTRONOMY
+- p. 62: FOR JYOTISH
+- p. 63: 40   LIGHT ON LIFE
+- p. 64: ESSEN'I'IAL ASTRONOMY FOR JYOTISII        41
+- p. 64: THE AYANAMSHA
+- p. 65: PLANETARY MOTION
+- p. 66: ESSENTIAL ASTRONOMY FOR JYOTISH           43
+- p. 67: 44   LIGHT ON LIFE
+- p. 68: THE HOUSES O F A HOROSCOPE
+- p. 69: book, whenever the word 'lagna' is used without any modifier, it
+- p. 69: MAPPING A HOROSCOPE
+- p. 69: book. While many people, especially non-mathematically inclined
+- p. 70: ESSENTIAL ASTRONOBIY FOR JYO1'ISII      47
+- p. 71: 48   LIGHT ON LIFE
+- p. 72: ESSENTIAL ASTRONOMY FOR JYOTISH   49
+- p. 73: 50   LIGHT ON LIFE
+- p. 74: ESSENTIAL ASTRONOMY FOR JYOTISH   51
+- p. 77: book so that you can inspect each for the basic principles of Jyotish
+- p. 78: CHAPTER FOUR
+- p. 78: THE LANGUAGE OF JYOTISH
+- p. 79: JYOTISH I N TRANSLATION
+- p. 80: PLANETARY ASSOCIATIONS A N D ASPECTS
+- p. 83: book will ignore them too.
+- p. 83: PLANETARY STRENGTHS
+- p. 89: 64      LIGHT ON LIFE
+- p. 92: part of the day. Saturn, the lord of shadow and darkness, the alter
+- p. 93: PLANETARY CHARACTERISTICS
+- p. 95: 70   LIGHT ON LIFE
+- p. 99: 74   LIGHT ON LIFE
+- p. 103: 78   LIGHT ON LIFE
+- p. 109: 84   LIGHT ON L I F E
+- p. 115: Chapter Six) the choices narrow significantly.
+- p. 122: book.
+- p. 123: CHAPTER FIVE
+- p. 123: T H E RASHIS
+- p. 124: CONSTELLATIONAL CHARACTERISTICS
+- p. 125: 100   LIGHT ON LIFE
+- p. 127: I02     LIGHT ON LIFE
+- p. 131: ARIES,G E M I N I ,
+- p. 132: 3 GEMINI:
+- p. 132: 4 - - CANCER:
+- p. 132: 8 SCORPIO:
+- p. 133: 108    LIGHT ON LIFE
+- p. 133: 10 - CAPRICORN:
+- p. 133: Chapter Four.
+- p. 134: THE DIVISIONS OF A CONSTELLATION
+- p. 135: 110   LIGHT ON LIFE
+- p. 137: I12   LIGHT ON LIFE
+- p. 139: 114   LIGHT ON LIFE
+- p. 140: CHAPTER SIX
+- p. 141: THE F O U R GOALS O F LIFE
+- p. 144: K E N D R A A N D KONA HOUSES
+- p. 145: I20   LIGHT ON LIFE
+- p. 145: DUSSTHANAS
+- p. 146: UPACHAYAS
+- p. 147: 122   LIGHT ON LIFE
+- p. 147: MARAKAS
+- p. 148: DERIVATIONS O F HOUSE MEANINGS
+- p. 149: 124   LIGHT ON LIFE
+- p. 154: HOUSE MEANINGS
+- p. 155: 130   LIGHT ON LIFE
+- p. 157: 132   LIGHT ON LIFE
+- p. 159: 134   LIGHT ON LIFE
+- p. 163: 138   LIGHT ON LIFE
+- p. 165: 140   LIGHT ON LIFE
+- p. 167: I42   LIGIIT ON LIFE
+- p. 169: 144   LIGHT ON LIFE
+- p. 171: 146   LIGHT ON LIFE
+- p. 173: SPECIAL CONSIDERATIONS
+- p. 175: 150   LIGHT ON LIFE
+- p. 176: FIRST   HOUSE:
+- p. 176: S E C O N D HOUSE:
+- p. 176: T H I R D HOUSE:
+- p. 178: LAGNAS
+- p. 183: 160   LIGHT ON LIFE
+- p. 197: 174   LIGHT ON LIFE
+- p. 198: CHAPTER SEVEN
+- p. 198: THE PANCHANGA
+- p. 198: SOLI-LUNAR JYOTISH
+- p. 199: SVARODAYA
+- p. 200: THE PANCHANGA       177
+- p. 201: 178   LIGHT ON LIFE
+- p. 201: THE YARDSTICK O F JYOTISH
+- p. 202: THE PANCHANGA        179
+- p. 204: THE PANCHANGA       181
+- p. 205: 182   LIGHT ON LIFE
+- p. 208: THE TITHIS
+- p. 211: 188   LIGHT ON LIFE
+- p. 214: THE PANCHANGA     191
+- p. 216: THE PANCHANGA        193
+- p. 216: THE KARANAS
+- p. 216: TABLE 7 . 3
+- p. 217: 194   LIGHT ON LIFE
+- p. 217: THE YOGAS
+- p. 218: THE PANCHANGA   191
+- p. 219: 196     LIGHT ON LIFE
+- p. 220: THE PANCHANGA        197
+- p. 221: CHAPTER EIGHT
+- p. 221: T H E NAKSHATRAS
+- p. 222: THE NAKSHATRAS       199
+- p. 226: THE NAKSHATRAS      ,203
+- p. 226: GANDANTA
+- p. 227: NAKSHATRA CLASSIFICATIONS
+- p. 227: SHATABHISHA.
+- p. 227: PUNARVASU, PUSHYA, HASTA, SWATI, ANURADHA, SHRAVANA
+- p. 229: REVATI.
+- p. 229: SHATABHISHA.
+- p. 229: SHRAVANA.
+- p. 230: PUNARVASU, MAGHA, HASTA, V I S H A K H A , MULA, SHRAVANA
+- p. 230: MRIGASHIRSHA, PUSHYA, PURVA P H A L G U N I , C H I T R A ,
+- p. 230: BHADRAPADA.
+- p. 230: ASHLESHA, UTTARA PHALGUNI, SWATI, JYESHTHA, UTTARA
+- p. 230: UTTARA BHADRAPADA.
+- p. 230: MAGHA, UTTARA P H A L G U N I , V I S H A K H A , MULA, PURVA
+- p. 231: 208    LIGHT ON LIFE
+- p. 231: PUNARVASU, HASTA, CHITRA, SWATI, ANURADHA, J Y E S H T H A
+- p. 231: BHADRAPADA.
+- p. 231: KRITTIKA,
+- p. 231: ROHINI,A R D R A ,
+- p. 232: T H E NAKSHATRAS       209
+- p. 232: ASHLESHA, MAGHA, P U R V A PHALGUNI, U T T A R A PHALGUNI,
+- p. 232: CHITRA, SWATI, VISHAKHA, JYESHTHA, P U R V A ASHADHA,
+- p. 232: U T T A R A ASHADHA,
+- p. 232: SHATABHISHA.
+- p. 232: ROHINI,ASHLESHA,         MAGHA,
+- p. 232: SWATI,V I S H A K H U
+- p. 233: 210    LIGHT ON L I F E
+- p. 233: PURVA B H A D R A P A D A .
+- p. 234: THE NAKSHATRAS           211
+- p. 234: VISHAKHA.
+- p. 234: BHADRAPADA.
+- p. 235: 212    LIGHT ON LIFE
+- p. 235: PHALGUNI, UTTARA PHALGUNI, HASTA, PURVA ASHADHA,
+- p. 235: PUSHYA, M A G H A , C H I T R A , SWATI, A N U R A D H A , MULA,
+- p. 236: THE NAKSHATRAS            213
+- p. 236: ASHVINI, MRIGASHIRSHA, PUNARVASU, PUSHYA, HASTA, SWATI,
+- p. 236: BHARANI, ROHINI, ARDRA, PURVA PHALGUNI, UTTARA
+- p. 236: P H A L G U N I , PURVA A S H A D H A , UTTARA A S H A D H A , PURVA
+- p. 236: KRITTIKA, ASHLESHA, MAGHA, CHITRA, VISHAKHA, JYESHTHA,
+- p. 237: 214   LIGHT ON LIFE
+- p. 237: HASTA,CHITRA,
+- p. 237: Chapter Four), then marriage or its happiness is obstructed. In a
+- p. 238: T H E INDIVIDUAL NAKSHATRAS
+- p. 240: T H E NAKSHATRAS   217
+- p. 241: 218   LIGHT ON L I F E
+- p. 242: T H E NAKSHATRAS      219
+- p. 243: 220   LIGHT ON LIFE
+- p. 244: THE NAKSHATRAS    221
+- p. 245: 222   LIGHT ON LIFE
+- p. 246: THE NAKSHATRAS       223
+- p. 248: THE NAKSHATRAS     22J
+- p. 250: THE NAKSHATRAS       227
+- p. 253: 230   LIGHT ON LIFE
+- p. 254: THE NAKSHATRAS       231
+- p. 255: 232   LIGHT ON LIFE
+- p. 256: THE NAKSHATRAS        233
+- p. 257: 234   LIGHT ON LIFE
+- p. 260: THE NAKSHATRAS       237
+- p. 263: 240   LIGHT ON LIFE
+- p. 264: THE NAKSHATRAS     241
+- p. 265: 242   LIGHT ON LIFE
+- p. 267: 244   LIGHT ON LIFE
+- p. 269: NAKSHATRAS I N INTERPRETATION
+- p. 270: THE NAKSHATRAS       247
+- p. 271: CHAPTER NINE
+- p. 271: INTERPRETATION O F
+- p. 271: T H E HOROSCOPE
+- p. 271: INTERPRETATION - SIMPLE AND COMPLEX
+- p. 272: INTERPRETATION O F THE HOROSCOPE           249
+- p. 273: 250   LIGHT ON LIFE
+- p. 273: PRELIMINARY CONSIDERATIONS
+- p. 274: INTERPRETATION OF THE HOROSCOPE            251
+- p. 275: BASICS O F INTERPRETATION
+- p. 276: THE GOLDEN KEY
+- p. 277: 254   LIGHT ON LIFE
+- p. 278: I N T E R P R E T A T I O N O F T H E HOROSCOPE   2JJ
+- p. 284: INTERPRETATION O F THE HOROSCOPE           261
+- p. 284: EIGHTEEN CRITERIA
+- p. 289: S T R E N G T H VERSUS I N F L U E N C E
+- p. 292: COMBUSTION, RETROGRESSION
+- p. 292: A N D GRAHA AVASTHA
+- p. 293: 270   LIGHT ON LIFE
+- p. 294: INTERPRETATION O F THE HOROSCOPE            271
+- p. 295: 272   LIGHT ON LIFE
+- p. 296: INTERPRETATION     O F THE HOROSCOPE       273
+- p. 297: 274   LIGHT ON LIFE
+- p. 297: APPLIED INTERPRETATIONS
+- p. 302: CHAPTER TEN
+- p. 302: GRAHA YOGAS
+- p. 303: 280   LIGHT ON LIFE
+- p. 305: 282   LIGHT ON LIFE
+- p. 305: T H E P A N C H A M A H A P U R U S H A YOGAS
+- p. 308: T H E D H A R M A K A R M A A D H I P A T I YOGAS
+- p. 311: 288   LIGHT ON LIFE
+- p. 313: OTHER G R A H A YOGAS
+- p. 317: 294    LIGHT ON LIFE
+- p. 318: G R A H A YOGAS   295
+- p. 321: SUNAPHA,    A N A P H A A N D D U R U D H A R A YOGAS:
+- p. 322: G R A H A YOGAS   299
+- p. 322: T H E TWENTY-FOUR YOGAS
+- p. 323: 300   LIGHT ON LIFE
+- p. 324: KUJA DOSHA
+- p. 325: 302   LIGHT ON LIFE
+- p. 326: KALA SARPA YOGA
+- p. 327: 304   LIGHT ON LIFE
+- p. 328: BHANGA
+- p. 328: Chapter 6. Parashara, in his Bribat Parashara Hora, follows his
+- p. 328: Chapter 41, 'Combinations for Wealth', with a Chapter 42 entitled,
+- p. 330: CHAPTER ELEVEN
+- p. 330: DASHAS AND GOCHARAS
+- p. 330: DASHAS
+- p. 332: DASHAS AND GOCHARAS          309
+- p. 332: VIMSHOTTARI DASHA
+- p. 333: 310     LIGHT ON LIFE
+- p. 334: DASHAS AND GOCHARAS             311
+- p. 334: DASHA ANALYSIS
+- p. 335: 312   LIGHT ON LIFE
+- p. 337: 314   LIGHT ON LIFE
+- p. 338: DASHAS AND GOCHARAS         JIJ
+- p. 340: DASHAS AND GOCHARAS         317
+- p. 343: BHUKTIS
+- p. 344: DASHAS AND GOCHARAS         321
+- p. 345: 322   LIGHT ON LIFE
+- p. 349: BHUKTI INTERPRETATION
+- p. 350: DASHAS AND GOCHARAS            327
+- p. 352: RAHU-KETU
+- p. 355: 332    LIGHT ON LIFE
+- p. 357: 334   L I G H T ON LIFE
+- p. 357: TRANSITS F R O M T H E C H A N D R A LAGNA
+- p. 358: SADE SAT1
+- p. 359: A BINARY METHOD
+- p. 360: DASHAS AND GOCHARAS          337
+- p. 361: CHAPTER TWELVE
+- p. 361: EXAMPLE CHARTS
+- p. 362: EXAMPLE CHARTS       339
+- p. 363: 340   LIGHT ON LIFE
+- p. 363: PARAMAHAMSA YOGANANDA
+- p. 364: EXAMPLE CHARTS       341
+- p. 365: 342   LIGHT ON LIFE
+- p. 366: EXAMPLE CHARTS         343
+- p. 366: part for, while Yogananda was a renunciate, he did not prominently
+- p. 367: 344   LIGHT ON L I F E
+- p. 368: EXAMPLE C H A R T5   345
+- p. 370: EXAMPLE CHARTS   347
+- p. 370: MARILYN MONROE
+- p. 372: EXAMPLE CHARTS       349
+- p. 375: 372   LIGHT ON LIFE
+- p. 378: EXAMPLE CHARTS       JJJ
+- p. 380: ADOLF HITLER
+- p. 382: EXAMPLE CHARTS       3J9
+- p. 388: INDIRA GANDHI
+- p. 391: 368   LIGHT ON LIFE
+- p. 393: I   '    370   LIGHT ON LIFE
+- p. 394: EXAMPLE CHARTS      371
+- p. 395: 372   LIGHT ON LIFE
+- p. 396: EXAMPLE CHARTS       373
+- p. 397: 374   LIGHT ON LIFE
+- p. 398: EXAMPLE CHARTS     375
+- p. 398: ALBERT EINSTEIN
+- p. 400: EXAMPLE CHARTS       377
+- p. 402: EXAMPLE CHARTS        379
+- p. 403: 280   LIGHT ON LIFE
+- p. 405: 382   LIGHT ON LIFE
+- p. 407: part give the results of Mars, since Rahu conjoins Mars, who is
+- p. 408: RAMAKRISHNA PARAMAHAMSA
+- p. 410: EXAMPLE CHARTS       387
+- p. 411: 388   LIGHT ON LIFE
+- p. 412: EXAMPLE CHARTS       389
+- p. 413: 390   LIGHT ON LIFE
+- p. 415: 392   LIGHT ON LIFE
+- p. 416: EXAMPLE CHARTS       393
+- p. 417: 394   LIGHT ON LIFE
+- p. 418: EXAMPLE CHARTS       395
+- p. 420: EXAMPLE CHARTS        397
+- p. 421: 398   LIGHT ON LIFE
+- p. 422: EXAMPLE CHARTS      399
+- p. 423: 400   LIGHT ON LIFE
+- p. 424: EXAMPLE CHARTS      401
+- p. 425: 402   LIGHT ON LIFE
+- p. 426: EXAMPLE CHARTS        403

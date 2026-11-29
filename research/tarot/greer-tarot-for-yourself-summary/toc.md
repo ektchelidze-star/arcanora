@@ -1,0 +1,75 @@
+# Tarot for Your Self — summary booklet (not the original book)
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 6: Chapter 1 : Getting Acquainted with the Cards
+- p. 6: Chapter 2 : The Tarot Journal
+- p. 6: Chapter 3 : Reading the Cards
+- p. 6: Chapter 4 : The Celtic Cross Spread
+- p. 6: Chapter 5 : The Court Card Personalities
+- p. 6: Chapter 6 : Permutations: Reading in Depth
+- p. 6: Chapter 7 : Dealing with Moods, Emotions, and
+- p. 6: Chapter 8 : Prosperity and Planning
+- p. 6: Chapter 9 : Becoming Conscious of What You Create
+- p. 6: Chapter 10 : Healing
+- p. 6: Chapter 11 : Crystals and Tarot
+- p. 6: Chapter 12 : Design and Creativity with the Tarot
+- p. 7: Chapter 1 Summary : Getting
+- p. 8: Chapter 1: Getting Acquainted with the Cards
+- p. 13: Chapter 2 Summary : The Tarot Journal
+- p. 17: Chapter 3 Summary : Reading the Cards
+- p. 20: Chapter 4 Summary : The Celtic Cross
+- p. 20: Chapter 4 Summary: The Celtic Cross Spread
+- p. 25: Chapter 5 Summary : The Court Card
+- p. 25: Chapter 5: The Court Card Personalities
+- p. 26: chapter suggests analyzing how these figures may reflect
+- p. 30: Chapter 6 Summary : Permutations:
+- p. 30: chapter expands on the various ways to read a Celtic Cross
+- p. 33: Chapter 7 Summary : Dealing with
+- p. 33: Chapter 7: Dealing with Moods, Emotions, and
+- p. 38: Chapter 8 Summary : Prosperity and
+- p. 43: Chapter 9 Summary : Becoming
+- p. 43: Chapter 9: Becoming Conscious of What You Create
+- p. 46: Chapter 10 Summary : Healing
+- p. 46: Chapter 10: Healing
+- p. 51: Chapter 11 Summary : Crystals and
+- p. 53: chapter promotes the respectful use and regular purification
+- p. 55: Chapter 12 Summary : Design and
+- p. 55: Chapter 12: Design and Creativity with the Tarot
+- p. 58: Chapter 1 | Quotes From Pages 47-96
+- p. 58: Chapter 2 | Quotes From Pages 97-173
+- p. 59: Chapter 3 | Quotes From Pages 174-199
+- p. 62: Chapter 4 | Quotes From Pages 200-228
+- p. 63: Chapter 5 | Quotes From Pages 229-251
+- p. 63: part of your personality.
+- p. 64: Chapter 6 | Quotes From Pages 252-296
+- p. 67: Chapter 7 | Quotes From Pages 297-323
+- p. 68: Chapter 8 | Quotes From Pages 324-353
+- p. 69: Chapter 9 | Quotes From Pages 354-383
+- p. 72: Chapter 10 | Quotes From Pages 384-411
+- p. 72: Chapter 11 | Quotes From Pages 412-435
+- p. 73: Chapter 12 | Quotes From Pages 436-604
+- p. 76: Chapter 1 | Getting Acquainted with the Cards|
+- p. 79: Chapter 2 | The Tarot Journal| Q&A
+- p. 84: Chapter 3 | Reading the Cards| Q&A
+- p. 89: Chapter 4 | The Celtic Cross Spread| Q&A
+- p. 92: Chapter 5 | The Court Card Personalities| Q&A
+- p. 95: Chapter 6 | Permutations: Reading in Depth| Q&A
+- p. 102: Chapter 7 | Dealing with Moods, Emotions, and
+- p. 107: Chapter 8 | Prosperity and Planning| Q&A
+- p. 111: Chapter 9 | Becoming Conscious of What You
+- p. 117: Chapter 10 | Healing| Q&A
+- p. 119: Chapter 11 | Crystals and Tarot| Q&A
+- p. 123: Chapter 12 | Design and Creativity with the Tarot|
+- p. 131: Chapter 1 | Getting Acquainted with the Cards|
+- p. 131: Chapter 2 | The Tarot Journal| Quiz and Test
+- p. 132: Chapter 3 | Reading the Cards| Quiz and Test
+- p. 134: Chapter 4 | The Celtic Cross Spread| Quiz and Test
+- p. 134: Chapter 5 | The Court Card Personalities| Quiz and
+- p. 134: Chapter 6 | Permutations: Reading in Depth| Quiz
+- p. 137: Chapter 7 | Dealing with Moods, Emotions, and
+- p. 137: Chapter 8 | Prosperity and Planning| Quiz and Test
+- p. 138: Chapter 9 | Becoming Conscious of What You
+- p. 140: Chapter 10 | Healing| Quiz and Test
+- p. 140: Chapter 11 | Crystals and Tarot| Quiz and Test
+- p. 140: Chapter 12 | Design and Creativity with the Tarot|

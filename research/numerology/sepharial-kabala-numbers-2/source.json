@@ -1,0 +1,24 @@
+{
+  "id": "sepharial-kabala-numbers-2",
+  "file": "1920__sepharial___kabala_of_numbers____p2.pdf",
+  "title": "The Kabala of Numbers, Part II",
+  "author": "Sepharial (W. Gorn Old)",
+  "published": "1920",
+  "subject": "numerology",
+  "period": "20th c.",
+  "tradition": "Western occult numerology",
+  "language": "en",
+  "pages": 219,
+  "textLayer": "text",
+  "researchStatus": "partial",
+  "related": [
+    "knowledge/correspondence-synthesis.md#VII-ბ",
+    "knowledge/correspondence-synthesis.md"
+  ],
+  "domain": "numerology",
+  "researchFolder": "research/numerology/sepharial-kabala-numbers-2",
+  "techniques": [
+    "planet-numbers",
+    "moon-sign-number"
+  ]
+}

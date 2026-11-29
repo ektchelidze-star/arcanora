@@ -1,0 +1,10 @@
+books
+tools
+**/node_modules
+web/.next
+web/.data
+**/.env*
+!web/.env.example
+research/**/text
+research/**/text-decoded
+.claude

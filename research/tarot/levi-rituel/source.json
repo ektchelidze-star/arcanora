@@ -1,0 +1,19 @@
+{
+  "id": "levi-rituel",
+  "file": "b24884340_0002_1.pdf",
+  "title": "Dogme et Rituel de la Haute Magie, Tome II (Rituel)",
+  "author": "Éliphas Lévi",
+  "published": "Baillière edition (year TO VERIFY)",
+  "subject": "occultism / tarot",
+  "period": "19th c.",
+  "tradition": "French occult",
+  "language": "fr",
+  "pages": 470,
+  "textLayer": "text",
+  "researchStatus": "partial",
+  "related": [
+    "knowledge/levi-dogme-rituel.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/levi-rituel"
+}

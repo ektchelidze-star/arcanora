@@ -1,0 +1,26 @@
+{
+  "id": "crowley-book-of-thoth",
+  "file": "BookOfThoth.pdf",
+  "title": "The Book of Thoth",
+  "author": "Aleister Crowley",
+  "published": "1944",
+  "subject": "tarot",
+  "period": "20th c.",
+  "tradition": "Thoth (Thelema)",
+  "language": "en",
+  "pages": 130,
+  "textLayer": "text",
+  "copyright": "modern — internal use only",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/crowley-book-of-thoth.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/crowley-book-of-thoth",
+  "techniques": [
+    "thoth-titles",
+    "decan-attributions",
+    "court-dignities",
+    "opening-of-the-key"
+  ]
+}

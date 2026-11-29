@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "summary-only",
+  "id": "yap-destiny-code-summary",
+  "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/Bazi - The Destiny Code PDF.pdf",
+  "title": "BaZi — The Destiny Code (chapter summaries, not the full book)",
+  "author": "Joey Yap (summary by unknown third party)",
+  "published": "original 2006 (TO VERIFY)",
+  "techniques": [
+    "four-pillars"
+  ],
+  "domain": "bazi",
+  "subject": "astrology",
+  "tradition": "Chinese — BaZi (Zi Ping)",
+  "copyright": "modern — internal use only",
+  "pages": 128,
+  "textLayer": "text",
+  "researchFolder": "research/bazi/yap-destiny-code-summary"
+}

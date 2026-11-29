@@ -1,0 +1,126 @@
+# The Theology of Arithmetic
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: THE THEOLOGY
+- p. 1: ARITHMETIC
+- p. 1: TRANSLATED        BY
+- p. 1: WITH   A FOREWORD         BY
+- p. 2: THE THEOLOGY OF ARITHMETIC
+- p. 4: THE THEOLOGY
+- p. 4: ARITHMETIC
+- p. 4: TRANSLATED FROM THE GREEK BY
+- p. 4: ROBIN WATERFIELD
+- p. 4: WITH A FOREWORD BY
+- p. 4: KEITH CRITCHLOW
+- p. 4: PHANES PRESS
+- p. 11: 10                            FOREWORD
+- p. 12: FOREWORD                                          11
+- p. 13: 12                                        FOREWORD
+- p. 14: FOREWORD                                            13
+- p. 15: 14                                          FOREWORD
+- p. 16: FOREWORD                                             15
+- p. 17: 16                                        FOREWORD
+- p. 18: FOREWORD                                               17
+- p. 19: 18                                          FOREWORD
+- p. 20: FOREWORD                                            19
+- p. 21: 20                                          FOREWORD
+- p. 22: FOREWORD                          21
+- p. 25: 24                                 INTRODUCTION
+- p. 26: INTRODUCTION                                          25
+- p. 27: 26                         INTRODUCTION
+- p. 28: INTRODUCTION                                             27
+- p. 29: 28                         INTRODUCTION
+- p. 30: INTRODUCTION                    29
+- p. 31: 30                          INTRODUCTION
+- p. 32: INTRODUCTION                            31
+- p. 34: TA OEOAOTOYMENA
+- p. 34: APIOMHTIKH2
+- p. 37: 36                                      ON THE MONAD
+- p. 38: ON THE MONAD                                            37
+- p. 39: 38                                    ON THE MONAD
+- p. 40: ON THE MONAD                                            39
+- p. 41: 40                                    ON THE MONAD
+- p. 43: 42                                     ON THE DYAD
+- p. 44: ON THE DYAD                                           43
+- p. 45: 44                                      ON THE DYAD
+- p. 46: ON THE DYAD                                             45
+- p. 47: 46                                      ON THE DYAD
+- p. 48: ON THE DYAD                 47
+- p. 51: 50                                      ON THE TRIAD
+- p. 52: ON THE TRIAD                 51
+- p. 53: 52                                       ON THE TRIAD
+- p. 54: ON THE TRIAD                                              53
+- p. 57: 56                         ON THE TETRAD
+- p. 58: ON THE TETRAD                                         57
+- p. 59: 58                                     ON THE TETRAD
+- p. 60: ON THE TETRAD                                    59
+- p. 61: 60                                       ON THE TETRAD
+- p. 62: ON THE TETRAD                                           61
+- p. 63: 62                                       ON THE TETRAD
+- p. 64: ON THE TETRAD                                            63
+- p. 67: 66                                     ON THE PENTAD
+- p. 68: ON THE PENTAD                                  67
+- p. 69: 68                                   ON THE PENTAD
+- p. 70: ON THE PENTAD                                              69
+- p. 71: 70                                      ON THE PENTAD
+- p. 72: ON THE PENTAD                                         71
+- p. 72: BALANCE
+- p. 72: SCALE        HOLE
+- p. 73: 72                                     ON THE PENTAD
+- p. 74: ON THE PENTAD                                                73
+- p. 75: 74                                ON THE PENTAD
+- p. 77: 76                                     ON THE HEXAD
+- p. 78: ON THE HEXAD                                              77
+- p. 79: 78                                       ON THE HEXAD
+- p. 80: ON THE HEXAD                                            79
+- p. 81: 80                                      ON THE HEXAD
+- p. 82: ON THE HEXAD                                             81
+- p. 83: 82                                       ON THE HEXAD
+- p. 84: ON THE HEXAD                                          83
+- p. 85: 84                                     ON THE HEXAD
+- p. 86: ON THE HEXAD                                             85
+- p. 89: 88                                       ON THE HEPTAD
+- p. 90: ON THE HEPTAD                                             89
+- p. 91: 90                                      ON THE HEPTAD
+- p. 92: ON THE HEPTAD                      91
+- p. 93: 92                                    ON THE HEPTAD
+- p. 94: ON THE HEPTAD                         93
+- p. 95: 94                                   ON THE HEPTAD
+- p. 96: ON THE HEPTAD                                  95
+- p. 97: 96                                 ON THE HEPTAD
+- p. 98: ON THE HEPTAD                                           97
+- p. 99: 98                                       ON THE HEPTAD
+- p. 100: ON THE HEPTAD                                             99
+- p. 101: 100                                ON THE HEPTAD
+- p. 103: 102                                     ON THE OCTAD
+- p. 104: ON THE OCTAD                                            103
+- p. 105: 104                           ON THE OCTAD
+- p. 107: 106                                    ON THE ENNEAD
+- p. 108: ON THE ENNEAD                                            107
+- p. 111: 110                                   ON THE DECAD
+- p. 112: ON THE DECAD                                         111
+- p. 112: book On Pythagorean Numbers. In the first half of the book, he
+- p. 113: 112                                    ON THE DECAD
+- p. 114: ON THE DECAD                                             113
+- p. 115: 114                                     ON THE DECAD
+- p. 116: ON THE DECAD                                               115
+- p. 119: 118                             GLOSSARY
+- p. 120: GLOSSARY                                119
+- p. 121: 120                           GLOSSARY
+- p. 122: GLOSSARY                             121
+- p. 123: 122                          GLOSSARY
+- p. 125: 124                          BIOGRAPHY
+- p. 126: BIOGRAPHY                            125
+- p. 129: 128                         BIBLIOGRAPHY
+- p. 130: BIBLIOGRAPHY                          129
+- p. 131: 130                       BIBLIOGRAPHY
+- p. 132: KAIROS
+- p. 132: 4 ABBEY ROAD
+- p. 132: CORNWORTHY
+- p. 132: TOTNES, DEVON TQ9 7ET
+- p. 132: UNITED KINGDOM
+- p. 132: CRESTONE, CO 81131
+- p. 134: PHANES PRESS
+- p. 136: THE THEOLOGY
+- p. 136: ARITHMETIC

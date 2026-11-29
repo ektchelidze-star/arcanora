@@ -1,0 +1,22 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "thorsson-runecasters-handbook",
+  "file": "runes/feismo.com-edred-thorsson-runecasterx27s-handbookpdf-pr_036be8427a88e12de6fb03258354bed3.pdf",
+  "title": "The Runecaster's Handbook (At the Well of Wyrd)",
+  "author": "Edred Thorsson",
+  "published": "1988/1999 (TO VERIFY)",
+  "techniques": [
+    "casting-methods",
+    "spreads",
+    "rune-meanings"
+  ],
+  "tradition": "Modern esoteric (Rune-Gild)",
+  "domain": "runes",
+  "subject": "divination",
+  "copyright": "modern — internal use only",
+  "pages": 141,
+  "textLayer": "scan",
+  "researchFolder": "research/runes/thorsson-runecasters-handbook"
+}

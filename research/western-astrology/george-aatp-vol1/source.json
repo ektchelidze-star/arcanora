@@ -1,0 +1,27 @@
+{
+  "id": "george-aatp-vol1",
+  "file": "ancient-astrology-in-theory-and-practice-pdf_compress.pdf",
+  "domain": "western-astrology",
+  "title": "Ancient Astrology in Theory and Practice, Vol. I: Assessing Planetary Condition",
+  "author": "Demetra George",
+  "published": "2019",
+  "subject": "astrology",
+  "period": "modern study of Hellenistic sources",
+  "tradition": "Hellenistic (modern reconstruction)",
+  "language": "en",
+  "techniques": [
+    "sect",
+    "dignities",
+    "accidental-dignities",
+    "joys",
+    "reception",
+    "aspects",
+    "lots"
+  ],
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "note": "Verify this is the full book, not a summary booklet.",
+  "pages": 677,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/george-aatp-vol1"
+}

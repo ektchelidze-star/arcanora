@@ -1,0 +1,76 @@
+# BaZi — The Destiny Code Revealed
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 3: DISCLAIMER:
+- p. 4: INDEX
+- p. 4: Chapter One:                                                1
+- p. 4: Chapter Two:                                                21
+- p. 4: Chapter Three:                                              37
+- p. 4: Chapter Four:                                               73
+- p. 4: Chapter Five:                                               111
+- p. 4: Chapter Six:                                                129
+- p. 4: Chapter Seven:                                              161
+- p. 4: Chapter Eight:                                              195
+- p. 4: Chapter Nine:                                               227
+- p. 4: Chapter Ten:                                                259
+- p. 5: PREFACE
+- p. 8: Chapter One:
+- p. 28: Chapter Two:
+- p. 44: Chapter Three:
+- p. 80: Chapter Four:
+- p. 81: HEAVEN
+- p. 81: EARTH                    MAN
+- p. 84: HEAVEN
+- p. 118: Chapter Five:
+- p. 136: Chapter Six:
+- p. 168: Chapter Seven:
+- p. 202: Chapter Eight:
+- p. 234: Chapter Nine:
+- p. 266: Chapter Ten:
+- p. 266: Chapter One. By now, you would have grasped
+- p. 292: EDUCATION
+- p. 297: YAP GLOBAL CONSULTING
+- p. 321: DISCLAIMER:
+- p. 322: INDEX
+- p. 322: Chapter One:                                                   1
+- p. 322: Chapter Two:                                                   19
+- p. 322: Chapter Three:                                                 49
+- p. 322: Chapter Four:                                                  79
+- p. 322: Chapter Five:                                                  111
+- p. 322: Chapter Six:                                                   141
+- p. 322: Chapter Seven:                                                175
+- p. 322: Chapter Eight:                                                 201
+- p. 322: Chapter Nine:                                                  225
+- p. 322: Chapter Ten:                                                  271
+- p. 323: PREFACE
+- p. 326: Chapter One:
+- p. 337: HEAVEN
+- p. 337: MAN                                    EARTH
+- p. 342: SOMETHING ABOUT IT.
+- p. 344: Chapter Two:
+- p. 374: Chapter Three:
+- p. 404: Chapter Four:
+- p. 436: Chapter Five:
+- p. 466: Chapter Six:
+- p. 500: Chapter Seven:
+- p. 526: Chapter Eight:
+- p. 550: Chapter Nine:
+- p. 585: COMBINATION-DESTRUCTION
+- p. 596: Chapter Ten
+- p. 599: PART ONE: The Basic Analysis
+- p. 606: PART TWO:
+- p. 620: EDUCATION
+- p. 621: MALAYSIA
+- p. 625: YAP GLOBAL CONSULTING
+- p. 638: book. And even if you haven’t readStories & Lessons on Feng ,
+- p. 648: Chapter One: A BaZi Moment                               9
+- p. 648: Chapter Two: Composing the Code                         27
+- p. 648: Chapter Three: Common BaZi Mistakes                     57
+- p. 648: Chapter Four: Combination Codes                         87
+- p. 648: Chapter Five: Clash Codes                              119
+- p. 648: Chapter Six: Punishment Codes                          149
+- p. 648: Chapter Seven: Harm Codes                              183
+- p. 648: Chapter Eight: Destruction Codes                       209
+- p. 648: Chapter Nine: Earthly Branch Relationships in Action   233
+- p. 648: Chapter Ten: Practical BaZi Analysis                   279

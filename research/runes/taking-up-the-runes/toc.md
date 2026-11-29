@@ -1,0 +1,215 @@
+# Taking Up the Runes
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 6: Chapter 1 : 1 Taking Up the Runes
+- p. 6: Chapter 2 : 2 Fehu and Uruz
+- p. 6: Chapter 3 : 3 Thurisaz and Ansuz
+- p. 6: Chapter 4 : 4 Raidho and Kenaz
+- p. 6: Chapter 5 : 5 Gebo and Wunjo
+- p. 6: Chapter 6 : 6 Hagalaz and Naudhiz
+- p. 6: Chapter 7 : 7 Isa and Jera
+- p. 6: Chapter 8 : 8 Eihwaz and Perthro
+- p. 6: Chapter 9 : 9 Elhaz and Sowilo
+- p. 6: Chapter 10 : 10 Tiwaz and Berkano
+- p. 6: Chapter 11 : 11 Ehwaz and Mannaz
+- p. 6: Chapter 12 : 12 Laguz and Ingwaz
+- p. 6: Chapter 13 : 13 Dagaz and Othala
+- p. 6: Chapter 14 : 14 Bringing Back the Runes
+- p. 6: Chapter 15 : Introduction
+- p. 7: Chapter 16 : 1 Taking Up the Runes: A Ritual Journey
+- p. 7: Chapter 17 : 2 Fehu/Uruz: A Ritual for Abundance
+- p. 7: Chapter 18 : 3 Thurisaz/Ansuz: Thurs Spells
+- p. 7: Chapter 19 : 4 Raidho/Kenaz: The Fire Faring
+- p. 7: Chapter 20 : 5 Gebo/Wunjo: The Gift of Joy
+- p. 7: Chapter 21 : 6 Hagalaz/Naudhiz: Needfire
+- p. 7: Chapter 22 : 7 Isa/Jera: Melting the Ice
+- p. 7: Chapter 23 : 8 Eiwaz/Perthro: The Tree and the Well
+- p. 7: Chapter 24 : 9 Elhaz/Sowilo: Safe on the Sun Road
+- p. 7: Chapter 25 : 10 Tiwaz/Berkano: The Tree of Tyr
+- p. 7: Chapter 26 : 11 Ehwaz/Mannaz: A Ritual of Union
+- p. 7: Chapter 27 : 12 Laguz/Ingwaz: The Mysteries of Yngvi and
+- p. 7: Chapter 28 : 13 Dagaz/Othala: Kinship and Awakening
+- p. 7: Chapter 29 : 14 Descending the Tree
+- p. 7: Chapter 30 : 15 A Runic Initiation
+- p. 8: Chapter 1 Summary : 1 Taking Up the
+- p. 8: URUZ.
+- p. 9: Chapter 1 Summary: Taking Up The Runes
+- p. 13: Chapter 2 Summary : 2 Fehu and Uruz
+- p. 14: Chapter 2: FEHU and URUZ
+- p. 21: Chapter 3 Summary : 3 Thurisaz and
+- p. 21: THURISAZ
+- p. 21: ANSUZ
+- p. 21: Chapter 3: THURISAZ and ANSUZ
+- p. 24: Chapter 4 Summary : 4 Raidho and
+- p. 24: Chapter Title                  Chapter 4: Raidho and Kenaz
+- p. 24: Chapter 4: Raidho and Kenaz
+- p. 30: Chapter 5 Summary : 5 Gebo and Wunjo
+- p. 30: Chapter 5 Summary: Gebo and Wunjo
+- p. 35: Chapter 6 Summary : 6 Hagalaz and
+- p. 35: HAGALAZ
+- p. 35: NAUDHIZ
+- p. 35: Chapter 6 Summary: HAGALAZ and NAUDHIZ
+- p. 35: Chapter 6 focuses on two runes: HAGALAZ, representing
+- p. 36: HAGALAZ
+- p. 38: Chapter 7 Summary : 7 Isa and Jera
+- p. 38: Chapter 7: ISA and JERA
+- p. 44: Chapter 8 Summary : 8 Eihwaz and
+- p. 44: Chapter 8: EIHWAZ and PERTHRO
+- p. 44: Chapter 8 discusses the thirteenth and fourteenth runes of the
+- p. 49: Chapter 9 Summary : 9 Elhaz and
+- p. 49: Chapter 9: ELHAZ and SOWILO
+- p. 52: Chapter 10 Summary : 10 Tiwaz and
+- p. 52: Chapter 10: TIWAZ and BERKANO
+- p. 59: Chapter 11 Summary : 11 Ehwaz and
+- p. 59: Chapter 11: EHWAZ and MANNAZ
+- p. 59: Chapter 11 focuses on the runes EHWAZ and MANNAZ,
+- p. 63: Chapter 12 Summary : 12 Laguz and
+- p. 63: Chapter 12: LAGUZ and INGWAZ
+- p. 63: Chapter 12 explores the runes LAGUZ and INGWAZ,
+- p. 66: Chapter 13 Summary : 13 Dagaz and
+- p. 66: Chapter 13: Dagaz and Othala
+- p. 66: Chapter 13 marks the conclusion of Tyr's aett and the futhark
+- p. 73: Chapter 14 Summary : 14 Bringing Back
+- p. 73: Chapter 14 Summary: Bringing Back The Runes
+- p. 78: Chapter 15 Summary : Introduction
+- p. 78: INTRODUCTION
+- p. 80: Chapter 16 Summary : 1 Taking Up the
+- p. 80: Chapter 16 Summary: The Ritual for Encountering
+- p. 82: FEHU
+- p. 82: URUZ
+- p. 82: THURISAZ
+- p. 82: ANSUZ
+- p. 82: OTHALA
+- p. 84: Chapter 17 Summary : 2 Fehu/Uruz: A
+- p. 84: Chapter 2: FEHU / URUZ: A Ritual for Abundance
+- p. 87: Chapter 18 Summary : 3
+- p. 87: CHAPTER 18 SUMMARY: THURISAZ / ANSUZ:
+- p. 87: THURS SPELLS
+- p. 90: Chapter 19 Summary : 4 Raidho/Kenaz:
+- p. 90: Chapter 4: RAIDHO / KENAZ: The Fire Faring
+- p. 94: Chapter 20 Summary : 5 Gebo/Wunjo:
+- p. 94: Chapter 5 GEBO / WUNJO: The Gift of Joy
+- p. 98: Chapter 21 Summary : 6
+- p. 98: Chapter 6 HAGALAZ / NAUDHIZ: Needfire
+- p. 101: Chapter 22 Summary : 7 Isa/Jera:
+- p. 101: Chapter 7 ISA / JERA: Melting the Ice
+- p. 104: Chapter 23 Summary : 8 Eiwaz/Perthro:
+- p. 104: Chapter 23 Summary: EIHWAZ / PERTHRO: The
+- p. 107: chapter.
+- p. 108: Chapter 24 Summary : 9 Elhaz/Sowilo:
+- p. 108: Chapter 9: ELHAZ / SOWILO - Safe on the Sun
+- p. 111: Chapter 25 Summary : 10
+- p. 111: Chapter 10: TIWAZ / BERKANO - The Tree of Tyr
+- p. 114: Chapter 26 Summary : 11
+- p. 114: Chapter 11 EHWAZ / MANNAZ: A Ritual of Union
+- p. 117: Chapter 27 Summary : 12
+- p. 117: Chapter 12: LAGUZ / INGWAZ: The Mysteries of
+- p. 120: Chapter 28 Summary : 13 Dagaz/Othala:
+- p. 120: Chapter 13: DAGAZ / OTHALA: Kinship and
+- p. 124: Chapter 29 Summary : 14 Descending
+- p. 124: CHAPTER SUMMARY: DESCENDING THE
+- p. 124: TREE
+- p. 124: INTRODUCTION TO RITUALS
+- p. 124: PREPARATION FOR THE RITUAL
+- p. 125: SACRED SPACE ESTABLISHMENT
+- p. 125: TEACHINGS OF ODIN
+- p. 125: MEDITATION GUIDANCE
+- p. 126: RUNE PRESENTATIONS
+- p. 126: APPLICATION OF THE RUNES
+- p. 126: FEAST AND CELEBRATION
+- p. 126: CLOSING OF THE RITUAL
+- p. 128: Chapter 30 Summary : 15 A Runic
+- p. 128: Chapter 30 Summary: A Runic Initiation
+- p. 131: Chapter 1 | Quotes From Pages 42-60
+- p. 131: Chapter 2 | Quotes From Pages 61-93
+- p. 132: Chapter 3 | Quotes From Pages 94-127
+- p. 135: Chapter 4 | Quotes From Pages 128-152
+- p. 135: Chapter 5 | Quotes From Pages 153-185
+- p. 136: Chapter 6 | Quotes From Pages 186-216
+- p. 139: Chapter 7 | Quotes From Pages 217-244
+- p. 139: Chapter 8 | Quotes From Pages 245-285
+- p. 140: Chapter 9 | Quotes From Pages 286-320
+- p. 142: Chapter 10 | Quotes From Pages 321-362
+- p. 143: Chapter 11 | Quotes From Pages 363-398
+- p. 143: Chapter 12 | Quotes From Pages 399-428
+- p. 146: Chapter 13 | Quotes From Pages 429-459
+- p. 147: Chapter 14 | Quotes From Pages 460-477
+- p. 148: Chapter 15 | Quotes From Pages 480-483
+- p. 150: Chapter 16 | Quotes From Pages 484-495
+- p. 150: Chapter 17 | Quotes From Pages 496-506
+- p. 151: Chapter 18 | Quotes From Pages 507-521
+- p. 153: Chapter 19 | Quotes From Pages 522-530
+- p. 153: Chapter 20 | Quotes From Pages 531-541
+- p. 154: Chapter 21 | Quotes From Pages 542-553
+- p. 156: Chapter 22 | Quotes From Pages 554-562
+- p. 156: Chapter 23 | Quotes From Pages 563-575
+- p. 157: Chapter 24 | Quotes From Pages 576-591
+- p. 159: Chapter 25 | Quotes From Pages 592-599
+- p. 159: Chapter 26 | Quotes From Pages 600-612
+- p. 160: Chapter 27 | Quotes From Pages 613-624
+- p. 163: Chapter 28 | Quotes From Pages 625-636
+- p. 163: Chapter 29 | Quotes From Pages 637-646
+- p. 164: Chapter 30 | Quotes From Pages 647-656
+- p. 167: Chapter 1 | 1 Taking Up the Runes| Q&A
+- p. 171: Chapter 2 | 2 Fehu and Uruz| Q&A
+- p. 176: Chapter 3 | 3 Thurisaz and Ansuz| Q&A
+- p. 182: Chapter 4 | 4 Raidho and Kenaz| Q&A
+- p. 184: Chapter 5 | 5 Gebo and Wunjo| Q&A
+- p. 188: Chapter 6 | 6 Hagalaz and Naudhiz| Q&A
+- p. 194: Chapter 7 | 7 Isa and Jera| Q&A
+- p. 197: Chapter 8 | 8 Eihwaz and Perthro| Q&A
+- p. 201: Chapter 9 | 9 Elhaz and Sowilo| Q&A
+- p. 207: Chapter 10 | 10 Tiwaz and Berkano| Q&A
+- p. 211: Chapter 11 | 11 Ehwaz and Mannaz| Q&A
+- p. 215: Chapter 12 | 12 Laguz and Ingwaz| Q&A
+- p. 222: Chapter 13 | 13 Dagaz and Othala| Q&A
+- p. 226: Chapter 14 | 14 Bringing Back the Runes| Q&A
+- p. 229: Chapter 15 | Introduction| Q&A
+- p. 234: Chapter 16 | 1 Taking Up the Runes: A Ritual
+- p. 237: Chapter 17 | 2 Fehu/Uruz: A Ritual for Abundance|
+- p. 240: Chapter 18 | 3 Thurisaz/Ansuz: Thurs Spells| Q&A
+- p. 245: Chapter 19 | 4 Raidho/Kenaz: The Fire Faring|
+- p. 248: Chapter 20 | 5 Gebo/Wunjo: The Gift of Joy| Q&A
+- p. 252: Chapter 21 | 6 Hagalaz/Naudhiz: Needfire| Q&A
+- p. 260: Chapter 22 | 7 Isa/Jera: Melting the Ice| Q&A
+- p. 263: Chapter 23 | 8 Eiwaz/Perthro: The Tree and the
+- p. 267: Chapter 24 | 9 Elhaz/Sowilo: Safe on the Sun Road|
+- p. 273: Chapter 25 | 10 Tiwaz/Berkano: The Tree of Tyr|
+- p. 276: Chapter 26 | 11 Ehwaz/Mannaz: A Ritual of Union|
+- p. 281: Chapter 27 | 12 Laguz/Ingwaz: The Mysteries of
+- p. 287: Chapter 28 | 13 Dagaz/Othala: Kinship and
+- p. 290: Chapter 29 | 14 Descending the Tree| Q&A
+- p. 294: Chapter 30 | 15 A Runic Initiation| Q&A
+- p. 299: Chapter 1 | 1 Taking Up the Runes| Quiz and Test
+- p. 299: Chapter 2 | 2 Fehu and Uruz| Quiz and Test
+- p. 299: Chapter 3 | 3 Thurisaz and Ansuz| Quiz and Test
+- p. 302: Chapter 4 | 4 Raidho and Kenaz| Quiz and Test
+- p. 302: Chapter 5 | 5 Gebo and Wunjo| Quiz and Test
+- p. 302: Chapter 6 | 6 Hagalaz and Naudhiz| Quiz and Test
+- p. 305: Chapter 7 | 7 Isa and Jera| Quiz and Test
+- p. 305: Chapter 8 | 8 Eihwaz and Perthro| Quiz and Test
+- p. 305: Chapter 9 | 9 Elhaz and Sowilo| Quiz and Test
+- p. 308: Chapter 10 | 10 Tiwaz and Berkano| Quiz and Test
+- p. 308: BERKANO.
+- p. 308: Chapter 11 | 11 Ehwaz and Mannaz| Quiz and Test
+- p. 308: Chapter 12 | 12 Laguz and Ingwaz| Quiz and Test
+- p. 311: Chapter 13 | 13 Dagaz and Othala| Quiz and Test
+- p. 311: Chapter 14 | 14 Bringing Back the Runes| Quiz and
+- p. 311: Chapter 15 | Introduction| Quiz and Test
+- p. 314: Chapter 16 | 1 Taking Up the Runes: A Ritual
+- p. 314: Chapter 17 | 2 Fehu/Uruz: A Ritual for Abundance|
+- p. 314: Chapter 18 | 3 Thurisaz/Ansuz: Thurs Spells| Quiz
+- p. 317: Chapter 19 | 4 Raidho/Kenaz: The Fire Faring| Quiz
+- p. 317: Chapter 20 | 5 Gebo/Wunjo: The Gift of Joy| Quiz
+- p. 318: Chapter 21 | 6 Hagalaz/Naudhiz: Needfire| Quiz and
+- p. 320: Chapter 22 | 7 Isa/Jera: Melting the Ice| Quiz and
+- p. 320: Chapter 23 | 8 Eiwaz/Perthro: The Tree and the
+- p. 320: Chapter 24 | 9 Elhaz/Sowilo: Safe on the Sun Road|
+- p. 323: Chapter 25 | 10 Tiwaz/Berkano: The Tree of Tyr|
+- p. 323: Chapter 26 | 11 Ehwaz/Mannaz: A Ritual of Union|
+- p. 323: Chapter 27 | 12 Laguz/Ingwaz: The Mysteries of
+- p. 326: Chapter 28 | 13 Dagaz/Othala: Kinship and
+- p. 326: OTHALA.
+- p. 326: Chapter 29 | 14 Descending the Tree| Quiz and Test
+- p. 326: Chapter 30 | 15 A Runic Initiation| Quiz and Test

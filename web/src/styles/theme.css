@@ -1,0 +1,384 @@
+/* =========================================================================
+   ARCANORA — DESIGN TOKENS & BASE STYLES  (v1.3 "Lavender & Iris")
+   v1.3 (2026-11-29, owner request): midnight navy + deep slate panels, frost text,
+   lavender accent by night (#C4B5FD) and iris by day (#5838A8). Air element moved
+   to steel blue so it never reads as the accent. Gold survives only as "warning".
+   Token NAMES are unchanged; only values. Contrast re-checked (ratios below).
+   -------------------------------------------------------------------------
+   Architecture: 3 layers. Components may use ONLY layer 2 (semantic) and
+   layer 3 (component) tokens — never raw hex, never layer-1 primitives.
+     1. Primitives  — the raw palette (named by hue + step)
+     2. Semantic    — meaning-based roles; switch between dark / light
+     3. Component   — buttons, cards, inputs, chart
+   Every text/background pair below is WCAG-checked (ratios in comments).
+   Default theme: dark ("night"). Light theme: [data-theme="light"].
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   0. FONTS
+   Load via next/font (preferred) or self-host. Georgian has its own fonts;
+   never rely on Latin-only display faces for Georgian text.
+     • Display Latin + Cyrillic : "Playfair Display" (Google Fonts, OFL)
+     • Display Georgian         : "Noto Serif Georgian" (Google Fonts, OFL)
+     • Text (ka + en + ru)      : "FiraGO" (OFL, self-host from bBoxType)
+       fallback                 : "Noto Sans Georgian", "Noto Sans"
+     • Symbols (♈︎ ☉ ☽ ℞, Hebrew letters on the Tree)
+                                : "Noto Sans Symbols 2", "Noto Sans Hebrew"
+   The browser picks per-glyph, so list Latin face first, Georgian second.
+   ------------------------------------------------------------------------- */
+
+:root, [data-theme="dark"] {
+  /* ======================= 1. PRIMITIVES ======================= */
+  /* v1.3 "Lavender & Iris" (owner 2026-11-29): midnight navy + cool slate + frost; accent lavender (night) / iris (day).
+     Gold primitives remain only for the amber warning state. */
+  /* Ink (midnight navy) */
+  --ink-950: #060A13;
+  --ink-900: #08101C;    /* wells, chart background */
+  --ink-800: #0B1220;    /* Midnight — night page */
+  --ink-700: #172235;    /* Deep Slate — cards, panels */
+  --ink-600: #1E2B42;    /* raised cards, popovers */
+  /* Slate (cool neutral; token name kept as "taupe" for compatibility) */
+  --taupe-500: #4E5B73;
+  --taupe-400: #8592AA;
+  --taupe-300: #AAB6CC;    /* Mist — secondary text */
+  /* Porcelain (cool ivory) */
+  --linen-300: #E9ECF6;    /* day wells */
+  --linen-200: #F5F6FC;    /* Cloud — day page */
+  --linen-100: #FFFFFF;    /* White — day cards */
+  --linen-50:  #FFFFFF;
+  --ivory:     #F0F2FA;    /* Frost — night text */
+  /* Lavender & Iris (the accent) */
+  --lavender-300: #DCD3FE;
+  --lavender-400: #C4B5FD;   /* night accent */
+  --iris-600: #5838A8;       /* day accent */
+  --iris-700: #46288F;
+  /* Gold — kept only for the amber warning state (not an accent any more) */
+  --gold-300: #DEC69E;
+  --gold-500: #CDB185;
+  --gold-700: #7A5A2C;
+  --gold-800: #644820;
+  /* Mist (smoky mauve) — atmosphere only, never text */
+  --mist-500: #3B4B6E;
+  /* Elements — muted to sit inside the palette */
+  --fire-400:  #CF9274;  --fire-700:  #8D4A2F;   /* terracotta */
+  --earth-400: #AEAD87;  --earth-700: #545A2E;   /* sage, olive */
+  --air-400:   #93B4D8;  --air-700:   #3D5C86;   /* steel blue (v1.3: was lavender, too close to the accent) */
+  --water-400: #86A7AA;  --water-700: #335E62;   /* smoky teal */
+  /* Status */
+  --red-400: #DE9285;    --red-700: #9A3D32;
+  --green-400: #A5B691;  --green-700: #465E39;
+
+  /* ======================= 2. SEMANTIC — DARK (default) ======================= */
+  color-scheme: dark;
+  --bg:              var(--ink-800);     /* page */
+  --bg-sunken:       var(--ink-900);     /* wells, code, chart background */
+  --surface:         var(--ink-700);     /* panels, sheets */
+  --surface-raised:  var(--ink-600);     /* cards, popovers */
+  --overlay:         rgb(7 11 20 / 0.74); /* behind modals; blur 12px */
+
+  --text:            var(--ivory);       /* 13.9 bg · 12.7 surface · 11.4 raised */
+  --text-muted:      var(--taupe-300);   /* 8.3 bg · 7.6 surface · 6.8 raised */
+  --text-subtle:     var(--taupe-400);   /* 5.8 bg · 4.7 raised — large text/icons preferred */
+  --text-on-accent:  var(--ink-800);     /* 10.1 on lavender-400 */
+
+  --accent:          var(--lavender-400); /* 10.1 bg · 8.6 surface — links, active, focus */
+  --accent-hover:    var(--lavender-300); /* 13.2 with on-accent */
+  --accent-soft:     rgb(196 181 253 / 0.14);
+
+  --border:          rgb(214 224 240 / 0.11);
+  --border-strong:   var(--taupe-500);
+  --divider:         rgb(214 224 240 / 0.07);
+
+  --fire: var(--fire-400);   --earth: var(--earth-400);
+  --air:  var(--air-400);    --water: var(--water-400);
+  --danger: var(--red-400);  --success: var(--green-400);
+  --warning: var(--gold-500); --info: var(--air-400);
+
+  /* Atmosphere: candle-glow from above, smoky mist from the corners */
+  --glow-candle: rgb(196 181 253 / 0.10);
+  --mist:        rgb(88 72 160 / 0.16);
+
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+
+  /* Elevation — dark UIs rely on lighter surfaces + hairline borders,
+     shadows only add depth, never define edges */
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.34);
+  --shadow-2: 0 6px 16px rgb(0 0 0 / 0.32), 0 1px 2px rgb(0 0 0 / 0.22);
+  --shadow-3: 0 18px 44px rgb(0 0 0 / 0.42), 0 2px 6px rgb(0 0 0 / 0.26);
+  --glow-accent: 0 0 0 1px rgb(196 181 253 / 0.38), 0 0 28px rgb(196 181 253 / 0.16);
+
+  /* ======================= TYPOGRAPHY ======================= */
+  --font-display: "Playfair Display", "BPG Glaho", "Noto Serif Georgian", Georgia, serif;
+  --font-text:    "FiraGO", "Noto Sans Georgian", "Noto Sans", system-ui, sans-serif;
+  --font-symbol:  "Noto Sans Symbols 2", "Noto Sans Hebrew", "Segoe UI Symbol", sans-serif;
+  --font-mono:    ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Fluid type scale (360px → 1440px viewport), ratio ≈ 1.25 */
+  --fs-caption: 0.75rem;                                     /* 12 */
+  --fs-small:   0.875rem;                                    /* 14 */
+  --fs-body:    clamp(1rem, 0.96rem + 0.19vw, 1.0625rem);    /* 16→17 */
+  --fs-lead:    clamp(1.125rem, 1.06rem + 0.3vw, 1.25rem);   /* 18→20 */
+  --fs-h4:      clamp(1.25rem, 1.17rem + 0.37vw, 1.5rem);    /* 20→24 */
+  --fs-h3:      clamp(1.5rem, 1.37rem + 0.56vw, 1.875rem);   /* 24→30 */
+  --fs-h2:      clamp(1.875rem, 1.65rem + 0.93vw, 2.5rem);   /* 30→40 */
+  --fs-h1:      clamp(2.25rem, 1.88rem + 1.67vw, 3.5rem);    /* 36→56 */
+  --fs-display: clamp(2.75rem, 2.2rem + 2.6vw, 4.5rem);      /* 44→72 */
+
+  --lh-tight: 1.15;   /* display, h1 */
+  --lh-snug:  1.3;    /* h2–h4 */
+  --lh-body:  1.65;   /* Georgian needs generous leading (tall ascenders) */
+  --tracking-display: -0.01em;
+  --tracking-caps:     0.08em;  /* Latin/Cyrillic small caps labels only */
+  --measure: 68ch;    /* max reading width */
+
+  /* ======================= SPACE (4px base) ======================= */
+  --space-0: 0;     --space-1: 0.25rem; --space-2: 0.5rem;  --space-3: 0.75rem;
+  --space-4: 1rem;  --space-5: 1.5rem;  --space-6: 2rem;    --space-7: 3rem;
+  --space-8: 4rem;  --space-9: 6rem;    --space-10: 8rem;
+  --gutter: clamp(1rem, 0.6rem + 1.8vw, 2rem);
+  --section: clamp(3rem, 2rem + 4vw, 6rem);
+
+  /* ======================= SHAPE ======================= */
+  --radius-xs: 4px;  --radius-sm: 8px;  --radius-md: 12px;
+  --radius-lg: 16px; --radius-xl: 24px; --radius-full: 999px;
+  --hairline: 1px;
+
+  /* ======================= LAYOUT ======================= */
+  --container-sm: 40rem;  /* reading */
+  --container-md: 56rem;
+  --container-lg: 72rem;  /* app shell */
+  --container-xl: 84rem;
+  --header-h: 64px;
+
+  /* ======================= MOTION ======================= */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter:    cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-exit:     cubic-bezier(0.3, 0, 0.8, 0.15);
+  --dur-1: 120ms;   /* hover, press */
+  --dur-2: 200ms;   /* small UI */
+  --dur-3: 320ms;   /* panels, sheets */
+  --dur-4: 480ms;   /* card flip */
+  --dur-5: 900ms;   /* wheel reveal */
+
+  /* ======================= LAYERS ======================= */
+  --z-base: 0; --z-raised: 10; --z-sticky: 100; --z-header: 200;
+  --z-overlay: 900; --z-modal: 1000; --z-toast: 1100;
+
+  /* ======================= 3. COMPONENT TOKENS ======================= */
+  --btn-h-sm: 36px; --btn-h-md: 44px; --btn-h-lg: 52px;   /* ≥44px touch */
+  --btn-radius: var(--radius-full);
+  --card-radius: var(--radius-lg);
+  --card-pad: clamp(1rem, 0.8rem + 1vw, 1.5rem);
+  --input-h: 48px;
+  --input-radius: var(--radius-md);
+
+  /* Chart (natal wheel, Tree of Life, cup map) */
+  --chart-bg:        var(--bg-sunken);
+  --chart-line:      rgb(200 212 232 / 0.22);
+  --chart-line-bold: rgb(200 212 232 / 0.55);
+  --chart-axis:      var(--accent);          /* Asc–Desc, MC–IC */
+  --chart-glyph:     var(--text);
+  --chart-label:     var(--text-muted);
+  --aspect-harmonious: var(--water);         /* trine, sextile */
+  --aspect-tense:      var(--fire);          /* square, opposition */
+  --marker-clear:    var(--accent);
+  --marker-probable: var(--text-muted);
+  --marker-ambiguous:var(--taupe-500);
+}
+
+/* ======================= SEMANTIC — LIGHT ======================= */
+[data-theme="light"] {
+  color-scheme: light;
+  --bg:             var(--linen-200);
+  --bg-sunken:      var(--linen-300);
+  --surface:        var(--linen-100);
+  --surface-raised: var(--linen-50);
+  --overlay:        rgb(13 20 34 / 0.42);
+
+  --text:           #182337;            /* Deep Ink — 14.6 bg · 15.6 surface */
+  --text-muted:     #526075;            /* Slate — 5.9 bg · 6.4 surface */
+  --text-subtle:    #5F6C82;            /* 4.9 bg */
+  --text-on-accent: #FFFFFF;            /* 8.3 on iris-600 */
+
+  --accent:         var(--iris-600);    /* 7.7 bg · 8.3 surface */
+  --accent-hover:   var(--iris-700);    /* 10.7 with white */
+  --accent-soft:    rgb(88 56 168 / 0.10);
+
+  --border:         rgb(16 22 36 / 0.13);
+  --border-strong:  var(--taupe-500);
+  --divider:        rgb(16 22 36 / 0.07);
+
+  --fire: var(--fire-700);   --earth: var(--earth-700);
+  --air:  var(--air-700);    --water: var(--water-700);
+  --danger: var(--red-700);  --success: var(--green-700);
+  --warning: var(--gold-700); --info: var(--air-700);
+
+  --glow-candle: rgb(88 56 168 / 0.10);
+  --mist:        rgb(88 72 160 / 0.08);
+
+  --shadow-1: 0 1px 2px rgb(16 22 36 / 0.07);
+  --shadow-2: 0 6px 16px rgb(16 22 36 / 0.09), 0 1px 3px rgb(16 22 36 / 0.06);
+  --shadow-3: 0 18px 44px rgb(16 22 36 / 0.15), 0 2px 6px rgb(16 22 36 / 0.07);
+  --glow-accent: 0 0 0 1px rgb(88 56 168 / 0.35), 0 0 22px rgb(88 56 168 / 0.12);
+
+  --chart-line:      rgb(16 22 36 / 0.18);
+  --chart-line-bold: rgb(16 22 36 / 0.50);
+}
+
+/* Theme selection: always set data-theme="dark" | "light" on <html> on the
+   SERVER (from a cookie; first visit → read Sec-CH-Prefers-Color-Scheme or
+   default to dark). Never toggle it only on the client — avoids a flash. */
+
+/* ======================= BASE ======================= */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% -8%, var(--glow-candle), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 100% 100%, var(--mist), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 0% 60%, var(--mist), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-feature-settings: "kern", "liga";
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, .display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 var(--space-4);
+  text-wrap: balance;
+}
+.display { font-size: var(--fs-display); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); }
+h1 { font-size: var(--fs-h1); line-height: var(--lh-tight); letter-spacing: var(--tracking-display); }
+h2 { font-size: var(--fs-h2); line-height: var(--lh-snug); }
+h3 { font-size: var(--fs-h3); line-height: var(--lh-snug); }
+h4 { font-size: var(--fs-h4); line-height: var(--lh-snug); }
+p  { margin: 0 0 var(--space-4); max-width: var(--measure); text-wrap: pretty; }
+.lead { font-size: var(--fs-lead); color: var(--text-muted); }
+small, .small { font-size: var(--fs-small); }
+.caption { font-size: var(--fs-caption); color: var(--text-muted); letter-spacing: 0.02em; }
+
+/* Overline labels: caps for Latin/Cyrillic only.
+   Georgian: no text-transform (it would switch to Mtavruli, poorly supported). */
+.overline { font-size: var(--fs-caption); font-weight: 600; letter-spacing: var(--tracking-caps);
+            text-transform: uppercase; color: var(--accent); }
+:lang(ka) .overline, .overline:lang(ka) { text-transform: none; letter-spacing: 0.02em; }
+:lang(ka) h1, :lang(ka) .display { letter-spacing: 0; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.2em;
+    transition: color var(--dur-1) var(--ease-standard); }
+a:hover { color: var(--accent-hover); }
+::selection { background: var(--accent-soft); color: var(--text); }
+:focus-visible { outline: none; box-shadow: var(--focus-ring); border-radius: var(--radius-xs); }
+hr { border: 0; border-top: var(--hairline) solid var(--divider); margin: var(--space-6) 0; }
+img, svg { display: block; max-width: 100%; }
+.glyph { font-family: var(--font-symbol); font-variant-emoji: text; }
+
+/* ======================= LAYOUT ======================= */
+.container { width: 100%; max-width: var(--container-lg); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.stack > * + * { margin-top: var(--stack-gap, var(--space-4)); }
+
+/* ======================= BUTTONS ======================= */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  height: var(--btn-h-md); padding-inline: var(--space-5);
+  border-radius: var(--btn-radius); border: var(--hairline) solid transparent;
+  font: 600 var(--fs-small)/1 var(--font-text); letter-spacing: 0.01em;
+  cursor: pointer; user-select: none; white-space: nowrap;
+  transition: background-color var(--dur-1) var(--ease-standard),
+              color var(--dur-1) var(--ease-standard),
+              border-color var(--dur-1) var(--ease-standard),
+              transform var(--dur-1) var(--ease-standard);
+}
+.btn:active { transform: translateY(1px); }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; transform: none; }
+.btn--sm { height: var(--btn-h-sm); padding-inline: var(--space-4); }
+.btn--lg { height: var(--btn-h-lg); padding-inline: var(--space-6); font-size: var(--fs-body); }
+.btn--primary   { background: var(--accent); color: var(--text-on-accent); }
+.btn--primary:hover { background: var(--accent-hover); }
+.btn--secondary { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.btn--secondary:hover { border-color: var(--accent); color: var(--accent); }
+.btn--ghost     { background: transparent; color: var(--text-muted); }
+.btn--ghost:hover { background: var(--accent-soft); color: var(--text); }
+/* Rule: one .btn--primary per screen. */
+
+/* ======================= CARDS & SURFACES ======================= */
+.card {
+  background: var(--surface-raised);
+  border: var(--hairline) solid var(--border);
+  border-radius: var(--card-radius);
+  padding: var(--card-pad);
+  box-shadow: var(--shadow-1);
+}
+.card--interactive { cursor: pointer; transition: border-color var(--dur-2) var(--ease-standard),
+                     box-shadow var(--dur-2) var(--ease-standard), transform var(--dur-2) var(--ease-standard); }
+.card--interactive:hover { border-color: color-mix(in srgb, var(--accent) 50%, transparent); box-shadow: var(--shadow-2); transform: translateY(-2px); }
+.card--selected { border-color: var(--accent); box-shadow: var(--glow-accent); }
+
+.panel {            /* side panel (desktop) / bottom sheet (mobile) */
+  background: var(--surface);
+  border-left: var(--hairline) solid var(--border);
+  box-shadow: var(--shadow-3);
+  padding: var(--space-6);
+  z-index: var(--z-modal);
+}
+@media (max-width: 767px) {
+  .panel { border-left: 0; border-top: var(--hairline) solid var(--border);
+           border-radius: var(--radius-xl) var(--radius-xl) 0 0; padding: var(--space-5); }
+}
+
+/* Metric tile (life path, chart ruler …) */
+.metric { display: grid; gap: var(--space-1); }
+.metric__label { font-size: var(--fs-caption); color: var(--text-muted); }
+.metric__value { font-family: var(--font-display); font-size: var(--fs-h2); line-height: 1; color: var(--text); }
+.metric__note  { font-size: var(--fs-small); color: var(--text-subtle); }
+
+/* ======================= FORMS ======================= */
+.field { display: grid; gap: var(--space-2); }
+.label { font-size: var(--fs-small); font-weight: 600; color: var(--text); }
+.hint  { font-size: var(--fs-caption); color: var(--text-muted); }
+.input, .select, .textarea {
+  width: 100%; min-height: var(--input-h); padding: 0 var(--space-4);
+  background: var(--bg-sunken); color: var(--text);
+  border: var(--hairline) solid var(--border-strong); border-radius: var(--input-radius);
+  font: var(--fs-body)/1.4 var(--font-text);
+  transition: border-color var(--dur-1) var(--ease-standard), box-shadow var(--dur-1) var(--ease-standard);
+}
+.textarea { padding-block: var(--space-3); min-height: 120px; resize: vertical; }
+.input::placeholder { color: var(--text-subtle); }
+.input:hover { border-color: var(--text-muted); }
+.input:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); border-radius: var(--input-radius); }
+.field--error .input { border-color: var(--danger); }
+.field--error .hint  { color: var(--danger); }
+
+/* ======================= BADGES ======================= */
+.badge { display: inline-flex; align-items: center; gap: var(--space-1); height: 24px; padding-inline: var(--space-3);
+         border-radius: var(--radius-full); font-size: var(--fs-caption); font-weight: 600;
+         background: var(--accent-soft); color: var(--accent); }
+.badge--fire  { background: color-mix(in srgb, var(--fire) 16%, transparent);  color: var(--fire); }
+.badge--earth { background: color-mix(in srgb, var(--earth) 16%, transparent); color: var(--earth); }
+.badge--air   { background: color-mix(in srgb, var(--air) 16%, transparent);   color: var(--air); }
+.badge--water { background: color-mix(in srgb, var(--water) 16%, transparent); color: var(--water); }
+
+/* ======================= TAROT CARD FLIP ======================= */
+.tcard { perspective: 1200px; aspect-ratio: 7 / 12; }
+.tcard__inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
+                transition: transform var(--dur-4) var(--ease-enter); }
+.tcard[data-revealed="true"] .tcard__inner { transform: rotateY(180deg); }
+.tcard__face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-sm);
+               border: var(--hairline) solid var(--border); overflow: hidden; }
+.tcard__face--front { transform: rotateY(180deg); }
+.tcard[data-reversed="true"] .tcard__face--front img { transform: rotate(180deg); }
+
+/* ======================= MOTION SAFETY ======================= */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important;
+                           transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

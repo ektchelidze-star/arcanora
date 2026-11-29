@@ -1,0 +1,197 @@
+# The Philosophy of Numbers
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 7: MRS. L. DOW BALLIETT
+- p. 7: PUBLISHED BY THE AUTHOR
+- p. 7: ATLANTIC CITY, N. J.
+- p. 8: COPYRIGHT
+- p. 8: MRS. L. DOW BALLIETT
+- p. 8: ATLANTIC CITY. N. J.
+- p. 8: LONDON. ENGLAND
+- p. 8: A STATEMENT
+- p. 9: CAROLINA D. W. STILES
+- p. 9: MY UEE COMPANION IN SEARCH OF TRUTH AND
+- p. 9: MY ASSISTANT IN GIVING IT EXPRESSION
+- p. 9: THE AUTHOR
+- p. 10: INDEX
+- p. 10: PAGE
+- p. 11: INDEX                      VU
+- p. 11: PAGE
+- p. 12: PREFACE
+- p. 12: THE AUTHOR.
+- p. 13: CHAPTER         I
+- p. 13: part of this great universe,     moved from
+- p. 15: YOUR FIRST BIRTH                       1
+- p. 16: 12            THE PHILOSOPHY OP NUMBERS
+- p. 17: YOUR FIRST BIRTH                        1
+- p. 19: CHAPTER       II
+- p. 21: EVKNTFUL BIRTHS                                    1
+- p. 23: EVENTFUL BIRTHS                                             1
+- p. 25: CHAPTER              III
+- p. 26: part.        But it is not mystical, it is real.
+- p. 27: INDIVIDUAL COLORS                          23
+- p. 28: 24              THE PHILOSOPHY OF NUMBERS
+- p. 29: CHAPTER IV
+- p. 30: 26             THE PHILOSOPHY OF NUMBERS
+- p. 32: CHAPTER V
+- p. 35: THE MEANING OF COLORS              5
+- p. 36: CHAPTER VI
+- p. 37: EXERCISES TO DEVELOP YOUR OWN VIBRATION                           33
+- p. 39: EXERCISES TO DEVELOP YOUR OWN VIBRATION                        35
+- p. 40: 36          THE PHILOSOPHY OP NUMBERS
+- p. 41: CHAPTER VII
+- p. 42: 38             THE PHILOSOPHY OF NUMBERS
+- p. 44: 40              THE PHILOSOPHY OP NUMBERS
+- p. 46: CHAPTER VIII
+- p. 50: CHAPTER IX
+- p. 52: 48               THE PHILOSOPHY OF NUMBERS
+- p. 53: CHAPTER X
+- p. 54: 50               THE PHILOSOPHY OF NUMBERS
+- p. 55: READING INDIVIDUAL NAME VIBRATIONS                 5
+- p. 56: 52                    THE PHILOSOPHY OP NUMBERS
+- p. 57: READING INDIVIDUAL NAME VIBRATIONS                  53
+- p. 59: READING INDIVIDUAL NAME VIBRATIONS                         55
+- p. 60: CHAPTER XI
+- p. 61: READING INDIVIDUAL NAMK NUMBERS                         57
+- p. 61: part.     When living in harmony, the voice of No. 4 is
+- p. 62: 58            THE PHILOSOPHY OF NUMBERS
+- p. 63: READING INDIVIDUAL NAME NUMBERS                         59
+- p. 64: 60                  THE PHILOSOPHY OP NUMBERS
+- p. 65: READING INDIVIDUAL NAME NUMBERS                   6
+- p. 66: 62                    THE PHILOSOPHY OF NUMBERS
+- p. 67: READING INDIVIDUAL NAME NUMBERS                     63
+- p. 68: 64              THE PHILOSOPHY OF NUMBERS
+- p. 69: READING INDIVIDUAL NAME NUMBERS                            65
+- p. 71: READING INDIVIDUAL NAME NUMBERS                         67
+- p. 72: CHAPTER XII
+- p. 74: 70                 THE PHILOSOPHY OP NUMBERS
+- p. 76: 72                THE PHILOSOPHY OP NUMBERS
+- p. 77: FREE NUMBERS                        73
+- p. 78: 74                  THE PHILOSOPHY OP NUMBERS
+- p. 80: 76               THE PHILOSOPHY OF NUMBERS
+- p. 81: FREE NUMBERS                            77
+- p. 82: 78            THE PHILOSOPHY OF NUMBERS
+- p. 83: CHAPTER XIII
+- p. 86: CHAPTER XIV
+- p. 86: MRS. CHILDS,
+- p. 87: THE MUSIC OF THE TREES                         83
+- p. 88: 84            THE PHILOSOPHY OF NUMBERS
+- p. 89: CHAPTER XV
+- p. 91: PRACTICAL USE OF COLOR AND NOTES                87
+- p. 93: GHAPTER XVI
+- p. 94: 90                  THE PHILOSOPHY OP NUMBERS
+- p. 95: THE SPIRITUAL BIRTHDAY                          91
+- p. 96: 92            THE PHILOSOPHY OP NUMBERS
+- p. 97: THE SPIRITUAL BIRTHDAY                            93
+- p. 99: CHAPTER XVII
+- p. 100: CHAPTER XVIII
+- p. 101: THE CONTROLLING COLOR IN YOUR NAME                     97
+- p. 102: 98             THE PHILOSOPHY OF NUMBERS
+- p. 104: CHAPTER XIX
+- p. 106: 102   THE PHILOSOPHY OP NUMBERS
+- p. 108: CHAPTER XX
+- p. 109: THE ESOTERIC VALUE OF NUMBERS                   105
+- p. 110: CHAPTER XXI
+- p. 111: CHAPTER XXII
+- p. 112: 108               THE PHILOSOPHY OF NUMBERS
+- p. 113: THE ESOTERIC VALUE OF GEMS                                 109
+- p. 114: CHAPTER XXIII
+- p. 115: FURNISHING ROOMS IN THEIR OWN COLORS                1 1 1
+- p. 116: 112            THE PHILOSOPHY OP NUMBERS
+- p. 117: CHAPTER XXIV
+- p. 118: 114                 THE PHILOSOPHY OF NUMBERS
+- p. 119: CHAPTER XXV
+- p. 120: MICHIGAN
+- p. 120: RHODE ISLAND
+- p. 121: THE STATES THAT VIBRATE I                                   117
+- p. 121: CONNECTICUT
+- p. 121: DISTRICT OE COLUMBIA
+- p. 122: 118                      THE PHILOSOPHY OF NUMBERS
+- p. 122: NORTH DAKOTA
+- p. 122: INDIAN TERRITORY
+- p. 123: CHAPTER XXVI
+- p. 124: CHAPTER XXVII
+- p. 124: IOWA
+- p. 124: NEW YORK
+- p. 125: STATES THAT VIBRATE 3                       121
+- p. 125: SOUTH CAROLINA
+- p. 126: NKW MEXICO
+- p. 126: ARIZONA
+- p. 127: STATES THAT VIBRATE 3                        123
+- p. 127: ARKANSAS
+- p. 128: CHAPTER XXVIII
+- p. 128: ALABAMA
+- p. 129: STATES THAT VIBRATE 4                                      125
+- p. 129: MISSISSIPPI
+- p. 129: NEW HAMPSHIRE
+- p. 130: 126                THE PHILOSOPHY OP NUMBERS
+- p. 130: NORTH CAROLINA
+- p. 130: WASHINGTON
+- p. 130: OKLAHOMA
+- p. 131: CHAPTER XXIX
+- p. 132: CHAPTER XXX
+- p. 132: MASSACHUSETTS
+- p. 132: MISSOURI
+- p. 133: STATUS THAT VIBRATE 6                            129
+- p. 133: MONTANA
+- p. 133: TEXAS
+- p. 134: MAINE
+- p. 135: CHAPTER XXXI
+- p. 135: CALIFORNIA
+- p. 136: 132                   THE PHILOSOPHY OP NUMBERS
+- p. 136: DAKOTA
+- p. 137: STATES THAT VIBRATE 7                               1   33
+- p. 137: INDIANA
+- p. 137: MARYLAND
+- p. 138: 134               THE PHILOSOPHY OP NUMBERS
+- p. 138: TENNESSEE
+- p. 138: WYOMING
+- p. 139: STATES THAT VIBRATE 7                   135
+- p. 140: CHAPTER XXXII
+- p. 140: GEORGIA
+- p. 141: STATES THAT VIBRATE 8                          1   37
+- p. 141: NEBRASKA
+- p. 141: PENNSYLVANIA
+- p. 142: 138            THE PHILOSOPHY OP NUMBERS
+- p. 142: VERMONT
+- p. 142: VIRGINIA
+- p. 143: STATES THAT VIBRATE 8                    139
+- p. 143: WISCONSIN
+- p. 144: CHAPTER XXXIII
+- p. 144: ALASKA
+- p. 144: ILLINOIS
+- p. 145: STATES THAT VIBRATE 9                      141
+- p. 146: CHAPTER XXXIV
+- p. 146: FLORIDA
+- p. 147: STATES THAT VIBRATE II                            143
+- p. 147: KANSAS
+- p. 147: KENTUCKY
+- p. 148: 144                     THE PHILOSOPHY OF NUMBERS
+- p. 148: LOUISIANA
+- p. 149: STATES THAT VIBRATE II                                 145
+- p. 149: MINNESOTA
+- p. 149: OHIO
+- p. 149: OREGON
+- p. 150: 146                    THE PHILOSOPHY OP NUMBERS
+- p. 150: COLORADO
+- p. 150: THE UNITED STATES
+- p. 151: STATES THAT VIBRATE II                   147
+- p. 152: 148             THE PHILOSOPHY OP NUMBERS
+- p. 153: CHAPTER XXXV
+- p. 153: PORTO RICO
+- p. 154: 150                 THE PHILOSOPHY OP NUMBERS
+- p. 154: THE PHILIPPINES
+- p. 154: HAWAII
+- p. 155: OUR ISLAND POSSESSIONS                         151
+- p. 156: CHAPTER XXXVI
+- p. 156: PHILADELPHIA
+- p. 157: PHILADELPHIA                           153
+- p. 157: SOUTH PHILADELPHIA
+- p. 158: 154               THE PHILOSOPHY OF NUMBERS
+- p. 158: WEST PHILADELPHIA
+- p. 158: EAST PHILADELPHIA
+- p. 159: PHILADELPHIA                       155
+- p. 164: A WORLD LEADER IN PAPER PRESERVATION
+- p. 165: N. MANCHESTER,
+- p. 166: LIBRARY OF CONGRESS

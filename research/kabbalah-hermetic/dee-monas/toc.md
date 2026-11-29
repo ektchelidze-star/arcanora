@@ -1,0 +1,102 @@
+# Monas Hieroglyphica
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: MONAS HIERO-
+- p. 1: GEM SAPIENTISSIMVM.
+- p. 1: FRANGOFVRTI
+- p. 3: INCLYTI REGIS
+- p. 6: MVM FOETVM EXSPECTARE DEBE-
+- p. 7: MAXIMILIANVM,                      7
+- p. 7: EVEJLI
+- p. 7: INFAN
+- p. 8: V KJEV   ATIO AD REGEM
+- p. 13: MAXI M        I   L I A N V M.      13
+- p. 14: VNITATE AVICIS CHIREK, I M-
+- p. 14: MOTA MANENTE: TRINITATEM
+- p. 14: M O N A D V M CONSVBSTANTIA-
+- p. 14: DESCENDENTE LINEA VNA ET
+- p. 14: DIVERSIS
+- p. 21: NAXIMILIANVM.                             21
+- p. 22: DENDVM ET AVFERENDVM
+- p. 27: MAXIMILIANVM.                     27
+- p. 31: MAXIMILIANVM.
+- p. 33: TYPOGRAPHO
+- p. 33: GVLIELMO SILVIO
+- p. 33: AMICO SVO SINGVLARI,
+- p. 36: 36   AD TYPOGRAPHVM.
+- p. 37: AD TYPOGRAPHVM.                     37
+- p. 38: MONAS HIEROGLYPHI-
+- p. 38: MAXIMILIANVM.
+- p. 39: THEOREMA            III.
+- p. 39: GLYPHI-
+- p. 40: THEOREMA IIIL
+- p. 40: THEOREMA V.
+- p. 41: HIEROGLYPHICA. 41
+- p. 41: THE OREMA VI.
+- p. 43: HIEROGLYPHICA.                      43
+- p. 43: THEOR, VI11.
+- p. 44: THEOR.     IX.
+- p. 44: THEOR. X,
+- p. 45: HIEROGLYPHICA.                   45
+- p. 45: IDQVE IGNIS EIERI MINISTERIO.
+- p. 46: THEOR,             XII.
+- p. 47: HIEROGLYPHICA.                47
+- p. 48: THEOR.           XIIL
+- p. 49: HIEROGLYPHICA.                      49
+- p. 50: ASTR.O-
+- p. 50: ANATO-
+- p. 50: NADICA,                                    I
+- p. 51: HIEROGLYPHICA.
+- p. 51: ENTIAM.
+- p. 52: MENTA
+- p. 57: QVINQJAGENARIO NVMERO
+- p. 58: THEO-
+- p. 59: HIEROGLYPHICA.                       59
+- p. 63: HIEROGLYPHICA.                          63
+- p. 63: NATVRA, FERE TOTVM HA-
+- p. 64: TIFI
+- p. 65: HIEROGLYPHICA,                    65
+- p. 65: BVMINE
+- p. 66: THEOR. XIX.
+- p. 67: PVLENTIA TERRESTRIS.
+- p. 67: THEOR, XX,
+- p. 69: HIEROGLYPHICA.        69
+- p. 69: BINARII, SECRETAM RECL
+- p. 69: MONSTRAMVS, IN TERNARIO
+- p. 69: LA SYJE SVBSTANTIALIS PRO-
+- p. 70: PORTIONIS RECEDENTE PAR-
+- p. 70: TE: SED SVPERFLVO, ET CON-
+- p. 70: FVSIONISPVNCTO, SICDA-
+- p. 70: MNATO, REIECTOQJVE.       Q O-
+- p. 70: TIS, IN TVA DESCRIPTIS, DI-
+- p. 70: SPOSITISQVELEGE INESSE
+- p. 70: SAPIENTIAM,ETINEFFABI-
+- p. 70: LIVM MYSTERIORVM INFINL
+- p. 70: MORTALES: SI MAXIMA TER-
+- p. 70: VNIVS ISTIVS PVNCTI, A ME,
+- p. 70: ETEXAMINATI, INDICIO
+- p. 70: DELISSIME DEMONSTRARI
+- p. 71: HIEROGLYPHIGA.                      71
+- p. 71: PTIBILIS, TENEBRICOSL O
+- p. 73: HIEROGLYPHICA.                       75
+- p. 74: THEOR,      XXI.
+- p. 78: ELEMENTORVM TRACTANDA
+- p. 78: MAGISTERIVM: HABENS PO-
+- p. 78: SENTET
+- p. 81: HIEROGLYPHICA.                                      81
+- p. 81: NEMQVE MONADICAM ABSO-
+- p. 82: PRA VVLGAREM SVVM GRADVM'-
+- p. 82: DIS    SAPIENTIORIBVS PER
+- p. 82: CVRRERE M E DI TA T                  I   O N I BVS.
+- p. 83: HIEROGLYPHICA.
+- p. 85: HIEROGLYPHICA.                      85
+- p. 89: HIEROGLYPHICA.                 89
+- p. 91: HIEROGLYPHICA.                    51
+- p. 93: HIEROGLYPHICA.                 93
+- p. 95: HIEROGLYPHICA.                    95
+- p. 99: CIAIIS,
+- p. 105: NADICO PVNCTO, LINEXREM
+- p. 106: I           I                    ,   SEN1ORES
+- p. 106: D ICIT
+- p. 107: HIEROGLYPHICA.                     107

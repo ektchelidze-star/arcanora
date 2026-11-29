@@ -1,0 +1,20 @@
+{
+  "language": "hi",
+  "period": "classical",
+  "id": "bphs-hindi",
+  "file": "VEDIC ASTROLOGY/पराशरहोराशास्त्र Brihat Parashar Hora Shastra.pdf",
+  "title": "Brihat Parashara Hora Shastra (Sanskrit with Hindi commentary)",
+  "author": "Parashara (trad.); commentator TO VERIFY",
+  "published": "TO VERIFY",
+  "techniques": [
+    "classical-texts"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 800,
+  "textLayer": "scan",
+  "researchFolder": "research/jyotish/bphs-hindi"
+}

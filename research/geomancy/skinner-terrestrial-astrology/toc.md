@@ -1,0 +1,57 @@
+# Terrestrial Astrology: Divination by Geomancy
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 2: LONDON, BOSTON AND HENLEY
+- p. 3: Part one   HISTORY
+- p. 3: Part two   PRACTICE
+- p. 4: Part three     APPENDICES
+- p. 10: 6   INTRODUCTION
+- p. 10: INTRODUCTION        7
+- p. 10: chapter.
+- p. 23: IBN MAHFUF
+- p. 31: XIV                                                          XIII
+- p. 33: 52   HISTORY
+- p. 34: S4    HISTORY
+- p. 40: 66   HISTORY
+- p. 40: THE DOUBLE FIGURES OF IFA: THE ODU
+- p. 43: THE 256 VERSES OF IFA
+- p. 44: 70   HISTORY
+- p. 47: VIII VII VI         V    IV       III   II        I
+- p. 50: 84    HISTORY
+- p. 51: RAMIFICATIONS OF THE SIKIDY
+- p. 54: part of the description of the science of geomancy. It
+- p. 55: PLATO OF TIVOLI
+- p. 59: 104   HISTORY
+- p. 60: THE INQUISITION AND PETER OF ABANO
+- p. 63: ENGLISH GEOMANCERS
+- p. 64: DUCAL GEOMANCIES
+- p. 72: ROBERT FLUDD
+- p. 77: chapter] but none, so curious, or interesting as the present; which
+- p. 83: BULWERLYTTON
+- p. 89: 164   HISTORY
+- p. 90: CONDITIONS FOR PRACTICE
+- p. 93: 172    PRACTICE
+- p. 94: 174   PRACTICE
+- p. 106: VIII        VII            VI               V
+- p. 106: STEP 9
+- p. 107: XIV                                                        XIII
+- p. 107: JUDGE
+- p. 112: 210   PRACTICE
+- p. 114: 214   PRACTICE
+- p. 115: VIII         VII         VI        V        IV       III          II
+- p. 115: XIV                                     XIII
+- p. 119: 224   PRACTICE
+- p. 121: 230   PRACTICE
+- p. 121: PART THREE •   Appendices
+- p. 122: APPENDIX I
+- p. 123: 234   APPENDICES
+- p. 124: THE GOLDEN DAWN SYSTEM OF HOUSE
+- p. 124: ALLOCATION
+- p. 126: APPENDIX V
+- p. 131: Chapter 5 European geomancy intbe middle ages
+- p. 132: Chapter 7 The great astrological revival
+- p. 133: part II, .chapter 4 offer inspiration' along these lines.
+- p. 145: OXFORD
+- p. 147: MUNICII
+- p. 148: VIENNA

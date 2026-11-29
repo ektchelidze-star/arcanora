@@ -1,0 +1,18 @@
+{
+  "id": "aurora-consurgens",
+  "file": "AuroraConsurgens_1.pdf",
+  "title": "Aurora Consurgens (manuscript facsimile)",
+  "author": "pseudo-Thomas Aquinas",
+  "published": "15th c. manuscript (exact MS TO VERIFY)",
+  "subject": "alchemy",
+  "period": "medieval",
+  "tradition": "Latin alchemy",
+  "language": "la",
+  "pages": 208,
+  "textLayer": "text",
+  "researchStatus": "new",
+  "note": "Handwritten; OCR not feasible. Use only via a printed edition/translation.",
+  "related": [],
+  "domain": "grimoires",
+  "researchFolder": "research/grimoires/aurora-consurgens"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "waite-pictorial-key",
+  "file": "A.EWaiteThePictorialKeyToTheTarot_1.pdf",
+  "title": "The Pictorial Key to the Tarot",
+  "author": "A. E. Waite",
+  "published": "1910",
+  "subject": "tarot",
+  "period": "20th c.",
+  "tradition": "Rider–Waite–Smith (Golden Dawn lineage)",
+  "language": "en",
+  "pages": 134,
+  "textLayer": "text",
+  "researchStatus": "partial",
+  "related": [],
+  "techniques": [
+    "divinatory-meanings",
+    "reversed-meanings",
+    "recurrence-of-cards",
+    "celtic-cross"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/waite-pictorial-key"
+}

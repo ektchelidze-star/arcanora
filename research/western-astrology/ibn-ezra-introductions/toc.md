@@ -1,0 +1,170 @@
+# Abraham Ibn Ezra's Introductions to Astrology (Beginning of Wisdom; Book of Judgments of the Signs)
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 2: TOME LXIX
+- p. 3: Book of the Beginning of Wisdom and the
+- p. 3: Book of the Judgments of the Zodiacal Signs
+- p. 7: CONTENTS
+- p. 7: Part One: Book of the Beginning of Wisdom by Abraham Ibn Ezra.
+- p. 7: Part Three: Book of the Judgments of the Zodiacal Signs by Abraham
+- p. 9: PREFACE
+- p. 11: ABBREVIATIONS
+- p. 11: chapter 1, p. 387.
+- p. 11: chapter XIX, p. 75.
+- p. 12: chapter 1, section 60, p. 50.
+- p. 13: chapter 12, p. 71
+- p. 15: GENERAL INTRODUCTION
+- p. 61: PART ONE
+- p. 61: BOOK OF THE BEGINNING OF WISDOM
+- p. 61: BY ABRAHAM IBN EZRA
+- p. 61: HEBREW TEXT AND ENGLISH TRANSLATION
+- p. 285: book⟩ is completed. Glory to the Everlasting God.
+- p. 287: PART TWO
+- p. 287: NOTES TO THE BOOK OF THE BEGINNING OF WISDOM
+- p. 293: chapter one                                 279
+- p. 295: chapter one                                281
+- p. 297: chapter one                                283
+- p. 299: chapter one                                 285
+- p. 301: chapter one                                  287
+- p. 303: chapter one                                 289
+- p. 305: chapter one                                 291
+- p. 307: chapter one                                   293
+- p. 309: chapter one                                 295
+- p. 311: chapter one                                 297
+- p. 312: chapter 4 of Rḥ and in Mm (§38 through § 44). Ibn Ezra explicates the
+- p. 313: chapter one                               299
+- p. 315: chapter two                                 301
+- p. 315: book: Beginning of Wisdom.
+- p. 317: chapter two                                           303
+- p. 319: chapter two                                  305
+- p. 321: chapter two                                307
+- p. 323: chapter two                                 309
+- p. 325: chapter two                                   311
+- p. 327: chapter two                                   313
+- p. 329: chapter two                                  315
+- p. 331: chapter two                                   317
+- p. 333: chapter two                                  319
+- p. 335: chapter two                                   321
+- p. 337: chapter two                                 323
+- p. 339: chapter two                                   325
+- p. 341: chapter two                                   327
+- p. 343: chapter two                                 329
+- p. 345: chapter two                                   331
+- p. 347: chapter two                                  333
+- p. 349: chapter two                                335
+- p. 351: chapter two                                   337
+- p. 353: chapter two                                  339
+- p. 355: chapter two                                   341
+- p. 357: chapter two                                343
+- p. 359: chapter two                                  345
+- p. 361: chapter two                                 347
+- p. 363: chapter two                                 349
+- p. 365: chapter two                                    351
+- p. 367: chapter two                                     353
+- p. 369: chapter two                                    355
+- p. 371: chapter two                                  357
+- p. 373: chapter two                                  359
+- p. 375: chapter two                                  361
+- p. 377: chapter two                                  363
+- p. 379: chapter two                                 365
+- p. 381: chapter two                                  367
+- p. 383: chapter two                                369
+- p. 385: chapter two                                   371
+- p. 387: chapter two                                  373
+- p. 389: chapter two                                  375
+- p. 391: chapter two                                  377
+- p. 393: chapter two                                     379
+- p. 395: chapter two                                 381
+- p. 397: chapter two                                 383
+- p. 399: chapter two                                  385
+- p. 401: chapter two                                 387
+- p. 403: chapter two                                389
+- p. 405: chapter two                                  391
+- p. 407: chapter three                                 393
+- p. 409: chapter three                                 395
+- p. 411: chapter three                                 397
+- p. 413: chapter four                               399
+- p. 415: chapter four                                401
+- p. 417: chapter four                                  403
+- p. 419: chapter four                                  405
+- p. 421: chapter four                                     407
+- p. 423: chapter four                               409
+- p. 425: chapter four                                 411
+- p. 427: chapter four                               413
+- p. 429: chapter four                                415
+- p. 431: chapter four                                417
+- p. 433: chapter five                                419
+- p. 435: chapter five                                421
+- p. 437: chapter five                               423
+- p. 439: chapter five                                   425
+- p. 441: chapter five                                 427
+- p. 443: chapter six                                429
+- p. 445: chapter six                                431
+- p. 447: chapter six                                433
+- p. 449: chapter six                                435
+- p. 451: chapter six                                437
+- p. 453: chapter seven                                  439
+- p. 455: chapter seven                                441
+- p. 457: chapter seven                                443
+- p. 459: chapter seven                                445
+- p. 461: chapter seven                                  447
+- p. 463: chapter seven                               449
+- p. 465: chapter seven                               451
+- p. 467: chapter seven                                 453
+- p. 469: chapter seven                                 455
+- p. 471: chapter eight                               457
+- p. 473: chapter eight                               459
+- p. 475: chapter eight                                 461
+- p. 477: chapter eight                                 463
+- p. 479: chapter eight                                465
+- p. 481: chapter nine                                  467
+- p. 483: chapter nine                                  469
+- p. 485: chapter nine                                471
+- p. 487: chapter nine                               473
+- p. 489: chapter nine                                475
+- p. 491: chapter nine                                477
+- p. 493: chapter ten                                 479
+- p. 495: chapter ten                                   481
+- p. 497: chapter ten                                483
+- p. 499: chapter ten                                485
+- p. 501: PART THREE
+- p. 501: BOOK OF THE JUDGMENTS OF THE ZODIACAL SIGNS
+- p. 501: BY ABRAHAM IBN EZRA
+- p. 501: HEBREW TEXT AND ENGLISH TRANSLATION
+- p. 571: PART FOUR
+- p. 571: NOTES TO THE BOOK OF THE
+- p. 571: JUDGMENTS OF THE ZODIACAL SIGNS
+- p. 604: chapter 6 of Rḥ, as shown in the notes below.
+- p. 614: chapter 5 of Ṭeʿamim II.
+- p. 647: PART FIVE
+- p. 647: APPENDICES
+- p. 649: APPENDIX 1
+- p. 649: MANUSCRIPTS
+- p. 651: chapter 2).
+- p. 676: APPENDIX 3
+- p. 691: APPENDIX 5
+- p. 705: APPENDIX 6
+- p. 705: HEBREW-ARABIC TECHNICAL GLOSSARY
+- p. 725: APPENDIX 7
+- p. 768: APPENDIX 8
+- p. 798: APPENDIX 9
+- p. 798: HEBREW-ENGLISH INDEX TO THE
+- p. 798: ENGLISH-HEBREW GLOSSARIES
+- p. 813: APPENDIX 10
+- p. 813: AUTHORITIES AND SOURCES
+- p. 813: book                          ‫בספרו‬
+- p. 813: Book of Reasons          ‫ספר בפירוש‬    §1:4
+- p. 813: Book of Tables                ‫לוחות‬    §5.8:11
+- p. 813: Book of Experiments     ‫ספר הנסיונות‬   §9.1:6
+- p. 813: Book of Nativities       ‫ספר מולדות‬    §4.1:24; §7.3:7
+- p. 814: book (Ibn Ezra)
+- p. 815: APPENDIX 11
+- p. 815: AUTHORITIES AND SOURCES MENTIONED
+- p. 815: book (Enoch)                                   ‫ספרו‬     § 15:1
+- p. 815: Book of Tables (Ibn Ezra)                ‫ספר הלוחות‬     § 13:5
+- p. 815: Book of Nativities (Ibn Ezra)          ‫ספר המולדות‬      § 70:2
+- p. 816: APPENDIX 12
+- p. 816: INDEX OF TECHNICAL TERMS AND BIOGRAPHICAL NOTES
+- p. 821: BIBLIOGRAPHY
+- p. 829: INDEX

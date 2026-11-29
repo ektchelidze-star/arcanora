@@ -1,0 +1,249 @@
+# The Kabala of Numbers, Part II
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: KABALA OF NUMBERS
+- p. 1: PART II
+- p. 1: SEPHARIAL
+- p. 1: PHILADELPHIA, PA.
+- p. 3: CONTENTS
+- p. 3: I. THE NUMERICAL IDEA                                   6
+- p. 3: JI. THE GEOMETRY OF NATURE                             22
+- p. 3: V, NUMBERS AND INDIVIDUALS                             69
+- p. 3: VII. THE LAW OF PERIODICITY                             103
+- p. 3: XI. COLOUR VALUES                                      169
+- p. 5: KABALA OF NUMBERS
+- p. 5: PART II·
+- p. 5: INTRODUCTION
+- p. 6: 2       THE KABALA OF NUMBERS
+- p. 7: INTRODUCTION                              3
+- p. 8: '       THE KABALA OF NUMBERS
+- p. 9: INTRODUCTION
+- p. 9: SEPHARIAL.
+- p. 10: CHAPTER I
+- p. 10: THE NUMERICAL IDEA
+- p. 11: THE NUMERICAL IDEA                       7
+- p. 12: 8        THE KABALA OF NUMBERS
+- p. 13: THE NUMERICAL IDEA                              9
+- p. 14: 10       THE KABALA OF NUMBERS
+- p. 15: THE NUMERICAL IDEA                            11
+- p. 16: 12       THE KABALA OF NUMBERS
+- p. 17: THE NUMERICAL IDEA             13
+- p. 20: 16      THE KABALA OF NUMBERS
+- p. 21: THE NUMERICAL IDEA                              17
+- p. 22: 18       THE KABALA OF NUMBERS
+- p. 23: THE NUMERICAL IDEA .                          19
+- p. 24: 20       THE KABALA OF NUMBERS
+- p. 25: THE NUMERICAL IDEA                    21
+- p. 26: CHAPTER II
+- p. 26: THE GEOMETRY OF NATURE
+- p. 27: THE GEOMETRY OF NATURE                         23
+- p. 28: 24       THE KABALA OF NUMBERS
+- p. 29: THE GEOMETRY OF NATURE                            25
+- p. 30: 26       THE KABALA OF NUMBERS
+- p. 31: THE GEOMETRY OF NATURE                             27
+- p. 32: 28       THE KABALA OF NUMBERS
+- p. 33: THE GEOMETRY OF NATURE                                29
+- p. 34: 30      THE KABALA OF NUMBERS
+- p. 35: THE GEOMETRY OF NATURE                            31
+- p. 36: 32           THE KABALA OF NUMBERS
+- p. 37: THE GEOMETRY OF NATURE                             33
+- p. 38: 34      THE KABALA OF NUMBERS
+- p. 39: THE GEOMETRY OF NATURE                             36
+- p. 40: 36        THE KABALA OF NUMBERS
+- p. 41: CHAPTER III
+- p. 41: NUMBER AS EXPRESSING THOUGHT
+- p. 42: 38       THE KABALA OF NUMBERS
+- p. 42: part. Without his co-operation the economy:
+- p. 43: NUMBER AS EXPRESSING THOUGHT 39
+- p. 44: 40       THE KABALA OF NUMBERS
+- p. 45: NUMBER AS EXPRESSING THOUGHT 41
+- p. 46: 42      THE KABALA OF NUMBERS
+- p. 47: NUMBER AS EXPRESSING THOUGHT 43
+- p. 48: 44       THE KABALA OF NUMBERS
+- p. 49: NUMBER AS EXPRESSING THOUGHT 46
+- p. 50: 46       THE KABALA OF NUMBERS
+- p. 51: NUMBER AS EXPRESSING THOUGHT 47
+- p. 52: 48        THE KABALA OF NUMBERS
+- p. 53: NUMBER AS EXPRESSING THOUGHT 49
+- p. 54: 50      THE KABALA OF NUMBERS
+- p. 55: NUMBER AS EXPRESSING THOUGHT 51
+- p. 56: CHAPTER IV
+- p. 56: NUMBER IN RELATION TO FEELING
+- p. 57: NUMBER IN RELATION TO FEELING 63
+- p. 59: NUMBER IN RELATION TO FEELING 55
+- p. 60: 56       THE KABALA OF NUMBERS
+- p. 61: NUMBER IN RELATION TO FEELING 57
+- p. 62: 58      THE KABALA OF NUMBERS
+- p. 63: NUMBER IN RELATION TO FEELING 59
+- p. 65: NUMBER IN RELATION TO FEELING 61
+- p. 66: 62      THE KABALA OF NUMBERS
+- p. 67: NUMBER IN RELATION TO FEELING 63
+- p. 68: 6'       THE KABALA OF NUMBERS
+- p. 69: NUMBER IN RELATION TO FEELING 65
+- p. 70: 66      THE KABALA OF NU:M:BER3
+- p. 71: NUMBER IN RELATION TO FEELING 67
+- p. 72: 68       THE KABALA OF NUMBERS
+- p. 73: CHAPTER V
+- p. 73: NUMBERS AND INDIVIDUALS
+- p. 74: 70      THE KABALA OF NUMBERS
+- p. 75: NUMBERS AND INDIVIDUALS                   71
+- p. 76: 72      THE KABALA OF NUMBERS
+- p. 77: NUMBERS AND INDIVIDUALS                           73
+- p. 78: 7'      THE KABALA OF NUMBERS
+- p. 79: NUMBERS AND INDIVIDUALS                   75
+- p. 80: 76      THE KABALA OF NUMBERS
+- p. 81: NUMBERS AND INDIVIDUALS                           77
+- p. 82: 78      THE KABALA OF NUMBERS
+- p. 83: NUMBERS AND INDIVIDUALS                     79
+- p. 84: 80        THE KABALA OF NUMBERS
+- p. 85: NUMBERS AND INDIVIDUALS                              81
+- p. 86: 82       THE KABALA OF NUMBERS
+- p. 86: PLANETABY VABIANTS
+- p. 87: NUMBERS AND INDIVIDUALS                          83
+- p. 89: NUMBERS AND INDIVIDUALS                            81
+- p. 90: 88       THE KABALA OF NUMBERS
+- p. 91: CHAPTER VI
+- p. 91: CO-ORDINATION OF VALUES
+- p. 92: 88       THE KABALA OF NUMBERS
+- p. 93: CO-ORDINATION OF VALUES                           89
+- p. 94: 90       THE KABALA OF NUMBERS
+- p. 95: CO-ORDINATION OF VALUES                         91
+- p. 96: 92       THE KABALA OF NUMBERS
+- p. 97: CO-ORDINATION OF VALUES                           93
+- p. 98: 94      THE KABALA OF NUMBERS
+- p. 99: CO-ORDINATION OF VALUES                          95
+- p. 100: 96       THE KABALA OF NUMBERS
+- p. 100: DAYS OJI' THE WEEK
+- p. 101: CO-ORDINATION OF VALUES                       97
+- p. 101: DAYS OJ' THE MONTH
+- p. 102: 98       THE KABALA OF NUMBERS
+- p. 103: CO-ORDINATION OF VALUES                      99
+- p. 104: 100     THE KABALA OF NUMBERS
+- p. 104: ABCDEFGHIJ
+- p. 104: KLMNOPQRS
+- p. 104: TUVWXYZ
+- p. 104: HU      IJVW         KX         LY      MZ
+- p. 105: CO-ORDINATION OF VALUES                          101
+- p. 106: 102      THE KABALA OF NUMBERS
+- p. 107: CHAPTER VII
+- p. 107: THE LAW OF PERIODICITY
+- p. 108: 104     THE KABALA OF NUMBERS
+- p. 109: THE LAW OF PERIODICITY                           105
+- p. 110: 106     THE KABALA OF NUMBERS
+- p. 111: THE LAW OF PERIODICITY                         107
+- p. 112: 108      THE KABALA OF NUMBERS
+- p. 113: THE LAW OF PERIODICITY                           109
+- p. 114: 110      THE KABALA OF NUMBERS
+- p. 115: THE LAW OF PERIODICITY                                        111
+- p. 116: 112      THE KABALA OF NUMBERS
+- p. 117: THE LAW OF PERIODICITY                              113
+- p. 117: NEGATIVE NUMBERS OF THE SIGNS
+- p. 118: -114      THE KABALA OF NUMBERS
+- p. 119: THE LAW OF PERIODICITY                           116
+- p. 120: 116     THE KABALA OF NUMBERS
+- p. 121: THE LAW OF PERIODICITY                           117
+- p. 122: 118         THE KABALA OF NUMBERS
+- p. 123: THE LAW OF PERIODICITY                          119
+- p. 124: CHAPTER VIII
+- p. 124: PERIODICITY OF EVENTS
+- p. 125: PERIODICITY OF EVENTS                         121
+- p. 127: PERIODICITY OF EVENTS                          123
+- p. 128: 124     THE KABALA OF NUMBERS
+- p. 129: PERIODICITY OF EVENTS                          125
+- p. 130: 126      THE KABALA OF NUMBERS
+- p. 131: PERIODICITY OF EVENTS                         127
+- p. 132: 128     THE KABALA OF NUMBERS
+- p. 133: PERIODICITY OF EVENTS                               129
+- p. 134: 130     THE KABALA OF NUMBERS
+- p. 135: PERIODICITY OF EVENTS                          131
+- p. 136: 132     THE KABALA OF NUMBERS
+- p. 137: PERIODICITY OF EVENTS                       133
+- p. 138: 134       THE KABALA OF NUMBERS
+- p. 139: CHAPTER IX
+- p. 139: COINCIDENCES MAKE LAWS
+- p. 140: 136     THE KABALA OF NUMBERS
+- p. 141: GOINCIDENCES MAKE LAWS                          137
+- p. 142: 138        THE KABALA OF NUMBERS
+- p. 142: TABLE OF WEIGHTS
+- p. 143: COINCIDENCES MAKE LAWS                         139
+- p. 144: 140     THE KABALA OF NUMBERS
+- p. 145: COINCIDENCES MAKE LAWS                         141
+- p. 146: 142      THE KABALA OF NUMBERS
+- p. 147: COINCIDENCES MAKE LAWS                         143
+- p. 148: 144     THE KABALA OF NUMBERS
+- p. 150: 146     THE KABALA OF NUMBERS
+- p. 151: COINCIDENCES MAKE LAWS                     147
+- p. 152: 148     THE KABALA OF NUMBERS
+- p. 153: COINCIDENCES MAKE LAWS                          149
+- p. 154: 150     THE KABALA OF NUMBERS
+- p. 155: COINCIDENCES MAKE LAWS                         151
+- p. 156: 152     THE KABALA OF NUMBERS
+- p. 157: COINCIDENCES MAKE LAWS                          153
+- p. 158: CHAPTER X
+- p. 158: SOME NEW VALUES
+- p. 160: 166     THE KABALA OF NUMBERS
+- p. 161: SOME NEW VALUES                                   157
+- p. 161: TABLE 01' PERIODS
+- p. 161: PLANET. ,     DAY.                    PERIODS.
+- p. 162: 158     THE KABALA OF NUMBERS
+- p. 163: SOME NEW VALUES                             159
+- p. 164: 160     THE KABALA OF NUMBERS
+- p. 165: SOME NEW VALUES                            I6I
+- p. 166: 162     THE KABALA OF NUMBERS
+- p. 167: SOME NEW VALUES                             163
+- p. 168: 164      THE KABALA 011' NUMBERS
+- p. 169: SOME NEW VALUES                       166
+- p. 170: 168     THE KABALA 011' NUMBERS
+- p. 171: SOME NEW VALUES                            167
+- p. 172: 168     THE KABALA OF NUMBERS
+- p. 173: COLOUR VALUES
+- p. 174: 170       THE KABALA OF NUMBERS
+- p. 175: COLOUR VALUES                              171
+- p. 176: 172      THE KABALA OF NUMBERS
+- p. 177: COLOUR VALUES                      173
+- p. 178: 174      THE KABALA OF NUMBERS
+- p. 179: COLOUR VALUES                          175
+- p. 180: 176      THE KABALA OF NUMBERS
+- p. 181: COLOUR VALUES                             177
+- p. 182: 178      THE KABALA OF NUMBERS
+- p. 183: COLOUR VALUES                     179
+- p. 185: COLOUR VALUES                            181
+- p. 186: CHAPTER XII
+- p. 186: PHRENOSCOPY
+- p. 187: PHRENOSCOPY                            183
+- p. 188: 184     THE KABALA OF NUMBERS
+- p. 189: PHRENOSCOPY                            186
+- p. 190: 186      THE KABALA OF NUMBERS
+- p. 191: PHRENOSCOPY                             187
+- p. 192: 188     THE KABALA OF NUMBERS
+- p. 194: 190      THE KABALA OF NUMBERS
+- p. 195: PHRENOSCOPY                          191
+- p. 195: PHRENOSCOPIC CHA.RT
+- p. 196: 192      THE KABALA OF NUMBERS
+- p. 197: PHRENOSCOPY                                      193
+- p. 197: SUMMARY
+- p. 198: CHAPTER xm
+- p. 198: PLANETARY HOURS
+- p. 199: PLANETARY HOURS                              195
+- p. 200: 196     THE KABALA OF NUMBERS
+- p. 200: II. TABLE OF HOUR DIVISIONS AND VALUES
+- p. 201: PLANETARY HOURS                          197
+- p. 202: 198     THE KABALA OF NUMBERS
+- p. 203: PLANETARY HOURS                      199
+- p. 204: 200     THE KABALA OF NUMBERS
+- p. 205: PLANETARY HOURS                               201
+- p. 206: 202     THE KABALA OF NUMBERS
+- p. 208: 204       THE KABALA OF NUMBERS
+- p. 209: PLANETARY HOURS                            205
+- p. 209: part of the Kabala.             ·
+- p. 210: CHAPTER XIV
+- p. 210: SCIENCE AND SUPERSTITION
+- p. 211: SCIENCE AND SUPERSTITION                         207
+- p. 212: 208     THE KABALA OF NUMBERS
+- p. 213: SCIENCE AND SUPERSTITION                  209
+- p. 214: 210     THE KABALA OF NUMBERS
+- p. 215: SCIENCE AND SUPERSTITION                         211
+- p. 216: 212      THE KABALA OF NUMBERS
+- p. 217: SCIENCE AND SUPERSTITION                         213
+- p. 218: IH        THE KABALA OF NUMBERS

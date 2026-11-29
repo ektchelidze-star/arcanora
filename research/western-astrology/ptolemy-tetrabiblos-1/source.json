@@ -1,0 +1,24 @@
+{
+  "id": "ptolemy-tetrabiblos-1",
+  "file": "Claudius Ptolemy - Tetrabiblos, Book I_text.pdf",
+  "domain": "western-astrology",
+  "title": "Tetrabiblos, Book I",
+  "author": "Claudius Ptolemy (trans. Robert Schmidt, ed. Robert Hand)",
+  "published": "2nd c.; Project Hindsight 1994",
+  "subject": "astrology",
+  "period": "antiquity",
+  "tradition": "Hellenistic / Ptolemaic",
+  "language": "en",
+  "techniques": [
+    "planets",
+    "signs",
+    "aspects",
+    "dignities",
+    "terms"
+  ],
+  "copyright": "modern translation — internal use only",
+  "researchStatus": "new",
+  "pages": 80,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/ptolemy-tetrabiblos-1"
+}

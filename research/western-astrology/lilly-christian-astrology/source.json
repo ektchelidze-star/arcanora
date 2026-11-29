@@ -1,0 +1,25 @@
+{
+  "id": "lilly-christian-astrology",
+  "file": "william-lilly-christian-astrology-all-three-books.pdf",
+  "domain": "western-astrology",
+  "title": "Christian Astrology, Books I–III",
+  "author": "William Lilly",
+  "published": "1647",
+  "subject": "astrology",
+  "period": "17th c.",
+  "tradition": "Renaissance / horary and natal",
+  "language": "en",
+  "techniques": [
+    "dignities",
+    "accidental-dignities",
+    "horary",
+    "natal",
+    "fixed-stars",
+    "reception"
+  ],
+  "researchStatus": "new",
+  "note": "Image scan, no text layer: needs OCR.",
+  "pages": 444,
+  "textLayer": "scan",
+  "researchFolder": "research/western-astrology/lilly-christian-astrology"
+}

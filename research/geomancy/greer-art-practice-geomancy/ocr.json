@@ -1,0 +1,9 @@
+{
+  "tool": "tesseract 5.4 + pdftoppm 300dpi",
+  "lang": "eng",
+  "pages": [
+    1,
+    258
+  ],
+  "note": "OCR text: verify quotations against the scan"
+}

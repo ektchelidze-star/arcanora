@@ -1,0 +1,298 @@
+# Le Tarot des imagiers du Moyen Âge
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 13: OSWALD         WIRTH
+- p. 13: LE                     TAROT
+- p. 13: PARIS
+- p. 19: LE        TAROT
+- p. 19: DES      IMAGIERS
+- p. 19: DU   MOYEN   AGE
+- p. 21: OSWALD           WIRTH
+- p. 21: LE                    TAROT
+- p. 21: DU       MOYEN            AGE
+- p. 21: PARIS
+- p. 24: 10                                   LE TAROT DES IMAGIERS
+- p. 26: 12                                  LE TAROT DES IMAGIERS
+- p. 28: 14                                    LE TAROT DES IMAGIERS
+- p. 30: 16                                    LE TAROT DES IMAGIERS
+- p. 33: AVANT-PROPOS
+- p. 34: 20                            LE TAROT DES IMAGIERS
+- p. 35: AVANT-PROPOS                                                       21
+- p. 37: LE    TAROT
+- p. 39: LES           ORIGINES                        DU          TAROT
+- p. 39: LES CARTES A JOUER
+- p. 40: 26                                    LE TAROT DES IMAGIERS
+- p. 41: LES ORIGINES DUTAROT                                        27
+- p. 42: 28                       LE TAROT DES IMAGIERS
+- p. 43: LES ORIGINES DU TAROT                                  29
+- p. 44: 30                                        LE TAROT DES IMAGIERS
+- p. 46: 32                                  LE TAROT DES IMAGIERS
+- p. 47: LA VALEUR             INITIATIQUE            DU TAROT
+- p. 48: 34                                 LE TAROT DES IMAGIERS
+- p. 49: DES      SECRETS                    DU      TAROT
+- p. 49: LA     ROUE
+- p. 50: 36                                  LE TAROT DES IMAGIERS
+- p. 50: L'ANALOGIE DES CONTRAIRES
+- p. 51: JAKIN ET BOHAZ
+- p. 52: 38                              LE TAROT DES IMAGIERS
+- p. 52: L’AXE DU TAROT
+- p. 53: LE PREMIER GROUPE D'ARCANES
+- p. 54: 40                                  LE       TAROT    DES   IMAGIERS
+- p. 56: 4                                    LE TAROT DES IMAGIERS
+- p. 57: DERNIER   GROUPE
+- p. 58: 44                             LE TAROT DES IMAGIERS
+- p. 58: LES    ONZE        COUPLES
+- p. 60: LE     TAROT   DES      IMAGIERS
+- p. 62: LE   TAROT    DES       IMAGIERS
+- p. 64: 50                           LE TAROT DES IMAGIERS
+- p. 66: 52                              LE TAROT DES IMAGIERS
+- p. 68: 54                      LE TAROT DES IMAGIERS
+- p. 69: LE TAROT                                KABBALISTIQUE
+- p. 69: LE NOMBRE 21
+- p. 69: LA    LOI     DU TERNAIRE
+- p. 70: 56                                        LE TAROT DES IMAGIERS
+- p. 70: LES           SEPT         TERNAIRES
+- p. 71: LES     TROIS       SEPTENAIRES
+- p. 72: 58                                LE   TAROT     DES   IMAGIERS
+- p. 72: SOMME
+- p. 73: LE TAROT KABBALISTIQUE                                        59
+- p. 75: THIPHERETH
+- p. 76: 62                                  LE TAROT DES IMAGIERS
+- p. 76: LES     TRIPLES      TERNAIRES
+- p. 76: ESPRIT,            AME,          CORPS,
+- p. 77: LE TAROT KABBALISTIQUE                                    63
+- p. 78: LE        TAROT    DES    IMAGIERS
+- p. 79: LE TAROT KABBALISTIQUE                                       65
+- p. 79: VIII
+- p. 80: LES      TROIS            SEPTENAIRES
+- p. 82: 68                                LE     TAROT     DES   IMAGIERS
+- p. 83: LE TAROT                                      ASTRONOMIQUE
+- p. 83: LE    ZODIAQUE
+- p. 84: 70                                     LE TAROT DES IMAGIERS
+- p. 85: LE TAROT ASTRONOMIQUE                                         71
+- p. 86: 72                                   LE TAROT DES IMAGIERS
+- p. 87: LE TAROT ASTRONOMIQUE                                        73
+- p. 87: CONSTELLATIONS             EXTRA-ZODIACALES
+- p. 88: 74                           LE TAROT DES IMAGIERS
+- p. 89: LE TAROT ASTRONOMIQUE                                          75
+- p. 90: 76                                LE TAROT DES IMACIERS
+- p. 90: CONSTELLATIONS
+- p. 90: ARCANES      DU    TAROT
+- p. 90: ET    SIGNES    DU    ZODIAQUE
+- p. 93: NOTIONS                    DE          SYMBOLISME
+- p. 94: 80                                    LE TAROT        DES    IMAGIERS
+- p. 94: LE    CERCLE
+- p. 95: NOTIONS DE SYMBOLISME                                       81
+- p. 96: 8                           LE TAROT DES IMAGIERS
+- p. 96: LA CROIX
+- p. 98: 84                                  LE TAROT         DES    IMAGIERS
+- p. 99: NOTIONS DE SYMBOLISME                                     85
+- p. 100: 86                                  LE TAROT          DES    IMAGIERS
+- p. 100: LE TRIANGLE
+- p. 102: 88                            LE TAROT    DES     IMAGIERS
+- p. 103: NOTIONS DE SYMBOLISME                                     89
+- p. 103: LES     COULEURS
+- p. 104: 90                               LE     TAROT      DES      IMACIERS
+- p. 106: 92                              LE TAROT DES IMAGIERS
+- p. 109: LE   SYMBOLISME
+- p. 109: DES    VINGT-DEUX               CLEFS
+- p. 112: 98                                      LE TAROT DES IMAGIERS
+- p. 113: LE SYMBOLISME DES VINGT-DEUX CLEFS                          99
+- p. 114: 100                              LE TAROT      DES    IMACIERS
+- p. 115: LE        BATELEUR
+- p. 116: 102                                  LE TAROT DES IMACIERS
+- p. 117: LE BATELEUR                                           103
+- p. 118: 104                        LE TAROT       DES   IMAGIERS
+- p. 119: LA     PAPESSE
+- p. 120: 106                                LE TAROT        DES    IMAGIERS
+- p. 121: LA PAPESSE                                              107
+- p. 122: 108                               LE TAROT DES IMAGIERS
+- p. 123: LA PAPESSE                                 109
+- p. 126: 112                                    LE TAROT DES IMAGIERS
+- p. 128: L'EMPEREUR
+- p. 129: L'EMPEREUR                                   115
+- p. 130: 116                                      LE TAROT DES IMAGIERS
+- p. 131: L'EMPEREUR                                                     LP
+- p. 132: 118                                      LE TAROT DES IMAGIERS
+- p. 133: L'EMPEREUR                                            119
+- p. 134: LE          PAPE
+- p. 135: LE PAPE                                       121
+- p. 136: 122                                   LE TAROT DES IMAGIERS
+- p. 137: LE PAPE                                              123
+- p. 138: 124                                LE TAROT DES IMAGIERS
+- p. 139: LE PAPE                                                  125
+- p. 139: DISCERNEMENT
+- p. 140: 126                                   LE TAROT DES IMAGIERS
+- p. 141: L'AMOUREUX
+- p. 143: L'AMOUREUX                                                 129
+- p. 144: 130                              LE TAROT DES IMAGIERS
+- p. 145: LE          CHARIOT
+- p. 146: 132                                      LE TAROT DES IMAGIERS
+- p. 147: LE CHARIOT                                         133
+- p. 148: 134                                LE TAROT DES IMAGIERS
+- p. 149: LE CHARIOT                                               135
+- p. 150: 136                             LE TAROT DES IMAGIERS
+- p. 151: VIII
+- p. 151: LA         JUSTICE
+- p. 152: 138                              LE TAROT DES IMAGIERS
+- p. 153: LA JUSTICE                                      139
+- p. 154: 140                                  LE TAROT        DES    IMAGIERS
+- p. 155: LA JUSTICE                                      141
+- p. 156: L'ERMITE
+- p. 157: L'ERMITE                                                   14
+- p. 158: 144                           LE   TAROT      DES    IMAGIERS
+- p. 159: L'ERMITE                                                145
+- p. 160: 146                        LE TAROT   DES   IMAGIERS
+- p. 161: LA        ROUE           DE        FORTUNE
+- p. 163: LA ROUE DE FORTUNE                                              149
+- p. 164: 150                              LE TAROT DES IMAGIERS
+- p. 165: LA ROUE DE FORTUNE                                   151
+- p. 166: LA           FORCE
+- p. 167: LA FORCE                                         153
+- p. 168: 154                             LE TAROT DES IMAGIERS
+- p. 169: LA FORCE                                        155
+- p. 170: 156                             LE TAROT DES IMAGIERS
+- p. 171: LE          PENDU
+- p. 172: 158                            LE TAROT      DES IMACIERS
+- p. 173: LE PENDU                                                    159
+- p. 174: 160                             LE TAROT   DES   IMAGIERS
+- p. 176: 162                              LE TAROT DES IMAGIERS
+- p. 177: XIII
+- p. 177: LA         MORT
+- p. 179: LA MORT                                                     165
+- p. 180: 166                                 LE    TAROT     DES     IMAGIERS
+- p. 181: LA MORT                                    167
+- p. 182: 168                              LE TAROT    DES    IMAGIERS
+- p. 184: 170                                 LE TAROT DES IMAGIERS
+- p. 186: 172                                 LE TAROT DES IMACIERS
+- p. 188: LE            DIABLE
+- p. 189: LE DIABLE                                           175
+- p. 190: 176                               LE TAROT DES IMAGIERS
+- p. 191: LE DIABLE                                                       177
+- p. 192: 178                            LE TAROT DES IMAGIERS
+- p. 193: LE DIABLE                                     179
+- p. 194: 180                               LE   TAROT     DES   IMAGIERS
+- p. 195: LE DIABLE                                                181
+- p. 196: 182                            LE TAROT   DES IMAGIERS
+- p. 197: LA          MAISON-DIEU
+- p. 198: 184                           LE   TAROT       DES     IMAGIERS
+- p. 200: 186                                 LE    TAROT   DES     IMAGIERS
+- p. 202: 188                       LE   TAROT   DES    IMAGIERS
+- p. 203: LA MAISON-DIEU                               189
+- p. 204: XVII
+- p. 206: 192                                  LE TAROT DES IMACIERS
+- p. 208: 194                               LE TAROT     DES    IMAGIERS
+- p. 212: 198                                LE TAROT    DES      IMAGIERS
+- p. 213: XVIII
+- p. 213: LA        LUNE
+- p. 214: 200                            LE   TAROT   DES   IMAGIERS
+- p. 215: LA LUNE                                                201
+- p. 216: 202                             LE TAROT DES IMAGIERS
+- p. 217: LA LUNE                                        203
+- p. 218: 204                              LE   TAROT   DES    IMAGIERS
+- p. 219: XVIII
+- p. 221: LE SOLEIL                                           207
+- p. 222: 208                               LE    TAROT     DES   IMACIERS
+- p. 223: LE SOLEIL                                            209
+- p. 224: 210                               LE TAROT DES IMAGIERS
+- p. 225: LE        JUGEMENT
+- p. 226: 212                                  LE TAROT DES IMACIERS
+- p. 227: LE JUGEMENT                                                  213
+- p. 228: 214                                    LE TAROT DES IMAGIERS
+- p. 229: LE JUGEMENT                               215
+- p. 231: LE         MONDE
+- p. 232: 218                            LE TAROT DES IMAGIERS
+- p. 233: LE MONDE                                          219
+- p. 234: 220                             LE TAROT DES IMAGIERS
+- p. 235: LE MONDE                                              221
+- p. 236: XXII
+- p. 236: LENFOU
+- p. 238: 224                                             LE TAROT DES IMAGIERS
+- p. 240: 226                    LE   TAROT   DES   IMAGIERS
+- p. 241: ESQUISSE                   COSMOGONIQUE
+- p. 242: 228                                     LE TAROT DES IMAGIERS
+- p. 244: 230                                LE TAROT DES IMAGIERS
+- p. 245: ESQUISSE COSMOGONIQUE                                             231
+- p. 246: 232                                   LE TAROT DES IMAGIERS
+- p. 247: ESQUISSE COSMOGONIQUE                                            233
+- p. 248: 234                               LE TAROT DES IMAGIERS
+- p. 250: 236                     LE TAROT DES IMAGIERS
+- p. 252: 238                                  LE TAROT DES IMAGIERS
+- p. 254: 240                               LE TAROT         DES      IMAGIERS
+- p. 255: LE PROGRAMME INITIATIQUE                                    241
+- p. 256: LE         TAROT
+- p. 258: 244                                  LE TAROT DES IMAGIERS
+- p. 260: 246                     LE   TAROT   DES    IMAGIERS
+- p. 264: 250                              LE TAROT DES IMAGIERS
+- p. 266: 252                               LE TAROT DES IMAGIERS
+- p. 269: LE    TAROT
+- p. 271: L'IMAGINATION
+- p. 272: 258                                LE TAROT DES IMAGIERS
+- p. 273: L'IMAGINATION                                                 259
+- p. 274: L'ART                 DIVINATOIRE
+- p. 276: 262                                     LE TAROT DES IMAGIERS
+- p. 278: 264                               LE TAROT         DES    IMAGIERS
+- p. 279: LES INSTRUMENTS DE DIVINATION                               265
+- p. 280: LA CONSULTATION DU TAROT
+- p. 282: DISCUSSION
+- p. 282: SOLUTION
+- p. 284: 270                           LE TAROT DES IMAGIERS
+- p. 285: LA     PAPESSE
+- p. 286: 272                       LE TAROT DES IMAGIERS
+- p. 288: 274                                    LE TAROT DES IMAGIERS
+- p. 289: DE        L'ART                 DIVINATOIRE
+- p. 290: 276                                  LE TAROT DES IMAGIERS
+- p. 293: CONCLUSION
+- p. 294: 280                                   LE TAROT        DES    IMAGIERS
+- p. 295: CONCLUSION                                        281
+- p. 296: 282                       LE    TAROT     DES    IMAGIERS
+- p. 297: CONCLUSION                                      283
+- p. 299: CONCLUSION                                           285
+- p. 300: 286                                LE TAROT      DES   IMAGIERS
+- p. 301: CONCLUSION                                        287
+- p. 302: 288                               LE    TAROT    DES      IMACIERS
+- p. 303: CONCLUSION                                              289
+- p. 305: APPENDICE
+- p. 305: SYMBOLISME           DES PANTACLES
+- p. 305: LES       PANTACLES
+- p. 306: 292                                LE   TAROT       DES     IMAGIERS
+- p. 307: APPENDICE                                    293
+- p. 308: 294                          LE TAROT DES IMAGIERS
+- p. 309: APPENDICE                                                  295
+- p. 311: APPENDICE                                          297
+- p. 312: 298                               LE TAROT DES IMAGIERS
+- p. 313: APPENDICE                                     299
+- p. 314: OCCULTUM                      LAPIDEM,
+- p. 315: APPENDICE                                                   301
+- p. 316: 302                              LE TAROT DES IMAGIERS
+- p. 317: APPENDICE                                                    303
+- p. 318: 304                                      LE TAROT DES IMAGIERS
+- p. 319: APPENDICE                                               305
+- p. 320: ASTROLOGIE
+- p. 321: APPENDICE                                                 307
+- p. 322: 308                                   LE TAROT DES IMAGIERS
+- p. 323: APPENDICE                                            309
+- p. 324: 310                                       LE TAROT DES IMAGIERS
+- p. 324: MYTHOLOGIE
+- p. 325: APPENDICE                                    311
+- p. 326: 312                                  LE TAROT DES IMAGIERS
+- p. 327: APPENDICE                                            313
+- p. 328: 314                       LE TAROT DES IMAGIERS
+- p. 328: TAROT
+- p. 329: APPENDICE                                          315
+- p. 330: 316                               LE TAROT DES IMAGIERS
+- p. 332: 318                                           LE TAROT DES IMACIERS
+- p. 334: 320                                          LE TAROT DES IMAGIERS
+- p. 338: 324                                          LE TAROT DES IMAGIERS
+- p. 340: 326                                         LE TAROT DES IMAGIERS
+- p. 344: 330                                            LE TAROT DES IMAGIERS
+- p. 346: 332                                            LE TAROT DES IMAGIERS
+- p. 348: 334                                          LE TAROT DES IMAGIERS
+- p. 351: APPENDICE
+- p. 353: ACHEVE D'IMPRIMER
+- p. 353: SUR LES PRESSES
+- p. 353: L'IMPRIMERIE         DE     COMPIEGNE
+- p. 361: DES        IMAGIERS
+- p. 361: OSWALD WIRTH
+- p. 361: FARIS

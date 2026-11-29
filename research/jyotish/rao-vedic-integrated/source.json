@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "period": "modern",
+  "id": "rao-vedic-integrated",
+  "file": "VEDIC ASTROLOGY/vedic-astrology-an-integrated-approach2.pdf",
+  "title": "Vedic Astrology: An Integrated Approach",
+  "author": "P. V. R. Narasimha Rao",
+  "published": "2000",
+  "techniques": [
+    "divisional-charts",
+    "jaimini",
+    "vimshottari-dasha",
+    "yogas",
+    "ashtakavarga",
+    "shadbala",
+    "tajika",
+    "shodasavarga",
+    "solar-yogas",
+    "chandra-yogas",
+    "mahapurusha"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "partial",
+  "pages": 442,
+  "textLayer": "text",
+  "researchFolder": "research/jyotish/rao-vedic-integrated"
+}

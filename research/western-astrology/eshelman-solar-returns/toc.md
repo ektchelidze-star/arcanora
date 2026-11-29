@@ -1,0 +1,182 @@
+# Interpreting Solar Returns
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 3: ASTRO-ANALYTICS               PUBLICATIONS
+- p. 4: DEDICATED
+- p. 4: ANNA-KRIA
+- p. 4: PRINTED     IN THE    UNITED   STATES     OF   AMERICA
+- p. 4: book may be reproduced or utilized in any form or
+- p. 6: JAMES   A.   ESHELMAN
+- p. 9: Chapter             1 —      INTRODUCTION
+- p. 10: THE PROBLEM        OF PRECESSION
+- p. 12: CONTRASTING           PERIOD-ANALYSIS       TECHNIQUES
+- p. 13: A GENERATION         OF LEARNING
+- p. 15: Chapter             2— SPEAKING THE SAME LANGUAGE
+- p. 15: WAVES   VS.   ZONES
+- p. 17: ANGULARITY
+- p. 19: FIGURE      2-2
+- p. 20: FOREGROUND                     FOREGROUND
+- p. 20: FIGURE   2-3
+- p. 21: FOREGROUND
+- p. 21: FIGURE       2-4
+- p. 23: AUXILIARY     ANGLES
+- p. 24: ASPECTS
+- p. 27: COMPLETE METHOD OF PREDICTION’.
+- p. 28: HOUSES
+- p. 30: SELF-INVOLVEMENT.
+- p. 31: SIGNS
+- p. 31: LOCALITY
+- p. 32: VOCABULARY       AND      USAGE
+- p. 35: Chapter            3 —INTERPRETING            PLANETARY ANGULARITY
+- p. 36: SETTING          THE PSYCHOLOGICAL             TONE
+- p. 37: TRANSITING   PLANETS   IN SOLAR RETURNS
+- p. 38: TRANSITING        SUN     FOREGROUND        OR   BACKGROUND
+- p. 38: TRANSITING        MOON     FOREGROUND
+- p. 39: TRANSITING         MOON     BACKGROUND
+- p. 39: TRANSITING MERCURY                  FOREGROUND
+- p. 40: TRANSITING           MERCURY     BACKGROUND
+- p. 40: TRANSITING       VENUS         FOREGROUND
+- p. 41: TRANSITING          VENUS      BACKGROUND
+- p. 41: TRANSITING
+- p. 41: MARS     FOREGROUND
+- p. 42: TRANSITING       MARS   BACKGROUND
+- p. 42: TRANSITING       JUPITER      FOREGROUND
+- p. 43: TRANSITING       JUPITER   BACKGROUND
+- p. 44: TRANSITING           SATURN    FOREGROUND
+- p. 44: TRANSITING           SATURN    BACKGROUND
+- p. 45: TRANSITING         URANUS      FOREGROUND
+- p. 45: TRANSITING       URANUS        B
+- p. 46: TRANSTTING     NEPTUNE      FOREGROUND
+- p. 47: TRANSITING          NEPTUNE      BACKGROUND
+- p. 47: TRANSITING          PLUTO     FOREGROUND
+- p. 48: TRANSITING         PLUTO   BACKGROUND
+- p. 48: NATAL    PLANETS      FCREGROUND
+- p. 48: NATAL    SUN     FOREGROUND
+- p. 49: NATAL      SUN   BACKGROUND
+- p. 50: NATAL   MOON   FOREGROUND
+- p. 50: NATAL   MERCURY   FOREGROUND
+- p. 51: NATAL    VENUS    FOREGROUND.
+- p. 51: NATAL    MARS    FOREGROUND
+- p. 52: NATAL JUPITER           FOREGROUND
+- p. 53: NATAL   SATURN   FOREGROUND
+- p. 54: NATAL    URANUS     FOREGROUND
+- p. 54: NATAL    NEPTUNE     FOREGROUND
+- p. 55: NATAL   PLUTO   FOREGROUND
+- p. 56: PORN
+- p. 57: Chapter 4 — INTERPRETING                           LUNAR      ASPECTS
+- p. 58: MEANING         OF THE SOLAR MOON
+- p. 58: THE SQLAR MOON            AND        HEALTH
+- p. 59: LUMINARY              IMPORTANCE            IN TERMS    OF ANGULARITY
+- p. 59: SOLAR       RETURN      MOON:
+- p. 60: SOLAR       RETURN    SUN:
+- p. 60: REINFORCEMENT                AND ACTIVATION
+- p. 61: SUN-MOON            ASPECTS     IN THE SOLAR RETURN
+- p. 63: MOCN-MERCURY
+- p. 64: MOON-MARS
+- p. 64: MOON-JUPITER
+- p. 64: MOON-SATURN
+- p. 64: MOON-URANUS
+- p. 64: MOON-NEPTUNE
+- p. 65: MOON-PLUTO
+- p. 65: SOLAR MOON             ASPECTS WITH         NATAL    PLANETS
+- p. 65: MOON-MOON
+- p. 65: MOON-MERCURY
+- p. 65: MOON-VENUS
+- p. 66: MOON-MARS
+- p. 66: MOON-JUPITER
+- p. 66: MOON-SATURN
+- p. 66: MOON-URANUS
+- p. 67: MOON-PLUTO
+- p. 69: CHANGE OCCURS WHETHER ORNOTAN INDIVIDUAL ACCEPTS OR ACKNOWLEDGES IT.
+- p. 69: RESOLUTIONS                   FOR A NEW YEAR
+- p. 70: PRIORITIES       IN DELINEATION
+- p. 72: PATTY HEARST:               HER 1973 SOLAR RETURN
+- p. 77: PATTY HEARST:              HER 1974 SOLAR RETURN
+- p. 84: PATTY HEARST:       HER 1975 SOLAR RETURN
+- p. 85: YEAR-TO-YEAR         CONSISTENCY
+- p. 88: THE RULES CHANGE
+- p. 88: PROCEDURE     FOR SOLAR RETURN ANALYSIS
+- p. 89: ASPECT        OBS
+- p. 95: NATAL:
+- p. 95: SOLAR:
+- p. 97: Chapter            7 —        TIMING
+- p. 97: QUARTERS      OF    THE   YEAR
+- p. 97: IF A QUARTI- OR DEMI-RETURN CONTAINS THE SAME FUNDAMENTAL SYMBOLISM
+- p. 97: OTHER MANIFESTATIONS OF THAT SYMBOLISM WILL OCCUR IN THE PERIOD
+- p. 98: FIRST THREE MONTHS AFTER THE BIRTHDAY.
+- p. 98: FIGURE        7-1
+- p. 99: ANLUNAR       RETURNS
+- p. 100: PROGRESSING           THE    SOLAR       RETURN
+- p. 101: TRANSITS             IN THE        SOLAR      RETURN
+- p. 103: EXAMPLE           A
+- p. 104: EXAMPLE     B
+- p. 106: VARIATIONS            FROM      YEAR      TO   YEAR
+- p. 107: Chapter            8 —          EXAMPLES
+- p. 111: DEMI-SOLAR
+- p. 111: JULY 13,5 1974
+- p. 115: FIGURE    8-5
+- p. 118: EROS     UNFURLING
+- p. 123: THE WRONG ANSWER
+- p. 127: Chapter            9 —       ENNEADS
+- p. 128: DISCOVERING         THE ENNEAD
+- p. 134: chapter     quickly.  Then I can start my vacation.
+- p. 134: SUBDIVIDING          THE     ENNEAD     PERIOD
+- p. 135: APPENDIX     A
+- p. 137: PREPARATION
+- p. 137: CORRECTING             FOR     PRECESSION
+- p. 140: COMPUTING        THE        SOLAR     RETURN
+- p. 140: USING        LOGARITHMS
+- p. 141: USING     D.P.M.       TABLES
+- p. 143: FIGURE
+- p. 143: RETURN
+- p. 143: SA ESSN
+- p. 146: SOLAR      RIGHT       ASCENSION
+- p. 148: APPENDIX       C.
+- p. 148: DIRECT    CALCULATION
+- p. 149: SOLAR RETURN ST                                            09:13:16
+- p. 149: USING         THE    TABLES
+- p. 151: ASPECT EXACT                                         9:46 ET
+- p. 151: -SOLAR RETURN OCCURRED                              -1:37 ET
+- p. 151: DIFFERENCE                                           8:09
+- p. 151: ACCELERATION                                         0:01:20
+- p. 151: SIDEREAL TIME ADVANCE                                8:10
+- p. 151: SOLAR SUN RA                                          13:02
+- p. 151: OCTOBER 10 OF YEAR ONE                               22:56
+- p. 151: SUBTRACT      IF NECESSARY                          -24:00
+- p. 151: COMPUTING             THE      KEY    CYCLE
+- p. 152: WASH. S.T. - 1975 TSR                              09:04:59
+- p. 155: APPENDIX             B
+- p. 155: SYNETIC   VERNAL POINT TABLES
+- p. 155: COMPUTED   BY:   ANNA-KRIA   KING
+- p. 161: ASRS                                                        0S:95:S
+- p. 161: OLOWM            LOL   LO                       60:89:S
+- p. 161: ESSE
+- p. 161: SCISSORSC
+- p. 162: TAFTAL
+- p. 162: NALNAL TAF
+- p. 162: AVWAVWAVWAVWNAL
+- p. 162: MOWMOWMWMO
+- p. 162: LOLOLO
+- p. 163: MOLOLOLOMLMO
+- p. 165: 2792:         EESGZ
+- p. 167: APPENDIX                C
+- p. 167: UNIVERSAL   P.S.S.R. INCREMENT TABLES
+- p. 169: YEAR ONE
+- p. 169: FEBRUARY    MARCH                  APRIL         MAY
+- p. 169: WWWAWW           45    45            07    59          30   10
+- p. 169: NNNNN
+- p. 169: NNNNIO
+- p. 169: DNANNO                   41  45
+- p. 170: YEAR ONE
+- p. 170: AUGUST      SEPTEMBER     OCTOBER         NOVEMBER    DECEMBER
+- p. 170: BREE
+- p. 170: NNNNKF
+- p. 171: YEAR      TWO
+- p. 171: FEBRUARY      MARCH            APRIL
+- p. 171: 59        58 06         ESNZ1
+- p. 172: YEAR TWO
+- p. 172: AUGUST     SEPTEMBER             OCTOBER      NOVEMBER      DECEMBER
+- p. 173: THE AUTHOR
+- p. 174: THE AUTHOR
+- p. 175: READER'S NOTE

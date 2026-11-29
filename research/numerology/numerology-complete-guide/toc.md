@@ -1,0 +1,217 @@
+# Numerology: The Complete Guide
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 6: Chapter 1 : A BEGINNING
+- p. 6: Chapter 2 : THE BASICS
+- p. 6: Chapter 3 : PART II: CHARACTER DELINEATION - THE
+- p. 6: CORE
+- p. 6: Chapter 4 : FIRST ELEMENT OF THE CORE:THE LIFE
+- p. 6: PATH
+- p. 6: Chapter 5 : THE SECOND ELEMENT OF THE CORE:THE
+- p. 6: EXPRESSION
+- p. 6: Chapter 6 : THE THIRD ELEMENT OF THE CORE: THE
+- p. 6: SOUL URGE
+- p. 6: Chapter 7 : THE FOURTH ELEMENT OF THE CORE:
+- p. 6: THE BIRTHDAY
+- p. 6: Chapter 8 : SYNTHESIS OF THE CORE ELEMENTS
+- p. 6: Chapter 9 : CORE SYNTHESIS WITH MASTER NUMBER
+- p. 6: ELEMENTS
+- p. 7: Chapter 10 : CORE SYNTHESIS WITH REPEATED
+- p. 7: NUMBER ELEMENTS
+- p. 7: Chapter 11 : USING THE MODIFIERS
+- p. 7: Chapter 12 : SIGNIFICANT DIFFICULTIES: THE
+- p. 7: KARMIC DEBTS
+- p. 7: Chapter 13 : STRONG POSITIVE AND NEGATIVE
+- p. 7: CHARACTERISTICS: THE INTENSITY TABLE, THE
+- p. 7: KARMIC LESSONS, THE INTENSITY POINTS, THE
+- p. 7: PRIME INTENSIFIER
+- p. 7: Chapter 14 : BEGINNING OBSTACLES: THE
+- p. 7: SUB-ELEMENTS OF THE CORE
+- p. 7: Chapter 15 : ANOTHER BEGINNING OBSTACLE: THE
+- p. 7: CHALLENGE
+- p. 7: Chapter 16 : A GUIDE TO GROWTH: THE GROWTH
+- p. 7: NUMBER
+- p. 7: Chapter 17 : A LATER LESSON TO BE LEARNED: THE
+- p. 7: MATURITY NUMBER
+- p. 8: Chapter 18 : AN INNER DREAM: THE SECRET SELF
+- p. 8: Chapter 19 : NUANCES: GROUPS,NUMBERS BEHIND
+- p. 8: THE CORE ELEMENTS
+- p. 8: Chapter 20 : THE BASIC VIEWPOINT: THE
+- p. 8: TEMPERAMENT
+- p. 8: Chapter 21 : THE APPROACH TO EXPERIENCE: THE
+- p. 8: FIRST LETTER THE FIRST VOWEL
+- p. 8: Chapter 22 : SYNTHESIS OF THE COREAND
+- p. 8: MODIFIERS
+- p. 9: Chapter 1 Summary : A BEGINNING
+- p. 9: Chapter 1: A Beginning
+- p. 14: Chapter 2 Summary : THE BASICS
+- p. 14: Chapter 2: The Basics
+- p. 19: Chapter 3 Summary : PART II:
+- p. 19: CHARACTER DELINEATION - THE
+- p. 19: CORE
+- p. 19: PART II: CHARACTER DELINEATION - THE
+- p. 22: Chapter 4 Summary : FIRST
+- p. 22: ELEMENT OF THE CORE:THE LIFE
+- p. 22: PATH
+- p. 22: Chapter 4: The Life Path
+- p. 28: Chapter 5 Summary : THE SECOND
+- p. 28: ELEMENT OF THE CORE:THE
+- p. 28: EXPRESSION
+- p. 28: CHAPTER 4: THE EXPRESSION
+- p. 33: Chapter 6 Summary : THE THIRD
+- p. 33: ELEMENT OF THE CORE: THE
+- p. 33: SOUL URGE
+- p. 33: Chapter       5: The Soul Urge
+- p. 33: CHAPTER 5: THE SOUL URGE
+- p. 36: Chapter 7 Summary : THE FOURTH
+- p. 36: ELEMENT OF THE CORE: THE
+- p. 36: BIRTHDAY
+- p. 36: Chapter 6: The Birthday
+- p. 42: Chapter 8 Summary : SYNTHESIS OF
+- p. 42: THE CORE ELEMENTS
+- p. 42: Chapter Title             Core Synthesis
+- p. 42: Chapter 7: Core Synthesis
+- p. 47: Chapter 9 Summary : CORE
+- p. 47: SYNTHESIS WITH MASTER
+- p. 47: NUMBER ELEMENTS
+- p. 47: CHAPTER 8: CORE WITH MASTER NUMBERS
+- p. 50: Chapter 10 Summary : CORE
+- p. 50: SYNTHESIS WITH REPEATED
+- p. 50: NUMBER ELEMENTS
+- p. 50: Chapter 9: Core with Repeated Numbers
+- p. 55: Chapter 11 Summary : USING THE
+- p. 55: MODIFIERS
+- p. 55: Chapter 10: Using the Modifiers
+- p. 58: Chapter 12 Summary : SIGNIFICANT
+- p. 58: DIFFICULTIES: THE KARMIC
+- p. 58: DEBTS
+- p. 58: KARMIC DEBTS: OVERVIEW
+- p. 58: KARMIC NAMES AND CHARTS
+- p. 58: IMPACT OF KARMIC DEBTS
+- p. 61: Chapter 13 Summary : STRONG
+- p. 61: POSITIVE AND NEGATIVE
+- p. 61: CHARACTERISTICS: THE
+- p. 61: INTENSITY TABLE, THE KARMIC
+- p. 61: LESSONS, THE INTENSITY POINTS,
+- p. 61: THE PRIME INTENSIFIER
+- p. 61: THE INTENSITY TABLE
+- p. 66: Chapter 14 Summary : BEGINNING
+- p. 66: OBSTACLES: THE SUB-ELEMENTS
+- p. 66: OF THE CORE
+- p. 66: CHAPTER 13: SUB-ELEMENTS OF THE CORE
+- p. 67: chapter.
+- p. 70: Chapter 15 Summary : ANOTHER
+- p. 70: BEGINNING OBSTACLE: THE
+- p. 70: CHALLENGE
+- p. 70: Chapter 14: The Challenge
+- p. 73: Chapter 16 Summary : A GUIDE TO
+- p. 73: GROWTH: THE GROWTH NUMBER
+- p. 73: CHAPTER 15: THE GROWTH NUMBER
+- p. 76: Chapter 17 Summary : A LATER
+- p. 76: LESSON TO BE LEARNED: THE
+- p. 76: MATURITY NUMBER
+- p. 76: CHAPTER 16: THE MATURITY NUMBER
+- p. 80: Chapter 18 Summary : AN INNER
+- p. 80: DREAM: THE SECRET SELF
+- p. 80: CHAPTER 18: THE SECRET SELF
+- p. 83: Chapter 19 Summary : NUANCES:
+- p. 83: GROUPS,NUMBERS BEHIND THE
+- p. 83: CORE ELEMENTS
+- p. 83: Chapter 19: Nuances
+- p. 88: Chapter 20 Summary : THE BASIC
+- p. 88: VIEWPOINT: THE TEMPERAMENT
+- p. 88: CHAPTER 19: THE TEMPERAMENT
+- p. 93: Chapter 21 Summary : THE
+- p. 93: APPROACH TO EXPERIENCE: THE
+- p. 93: FIRST LETTER THE FIRST VOWEL
+- p. 93: CHAPTER 20: FIRST LETTER; FIRST VOWEL
+- p. 93: Chapter 20 discusses the significance of the First Letter and
+- p. 96: Chapter 22 Summary : SYNTHESIS OF
+- p. 96: THE COREAND MODIFIERS
+- p. 96: Chapter 21: Synthesis
+- p. 102: Chapter 1 | Quotes From Pages 23-26
+- p. 102: Chapter 2 | Quotes From Pages 27-38
+- p. 103: INDIVIDUATION.
+- p. 103: BALANCE.
+- p. 104: Chapter 3 | Quotes From Pages 39-42
+- p. 106: Chapter 4 | Quotes From Pages 43-50
+- p. 106: Chapter 5 | Quotes From Pages 51-56
+- p. 106: part of a person which is most visible to others.
+- p. 107: Chapter 6 | Quotes From Pages 57-60
+- p. 110: Chapter 7 | Quotes From Pages 61-64
+- p. 110: Chapter 8 | Quotes From Pages 65-96
+- p. 111: 6.ALL EXPRESSION IN THE MOST POSITIVE
+- p. 111: MANNER POSSIBLE.
+- p. 111: Chapter 9 | Quotes From Pages 97-106
+- p. 114: Chapter 10 | Quotes From Pages 107-124
+- p. 114: Chapter 11 | Quotes From Pages 129-140
+- p. 114: 1.THE MODIFIERS ALWAYS MODIFY THE
+- p. 114: 2.THE GROUPING OF ENERGIES ADDS TO THE
+- p. 114: COHERENCE OF THE DELINEATION.
+- p. 115: Chapter 12 | Quotes From Pages 141-148
+- p. 117: Chapter 13 | Quotes From Pages 149-162
+- p. 117: 1.A KARMIC LESSON IS A MODIFIER
+- p. 117: INDICATING POTENTIAL WEAKNESSES,
+- p. 117: DIFFICULTIES OR OBSTACLES BECAUSE
+- p. 117: THE MODIFIER ENERGY HAS NOT BEEN
+- p. 117: EXPERIENCED IN PAST LIVES.
+- p. 117: Chapter 14 | Quotes From Pages 163-168
+- p. 118: Chapter 15 | Quotes From Pages 169-172
+- p. 121: Chapter 16 | Quotes From Pages 173-176
+- p. 121: Chapter 17 | Quotes From Pages 177-184
+- p. 122: Chapter 18 | Quotes From Pages 185-188
+- p. 125: Chapter 19 | Quotes From Pages 189-192
+- p. 125: Chapter 20 | Quotes From Pages 193-204
+- p. 126: Chapter 21 | Quotes From Pages 205-212
+- p. 129: Chapter 22 | Quotes From Pages 213-238
+- p. 131: Chapter 1 | A BEGINNING| Q&A
+- p. 134: Chapter 2 | THE BASICS| Q&A
+- p. 139: Chapter 3 | PART II: CHARACTER
+- p. 146: Chapter 4 | FIRST ELEMENT OF THE
+- p. 149: Chapter 5 | THE SECOND ELEMENT OF THE
+- p. 152: Chapter 6 | THE THIRD ELEMENT OF THE
+- p. 158: Chapter 7 | THE FOURTH ELEMENT OF THE
+- p. 162: Chapter 8 | SYNTHESIS OF THE CORE
+- p. 167: Chapter 9 | CORE SYNTHESIS WITH MASTER
+- p. 172: Chapter 10 | CORE SYNTHESIS WITH
+- p. 175: Chapter 11 | USING THE MODIFIERS| Q&A
+- p. 179: Chapter 12 | SIGNIFICANT DIFFICULTIES: THE
+- p. 185: Chapter 13 | STRONG POSITIVE AND
+- p. 185: NEGATIVE CHARACTERISTICS: THE
+- p. 185: INTENSITY TABLE, THE KARMIC LESSONS,
+- p. 185: THE INTENSITY POINTS, THE PRIME
+- p. 189: Chapter 14 | BEGINNING OBSTACLES: THE
+- p. 193: Chapter 15 | ANOTHER BEGINNING
+- p. 198: Chapter 16 | A GUIDE TO GROWTH: THE
+- p. 202: Chapter 17 | A LATER LESSON TO BE
+- p. 205: Chapter 18 | AN INNER DREAM: THE SECRET
+- p. 210: Chapter 19 | NUANCES: GROUPS,NUMBERS
+- p. 213: Chapter 20 | THE BASIC VIEWPOINT: THE
+- p. 217: Chapter 21 | THE APPROACH TO EXPERIENCE:
+- p. 223: Chapter 22 | SYNTHESIS OF THE COREAND
+- p. 229: Chapter 1 | A BEGINNING| Quiz and Test
+- p. 229: Chapter 2 | THE BASICS| Quiz and Test
+- p. 230: Chapter 3 | PART II: CHARACTER
+- p. 232: Chapter 4 | FIRST ELEMENT OF THE
+- p. 232: Chapter 5 | THE SECOND ELEMENT OF THE
+- p. 232: Chapter 6 | THE THIRD ELEMENT OF THE
+- p. 235: Chapter 7 | THE FOURTH ELEMENT OF THE
+- p. 235: Chapter 8 | SYNTHESIS OF THE CORE
+- p. 235: Chapter 9 | CORE SYNTHESIS WITH MASTER
+- p. 238: Chapter 10 | CORE SYNTHESIS WITH
+- p. 238: Chapter 11 | USING THE MODIFIERS| Quiz and
+- p. 238: Chapter 12 | SIGNIFICANT DIFFICULTIES: THE
+- p. 241: Chapter 13 | STRONG POSITIVE AND
+- p. 241: NEGATIVE CHARACTERISTICS: THE
+- p. 241: INTENSITY TABLE, THE KARMIC LESSONS,
+- p. 241: THE INTENSITY POINTS, THE PRIME
+- p. 241: Chapter 14 | BEGINNING OBSTACLES: THE
+- p. 242: Chapter 15 | ANOTHER BEGINNING
+- p. 244: Chapter 16 | A GUIDE TO GROWTH: THE
+- p. 244: Chapter 17 | A LATER LESSON TO BE
+- p. 244: Chapter 18 | AN INNER DREAM: THE SECRET
+- p. 247: Chapter 19 | NUANCES: GROUPS,NUMBERS
+- p. 247: Chapter 20 | THE BASIC VIEWPOINT: THE
+- p. 248: Chapter 21 | THE APPROACH TO EXPERIENCE:
+- p. 250: Chapter 22 | SYNTHESIS OF THE COREAND

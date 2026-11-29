@@ -1,0 +1,19 @@
+{
+  "id": "papus-tarot-bohemians",
+  "file": "1910__papus___tarot_of_the_bohemians.pdf",
+  "title": "The Tarot of the Bohemians",
+  "author": "Papus (Gérard Encausse)",
+  "published": "1889; English ed. 1910",
+  "subject": "tarot",
+  "period": "19th–20th c.",
+  "tradition": "French occult (Lévi school)",
+  "language": "en",
+  "pages": 402,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/papus-tarot-of-the-bohemians.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/papus-tarot-bohemians"
+}

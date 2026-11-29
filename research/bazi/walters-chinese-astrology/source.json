@@ -1,0 +1,22 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "walters-chinese-astrology",
+  "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/chinese-astrology-interpreting-the-revelationhe-celestial-messengers_compress.pdf",
+  "title": "Chinese Astrology: Interpreting the Revelations of the Celestial Messengers",
+  "author": "Derek Walters",
+  "published": "1987, Aquarian Press",
+  "techniques": [
+    "chinese-calendar",
+    "sexagenary-cycle",
+    "four-pillars"
+  ],
+  "domain": "bazi",
+  "subject": "astrology",
+  "tradition": "Chinese — BaZi (Zi Ping)",
+  "copyright": "modern — internal use only",
+  "pages": 372,
+  "textLayer": "text",
+  "researchFolder": "research/bazi/walters-chinese-astrology"
+}

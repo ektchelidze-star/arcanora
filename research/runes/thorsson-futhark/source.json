@@ -1,0 +1,22 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "thorsson-futhark",
+  "file": "runes/Futhark-A-Handbook-of-Rune-Magic-Edred-Thorsson-1984.pdf",
+  "title": "Futhark: A Handbook of Rune Magic",
+  "author": "Edred Thorsson",
+  "published": "1984",
+  "techniques": [
+    "rune-meanings",
+    "rune-poems",
+    "correspondences"
+  ],
+  "tradition": "Modern esoteric (Rune-Gild)",
+  "domain": "runes",
+  "subject": "divination",
+  "copyright": "modern — internal use only",
+  "pages": 174,
+  "textLayer": "text",
+  "researchFolder": "research/runes/thorsson-futhark"
+}

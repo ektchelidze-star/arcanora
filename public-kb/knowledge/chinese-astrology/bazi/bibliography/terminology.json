@@ -1,0 +1,67 @@
+[
+  {
+    "id": "bazi",
+    "zh": "八字",
+    "en": "Eight characters: the four pillars of birth"
+  },
+  {
+    "id": "day-master",
+    "zh": "日主",
+    "en": "Day stem; the self in the chart"
+  },
+  {
+    "id": "heavenly-stem",
+    "zh": "天干",
+    "en": "10 stems"
+  },
+  {
+    "id": "earthly-branch",
+    "zh": "地支",
+    "en": "12 branches"
+  },
+  {
+    "id": "hidden-stems",
+    "zh": "藏干",
+    "en": "Stems stored inside a branch"
+  },
+  {
+    "id": "ten-gods",
+    "zh": "十神",
+    "en": "Relations of every stem to the Day Master"
+  },
+  {
+    "id": "useful-god",
+    "zh": "用神",
+    "en": "Element that best balances the chart"
+  },
+  {
+    "id": "da-yun",
+    "zh": "大運",
+    "en": "10-year luck pillar"
+  },
+  {
+    "id": "liu-nian",
+    "zh": "流年",
+    "en": "Annual pillar"
+  },
+  {
+    "id": "li-chun",
+    "zh": "立春",
+    "en": "Start of Spring, Sun at 315°: the BaZi new year"
+  },
+  {
+    "id": "jie",
+    "zh": "節",
+    "en": "The 12 month-opening solar terms"
+  },
+  {
+    "id": "na-yin",
+    "zh": "納音",
+    "en": "Sound element of a sexagenary pair"
+  },
+  {
+    "id": "ye-zi",
+    "zh": "夜子",
+    "en": "Late Rat hour, 23:00–24:00"
+  }
+]

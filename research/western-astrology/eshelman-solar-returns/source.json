@@ -1,0 +1,20 @@
+{
+  "id": "eshelman-solar-returns",
+  "file": "interpreting-solar-returns-james-a-z-library_compress.pdf",
+  "domain": "western-astrology",
+  "title": "Interpreting Solar Returns",
+  "author": "James A. Eshelman",
+  "published": "1985 (TO VERIFY)",
+  "subject": "astrology",
+  "period": "modern",
+  "tradition": "Modern Western (sidereal / Fagan-Bradley school — TO VERIFY)",
+  "language": "en",
+  "techniques": [
+    "solar-return"
+  ],
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 180,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/eshelman-solar-returns"
+}

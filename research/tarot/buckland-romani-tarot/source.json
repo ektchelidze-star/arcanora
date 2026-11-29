@@ -1,0 +1,20 @@
+{
+  "id": "buckland-romani-tarot",
+  "file": "1034134184-The-Buckland-Romani-Tarot-the-Gypsy-Book-of-Wisdom.pdf",
+  "title": "The Buckland Romani Tarot: The Gypsy Book of Wisdom",
+  "author": "Raymond Buckland",
+  "published": "2001",
+  "subject": "tarot",
+  "period": "contemporary",
+  "tradition": "Buckland Romani",
+  "language": "en",
+  "pages": 274,
+  "textLayer": "text",
+  "copyright": "modern — internal use only",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/buckland-romani-tarot-method.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/buckland-romani-tarot"
+}

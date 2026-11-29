@@ -1,0 +1,24 @@
+{
+  "id": "valens-anthologies-riley",
+  "file": "Vettius_Valens_Riley.pdf",
+  "domain": "western-astrology",
+  "title": "Anthologies",
+  "author": "Vettius Valens (trans. Mark Riley)",
+  "published": "2nd c. CE; Riley 2010 (free online translation)",
+  "subject": "astrology",
+  "period": "antiquity",
+  "tradition": "Hellenistic",
+  "language": "en",
+  "techniques": [
+    "zodiacal-releasing",
+    "lots",
+    "profections",
+    "sect",
+    "triplicity-rulers"
+  ],
+  "researchStatus": "partial",
+  "pages": 174,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/valens-anthologies-riley",
+  "note": "Book IV.6–10 (zodiacal releasing periods, 360-day year, sub-periods) studied and implemented 2026-11-29; worked example reproduced in tests."
+}

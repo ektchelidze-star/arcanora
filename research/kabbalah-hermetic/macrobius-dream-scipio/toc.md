@@ -1,0 +1,88 @@
+# Commentary on the Dream of Scipio
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 2: MACROBII A V R E L I I T H E O D O S I I V I R I CONSVLARIS
+- p. 2: O N I S QVAM E L E G A N T I S S I MAE L I B E R P R I M V S .
+- p. 2: N T E R PLATONIS C I C E R O N I S Q V E
+- p. 4: IRVING W . R A Y M O N D
+- p. 5: WILLIAM     HARRIS     STAHL
+- p. 13: WILLIAM    HARRIS   STAHL
+- p. 15: THE AUTHOR                                                   3
+- p. 15: THE COMMENTARY                                               9
+- p. 15: SOURCES                                                     23
+- p. 15: INFLUENCE                                                   39
+- p. 15: STYLE                                                       55
+- p. 15: MANUSCRIPTS, EDITIONS, AND TRANSLATIONS                     59
+- p. 15: BOOK ONE                                                    81
+- p. 15: BOOK TWO                                                   185
+- p. 19: THE AUTHOR
+- p. 25: THE COMMENTARY
+- p. 35: Book T w o opens with a discussion of the numerical ratios of the
+- p. 39: SOURCES
+- p. 47: chapter, and by an extraordinary coincidence, as Courcelle points
+- p. 55: INFLUENCE
+- p. 70: Book ι and wrongly supposed that the whole Commentary dealt with
+- p. 71: STYLE
+- p. 75: MANUSCRIPTS, EDITIONS, AND TRANSLATIONS
+- p. 77: VIII.439.842.
+- p. 85: CHAPTER            I
+- p. 86: CHAPTER                   II
+- p. 87: CHAPTER                   III
+- p. 87: chapter.
+- p. 88: CHAPTER         IV
+- p. 89: CHAPTER          V
+- p. 90: CHAPTER         VI
+- p. 91: CHAPTER         VII
+- p. 92: CHAPTER          VIII
+- p. 92: part, so an everlasting mind moves your frail body.
+- p. 93: CHAPTER          IX
+- p. 97: Book One
+- p. 97: CHAPTER I
+- p. 99: CHAPTER              II
+- p. 103: CHAPTER               III
+- p. 108: CHAPTER              IV
+- p. 110: CHAPTER V
+- p. 115: CHAPTER             VI
+- p. 133: CHAPTER                VII
+- p. 136: CHAPTER            VIII
+- p. 140: CHAPTER             IX
+- p. 142: CHAPTER              X
+- p. 146: CHAPTER             XI
+- p. 147: part which suffered the changes was passive. [6] They declared that
+- p. 149: CHAPTER              XII
+- p. 152: part of it, upon which the heavenly realm depends for sustenance
+- p. 153: CHAPTER             XIII
+- p. 158: CHAPTER            XIV
+- p. 164: CHAPTER             XV
+- p. 168: CHAPTER              XVI
+- p. 170: part of the full extent of its orbit and the earth in comparison with
+- p. 171: CHAPTER             XVII
+- p. 174: CHAPTER            XVIII
+- p. 178: CHAPTER                XIX
+- p. 180: part of the whole universe and the moon is the lowest limit of the
+- p. 184: CHAPTER                XX
+- p. 190: CHAPTER             XXI
+- p. 194: part of the sky had been measured off, which they spoke of as one
+- p. 197: CHAPTER                  XXII
+- p. 201: Book Two
+- p. 201: CHAPTER I
+- p. 216: CHAPTER                  V
+- p. 222: CHAPTER            VI
+- p. 224: CHAPTER             VII
+- p. 228: CHAPTER               VIII
+- p. 230: CHAPTER                    IX
+- p. 234: CHAPTER   X
+- p. 240: CHAPTER             XII
+- p. 243: CHAPTER             XIII
+- p. 245: CHAPTER              XIV
+- p. 250: CHAPTER             XV
+- p. 256: CHAPTER     XVI
+- p. 262: CHAPTER             XVII
+- p. 267: MACROBIUS A N D HERACLIDES' THEORY OF
+- p. 267: P L A N E T A R Y REVOLUTIONS
+- p. 269: E R A T O S T H E N E S ' METHOD OF M E A S U R I N G
+- p. 269: THE EARTH'S CIRCUMFERENCE
+- p. 271: A N C I E N T ESTIMATES OF
+- p. 271: T H E SUN'S A P P A R E N T SIZE
+- p. 293: book of medieval, 10; sources from which         Simplicius, 51

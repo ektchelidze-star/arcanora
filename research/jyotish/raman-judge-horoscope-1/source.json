@@ -1,0 +1,21 @@
+{
+  "language": "en",
+  "period": "modern",
+  "id": "raman-judge-horoscope-1",
+  "file": "VEDIC ASTROLOGY/raman-how-to-judge-horoscope-1.pdf",
+  "title": "How to Judge a Horoscope, Vol. 1",
+  "author": "B. V. Raman",
+  "published": "TO VERIFY",
+  "techniques": [
+    "natal-chart-d1",
+    "bhava-analysis"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 311,
+  "textLayer": "text",
+  "researchFolder": "research/jyotish/raman-judge-horoscope-1"
+}

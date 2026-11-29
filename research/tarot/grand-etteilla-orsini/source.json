@@ -1,0 +1,19 @@
+{
+  "id": "grand-etteilla-orsini",
+  "file": "b29321220.pdf",
+  "title": "Le grand Etteilla, ou l'art de tirer les cartes",
+  "author": "Etteilla (Alliette); ed. J. Orsini",
+  "published": "19th c.",
+  "subject": "tarot",
+  "period": "18th–19th c.",
+  "tradition": "Etteilla school",
+  "language": "fr",
+  "pages": 296,
+  "textLayer": "scan",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/etteilla-grand-etteilla.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/grand-etteilla-orsini"
+}

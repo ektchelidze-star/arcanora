@@ -1,0 +1,21 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "blum-new-book-of-runes",
+  "file": "runes/68af376100d90-the-new-book-of-runes-by-ralph-blum.pdf",
+  "title": "The New Book of Runes",
+  "author": "Ralph Blum",
+  "published": "2008 (TO VERIFY)",
+  "techniques": [
+    "modern-divination",
+    "blank-rune"
+  ],
+  "tradition": "Modern esoteric (Blum)",
+  "domain": "runes",
+  "subject": "divination",
+  "copyright": "modern — internal use only",
+  "pages": 80,
+  "textLayer": "text",
+  "researchFolder": "research/runes/blum-new-book-of-runes"
+}

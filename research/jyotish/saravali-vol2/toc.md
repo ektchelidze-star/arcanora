@@ -1,0 +1,242 @@
+# Saravali, Vol. 2
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: SARAVALI
+- p. 1: KALYANA VARMA
+- p. 1: RANJAN PUBLICATIONS
+- p. 4: .IIIIDEX   OF CITAPTERS WITH CAPNONS                    FOR
+- p. 4: IMPIORTANT VERSES
+- p. 4: 28. 'EFF.ECTS OF VENUS IN YARIOUS SICNS'                          4O5
+- p. 4: 29. 'EFFECTS OF SATURNIN YARIOUS SICNS'                           439
+- p. 5: 3E.'RAJAYOCAS',                                                615
+- p. 5: 36. ,PLANETARYRAYS'                                            671
+- p. 5: 87.'PANCHAMAHA PURUSHAYOCAS'                                   681
+- p. 5: PRIMORDIAL COMPOUNDS'                                      6A7
+- p. 5: 40.,CALCU LATION OF LONGEVI'TY'                                 700
+- p. 5: 4L.'MOOLA DASA'                                                 706
+- p. 6: 19,.'EWL EFI.ECTS OF DASA'                                       734
+- p. 6: 46.'FEMALE HOROSCOW'                                             745
+- p. 6: 47.'APHORISMS OF DEATH'                                          753
+- p. 6: 48. 'LOST HOROSCOPY'                                            767
+- p. 6: 49. 'EFFECTS OF HORAS'                                      776
+- p. 6: 61. 'EFFECTS OF NAYAMSAS'                                 79O
+- p. 8: SARAVALI
+- p. 8: Chapter 27
+- p. 14: Chapter 27                                                  375
+- p. 16: Chapter 27                                                  377
+- p. 24: Chapter 27                                                385
+- p. 26: Chapter 27                                                    347
+- p. 28: Chapter 27                                                 389
+- p. 30: Chapter 27                                                 3gl
+- p. 32: Chapter 27                                                  g9g
+- p. 34: Chapter 27                                                  395
+- p. 36: Chapter 27                                                   397
+- p. 38: Chapter 27                                                   399
+- p. 38: 37.42. JUPITER IN MERCURY'S HOUSE AND IN.AS.
+- p. 40: Chapter 27                                                    40 I
+- p. 41: 66.60. JUPITER TN OWN HOUSE AND IN ASPECT TO
+- p. 42: Chapter 27                                                    4O3
+- p. 43: 6I-66. JUPITER IN A HOUSE OF SATURN IN ASPECT
+- p. 43: SARAUALI,
+- p. 44: Chapter 28
+- p. 46: Chapter 28                                                407
+- p. 48: Chapter 28                                                   4Og
+- p. 56: Chapter 28                                                 417
+- p. 58: Chapter 28                                               419
+- p. 60: Chapter 28                                                 421
+- p. 62: Chapter 28                                                423
+- p. 64: Chapter 28                                                  425
+- p. 66: Chapter 28                                                 427
+- p. 68: Chapter 28                                                  42g
+- p. 69: 25.30. VENUS INARIES OR SCORPIO INASPECT TO
+- p. 70: Chapter 28                                                 431
+- p. 70: 31.36. VENUS IN OWN HOUSE IN ASPECT TO OTH.
+- p. 72: Chapter 28                                                     433
+- p. 74: Chapter 28                                                     435
+- p. 78: Chapter 29
+- p. 80: Chapter 29                                                       441
+- p. 82: Chapter 29                                                   449
+- p. 86: Chapter 29                                              447
+- p. 88: Chapter 29                                                   449
+- p. 90: Chapter 29                                               45r
+- p. 94: Chapter 29                                                   455
+- p. 98: Chapter 29                                                459
+- p. 104: Chapter 29                                             465
+- p. 104: chapter). If he is aspected by the Sun as stated in the
+- p. 106: Chapter   29                                             467
+- p. 109: 55-60. SATURNINJUPITER'SRASIAND'N ASPECTTO
+- p. 110: Chapter 29                                                 471
+- p. 110: 61-66. SATURN IN OWN HOUSE INASPECT TO OTH.
+- p. 111: SARAVALI,
+- p. 112: Chapter 3O
+- p. 114: Chapter 3O                                                  425
+- p. 116: Chapter 30                                                     477
+- p. 118: Chapter 30                                                  479
+- p. 122: Chapter 30                                                    483
+- p. 126: Chapter 3O                                                447
+- p. 130: Chapter 3O                                                   49r
+- p. 136: Chapter 30                                                4gz
+- p. 138: Chapter 30                                                  4gg
+- p. 140: Chapter 30                                                  501
+- p. 142: Chapter 30                                               503
+- p. 144: Chapter 3O                                                  505
+- p. 150: Chapter 30                                                   511
+- p. 152: Chapter 30                                                       513
+- p. 154: Chapter 30                                                   5r5
+- p. 156: Chapter 30                                                 5t7
+- p. 160: Chapter 30                                             52r
+- p. 162: Chapter 30                                                523
+- p. 168: Chapter 30                                                 529
+- p. 170: Chapter 30                                                531
+- p. 174: Chapter 3l
+- p. 180: Chapter 3I                                                     541
+- p. 184: Chapter 37                                                 545
+- p. 185: 67.70.    MERCURY-YENUS IN CONJUNCTION IN
+- p. 186: Chapter 31                                                  547
+- p. 188: Chapter 31                                                       549
+- p. 189: RANJAN PUBLICATIONS
+- p. 190: Chapter 32
+- p. 198: Chapter 32                                                        559
+- p. 200: 36-40. EFFECTS OF OTHERS JOINING THE MOON IN
+- p. 202: Chapter 32                                                 563
+- p. 204: Chapter 32                                                 565
+- p. 206: Chapter 32                                                 567
+- p. 208: Chapter.S2                                               569
+- p. 212: Chapter 32                                                     573
+- p. 216: Chapter 33
+- p. 218: Chapter 33                                                    579
+- p. 220: Chapter 33                                                    581
+- p. 222: Chapter 33                                              583
+- p. 224: Chapter 33                                                585
+- p. 226: Chapter 33                                                5a7
+- p. 227: chapter will specially reveal beneflctally if beneflcs aspect
+- p. 230: Chapter 33                                                  591
+- p. 232: Chapter 33                                                        593
+- p. 232: BRIIIAT PARASARA
+- p. 232: HORA SASTRA
+- p. 232: RANJAN PUBLICATIONS
+- p. 233: Chapter 34
+- p. 234: Chapter 34                                                595
+- p. 236: Chapter 34                                                     697
+- p. 238: Chapter 34                                                 599
+- p. 240: Chapter 34                                               601
+- p. 240: 28. AUTHORIZING OTHER KTNSMAN TO RAISE PROG-
+- p. 242: Chapter 34                                              60g
+- p. 246: Chapter 34                                                 607
+- p. 248: Chapter 34                                                     609
+- p. 250: Chapter 34                                                    6ll
+- p. 253: SARAUALI,
+- p. 254: Chapter 35
+- p. 260: Chapter 35                                                 621
+- p. 262: Chapter 35                                                623
+- p. 264: Chapter 35                                                625
+- p. 266: Chapter 35                                                 627
+- p. 268: Chapter 35                                                    629
+- p. 269: IIYRII
+- p. 270: Chapter 35                                                   631
+- p. 272: Chapter 35                                                  633
+- p. 274: Chapter 35
+- p. 278: Chapter 35                                                    639
+- p. 280: Chapter 35                                                641
+- p. 282: Chapter 35                                                    643
+- p. 286: Chapter 35                                                   647
+- p. 288: Chapter 35                                                 649
+- p. 292: Chapter 35                                                65g
+- p. 296: Chapter 35                                                  657
+- p. 300: Chapter 35                                                 661
+- p. 302: Chapter 35                                                    663
+- p. 306: Chapter 35                                                667
+- p. 308: Chapter 35                                                  669
+- p. 310: Chapter 36
+- p. 312: Chapter 36                                                 673
+- p. 314: Chapter 36                                                    675.
+- p. 316: Chapter 36                                                     677
+- p. 318: Chapter 36                                                 6Z9
+- p. 319: 'PLANETARY
+- p. 320: Chapter 37
+- p. 326: ChaPter 38
+- p. 328: Chapter 38
+- p. 330: Chapter 38                                                691
+- p. 331: 2O.2I. SIGNS OF PREDOMINAI,TTPHLEGMATIC TEM.
+- p. 333: Chapter 39
+- p. 334: Chapter 39                                                    695
+- p. 338: Chapter 39                                                   699
+- p. 338: chapter. The stronger one of these two wlll only prerrail.
+- p. 339: Chapter 40
+- p. 340: Chapter 40                                                   7Ol
+- p. 341: IO. REDUCTIONS FOR AMSAYURDAYA CONTRIBU-
+- p. 342: Chapter 40                                                  703
+- p. 344: 23.24. SPAN OF FULL LIFE FOR UARIOUS ANIMALS:
+- p. 345: Chapter 4l
+- p. 346: Chapter 41                                                   707
+- p. 348: Chapter 41                                                  7Og
+- p. 348: 15. ASPECTS TO MOON AT THE COMMENCEMENT OF
+- p. 352: Chapter 41                                                    Zlg
+- p. 352: 33-34. EFFECTS OF FAVOURABLE MARS DASA:
+- p. 353: 4I.43. EFF.ECTS OF FAVOURABLE JUPITER'S DASA:
+- p. 354: Chapter 41                                                     715
+- p. 356: Chapter 41                                                    7t7
+- p. 358: Chapter 47                                                   7t9
+- p. 360: Chapter 42
+- p. 362: Chapter 42                                                   723
+- p. 364: Chapter 42                                                  725
+- p. 366: Chapter 42                                                    727
+- p. 370: Chapter 42
+- p. 372: Chapter 42                                                     733
+- p. 373: Chapter 43
+- p. 374: Chapter 44
+- p. 375: Chapter 45
+- p. 378: Chapter 45                                                  739
+- p. 380: Chapter 45                                                        74I
+- p. 382: Chapter 45                                                      743
+- p. 384: Chapter 46
+- p. 386: Chapter 46                                                 747
+- p. 390: Chapter 46                                              751
+- p. 391: chapter should be wisely applied to females relating to their
+- p. 392: Chapter 47
+- p. 394: Chapter 47                                                  755
+- p. 396: Chapter 47                                               TSz
+- p. 398: Chapter 47                                                  ZSg
+- p. 400: Chapter 47                                                       76L
+- p. 402: Chapter 47                                                        Z6g
+- p. 406: Chapter 48
+- p. 408: Chapter 48                                                    769
+- p. 410: Chapter 48                                                  771
+- p. 412: 3.4.37. EF.FECTS OF BIRTH IN SAGITTARIUS ASCEN-
+- p. 414: Chapter 48                                                 775
+- p. 414: SARAUALI.
+- p. 415: Chapter 49
+- p. 416: Chapter 49                                                    777
+- p. 418: Chapter 49                                               ZZg
+- p. 421: Chapter 50
+- p. 422: Chapter 50                                                       743
+- p. 424: Chapter 5O
+- p. 426: Chapter 5O                                                 7a7
+- p. 428: Chapter 5O                                                      789
+- p. 428: SARAVALI.
+- p. 429: Chapter 51
+- p. 436: Chapter 51                                                 797
+- p. 440: Chapter 51                                                801
+- p. 442: Chapter 5l                                                        803
+- p. 444: Chapter 51                                               805
+- p. 448: Chapter 51                                                809
+- p. 452: Chapter 51
+- p. 454: Chapter 51                                                  8r5
+- p. 456: Chapter 51                                                at7
+- p. 458: Chapter 51                                                 819
+- p. 460: Chapter 52
+- p. 462: Chapter 52                                                    823
+- p. 464: Chapter 52                                             825
+- p. 465: Chapter 53
+- p. 466: Chapter 53                                                 aZT
+- p. 468: Chapter 53                                                     azS
+- p. 470: Chapter 54
+- p. 472: Chapter 54                                                833
+- p. 474: Chapter 54                                                    835
+- p. 475: Chapter 55
+- p. 476: Chapter 55                                                    437
+- p. 478: Chapter 55
+- p. 482: Chapter 55                                              g4g
+- p. 484: Chapter 55
+- p. 485: 'MANIFOLD

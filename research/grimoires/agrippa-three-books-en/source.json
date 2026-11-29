@@ -1,0 +1,20 @@
+{
+  "id": "agrippa-three-books-en",
+  "file": "cu31924028928236.pdf",
+  "title": "Three Books of Occult Philosophy or Magic (Book I)",
+  "author": "Henry Cornelius Agrippa (ed. W. F. Whitehead)",
+  "published": "1533; Whitehead ed. 1897/98",
+  "subject": "hermeticism / natural magic",
+  "period": "Renaissance",
+  "tradition": "Hermetic",
+  "language": "en",
+  "pages": 316,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md",
+    "knowledge/correspondence-synthesis.md"
+  ],
+  "domain": "grimoires",
+  "researchFolder": "research/grimoires/agrippa-three-books-en"
+}

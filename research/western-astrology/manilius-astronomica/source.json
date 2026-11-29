@@ -1,0 +1,22 @@
+{
+  "id": "manilius-astronomica",
+  "file": "manilius-astronomica_compress.pdf",
+  "domain": "western-astrology",
+  "title": "Astronomica",
+  "author": "Marcus Manilius (trans. G. P. Goold — TO VERIFY)",
+  "published": "1st c. CE",
+  "subject": "astrology",
+  "period": "antiquity",
+  "tradition": "Roman / Hellenistic",
+  "language": "en",
+  "techniques": [
+    "signs",
+    "houses",
+    "lots",
+    "dodecatemoria"
+  ],
+  "researchStatus": "new",
+  "pages": 180,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/manilius-astronomica"
+}

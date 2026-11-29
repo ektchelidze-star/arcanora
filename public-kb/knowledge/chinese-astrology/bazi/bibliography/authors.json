@@ -1,0 +1,22 @@
+[
+  {
+    "id": "joey-yap",
+    "name": "Joey Yap",
+    "school": "modern Malaysian (Mastery Academy); Zi Ping based"
+  },
+  {
+    "id": "derek-walters",
+    "name": "Derek Walters",
+    "school": "Western scholar of Chinese astrology"
+  },
+  {
+    "id": "xu-dasheng",
+    "name": "Xu Dasheng 徐大升",
+    "school": "Song dynasty; compiler of Yuan Hai Zi Ping (attribution TO VERIFY)"
+  },
+  {
+    "id": "shen-xiaozhan",
+    "name": "Shen Xiaozhan 沈孝瞻",
+    "school": "Qing dynasty; author of Zi Ping Zhen Quan"
+  }
+]

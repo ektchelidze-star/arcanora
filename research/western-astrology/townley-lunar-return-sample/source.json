@@ -1,0 +1,20 @@
+{
+  "id": "townley-lunar-return-sample",
+  "file": "LunarReturnSample.pdf",
+  "domain": "western-astrology",
+  "title": "Lunar Return Report — sample (John Townley / Dana Gerhardt)",
+  "author": "John Townley; report by Dana Gerhardt",
+  "published": "2012",
+  "subject": "astrology",
+  "period": "contemporary",
+  "tradition": "Modern Western",
+  "language": "en",
+  "techniques": [
+    "lunar-return"
+  ],
+  "researchStatus": "new",
+  "note": "Commercial sample report naming a client: use for structure only; never reproduce the name or personal data.",
+  "pages": 30,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/townley-lunar-return-sample"
+}

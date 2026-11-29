@@ -1,0 +1,24 @@
+{
+  "language": "en",
+  "period": "modern",
+  "id": "svoboda-light-on-life",
+  "file": "VEDIC ASTROLOGY/Robert_Svoboda_-_Light_on_life_An_Introduction_to_the_Astrology_of_India.pdf",
+  "title": "Light on Life: An Introduction to the Astrology of India",
+  "author": "Hart de Fouw, Robert Svoboda",
+  "published": "1996",
+  "techniques": [
+    "natal-chart-d1",
+    "nakshatras",
+    "divisional-charts",
+    "vimshottari-dasha",
+    "yogas"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 461,
+  "textLayer": "text",
+  "researchFolder": "research/jyotish/svoboda-light-on-life"
+}

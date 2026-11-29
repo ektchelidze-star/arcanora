@@ -1,0 +1,20 @@
+{
+  "id": "hand-planets-in-composite",
+  "file": "planets-in-composite-analyzing-human-relationships_compress.pdf",
+  "domain": "western-astrology",
+  "title": "Planets in Composite: Analyzing Human Relationships",
+  "author": "Robert Hand",
+  "published": "1975",
+  "subject": "astrology",
+  "period": "modern",
+  "tradition": "Modern Western",
+  "language": "en",
+  "techniques": [
+    "composite"
+  ],
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 388,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/hand-planets-in-composite"
+}

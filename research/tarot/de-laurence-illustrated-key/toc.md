@@ -1,0 +1,316 @@
+# The Illustrated Key to the Tarot: The Veil of Divination
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 2: Book
+- p. 7: THE VEIL OF DIVINATION
+- p. 7: EMBRACING
+- p. 7: THE VEIL AND ITS SYMBOLS. SECRET TRADI-
+- p. 7: TION UNDER THE VEIL OF DIVINATION. ART
+- p. 7: OF TAROT DIVINATION. OUTER METHOD
+- p. 7: OF THE ORACLES. THE TAROT IN
+- p. 7: HISTORY.     INNER SYMBOLISM.
+- p. 7: THE GREATER KEYS.
+- p. 7: Book Of Magical Art, Hindu Magic And East Indian
+- p. 9: THE ILLUSTRATED KEY TO
+- p. 9: THE TAROT
+- p. 12: 4                          PREFACE.
+- p. 13: CONTENTS
+- p. 13: PAGE
+- p. 13: PART I
+- p. 13: PART II
+- p. 14: 6                             CONTENTS.
+- p. 14: PART III
+- p. 14: PAGE
+- p. 14: BIBLIOGRAPHY
+- p. 15: PART I
+- p. 15: THE VEIL AXD ITS SYMBOLS
+- p. 17: THE VEIL AND ITS SYMBOLS
+- p. 17: INTRODUCTORY AND GENERAL
+- p. 18: 10           ILLUSTRATED KEY TO THE TAROT.
+- p. 19: THE VEIL AND ITS SYMBOLS.                             11
+- p. 20: 12          IJ.LUSTRATED KEY TO THE TAROT.
+- p. 21: THE VEIL AXD ITS SYMBOLS.                           13
+- p. 21: CLASS I
+- p. 21: TRUMPS MAJOR
+- p. 21: OTHERWISE, GREATER ARCANA
+- p. 22: 14         ILLUSTRATED KEY TO THE TAROT.
+- p. 23: THE VEIL AND ITS SYMBOLS.                           15
+- p. 24: 16         ILLUSTRATED KEY TO THE TAROT.
+- p. 25: THE VEIL AND ITS SYMBOLS.                          17
+- p. 26: 18         ILLUSTRATED KEY TO THE TAROT.
+- p. 27: THE VEIL AND ITS SYMBOLS.                            19
+- p. 28: 20          ILLUSTRATED KEY TO THE TAROT.
+- p. 29: THE VEIL AND ITS SYMBOLS.                            21
+- p. 30: 22       ILLUSTRATED KEY TO THE TAROT.
+- p. 30: CLASS II
+- p. 30: THE FOUR SUITS
+- p. 30: OTHERWISE, LESSER ARCANA
+- p. 31: THE VEIL AND ITS SYMBOLS.                          23
+- p. 31: THE TAROT IN HISTORY
+- p. 31: part of our concern.    TJie Torot Of The Bohemians, by Papus,
+- p. 32: 24        ILLUSTRATED KEY TO THE TAROT.
+- p. 33: THE VEIL AND ITS SYAIBOLS.                         25
+- p. 34: 26            ILLUSTRATED KEY TO THE TAROT.
+- p. 35: THE VEIL AND ITS SYMBOLS.                            27
+- p. 36: 28         ILLUSTRATED KEY TO THE TAROT.
+- p. 37: THE VEIL AND ITS SYMBOLS.                           29
+- p. 38: 30        ILLUSTRATED KEY TO THE TAROT.
+- p. 39: THE VEIL AND ITS SYMBOLS.                          31
+- p. 40: 32          ILLUSTRATED KEY TO THE TAROT.
+- p. 41: PART II
+- p. 41: THE DOCTRINE BEHIND THE VEIL
+- p. 42: THE DOCTRINE BEHIND THE VEIL
+- p. 42: THE TAROT AND SECRET
+- p. 42: TRADITION
+- p. 44: 36        ILLUSTRATED KEY TO THE TAROT.
+- p. 45: THE DOCTRINE BEHIND THE VEIL.                        37
+- p. 46: 38          ILLUSTRATED KEY TO THE TAROT.
+- p. 46: part of it without exceeding the limits which are drawn about
+- p. 47: THE DOCTRINE BEHIND THE VEIL.                            39
+- p. 48: 40            ILLUSTRATED KEY TO THE TAROT.
+- p. 48: THE TRUMPS MAJOR AND THEIR
+- p. 48: INNER SYMBOLISM
+- p. 48: ONE. THE MAGICIAN
+- p. 49: THE DOCTRINE BEHIND THE VEIL.   41
+- p. 50: 42          ILLUSTRATED KEY TO THE TAROT.
+- p. 50: TWO. THE HIGH PRIESTESS
+- p. 51: THE DOCTRINE BEHIND THE VEIL.   43
+- p. 52: 44              ILLUSTRATED KEY TO THE TAROT.
+- p. 52: THREE. THE EMPRESS
+- p. 53: THE DOCTRINE BEHIND THE VEIL.   45
+- p. 53: THE EMPRE3S.
+- p. 54: 46           ILLUSTRATED KEY TO THE TAROT.
+- p. 54: FOUR. THE EMPEROR
+- p. 55: THE EMPEROR.
+- p. 56: 48           ILLUSTRATED KEY TO THE TAROT.
+- p. 56: FIVE.      THE HIEROPHANT
+- p. 57: THE DOCTRINE BEHIND THE VEIL.   49
+- p. 58: 50             ILLUSTRATED KEY TO THE TAROT.
+- p. 58: SIX.     THE LOVERS
+- p. 59: THE DOCTRINE BEHIND THE VEIL.   51
+- p. 60: 52           ILLUSTRATED KEY TO THE TAROT.
+- p. 60: SEVEN. THE CHARIOT
+- p. 61: THE DOCTRINE BEHIND THE VEIL.   53
+- p. 61: THE      CH71RIOT-
+- p. 62: 54                  ILLUSTRATED KEY TO THE TAROT
+- p. 62: EIGHT. STRENGTH, OR FORTITUDE
+- p. 63: THE DOCTRINE BEHIND THE VEIL.   55
+- p. 64: 56             ILLUSTRATED KEY TO THE TAROT.
+- p. 64: NINE.            THE HERMIT
+- p. 65: THE DOCTRINE BEHIND THE A'EIL   57
+- p. 65: THE HERMIT.
+- p. 66: 58           ILLUSTRATED KEY TO THE TAROT.
+- p. 66: TEN.           WHEEL OF FORTUNE
+- p. 67: THE DOCTRINE BEHIND THE VEIL.   59
+- p. 68: 60             ILLUSTRATED KEY TO THE TAROT.
+- p. 68: ELEVEN. JUSTICE
+- p. 69: THE DOCTRINE BEHIND THE VEIL.              61
+- p. 70: 62         ILLUSTRATED KEY TO THE TAROT.
+- p. 70: TWELVE. THE HANGED MAN
+- p. 71: THE DOCTRINE BEHIND THE VEIL.   63
+- p. 72: 64             ILLUSTRATED KEY TO THE TAROT.
+- p. 72: THIRTEEN. DEATH
+- p. 73: THE DOCTRINE BEHIND THE VEIL.   65
+- p. 74: 66            ILLUSTRATED KEY TO THE TAROT.
+- p. 74: FOURTEEN. TEMPERANCE
+- p. 75: THE DOCTRINE BEHIND THE VEIL.   87
+- p. 75: L   TEMPERANCE. J
+- p. 76: 68           ILLUSTRATED KEY TO THE TAROT.
+- p. 76: FIFTEEN.          THE DEVIL
+- p. 77: THE DOCTRINE BEHIND THE VEIL.   69
+- p. 77: THE DEVIL          .
+- p. 78: 70           ILLUSTRATED KEY TO THE TAROT.
+- p. 78: SIXTEEN.                  THE TOWER
+- p. 79: THE DOCTRINE BEHIND THE VEIL.   71
+- p. 80: 72            ILLUSTRATED KEY TO THE TAROT.
+- p. 80: SEVENTEEN. THE STAR
+- p. 81: THE DOCTRINE BEHIND THE VEIL.   73
+- p. 81: THE STAR
+- p. 82: 74          ILLUSTRATED KEY TO THE TAROT.
+- p. 82: EIGHTEEN. THE MOON
+- p. 83: THE MOON            -
+- p. 84: 76           ILLUSTRATED KEY TO THE TAROT.
+- p. 84: NINETEEN. THE SUN
+- p. 85: THE DOCTRINE BEHIND THE VEIL.   77
+- p. 86: 78             ILLUSTRATED KEY TO THE TAROT.
+- p. 86: TWENTY. THE LAST JUDGMENT
+- p. 87: THE DOCTRINE BEHIND THE VEIL.   79
+- p. 88: 80          ILLUSTRATED KEY TO THE TAROT.
+- p. 88: ZERO
+- p. 88: O. THE FOOL
+- p. 90: 82                ILLUSTRATED KEY TO THE TAROT.
+- p. 90: TWENTY-ONE. THE WORLD
+- p. 91: THE DOCTRINE BEHIND THE VEIL.   83
+- p. 92: 84           ILLUSTRATED KEY TO THE TAROT.
+- p. 92: CONCLUSION AS TO THE GREATER KEYS
+- p. 93: PART III
+- p. 93: THE OUTER METHOD OF THE ORACLES
+- p. 95: THE OUTER METHOD OF THE ORACLES
+- p. 95: DISTINCTION BETWEEN THE
+- p. 95: GREATER AND LESSER ARCANA
+- p. 96: 88        ILLUSTRATED KEY TO THE TAROT.
+- p. 97: THE LESSER ARCANA
+- p. 98: 90          ILLUSTRATED KEY TO THE TAROT.
+- p. 98: THE SUIT OF WANDS. KING.
+- p. 99: OUTSR METHOD OF THE ORACLES.                            91
+- p. 99: WANDS. QUEEN.
+- p. 100: 92         ILLUSTRATED KEY TO THE TAROT.
+- p. 100: WANDS. KNIGHT.
+- p. 101: OUTER METHOD OF THE ORACLES.                           93
+- p. 101: WANDS. PAGE.
+- p. 102: 94          ILLUSTRATED KEY TO THE TAROT.
+- p. 102: WANDS. TEN.
+- p. 103: OUTER METHOD OF THE ORACLES.                            95
+- p. 103: WANDS. NINE.
+- p. 104: 96         ILLUSTRATED KEY TO THE TAROT.
+- p. 104: WANDS. EIGHT.
+- p. 105: WANDS. SEVEN.
+- p. 106: 98                ILLUSTRATED KEY TO THE TAROT.
+- p. 106: WANDS.         SIX.
+- p. 107: OUTER METHOD OF THE ORACLES.                              99
+- p. 107: WANDS. FIVE.
+- p. 108: 100         ILLUSTRATED KEY TO THE TAROT.
+- p. 108: WANDS. FOUR.
+- p. 109: OUTER METHOD OF THE ORACLES.                            101
+- p. 109: WANDS. THREE.
+- p. 110: 102       ILLUSTRATED KEY TO THE TAROT.
+- p. 110: WANDS. TWO.
+- p. 111: OUTER METHOD OF THE ORACLES.                          103
+- p. 111: WANDS. ACE.
+- p. 112: 104       ILLUSTRATED KEY TO THE TAROT.
+- p. 112: THE SUIT OF CUPS. KING.
+- p. 113: OUTER METHOD OE THE ORACLES.                            105
+- p. 113: CUPS. QUEEN.
+- p. 114: 106       ILLUSTRATED KEY TO THE TAROT.
+- p. 114: CUPS. KNIGHT.
+- p. 115: OUTER METHOD OF THE ORACLES.                         107
+- p. 115: CUPS. PAGE.
+- p. 116: 108      ILLUSTRATED KEY TO THE TAROT.
+- p. 116: CUPS. TEN.
+- p. 117: OUTER METHOD OF THE ORACLES.                         109
+- p. 117: CUPS. NINE.
+- p. 118: 110       ILLUSTRATED KEY TO THE TAROT.
+- p. 118: CUPS. EIGHT.
+- p. 119: CUPS. SEVEN.
+- p. 120: 112      ILLUSTRATED KEY TO THE TAROT.
+- p. 120: CUPS. SIX.
+- p. 121: CUPS. FIVE.
+- p. 122: 114        ILLUSTRATED KEY TO THE TAROT.
+- p. 122: CUPS. FOUR.
+- p. 123: OUTER METHOD OF THE ORACLES.                         115
+- p. 123: CUPS. THREE.
+- p. 124: 116        ILLUSTRATED KEY TO THE TAROT.
+- p. 124: CUPS.   TWO.
+- p. 125: OUTER METHOD OF THE ORACLES.                           117
+- p. 125: CUPS. ACE.
+- p. 126: 118      ILLUSTRATED KEY TO THE TAROT.
+- p. 126: THE SUIT OF SWORDS. KING.
+- p. 127: OUTER METHOD OF THE ORACLES.                        119
+- p. 127: SWORDS. QUEEN.
+- p. 128: 120       ILLUSTRATED KEY TO THE TAROT.
+- p. 128: SWORDS. KNIGHT.
+- p. 129: OUTER METHOD OF THE ORACLES.                      121
+- p. 129: SWORDS. PAGE.
+- p. 130: 122          ILLUSTRATED KEY TO THE TAROT.
+- p. 130: .   SWORDS. TEN.
+- p. 131: OUTER METHOD OF THE ORACLES.                     123
+- p. 131: SWORDS. NINE.
+- p. 132: 124          ILLUSTRATED KEY TO THE TAROT.
+- p. 132: SWORDS. EIGHT.
+- p. 133: OUTER METHOD OF THE ORACLES.                             125
+- p. 133: SWORDS. SEVEN.
+- p. 134: 126       ILLUSTRATED KEY TO THE TAROT.
+- p. 134: SWORDS.          SIX.
+- p. 135: OUTER METHOD OF THE ORACLES.                         127
+- p. 135: SWORDS. FIVE.
+- p. 136: 128      ILLUSTRATED KEY TO THE TAROT.
+- p. 136: SWORDS. FOUR.
+- p. 137: OUTER METHOD OF THE ORACLES.                        129
+- p. 137: SWORDS. THREE.
+- p. 138: 130      ILLUSTRATED KEY TO THE TAROT.
+- p. 138: SWORDS. TWO.
+- p. 139: OUTER METHOD OF THE ORACLES.                        131
+- p. 139: SWORDS. ACE.
+- p. 140: 132         ILLUSTRATED KEY TO THE TAROT.
+- p. 141: OUTER METHOD OF THE ORACLES.                        133
+- p. 141: PENTACLES. QUEEN.
+- p. 142: 134       ILLUSTRATED KEY TO THE TAROT.
+- p. 142: PENTACLES. KNIGHT.
+- p. 143: OUTER METHOD OF THE ORACLES.                          135
+- p. 143: PENTACLES. PAGE.
+- p. 144: 136      ILLUSTRATED KEY TO THE TAROT.
+- p. 144: PENTACLES. TEN.
+- p. 145: OUTER METHOD OF THE ORACLES.                         137
+- p. 145: PENTACLES. NINE.
+- p. 146: 138       ILLUSTRATED KEY TO THE TAROT.
+- p. 146: PENTACLES. EIGHT.
+- p. 147: OUTER METHOD OF THE ORACLES.                         139
+- p. 147: PENTACLES. SEVEN.
+- p. 148: 140         ILLUSTRATED KEY TO THE TAROT.
+- p. 148: PENTACLES.            SIX.
+- p. 149: OUTER METHOD OF THE ORACLES.                          141
+- p. 149: PENTACLES. FIVE.
+- p. 150: 142      ILLUSTRATED KEY TO THE TAROT.
+- p. 150: PENTACLES. FOUR.
+- p. 151: OUTER METHOD OF THE ORACLES.                            143
+- p. 151: PENTACLES. THREE.
+- p. 152: 144      ILLUSTRATED KEY TO THE TAROT.
+- p. 152: PENTACLES. TWO.
+- p. 153: OUTER METHOD OF THE ORACLES.                        145
+- p. 153: PENTACLES. ACE.
+- p. 154: 146            ILLUSTRATED KEY TO THE TAROT.
+- p. 154: THE GREATER ARCANA AND
+- p. 154: THEIR DIVINATORY MEANINGS
+- p. 155: OUTER METHOD OF THE ORACLES.                           147
+- p. 156: 148         ILLUSTRATED KEY TO THE TAROT.
+- p. 156: SOME ADDITIONAL MEANINGS OF
+- p. 156: THE LESSER ARCANA
+- p. 158: 150        ILLUSTRATED KEY TO THE TAROT.
+- p. 159: OUTER METHOD OF THE ORACLES.                           151
+- p. 160: 152             ILLUSTRATED KEY TO THE TAROT.
+- p. 160: THE RECURRENCE OF CARDS IN DEALING
+- p. 160: IN THE NATURAL POSITION
+- p. 161: THE ART OF TAROT DIVINATION
+- p. 162: 154       ILLUSTRATED KEY TO THE TAROT.
+- p. 162: AN ANCIENT CELTIC METHOD
+- p. 162: OF DIVINATION
+- p. 163: OUTER METHOD OF THE ORACLES.                                  155
+- p. 164: 156          ILLUSTRATED KEY TO THE TAROT.
+- p. 165: OUTER METHOD OF THE ORACLES.                         157
+- p. 165: DIAGRAM
+- p. 166: 158             ILLUSTRATED KEY TO THE TAROT.
+- p. 166: AN ALTERNATIVE METHOD OF READING
+- p. 166: THE TAROT CARDS
+- p. 167: OUTER METHOD OF THE ORACLES.                         159
+- p. 168: 160          ILLUSTRATED KEY TO THE TAROT.
+- p. 169: OUTER METHOD OF THE ORACLES.                           161
+- p. 170: 162               ILLUSTRATED KEY TO THE TAROT.
+- p. 170: THE METHOD OF READING BY MEANS
+- p. 170: OF THIRTY-FIVE CARDS
+- p. 171: OUTER METHOD OF THE ORACLES.                               163
+- p. 172: BIBLIOGRAPHY
+- p. 173: BIBLIOGRAPHY.                            165
+- p. 174: 166         ILLUSTRATED KEY TO THE TAROT.
+- p. 175: BIBLIOGRAPHY.                           167
+- p. 175: VIII
+- p. 176: 168          ILLUSTRATED KEY TO THE TAROT.
+- p. 177: BIBLIOGRAPHY.                          169
+- p. 177: XIII
+- p. 178: 170        ILLUSTRATED KEY TO THE TAROT.
+- p. 179: BIBLIOGRAPHY.                         171
+- p. 179: XVII
+- p. 179: XVIII
+- p. 180: 172           ILLUSTRATED KEY TO THE TAROT.
+- p. 181: BIBLIOGRAPHY.                                     173
+- p. 181: XXII
+- p. 181: XXIII
+- p. 182: 174          ILLUSTRATED KEY TO THE TAROT.
+- p. 182: XXIV
+- p. 182: XXVI
+- p. 183: BIBLIOGRAPHY.                        175
+- p. 183: XXVII
+- p. 184: 176          ILLUSTRATED KEY TO THE TAROT.
+- p. 184: XXVIII
+- p. 184: book in the world," as *'the Bible of Bibles," and therefore as
+- p. 184: XXIX

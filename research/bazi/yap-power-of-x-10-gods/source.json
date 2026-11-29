@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "invalid-file",
+  "id": "yap-power-of-x-10-gods",
+  "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/document_compress.pdf",
+  "title": "The Power of X: Enter the 10 Gods (file content TO VERIFY)",
+  "author": "Joey Yap",
+  "published": "TO VERIFY",
+  "techniques": [
+    "ten-gods"
+  ],
+  "domain": "bazi",
+  "subject": "astrology",
+  "tradition": "Chinese — BaZi (Zi Ping)",
+  "copyright": "modern — internal use only",
+  "pages": 208,
+  "textLayer": "text",
+  "researchFolder": "research/bazi/yap-power-of-x-10-gods"
+}

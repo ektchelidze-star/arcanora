@@ -1,0 +1,22 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "taking-up-the-runes",
+  "file": "runes/Taking Up The Runes PDF.pdf",
+  "title": "Taking Up the Runes",
+  "author": "Diana L. Paxson",
+  "published": "2005",
+  "techniques": [
+    "rune-meanings",
+    "rune-poems",
+    "casting-methods"
+  ],
+  "tradition": "Modern Heathen",
+  "domain": "runes",
+  "subject": "divination",
+  "copyright": "modern — internal use only",
+  "pages": 328,
+  "textLayer": "text",
+  "researchFolder": "research/runes/taking-up-the-runes"
+}

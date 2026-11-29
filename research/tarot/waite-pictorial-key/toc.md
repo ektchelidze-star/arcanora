@@ -1,0 +1,97 @@
+# The Pictorial Key to the Tarot
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 5: PREFACE
+- p. 5: PARTI
+- p. 5: THE        VEIL     AND           ITS      SYMBOLS
+- p. 5: PART          II
+- p. 5: THE     DOCTRINE                BEHIND           THE    VEIL
+- p. 5: PART           III
+- p. 5: THE     OUTER             METHOD              OF THE      ORACLES.
+- p. 6: BIBLIOGRAPHY
+- p. 6: ITS   CONNEXIONS
+- p. 7: PARTI
+- p. 7: INTRODUCTORY                                       AND GENERAL
+- p. 10: CLASS                   I
+- p. 10: TRUMPS                         MAJOR
+- p. 15: CLASS                 II
+- p. 15: THE FOUR SUITS
+- p. 16: THE TAROT                          IN HISTORY
+- p. 22: PART                  II
+- p. 26: SYMBOLISM
+- p. 34: VIII
+- p. 39: XIII
+- p. 43: XVII
+- p. 44: XVIII
+- p. 47: ZERO
+- p. 50: PART                  III
+- p. 54: THE         SUIT       OF WANDS
+- p. 55: WANDS
+- p. 56: WANDS
+- p. 57: WANDS
+- p. 58: WANDS
+- p. 59: WANDS
+- p. 60: WANDS
+- p. 61: WANDS
+- p. 62: WANDS
+- p. 63: WANDS
+- p. 64: WANDS
+- p. 65: WANDS
+- p. 66: WANDS
+- p. 67: WANDS
+- p. 68: THE         SUIT        OF CUPS
+- p. 69: CUPS
+- p. 70: CUPS
+- p. 71: CUPS
+- p. 72: CUPS
+- p. 73: CUPS
+- p. 74: CUPS
+- p. 75: CUPS
+- p. 76: CUPS
+- p. 77: CUPS
+- p. 78: CUPS
+- p. 79: CUPS
+- p. 80: CUPS
+- p. 81: CUPS
+- p. 82: THE           SUIT      OF SWORDS
+- p. 83: SWORDS
+- p. 84: SWORDS
+- p. 85: SWORDS
+- p. 86: SWORDS
+- p. 87: SWORDS
+- p. 88: SWORDS
+- p. 89: SWORDS
+- p. 90: SWORDS
+- p. 91: SWORDS
+- p. 92: SWORDS
+- p. 93: SWORDS
+- p. 94: SWORDS
+- p. 95: SWORDS
+- p. 96: THE        SUIT         OF PENTACLES
+- p. 97: PENTACLES
+- p. 98: PENTACLES
+- p. 99: PENTACLES
+- p. 100: PENTACLES
+- p. 101: PENTACLES
+- p. 102: PENTACLES
+- p. 103: PENTACLES
+- p. 104: PENTACLES
+- p. 105: PENTACLES
+- p. 106: PENTACLES
+- p. 107: PENTACLES
+- p. 108: PENTACLES
+- p. 109: PENTACLES
+- p. 110: MEANINGS
+- p. 126: TAROT                        AND                     ITS CONNEXIONS
+- p. 128: VIII
+- p. 129: XIII
+- p. 130: XVII
+- p. 130: XVIII
+- p. 131: XXII
+- p. 132: XXIII
+- p. 132: XXIV
+- p. 133: XXVI
+- p. 133: XXVII
+- p. 133: XXVIII
+- p. 134: XXIX

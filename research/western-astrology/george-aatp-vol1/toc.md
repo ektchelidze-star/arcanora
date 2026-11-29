@@ -1,0 +1,377 @@
+# Ancient Astrology in Theory and Practice, Vol. I: Assessing Planetary Condition
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 6: Chapter 1 : Introduction. A Brief Historical Overview
+- p. 6: Chapter 2 : 1. The hierarchy of the cosmos
+- p. 6: Chapter 3 : 2. The first five steps in learning Traditional
+- p. 6: Chapter 4 : 3. The planets : Their Names, Significations, and
+- p. 6: Chapter 5 : 4. Classification : Benefic and Malefic
+- p. 6: Chapter 6 : 5. Gender of the planets
+- p. 6: Chapter 7 : 6. Sect of the planets
+- p. 6: Chapter 8 : 7. Planetary Joys and Sect rejoicing
+- p. 6: Chapter 9 : 8. Summary and Source Readings
+- p. 6: Chapter 10 : 9. Zodiacal Signs
+- p. 6: Chapter 11 : 10. Functions and Classifications of the Zodical
+- p. 6: Chapter 12 : 11. Zodiacal Signs as Configurations
+- p. 7: Chapter 13 : 12. Signs and Residences of the Planets
+- p. 7: Chapter 14 : 13. Planetary Reception
+- p. 7: Chapter 15 : 14. The Exaltation Lords
+- p. 7: Chapter 16 : 15. Triplicity Rulerships
+- p. 7: Chapter 17 : 16. Bound Rulerships
+- p. 7: Chapter 18 : 17. Decans
+- p. 7: Chapter 19 : 18. The Judgement
+- p. 7: Chapter 20 : 19. Summary and Source Readings
+- p. 7: Chapter 21 : 20. Special Solar Considerations : An Overview
+- p. 7: Chapter 22 : 21. The Synodic Solar Phase Cycle
+- p. 7: Chapter 23 : 22. Planetary Speed, Direction, and Visibility
+- p. 7: Chapter 24 : 23. Visibility at the Horizon
+- p. 7: Chapter 25 : 24. Planetary Phases
+- p. 7: Chapter 26 : 25. Final Overview of the Solar Phase Cycle
+- p. 7: Chapter 27 : 26. The Synodic Cycle and the Minor Years of
+- p. 8: Chapter 28 : 27. Summary and Source Readings
+- p. 8: Chapter 29 : 28. Special Lunar Considerations
+- p. 8: Chapter 30 : 29. The Lunar Phases
+- p. 8: Chapter 31 : 30. Bonding and the Moon under the Bonds
+- p. 8: Chapter 32 : 31. Phases and Illnesses of the Moon
+- p. 8: Chapter 33 : 32. Nodes, Bendings, Eclipses
+- p. 8: Chapter 34 : 33. The Lot of Fortune : The Special Lot of the
+- p. 8: Chapter 35 : 34. Zodiacal Releasing from the Lot of Fortune
+- p. 8: Chapter 36 : 35. The Prenatal Lunation
+- p. 8: Chapter 37 : 36. Final Judgement of the Influence of Lunar
+- p. 8: Chapter 38 : 37. Summary and Source Readings
+- p. 8: Chapter 39 : 38. Aspects : The Cosmic Dance of the Planets
+- p. 8: Chapter 40 : 39. Whole Sign Aspects : Witness and
+- p. 9: Chapter 41 : 40. Interpretation of Whole Sign Configurations
+- p. 9: Chapter 42 : 41. Aspect Relations
+- p. 9: Chapter 43 : 42. Bonification and Maltreatment
+- p. 9: Chapter 44 : 43. Coming Together. Adherence, Connection,
+- p. 9: Chapter 45 : 44. Superior Aspects. Left- and Right-sided
+- p. 9: Chapter 46 : 45. Overcoming and hurling Rays
+- p. 9: Chapter 47 : 46. Maltreatment by Overcoming
+- p. 9: Chapter 48 : 47. Maltreatment by striking with a ray
+- p. 9: Chapter 49 : 48. The Opposition
+- p. 9: Chapter 50 : 49. Enclosure, Containment, and Intervention
+- p. 9: Chapter 51 : 50. Maltreatment by Domicile Lords and House
+- p. 9: Chapter 52 : 51. Final Judgement of a planet Based on
+- p. 10: Chapter 53 : 52. Doruphoria : Spear-bearing Bodyguards
+- p. 10: Chapter 54 : 53. Sign-Based Sympathies and Planetary
+- p. 10: Chapter 55 : 54. Summary and Source Readings
+- p. 10: Chapter 56 : 55. The Celestial Condition of the Planetary
+- p. 10: Chapter 57 : 56. Summary for final Synthesis
+- p. 10: Chapter 58 : 57. Chart One : Jacqueline Kennedy Onassis
+- p. 10: Chapter 59 : 58. Chart Two : Pablo Picasso
+- p. 10: Chapter 60 : 59. Final Evaluation of Planetary Condition
+- p. 10: Chapter 61 : 60. Afterword
+- p. 11: Chapter 1 Summary : Introduction. A
+- p. 12: INTRODUCTION
+- p. 16: Chapter 2 Summary : 1. The hierarchy
+- p. 16: Chapter 2: The Hierarchy of the Cosmos
+- p. 22: Chapter 3 Summary : 2. The first five
+- p. 22: CHAPTER 3: The First Five Steps in Learning
+- p. 25: Chapter 4 Summary : 3. The planets :
+- p. 25: SUMMARY OF CHAPTER 3: THE PLANETS
+- p. 33: Chapter 5 Summary : 4. Classification :
+- p. 33: Chapter 4 Summary: Classification of the Planets
+- p. 38: Chapter 6 Summary : 5. Gender of the
+- p. 38: Chapter 5: Gender of the Planets
+- p. 41: Chapter 7 Summary : 6. Sect of the
+- p. 41: Chapter 6 Summary: Sect of the Planets
+- p. 47: Chapter 8 Summary : 7. Planetary Joys
+- p. 47: CHAPTER 7: Planetary Joys and Sect Rejoicing
+- p. 54: Chapter 9 Summary : 8. Summary and
+- p. 54: CHAPTER 8 Summary and Source Readings
+- p. 57: Chapter 10 Summary : 9. Zodiacal Signs
+- p. 57: Chapter 9: The Zodiacal Signs
+- p. 61: Chapter 11 Summary : 10. Functions and
+- p. 68: Chapter 12 Summary : 11. Zodiacal
+- p. 68: Chapter Title        Chapter 12: Zodiacal Signs as Configurations
+- p. 68: Chapter 12: Zodiacal Signs as Configurations
+- p. 71: Chapter 13 Summary : 12. Signs and
+- p. 71: CHAPTER 12: Signs and Residences of the Planets
+- p. 75: Chapter 14 Summary : 13. Planetary
+- p. 75: CHAPTER 13: Planetary Reception
+- p. 81: Chapter 15 Summary : 14. The
+- p. 81: Chapter      Chapter 14: Exaltation Lords
+- p. 82: Chapter 14: Exaltation Lords
+- p. 85: Chapter 16 Summary : 15. Triplicity
+- p. 90: Chapter 17 Summary : 16. Bound
+- p. 90: CHAPTER 17: Bound Rulerships
+- p. 94: Chapter 18 Summary : 17. Decans
+- p. 94: DECANS
+- p. 97: Chapter 19 Summary : 18. The
+- p. 97: Chapter Summary: The Judgment of Planets in
+- p. 103: Chapter 20 Summary : 19. Summary and
+- p. 103: CHAPTER 19 Summary and Source Readings
+- p. 107: Chapter 21 Summary : 20. Special Solar
+- p. 107: Chapter 20 Summary: Special Solar Considerations
+- p. 110: Chapter 22 Summary : 21. The Synodic
+- p. 110: Chapter 21: The Synodic Solar Phase Cycle
+- p. 115: Chapter 23 Summary : 22. Planetary
+- p. 115: CHAPTER 22 SUMMARY: PLANETARY SPEED,
+- p. 115: DIRECTION, AND VISIBILITY
+- p. 119: Chapter 24 Summary : 23. Visibility at
+- p. 119: Chapter 23 Summary: Visibility at the Horizon
+- p. 122: Chapter 25 Summary : 24. Planetary
+- p. 122: Chapter 24: Planetary Phases
+- p. 126: Chapter 26 Summary : 25. Final
+- p. 126: CHAPTER 25: Final Overview of the Solar Phase
+- p. 131: Chapter 27 Summary : 26. The Synodic
+- p. 131: Chapter 26: The Synodic Cycle and the Minor Years
+- p. 134: Chapter 28 Summary : 27. Summary and
+- p. 134: Chapter 28 Summary: Planetary Dynamics in
+- p. 136: Chapter 29 Summary : 28. Special Lunar
+- p. 136: Chapter 28: Special Lunar Considerations
+- p. 140: Chapter 30 Summary : 29. The Lunar
+- p. 140: Chapter 29: The Lunar Phases
+- p. 143: Chapter 31 Summary : 30. Bonding and
+- p. 143: Chapter 30: Bonding and the Moon Under the
+- p. 146: Chapter 32 Summary : 31. Phases and
+- p. 148: Chapter 33 Summary : 32. Nodes,
+- p. 148: NODES, BENDINGS, ECLIPSES
+- p. 151: Chapter 34 Summary : 33. The Lot of
+- p. 151: Chapter Summary: The Lot of Fortune in
+- p. 155: Chapter 35 Summary : 34. Zodiacal
+- p. 159: Chapter 36 Summary : 35. The Prenatal
+- p. 159: Chapter 36: The Prenatal Lunation
+- p. 162: Chapter 37 Summary : 36. Final
+- p. 166: chapter revolves around the influence of lunar phases,
+- p. 167: Chapter 38 Summary : 37. Summary and
+- p. 167: Chapter 37 Summary and Source Readings
+- p. 171: Chapter 39 Summary : 38. Aspects : The
+- p. 171: SUMMARY OF CHAPTER 39
+- p. 171: chapter delves into the complexity of Hellenistic aspect
+- p. 174: Chapter 40 Summary : 39. Whole Sign
+- p. 179: Chapter 41 Summary : 40.
+- p. 183: Chapter 42 Summary : 41. Aspect
+- p. 183: CHAPTER 41: Aspect Relations
+- p. 186: Chapter 43 Summary : 42. Bonification
+- p. 186: Chapter 42: Bonification and Maltreatment
+- p. 190: Chapter 44 Summary : 43. Coming
+- p. 190: CHAPTER 44: Coming Together
+- p. 195: Chapter 45 Summary : 44. Superior
+- p. 198: Chapter 46 Summary : 45. Overcoming
+- p. 203: Chapter 47 Summary : 46. Maltreatment
+- p. 209: Chapter 48 Summary : 47. Maltreatment
+- p. 209: Chapter 47: Maltreatment by Striking with a Ray
+- p. 212: Chapter 49 Summary : 48. The
+- p. 212: CHAPTER 48: The Opposition
+- p. 217: Chapter 50 Summary : 49. Enclosure,
+- p. 217: CHAPTER 49: Enclosure, Containment, and
+- p. 221: Chapter 51 Summary : 50. Maltreatment
+- p. 221: Chapter 51 Summary: Maltreatment by Domicile
+- p. 224: Chapter 52 Summary : 51. Final
+- p. 224: CHAPTER 52: Final Judgment of a Planet
+- p. 228: Chapter 53 Summary : 52. Doruphoria :
+- p. 228: Chapter 53: Doruphoria - Spear-Bearing
+- p. 231: Chapter 54 Summary : 53. Sign-Based
+- p. 231: SIGN-BASED SYMPATHIES AND PLANETARY
+- p. 231: CONNECTIONS
+- p. 231: Chapter 53 discusses the interactions of planets based on
+- p. 234: Chapter 55 Summary : 54. Summary and
+- p. 234: CHAPTER 54 SUMMARY AND SOURCE
+- p. 234: READINGS
+- p. 234: MAIN POINTS OF THE ASPECT DOCTRINE
+- p. 235: CONCLUSION
+- p. 236: PRIMARY SOURCE READINGS FOR PART
+- p. 236: FIVE: ASPECTS
+- p. 238: Chapter 56 Summary : 55. The Celestial
+- p. 238: CHAPTER 55: The Celestial Condition of the
+- p. 242: Chapter 57 Summary : 56. Summary for
+- p. 242: Chapter 56 Summary for Final Synthesis
+- p. 245: Chapter 58 Summary : 57. Chart One :
+- p. 245: Chapter Summary: Onassis Birth Chart Analysis
+- p. 250: Chapter 59 Summary : 58. Chart Two :
+- p. 250: Chapter 58 Summary: Analysis of Pablo Picasso's
+- p. 254: Chapter 60 Summary : 59. Final
+- p. 254: CHAPTER 60 Summary: Final Evaluation of
+- p. 257: Chapter 61 Summary : 60. Afterword
+- p. 261: Chapter 1 | Quotes From Pages 43-54
+- p. 262: Chapter 2 | Quotes From Pages 55-62
+- p. 262: Chapter 3 | Quotes From Pages -72
+- p. 265: Chapter 4 | Quotes From Pages -84
+- p. 266: Chapter 5 | Quotes From Pages 85-92
+- p. 267: Chapter 6 | Quotes From Pages 93-104
+- p. 269: Chapter 7 | Quotes From Pages 105-120
+- p. 270: Chapter 8 | Quotes From Pages 121-146
+- p. 271: Chapter 9 | Quotes From Pages 147-150
+- p. 274: Chapter 10 | Quotes From Pages -158
+- p. 274: Chapter 11 | Quotes From Pages 159-180
+- p. 275: Chapter 12 | Quotes From Pages 181-200
+- p. 278: Chapter 13 | Quotes From Pages 201-208
+- p. 278: Chapter 14 | Quotes From Pages -220
+- p. 279: Chapter 15 | Quotes From Pages 221-230
+- p. 282: Chapter 16 | Quotes From Pages 231-240
+- p. 282: Chapter 17 | Quotes From Pages 241-252
+- p. 283: Chapter 18 | Quotes From Pages 253-260
+- p. 286: Chapter 19 | Quotes From Pages 261-274
+- p. 286: Chapter 20 | Quotes From Pages 275-278
+- p. 287: Chapter 21 | Quotes From Pages 281-284
+- p. 290: Chapter 22 | Quotes From Pages 285-294
+- p. 290: Chapter 23 | Quotes From Pages -306
+- p. 291: Chapter 24 | Quotes From Pages 307-316
+- p. 294: Chapter 25 | Quotes From Pages 317-330
+- p. 294: Chapter 26 | Quotes From Pages -340
+- p. 295: Chapter 27 | Quotes From Pages 341-344
+- p. 298: Chapter 28 | Quotes From Pages -348
+- p. 298: Chapter 29 | Quotes From Pages 351-362
+- p. 300: Chapter 30 | Quotes From Pages 363-372
+- p. 303: Chapter 31 | Quotes From Pages 373-378
+- p. 303: Chapter 32 | Quotes From Pages 379-382
+- p. 304: part of the body that is predisposed to illness.
+- p. 304: Chapter 33 | Quotes From Pages 383-392
+- p. 307: Chapter 34 | Quotes From Pages 393-400
+- p. 307: Chapter 35 | Quotes From Pages 401-404
+- p. 308: Chapter 36 | Quotes From Pages 405-12
+- p. 310: Chapter 37 | Quotes From Pages 13-412
+- p. 310: Chapter 38 | Quotes From Pages 413-416
+- p. 311: Chapter 39 | Quotes From Pages 419-426
+- p. 314: Chapter 40 | Quotes From Pages 427-436
+- p. 314: Chapter 41 | Quotes From Pages 437-446
+- p. 315: Chapter 42 | Quotes From Pages -450
+- p. 318: Chapter 43 | Quotes From Pages -454
+- p. 318: Chapter 44 | Quotes From Pages 455-470
+- p. 320: Chapter 45 | Quotes From Pages -478
+- p. 323: Chapter 46 | Quotes From Pages -482
+- p. 323: Chapter 47 | Quotes From Pages -490
+- p. 324: Chapter 48 | Quotes From Pages 491-496
+- p. 327: Chapter 49 | Quotes From Pages 497-502
+- p. 327: Chapter 50 | Quotes From Pages 503-510
+- p. 328: Chapter 51 | Quotes From Pages 511-516
+- p. 331: Chapter 52 | Quotes From Pages 517-532
+- p. 331: Chapter 53 | Quotes From Pages 533-542
+- p. 332: Chapter 54 | Quotes From Pages 543-556
+- p. 335: Chapter 55 | Quotes From Pages -562
+- p. 335: Chapter 56 | Quotes From Pages 565-566
+- p. 336: Chapter 57 | Quotes From Pages 567-578
+- p. 339: Chapter 58 | Quotes From Pages -592
+- p. 339: Chapter 59 | Quotes From Pages -606
+- p. 340: Chapter 60 | Quotes From Pages 607-618
+- p. 343: Chapter 61 | Quotes From Pages 619-622
+- p. 345: Chapter 1 | Introduction. A Brief Historical
+- p. 349: Chapter 2 | 1. The hierarchy of the cosmos| Q&A
+- p. 354: Chapter 3 | 2. The first five steps in learning
+- p. 360: Chapter 4 | 3. The planets : Their Names,
+- p. 364: Chapter 5 | 4. Classification : Benefic and Malefic|
+- p. 366: Chapter 6 | 5. Gender of the planets| Q&A
+- p. 372: Chapter 7 | 6. Sect of the planets| Q&A
+- p. 376: Chapter 8 | 7. Planetary Joys and Sect rejoicing|
+- p. 380: Chapter 9 | 8. Summary and Source Readings| Q&A
+- p. 386: Chapter 10 | 9. Zodiacal Signs| Q&A
+- p. 390: Chapter 11 | 10. Functions and Classifications of the
+- p. 393: Chapter 12 | 11. Zodiacal Signs as Configurations|
+- p. 400: Chapter 13 | 12. Signs and Residences of the Planets|
+- p. 404: Chapter 14 | 13. Planetary Reception| Q&A
+- p. 408: Chapter 15 | 14. The Exaltation Lords| Q&A
+- p. 414: Chapter 16 | 15. Triplicity Rulerships| Q&A
+- p. 418: Chapter 17 | 16. Bound Rulerships| Q&A
+- p. 423: Chapter 18 | 17. Decans| Q&A
+- p. 429: Chapter 19 | 18. The Judgement| Q&A
+- p. 433: Chapter 20 | 19. Summary and Source Readings|
+- p. 436: Chapter 21 | 20. Special Solar Considerations : An
+- p. 442: Chapter 22 | 21. The Synodic Solar Phase Cycle|
+- p. 446: Chapter 23 | 22. Planetary Speed, Direction, and
+- p. 450: Chapter 24 | 23. Visibility at the Horizon| Q&A
+- p. 456: Chapter 25 | 24. Planetary Phases| Q&A
+- p. 460: Chapter 26 | 25. Final Overview of the Solar Phase
+- p. 464: Chapter 27 | 26. The Synodic Cycle and the Minor
+- p. 470: Chapter 28 | 27. Summary and Source Readings|
+- p. 472: Chapter 29 | 28. Special Lunar Considerations|
+- p. 476: Chapter 30 | 29. The Lunar Phases| Q&A
+- p. 482: Chapter 31 | 30. Bonding and the Moon under the
+- p. 485: Chapter 32 | 31. Phases and Illnesses of the Moon|
+- p. 488: Chapter 33 | 32. Nodes, Bendings, Eclipses| Q&A
+- p. 494: Chapter 34 | 33. The Lot of Fortune : The Special
+- p. 497: Chapter 35 | 34. Zodiacal Releasing from the Lot of
+- p. 498: Chapter 36 | 35. The Prenatal Lunation| Q&A
+- p. 504: Chapter 37 | 36. Final Judgement of the Influence of
+- p. 508: Chapter 38 | 37. Summary and Source Readings|
+- p. 509: chapter?
+- p. 510: Chapter 39 | 38. Aspects : The Cosmic Dance of the
+- p. 516: Chapter 40 | 39. Whole Sign Aspects : Witness and
+- p. 520: Chapter 41 | 40. Interpretation of Whole Sign
+- p. 524: Chapter 42 | 41. Aspect Relations| Q&A
+- p. 530: Chapter 43 | 42. Bonification and Maltreatment|
+- p. 534: Chapter 44 | 43. Coming Together. Adherence,
+- p. 539: Chapter 45 | 44. Superior Aspects. Left- and
+- p. 545: Chapter 46 | 45. Overcoming and hurling Rays|
+- p. 548: Chapter 47 | 46. Maltreatment by Overcoming|
+- p. 553: Chapter 48 | 47. Maltreatment by striking with a
+- p. 558: Chapter 49 | 48. The Opposition| Q&A
+- p. 561: Chapter 50 | 49. Enclosure, Containment, and
+- p. 565: Chapter 51 | 50. Maltreatment by Domicile Lords
+- p. 569: Chapter 52 | 51. Final Judgement of a planet Based
+- p. 573: Chapter 53 | 52. Doruphoria : Spear-bearing
+- p. 578: Chapter 54 | 53. Sign-Based Sympathies and
+- p. 583: Chapter 55 | 54. Summary and Source Readings|
+- p. 587: Chapter 56 | 55. The Celestial Condition of the
+- p. 590: Chapter 57 | 56. Summary for final Synthesis| Q&A
+- p. 597: Chapter 58 | 57. Chart One : Jacqueline Kennedy
+- p. 602: Chapter 59 | 58. Chart Two : Pablo Picasso| Q&A
+- p. 606: Chapter 60 | 59. Final Evaluation of Planetary
+- p. 611: Chapter 61 | 60. Afterword| Q&A
+- p. 612: book, and what challenges did she face?
+- p. 614: book's publication through Rubedo Press. Recognizing these
+- p. 616: Chapter 1 | Introduction. A Brief Historical
+- p. 616: Chapter 2 | 1. The hierarchy of the cosmos| Quiz and
+- p. 617: Chapter 3 | 2. The first five steps in learning
+- p. 619: Chapter 4 | 3. The planets : Their Names,
+- p. 619: Chapter 5 | 4. Classification : Benefic and Malefic|
+- p. 619: Chapter 6 | 5. Gender of the planets| Quiz and Test
+- p. 622: Chapter 7 | 6. Sect of the planets| Quiz and Test
+- p. 622: Chapter 8 | 7. Planetary Joys and Sect rejoicing|
+- p. 622: Chapter 9 | 8. Summary and Source Readings| Quiz
+- p. 625: Chapter 10 | 9. Zodiacal Signs| Quiz and Test
+- p. 625: Chapter 11 | 10. Functions and Classifications of the
+- p. 625: Chapter 12 | 11. Zodiacal Signs as Configurations|
+- p. 628: Chapter 13 | 12. Signs and Residences of the Planets|
+- p. 628: Chapter 14 | 13. Planetary Reception| Quiz and Test
+- p. 628: Chapter 15 | 14. The Exaltation Lords| Quiz and
+- p. 631: Chapter 16 | 15. Triplicity Rulerships| Quiz and Test
+- p. 631: Chapter 17 | 16. Bound Rulerships| Quiz and Test
+- p. 631: Chapter 18 | 17. Decans| Quiz and Test
+- p. 634: Chapter 19 | 18. The Judgement| Quiz and Test
+- p. 634: Chapter 20 | 19. Summary and Source Readings|
+- p. 634: Chapter 21 | 20. Special Solar Considerations : An
+- p. 637: Chapter 22 | 21. The Synodic Solar Phase Cycle|
+- p. 637: Chapter 23 | 22. Planetary Speed, Direction, and
+- p. 638: Chapter 24 | 23. Visibility at the Horizon| Quiz and
+- p. 640: Chapter 25 | 24. Planetary Phases| Quiz and Test
+- p. 640: Chapter 26 | 25. Final Overview of the Solar Phase
+- p. 641: Chapter 27 | 26. The Synodic Cycle and the Minor
+- p. 643: Chapter 28 | 27. Summary and Source Readings|
+- p. 643: Chapter 29 | 28. Special Lunar Considerations| Quiz
+- p. 643: Chapter 30 | 29. The Lunar Phases| Quiz and Test
+- p. 646: Chapter 31 | 30. Bonding and the Moon under the
+- p. 646: Chapter 32 | 31. Phases and Illnesses of the Moon|
+- p. 646: Chapter 33 | 32. Nodes, Bendings, Eclipses| Quiz and
+- p. 649: Chapter 34 | 33. The Lot of Fortune : The Special
+- p. 649: Chapter 35 | 34. Zodiacal Releasing from the Lot of
+- p. 649: Chapter 36 | 35. The Prenatal Lunation| Quiz and
+- p. 652: Chapter 37 | 36. Final Judgement of the Influence of
+- p. 652: Chapter 38 | 37. Summary and Source Readings|
+- p. 652: Chapter 39 | 38. Aspects : The Cosmic Dance of the
+- p. 655: Chapter 40 | 39. Whole Sign Aspects : Witness and
+- p. 655: Chapter 41 | 40. Interpretation of Whole Sign
+- p. 656: Chapter 42 | 41. Aspect Relations| Quiz and Test
+- p. 658: Chapter 43 | 42. Bonification and Maltreatment|
+- p. 658: Chapter 44 | 43. Coming Together. Adherence,
+- p. 658: Chapter 45 | 44. Superior Aspects. Left- and
+- p. 661: Chapter 46 | 45. Overcoming and hurling Rays| Quiz
+- p. 661: Chapter 47 | 46. Maltreatment by Overcoming| Quiz
+- p. 661: Chapter 48 | 47. Maltreatment by striking with a
+- p. 664: Chapter 49 | 48. The Opposition| Quiz and Test
+- p. 664: Chapter 50 | 49. Enclosure, Containment, and
+- p. 664: Chapter 51 | 50. Maltreatment by Domicile Lords
+- p. 667: Chapter 52 | 51. Final Judgement of a planet Based
+- p. 667: Chapter 53 | 52. Doruphoria : Spear-bearing
+- p. 667: Chapter 54 | 53. Sign-Based Sympathies and
+- p. 670: Chapter 55 | 54. Summary and Source Readings|
+- p. 670: Chapter 56 | 55. The Celestial Condition of the
+- p. 670: chapter.
+- p. 670: Chapter 57 | 56. Summary for final Synthesis| Quiz
+- p. 673: Chapter 58 | 57. Chart One : Jacqueline Kennedy
+- p. 673: Chapter 59 | 58. Chart Two : Pablo Picasso| Quiz
+- p. 673: Chapter 60 | 59. Final Evaluation of Planetary
+- p. 674: chapter.
+- p. 676: Chapter 61 | 60. Afterword| Quiz and Test

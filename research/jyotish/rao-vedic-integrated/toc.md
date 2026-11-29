@@ -1,0 +1,213 @@
+# Vedic Astrology: An Integrated Approach
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: SAG AR PUBLICATIONS
+- p. 10: Part 1: Chart Analysis                        1
+- p. 10: Part 2: Dasa Analysis                        179
+- p. 11: Part 3: Transit Analysis                    273
+- p. 11: Part 4: Tajaka Analysis                     323
+- p. 11: Part 5: Special Topics                      367
+- p. 11: Part 6: Real-life Examples                  423
+- p. 12: Part 1: Chart
+- p. 15: Part 1: Chart Analysis                             5
+- p. 17: Part 1: Chart Analysis                             7
+- p. 19: Part 1: Chart Analysis                             9
+- p. 21: Part 1: Chart Analysis                        11
+- p. 23: Part 1: Chart Analysis                                    13
+- p. 25: Part 1: Chart Analysis                              15
+- p. 27: Part 1: Chart Analysis                              17
+- p. 31: Part 1: Chart Analysis                            21
+- p. 33: Part 1: Chart Analysis                               23
+- p. 35: Part 1: Chart Analysis                            25
+- p. 37: Part 1: Chart Analysis                                 27
+- p. 39: Part 1: Chart Analysis                              29
+- p. 41: Part 1: Chart Analysis                                31
+- p. 43: Part 1: Chart Analysis                                33
+- p. 45: Part 1: Chart Analysis                               35
+- p. 47: Part 1: Chart Analysis                           37
+- p. 49: Part 1: Chart Analysis                             39
+- p. 51: Part 1: Chart Analysis                            41
+- p. 55: Part 1: Chart Analysis                                45
+- p. 57: Part 1: Chart Analysis                               47
+- p. 59: Part 1: Chart Analysis                              49
+- p. 61: Part 1: Chart Analysis                            51
+- p. 63: Part 1: Chart Analysis                               53
+- p. 65: Part 1: Chart Analysis                             55
+- p. 67: Part 1: Chart Analysis                                57
+- p. 69: Part 1: Chart Analysis                              59
+- p. 71: Part 1: Chart Analysis                           61
+- p. 73: Part 1: Chart Analysis                                      63
+- p. 75: Part 1: Chart Analysis                                   65
+- p. 77: Part 1: Chart Analysis                                      67
+- p. 79: Part 1: Chart Analysis                                     69
+- p. 81: Part 1: Chart Analysis                          71
+- p. 85: Part 1: Chart Analysis                           75
+- p. 87: Part 1: Chart Analysis                            77
+- p. 89: Part 1: Chart Analysis                              79
+- p. 91: Part 1: Chart Analysis                             81
+- p. 93: Part 1: Chart Analysis                            83
+- p. 97: Part 1: Chart Analysis                             87
+- p. 99: Part 1: Chart Analysis                               89
+- p. 101: Part 1: Chart Analysis                            91
+- p. 103: Part 1: Chart Analysis                           93
+- p. 105: Part 1: Chart Analysis                                 95
+- p. 107: Part 1: Chart Analysis                             97
+- p. 109: Part 1: Chart Analysis                            99
+- p. 111: Part 1: Chart Analysis                            101
+- p. 113: Part 1: Chart Analysis                                  103
+- p. 115: Part 1: Chart Analysis                           105
+- p. 117: Part 1: Chart Analysis                                 107
+- p. 119: Part 1: Chart Analysis                            109
+- p. 121: Part 1: Chart Analysis                              111
+- p. 123: Part 1: Chart Analysis                             113
+- p. 125: Part 1: Chart Analysis                               115
+- p. 127: Part 1: Chart Analysis                             117
+- p. 129: Part 1: Chart Analysis                           119
+- p. 135: Part 1: Chart Analysis               125
+- p. 137: Part 1: Chart Analysis               127
+- p. 139: Part 1: Chart Analysis                             129
+- p. 141: Part 1: Chart Analysis                                   131
+- p. 143: Part 1: Chart Analysis                          133
+- p. 144: part "Transit Analysis".
+- p. 145: Part 1: Chart Analysis                            135
+- p. 147: Part 1: Chart Analysis                                  137
+- p. 149: Part 1: Chart Analysis                         13 9
+- p. 151: Part 1: Chart Analysis                       141
+- p. 153: Part 1: Chart Analysis                         143
+- p. 155: Part 1: Chart Analysis                        14 5
+- p. 157: Part 1: Chart Analysis                             14 7
+- p. 159: Part 1: Chart Analysis                             149
+- p. 161: Part 1: Chart Analysis                            151
+- p. 163: Part 1: Chart Analysis                          153
+- p. 167: Part 1: Chart Analysis                                 157
+- p. 169: Part 1: Chart Analysis                             159
+- p. 173: Part 1: Chart Analysis                           163
+- p. 175: Part 1: Chart Analysis                               165
+- p. 177: Part 1: Chart Analysis                           167
+- p. 179: Part 1: Chart Analysis                           169
+- p. 181: Part 1: Chart Analysis                             171
+- p. 183: Part 1: Chart Analysis                             173
+- p. 185: Part 1: Chart Analysis                             175
+- p. 187: Part 1: Chart Analysis                          177
+- p. 188: Part 2: Dasa Analysis
+- p. 191: Part 2: Dasa Analysis                           183
+- p. 193: Part 2: Dasa Analysis                               185
+- p. 195: Part 2: Dasa Analysis                          187
+- p. 197: Part 2: Dasa Analysis                          189
+- p. 199: Part 2: Dasa Analysis                             191
+- p. 201: Part 2: Dasa Analysis                              193
+- p. 205: Part 2: Dasa Analysis                             197
+- p. 207: Part 2: Dasa Analysis                               199
+- p. 209: Part 2: Dasa Analysis                          201
+- p. 211: Part 2: Dasa Analysis                              203
+- p. 213: Part 2: Dasa Analysis                            205
+- p. 215: Part 2: Dasa Analysis                              207
+- p. 217: Part 2: Dasa Analysis                           209
+- p. 219: Part 2: Dasa Analysis                          211
+- p. 221: Part 2: Dasa Analysis                            213
+- p. 222: NOTES:
+- p. 223: Part 2: Dasa Analysis                           215
+- p. 225: Part 2: Dasa Analysis                           217
+- p. 227: Part 2: Dasa Analysis                           219
+- p. 229: Part 2: Dasa Analysis                              221
+- p. 231: Part 2: Dasa Analysis                           223
+- p. 233: Part 2: Dasa Analysis                            225
+- p. 235: Part 2: Dasa Analysis                                   227
+- p. 237: Part 2: Dasa Analysis                           229
+- p. 238: chapter on special lagnas).
+- p. 239: Part 2: Dasa Analysis                            231
+- p. 241: Part 2: Dasa Analysis                       233
+- p. 243: Part 2: Dasa Analysis                           235
+- p. 245: Part 2: Dasa Analysis                            237
+- p. 249: Part 2: Dasa Analysis                             241
+- p. 251: Part 2: Dasa Analysis                                   243
+- p. 253: Part 2: Dasa Analysis                            245
+- p. 255: Part 2: Dasa Analysis                            247
+- p. 257: Part 2: Dasa Analysis                           249
+- p. 259: Part 2: Dasa Analysis                          251
+- p. 263: Part 2: Dasa Analysis                          255
+- p. 265: Part 2: Dasa Analysis                        257
+- p. 267: Part 2: Dasa Analysis                                 259
+- p. 269: Part 2: Dasa Analysis                                  261
+- p. 271: Part 2: Dasa Analysis                          263
+- p. 273: Part 2: Dasa Analysis                            265
+- p. 275: Part 2: Dasa Analysis                             267
+- p. 277: Part 2: Dasa Analysis                                 269
+- p. 279: Part 2: Dasa Analysis                             271
+- p. 281: Part 3: Transit Analysis
+- p. 284: Part 3: Transit Analysis                         277
+- p. 286: Part 3: Transit Analysis                        279
+- p. 288: Part 3: Transit Analysis                            281
+- p. 290: Part 3: Transit Analysis                           283
+- p. 292: Part 3: Transit Analysis                        285
+- p. 294: Part 3: Transit Analysis   287
+- p. 296: Part 3: Transit Analysis                        289
+- p. 298: Part 3: Transit Analysis                          291
+- p. 300: Part 3: Transit Analysis                          293
+- p. 302: Part. 3: Transit Analysis                      295
+- p. 304: Part 3: Transit Analysis                       297
+- p. 306: Part 3: Transit Analysis                         299
+- p. 308: Part 3: Transit Analysis                           301
+- p. 310: Part 3: Transit Analysis                          303
+- p. 312: Part 3: Transit Analysis   305
+- p. 314: Part 3: Transit Analysis                         307
+- p. 316: Part 3: Transit Analysis                      309
+- p. 318: Part 3: Transit Analysis                            311
+- p. 320: Part 3: Transit Analysis                           313
+- p. 324: Part 3: Transit Analysis                                 317
+- p. 326: Part 3: Transit Analysis                               319
+- p. 328: Part 3: Transit Analysis                                 321
+- p. 330: Part 4: Tajaka Analysis
+- p. 333: Part 4: Tajaka Analysis                                327
+- p. 341: Part 4: Tajaka Analysis                             335
+- p. 343: Part 4: Tajaka Analysis                            337
+- p. 345: Part 4: Tajaka Analysis                              339
+- p. 347: Part 4: Tajaka Analysis                           341
+- p. 349: Part 4: Tajaka Analysis                           343
+- p. 351: Part 4: Tajaka Analysis                           345
+- p. 353: Part 4: Tajaka Analysis                            347
+- p. 355: Part 4: Tajaka Analysis                        349
+- p. 357: Part 4: Tajaka Analysis                         351
+- p. 359: Part 4: Tajaka Analysis                                353
+- p. 361: Part 4: Tajaka Analysis                          355
+- p. 365: Part 4: Tajaka Analysis                        359
+- p. 369: Part 4: Tajaka Analysis                           363
+- p. 371: Part 4: Tajaka Analysis                         365
+- p. 373: Part 5: Special Topics
+- p. 373: chapter on rational thinking is included.
+- p. 373: chapter.
+- p. 376: Part 5: Special Topics                                  371
+- p. 378: Part 5: Special Topics                          373
+- p. 380: Part 5: Special Topics                           375
+- p. 382: Part 5: Special Topics                          377
+- p. 384: Part 5: Special Topics                           379
+- p. 386: Part 5: Special Topics                               381
+- p. 388: Part 5: Special Topics                            383
+- p. 390: Part 5: Special Topics                         385
+- p. 392: Part 5: Special Topics                           387
+- p. 394: Part 5: Special Topics                              389
+- p. 395: book, we are concerned with P(A|B). If A is a large composite of many
+- p. 396: Part 5: Special Topics                            391
+- p. 398: Part 5: Special Topics                           393
+- p. 400: Part 5: Special Topics                          395
+- p. 402: Part 5: Special Topics                           397
+- p. 404: Part 5: Special Topics                              399
+- p. 406: Part 5: Special Topics                          401
+- p. 408: Part 5: Special Topics                            403
+- p. 410: Part 5: Special Topics                        405
+- p. 412: Part 5: Special Topics                          407
+- p. 414: Part 5: Special Topics                          409
+- p. 416: Part 5: Special Topics                          411
+- p. 418: Part 5: Special Topics                                 413
+- p. 420: Part 5: Special Topics                              415
+- p. 422: Part 5: Special Topics                             417
+- p. 424: Part 5: Special Topics                            419
+- p. 428: Part 6: Real-life Examples
+- p. 430: Part 6: Real-life Examples                        425
+- p. 432: Part 6: Real-life Examples                         427
+- p. 434: Part 6: Real-life Examples                         429
+- p. 436: Part 6: Real-life Examples                       431
+- p. 438: Part 6: Real-life Examples                       433
+- p. 440: Part 6: Real-life Examples                         435
+- p. 442: Part 6: Real-life Examples                        437

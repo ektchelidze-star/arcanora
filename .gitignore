@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+# Dependencies and builds
+node_modules/
+.next/
+web/.data/
+*.log
+# Large or copyrighted material kept only on this computer
+books/
+research/**/text/
+research/**/text-decoded/
+tools/tessdata/
+# Local tool settings
+.claude/settings.local.json

@@ -1,0 +1,19 @@
+{
+  "id": "saravali-vol2",
+  "file": "Saravali+-+R+Santhanam+-+Vol-2.pdf",
+  "title": "Saravali, Vol. 2",
+  "author": "Kalyana Varma (trans. R. Santhanam)",
+  "published": "c. 10th c.; modern English translation",
+  "subject": "astrology",
+  "period": "classical Indian",
+  "tradition": "Jyotisha",
+  "language": "en",
+  "pages": 485,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-jyotish.md"
+  ],
+  "domain": "jyotish",
+  "researchFolder": "research/jyotish/saravali-vol2"
+}

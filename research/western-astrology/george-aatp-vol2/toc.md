@@ -1,0 +1,404 @@
+# Ancient Astrology in Theory and Practice, Vol. II: Delineating Planetary Meaning
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 3: ANCIENT ASTROLOGY
+- p. 3: IN THEORY AND PRACTICE
+- p. 4: RUBEDO PRESS
+- p. 4: SCRIBE SANGUINE QUIA SANGUIS SPIRITUS
+- p. 5: ANCIENT
+- p. 5: ASTROLOGY
+- p. 5: DEMETRA GEORGE
+- p. 5: VOLUME TWO
+- p. 5: DELINEATING PLANETARY MEANING
+- p. 5: RUBEDO
+- p. 7: CONTENTS
+- p. 7: VOLUME TWO
+- p. 8: 6S. THE FIFTH HOUSE                                               697
+- p. 8: 69. THE SIXTH HOUSE                                               711
+- p. 8: 70. THE SEVENTH HOUSE                                             725
+- p. 8: 71.    THE EIGHTH HOUSE                                           739
+- p. 8: 72. THE NINTH HOUSE                                               755
+- p. 9: PART EIGHT: INTERPRETING THE TWELVE
+- p. 13: PART TEN: GLOSSARY, SOURCES, BIBLIOGRAPHY                 1156
+- p. 15: LIST OF FIGURES
+- p. 16: LIST OF TABLES
+- p. 19: SYMBOLS AND ABBREVIATIONS
+- p. 19: USED IN THIS BOOK
+- p. 19: PLANETS                          SIGNS
+- p. 19: ASPECTS
+- p. 19: ABBREVIATIONS
+- p. 20: HISTORICAL NOTE
+- p. 21: ACKNOWLEDGMENTS
+- p. 23: I, HERMES
+- p. 23: THRICE POWERFUL
+- p. 23: INTERPRETER OF HEAVEN
+- p. 23: THE SACRED BOOK
+- p. 23: OF HERMES TO ASCLEPIUS
+- p. 25: PART SEVEN
+- p. 25: DOWN TO EARTH
+- p. 27: CHAPTER 61
+- p. 27: THE ASTROLOGICAL HOUSES
+- p. 27: THE NATIVITY PLACES EACH PERSON AT THE CENTER OF THE COSMOS
+- p. 28: 598                                       CHAPTER 61
+- p. 28: ORIGINS OF THE HOUSES
+- p. 29: DOWN TO EARTH                                        599
+- p. 29: THE NAMES OF THE HOUSES
+- p. 29: AND THE TOPICS THEY SIGNIFY
+- p. 30: 600                                                CHAPTER 61
+- p. 30: SETTING
+- p. 30: FIGURE 92.
+- p. 31: DOWN TO EARTH                                     601
+- p. 31: GREEK                      ENGLISH
+- p. 31: THE GREAT CIRCLES OF THE CELESTIAL SPHERE
+- p. 32: 602                               CHAPTER 61
+- p. 32: ZENITH
+- p. 32: NADIR
+- p. 32: FIGURE 93. THE GREAT CIRCLES OF THE CELESTIAL SPHERE
+- p. 32: FIGURE 94. THE ECLIPTIC
+- p. 33: DOWN TO EARTH                                 603
+- p. 33: HOUSE SYSTEMS
+- p. 34: 604                                   CHAPTER 61
+- p. 34: FIGURE 95. CHART OF MARIA VON TRAPP
+- p. 34: IN THE WHOLE-SIGN HOUSE SYSTEM
+- p. 35: DOWN TO EARTH                                        605
+- p. 35: FIGURE 96. CHART OF MARIA
+- p. 35: FIGURE 97. CHART OF MARIA
+- p. 35: VON TRAPP: PORPHYRY HOUSES
+- p. 37: DOWN TO EARTH                                  607
+- p. 39: CHAPTER 62
+- p. 39: OF THE HOUSES
+- p. 39: HOUSES CAN BE CLASSIFIED IN VARIOUS WAYS ACCORDING TO THEIR
+- p. 40: 610                                   CHAPTER 62
+- p. 40: THE RELATIVE ANGULARITY OF THE HOUSES
+- p. 41: CLASSIFICATIONS OF THE HOUSES                            611
+- p. 41: FIGURE 98. ANGULARITY OF THE HOUSES
+- p. 42: 612                                    CHAPTER 62
+- p. 42: ANGULAR HOUSES
+- p. 43: CLASSIFICATIONS OF THE HOUSES                           613
+- p. 43: FOUR DIRECTIONS, FOUR WINDS
+- p. 44: 614                                       CHAPTER 62
+- p. 45: CLASSIFICATIONS OF THE HOUSES                               615
+- p. 45: FIGURE 99. ANGULAR VERSUS
+- p. 45: NON-ANGULAR HOUSES
+- p. 45: SUCCEDENT HOUSES, CADENT HOUSES,
+- p. 45: AND THE ANGULAR TRIADS
+- p. 46: 616                                       CHAPTER 62
+- p. 46: FIGURE 100. ANGULAR TRIADS
+- p. 47: CLASSIFICATIONS OF THE HOUSES                             617
+- p. 48: 618                                      CHAPTER 61
+- p. 49: CLASSIFICATIONS OF THE HOUSES                                  619
+- p. 49: FIGURE 1O1. CADENT PLANET ENERGIZED BY
+- p. 49: TRINE WITH AN ANGULAR PLANET
+- p. 50: 620                                        CHAPTER 62
+- p. 51: CLASSIFICATIONS OF THE HOUSES                                     621
+- p. 51: THE RELATIVE FAVORABILITY OF THE HOUSES
+- p. 52: 622                                      CHAPTER 62
+- p. 52: FIGURE 102. FAVORABLE AND UNFAVORABLE
+- p. 53: CLASSIFICATIONS OF THE HOUSES                                623
+- p. 53: ANGULARITY AND FAVORABILITY IN QUADRANT
+- p. 53: AND EQUAL HOUSE DIVISIONS
+- p. 54: 624                                       CHAPTER 62
+- p. 55: CLASSIFICATIONS OF THE HOUSES                            625
+- p. 55: THE HOUSES AND CHRONOLOGICAL AGES
+- p. 56: 626                                       CHAPTER 62
+- p. 57: CLASSIFICATIONS OF THE HOUSES                                  627
+- p. 57: DEATH
+- p. 58: 628                                    CHAPTER 62
+- p. 58: JOYS OF THE HOUSES
+- p. 59: CLASSIFICATIONS OF THE HOUSES                              629
+- p. 59: FIGURE 106. THE PLANETARY JOYS OF THE HOUSES
+- p. 60: 630                                        CHAPTER 62
+- p. 61: CLASSIFICATIONS OF THE HOUSES                                631
+- p. 62: 632                                  CHAPTER 62
+- p. 63: CLASSIFICATIONS OF THE HOUSES                            633
+- p. 64: 634                               CHAPTER 62
+- p. 65: CLASSIFICATIONS OF THE HOUSES                             635
+- p. 65: DERIVED HOUSES
+- p. 66: 636                                   CHAPTER 62
+- p. 67: CLASSIFICATIONS OF THE HOUSES                             637
+- p. 68: 638                                 CHAPTER 62
+- p. 69: CHAPTER 63
+- p. 69: WE NOW TURN TO A DISCUSSION OF THE COMPOSITE MEANINGS OF EACH
+- p. 70: 640                                CHAPTER 63
+- p. 70: A NOTE ON SOURCES
+- p. 71: TOPICS OF THE HOUSES                                       641
+- p. 73: CHAPTER 64
+- p. 73: RHETORIUS BEGAN HIS DISCUSSION OF THE HOUSES NOT WITH THE FIRST
+- p. 74: 644                                 CHAPTER 64
+- p. 75: THE FIRST HOUSE                               645
+- p. 76: 646                                 CHAPTER 64
+- p. 77: THE FIRST HOUSE                     647
+- p. 78: 648                                 CHAPTER 64
+- p. 79: THE FIRST HOUSE                                     649
+- p. 80: 650                                CHAPTER 64
+- p. 80: Book of Astronomy 2.3.5
+- p. 81: THE FIRST HOUSE                                      651
+- p. 82: 652                                  CHAPTER 64
+- p. 83: THE FIRST HOUSE                                    653
+- p. 85: CHAPTER 65
+- p. 85: THE SECOND HOUSE HAS COMPLEX AND CONTRADICTORY IMPLICATIONS
+- p. 86: 656                               CHAPTER 65
+- p. 86: FOLLOW THE MONEY
+- p. 87: THE SECOND HOUSE                                 657
+- p. 88: 658                                CHAPTER 65
+- p. 89: THE SECOND HOUSE                                  659
+- p. 91: THE SECOND HOUSE                                    661
+- p. 92: 662                                 CHAPTER 65
+- p. 93: THE SECOND HOUSE                                    663
+- p. 94: 664                                   CHAPTER 65
+- p. 95: THE SECOND HOUSE                                    665
+- p. 96: 666                                CHAPTER 65
+- p. 97: CHAPTER 66
+- p. 97: THE ROMAN ASTROLOGER-POET MANILIUS DESCRIBED THE THIRD HOUSE
+- p. 98: 668                                   CHAPTER 66
+- p. 99: THE THIRD HOUSE                              669
+- p. 100: 670                                       CHAPTER 66
+- p. 101: THE THIRD HOUSE                              671
+- p. 102: 672                                CHAPTER 66
+- p. 103: THE THIRD HOUSE                               673
+- p. 104: 674                            CHAPTER 66
+- p. 105: THE THIRD HOUSE                                    675
+- p. 106: 676                                      CHAPTER 66
+- p. 108: 678                                 CHAPTER 66
+- p. 109: THE THIRD HOUSE                                      679
+- p. 111: THE THIRD HOUSE                                   681
+- p. 113: CHAPTER 67
+- p. 113: THE FOURTH HOUSE REPRESENTS THE FOUNDATION THAT STANDS UNDER
+- p. 114: 684                                    CHAPTER 67
+- p. 115: THE FOURTH HOUSE                               685
+- p. 116: 686                                CHAPTER 67
+- p. 117: THE FOURTH HOUSE                               687
+- p. 118: 688                            CHAPTER 67
+- p. 119: THE FOURTH HOUSE                                   689
+- p. 121: THE FOURTH HOUSE                                       691
+- p. 122: 692                                 CHAPTER 67
+- p. 123: THE FOURTH HOUSE                                     693
+- p. 124: 694                                CHAPTER 67
+- p. 125: THE FOURTH HOUSE                                   695
+- p. 127: CHAPTER 68
+- p. 127: THE PRIMARY SIGNIFICATIONS OF THE FIFTH HOUSE ARISE FROM THE
+- p. 128: 698                                CHAPTER 68
+- p. 129: THE FIFTH HOUSE                                      699
+- p. 130: 700                                  CHAPTER 68
+- p. 131: THE FIFTH HOUSE                                  701
+- p. 132: 702                                    CHAPTER 68
+- p. 133: THE FIFTH HOUSE                                   703
+- p. 134: 704                                 CHAPTER 68
+- p. 135: THE FIFTH HOUSE                                      705
+- p. 136: 70 6                                CHAPTER 68
+- p. 138: 708                                   CHAPTER 68
+- p. 139: THE FIFTH HOUSE                                     709
+- p. 141: CHAPTER 69
+- p. 141: BAD FORTUNE IS THE NAME GIVEN TO THE SIXTH HOUSE WHERE MARS,
+- p. 142: 712                                  CHAPTER 69
+- p. 143: THE SIXTH HOUSE                                 713
+- p. 144: 7M                                  CHAPTER 69
+- p. 145: THE SIXTH HOUSE                                  715
+- p. 146: 716                                  CHAPTER 69
+- p. 147: THE SIXTH HOUSE                                 717
+- p. 148: 718                                 CHAPTER 69
+- p. 149: THE SIXTH HOUSE                                      719
+- p. 150: 720                                CHAPTER 69
+- p. 151: THE SIXTH HOUSE                                        721
+- p. 152: 722                                   CHAPTER 69
+- p. 153: THE SIXTH HOUSE                                       723
+- p. 154: 724                                   CHAPTER 69
+- p. 155: CHAPTER 70
+- p. 155: THE NAMES OF EACH ANGULAR HOUSE ARE BASED UPON THE LOCATION
+- p. 156: 726                                   CHAPTER 70
+- p. 157: THE SEVENTH HOUSE                             727
+- p. 158: 728                               CHAPTER 70
+- p. 159: THE SEVENTH HOUSE                                729
+- p. 160: 730                               CHAPTER 70
+- p. 161: THE SEVENTH HOUSE                                     731
+- p. 162: 732                                CHAPTER 70
+- p. 163: THE SEVENTH HOUSE                                      733
+- p. 164: 734                                CHAPTER 70
+- p. 165: THE SEVENTH HOUSE                                     735
+- p. 166: 736                                    CHAPTER 70
+- p. 167: THE SEVENTH HOUSE                                        737
+- p. 168: 738                                   CHAPTER 70
+- p. 169: CHAPTER 71
+- p. 170: 740                                   CHAPTER 71
+- p. 171: THE EIGHTH HOUSE                                  741
+- p. 172: 742                                 CHAPTER 71
+- p. 173: THE EIGHTH HOUSE                               743
+- p. 174: 744                                    CHAPTER 71
+- p. 175: THE EIGHTH HOUSE                                   745
+- p. 176: 746                            CHAPTER 71
+- p. 177: THE EIGHTH HOUSE                                   747
+- p. 178: 748                                   CHAPTER 71
+- p. 179: THE EIGHTH HOUSE                                         749
+- p. 180: 750                                  CHAPTER 71
+- p. 181: THE EIGHTH HOUSE                                        751
+- p. 182: 752                                  CHAPTER 71
+- p. 183: THE EIGHTH HOUSE                                         753
+- p. 185: CHAPTER 72
+- p. 186: 756                                CHAPTER 72
+- p. 187: THE NINTH HOUSE                              757
+- p. 188: 758                                CHAPTER 72
+- p. 189: THE NINTH HOUSE
+- p. 191: THE NINTH HOUSE                                          761
+- p. 192: 762                                  CHAPTER 72
+- p. 193: THE NINTH HOUSE                                      763
+- p. 194: 764                                     CHAPTER 72
+- p. 195: THE NINTH HOUSE                                     765
+- p. 196: 766                                    CHAPTER 72
+- p. 197: THE NINTH HOUSE                                      767
+- p. 198: 768                                CHAPTER 72
+- p. 199: CHAPTER 73
+- p. 199: THE TENTH HOUSE RECEIVES THE NAME MIDHEAVEN BECAUSE IT SPANS
+- p. 200: 770                                  CHAPTER 73
+- p. 201: THE TENTH HOUSE                                    771
+- p. 202: 772                                    CHAPTER 73
+- p. 203: THE TENTH HOUSE                                773
+- p. 204: 774                            CHAPTER 73
+- p. 205: THE TENTH HOUSE                                     775
+- p. 206: 776                               CHAPTER 73
+- p. 207: THE TENTH HOUSE                                       777
+- p. 208: 778                                 CHAPTER 73
+- p. 209: THE TENTH HOUSE                                      779
+- p. 211: THE TENTH HOUSE                                    781
+- p. 212: 7S2                                CHAPTER 73
+- p. 213: CHAPTER 74
+- p. 214: 784                               CHAPTER 74
+- p. 215: THE ELEVENTH HOUSE                                 785
+- p. 216: 786                                   CHAPTER 74
+- p. 217: THE ELEVENTH HOUSE                                 787
+- p. 218: 788                            CHAPTER 74
+- p. 219: THE ELEVENTH HOUSE                                     789
+- p. 220: 790                                    CHAPTER 74
+- p. 221: THE ELEVENTH HOUSE                                        791
+- p. 221: Book of Astronomy 2.3.5
+- p. 222: 792                                  CHAPTER 74
+- p. 223: THE ELEVENTH HOUSE                                     793
+- p. 224: 794                                 CHAPTER 74
+- p. 225: THE ELEVENTH HOUSE                                    795
+- p. 227: CHAPTER 75
+- p. 228: 798                                CHAPTER 75
+- p. 229: THE TWELFTH HOUSE                                      799
+- p. 231: THE TWELFTH HOUSE                                  801
+- p. 232: 802                                CHAPTER 75
+- p. 233: THE TWELFTH HOUSE                                 803
+- p. 234: 804                            CHAPTER 75
+- p. 235: THE TWELFTH HOUSE                                 805
+- p. 237: THE TWELFTH HOUSE                                         807
+- p. 239: THE TWELFTH HOUSE                                       809
+- p. 240: 810                                 CHAPTER 75
+- p. 241: THE TWELFTH HOUSE                                        811
+- p. 242: 812                                 CHAPTER 75
+- p. 243: CHAPTER 76
+- p. 243: AND SOURCE READINGS
+- p. 243: BEFORE WE CONCLUDE, LET US REVISIT THE MEANINGS OF THE HOUSES
+- p. 244: 814                                    CHAPTER 76
+- p. 244: FIRST HOUSE                                SEVENTH HOUSE
+- p. 244: SECOND HOUSE                               EIGHTH HOUSE
+- p. 244: THIRD HOUSE                                 NINTH HOUSE
+- p. 245: SUMMARY                                  815
+- p. 245: FOURTH HOUSE                           TENTH HOUSE
+- p. 245: FIFTH HOUSE                            ELEVENTH HOUSE
+- p. 245: SIXTH HOUSE                            TWELFTH HOUSE
+- p. 246: 816                                 CHAPTER 76
+- p. 246: CONCLUSION
+- p. 247: SUMMARY                                        817
+- p. 247: PRIMARY SOURCE READINGS
+- p. 247: FOR PART SEVEN: THE TWELVE HOUSES
+- p. 251: PART EIGHT
+- p. 251: INTERPRETING THE TWELVE
+- p. 251: TOPICS OF LIFE
+- p. 255: CHAPTER 77
+- p. 255: GUIDELINES
+- p. 256: 826                               CHAPTER 77
+- p. 257: PLACING THE PLANETS IN THE HOUSES                         827
+- p. 259: CHAPTER 78
+- p. 259: ANGULARITY, FAVORABILITY, WITNESSING
+- p. 259: STEP ONE: THE CONDITION OF THE HOUSE
+- p. 260: 830                                   CHAPTER 78
+- p. 261: NATURE AND CONDITION OF THE HOUSE                                831
+- p. 262: 832                               CHAPTER 78
+- p. 262: CHART I
+- p. 263: NATURE AND CONDITION OF THE HOUSE                           833
+- p. 263: CHART II
+- p. 264: 834                                CHAPTER 78
+- p. 265: NATURE AND CONDITION OF THE HOUSE                            835
+- p. 265: EXERCISE 40
+- p. 265: EVALUATING THE CONDITION OF A HOUSE
+- p. 266: 836                               CHAPTER 78
+- p. 266: STRENGTH       WITNESSING     REJOICING        JUDGMENT
+- p. 266: 1ST HOUSE
+- p. 266: 2ND HOUSE
+- p. 266: 3RD HOUSE
+- p. 266: 4TH HOUSE
+- p. 266: 5TH HOUSE
+- p. 267: NATURE AND CONDITION OF THE HOUSE                       837
+- p. 267: STRENGTH       WITNESSING     REJOICING        JUDGMENT
+- p. 267: 7TH HOUSE
+- p. 267: 9TH HOUSE
+- p. 267: 1OTH HOUSE
+- p. 267: 11TH HOUSE
+- p. 267: 12TH HOUSE
+- p. 268: 838                                CHAPTER 78
+- p. 268: REFLECTION AND ANALYSIS
+- p. 269: NATURE AND CONDITION OF THE HOUSE   839
+- p. 269: 2ND HOUSE:
+- p. 269: 3RD HOUSE:
+- p. 269: 4TH HOUSE:
+- p. 269: 5TH HOUSE:
+- p. 269: 10TH HOUSE:
+- p. 271: CHAPTER 79
+- p. 271: STEP TWO: THE CONDITION OF THE PLANET
+- p. 272: 842                                 CHAPTER 79
+- p. 273: DELINEATING A PLANET IN A HOUSE                        843
+- p. 273: CHARACTERISTICS
+- p. 273: A PLANET’S NATURE AND CONDITION DETERMINE THE POSITIVE OR
+- p. 273: NEGATIVE EXPRESSIONS OF ITS RANGE OF SIGNIFICATIONS
+- p. 274: 844                                CHAPTER 79
+- p. 275: DELINEATING A PLANET IN A HOUSE                              845
+- p. 276: 846                                CHAPTER 79
+- p. 276: HOUSE           CATIONS          ACTERISTICS
+- p. 277: DELINEATING A PLANET IN A HOUSE                        847
+- p. 277: CHART II
+- p. 278: 848                                CHAPTER 79
+- p. 278: HOUSE            CATIONS         ACTERISTICS
+- p. 279: DELINEATING A PLANET IN A HOUSE                          849
+- p. 279: EXERCISE 41
+- p. 279: DELINEATING A PLANET WITH ITS CONDITION IN A HOUSE
+- p. 280: 850                               CHAPTER 79
+- p. 281: DELINEATING A PLANET IN A HOUSE   851
+- p. 281: JUPITER
+- p. 281: SATURN
+- p. 282: 852                             CHAPTER 79
+- p. 282: MERCURY
+- p. 282: THE MOON
+- p. 283: DELINEATING A PLANET IN A HOUSE   853
+- p. 283: VENUS
+- p. 283: MARS
+- p. 284: 854                                  CHAPTER 79
+- p. 284: REFLECTION AND ANALYSIS
+- p. 285: CHAPTER 80
+- p. 285: STEP THREE: INTEGRATING PLANETARY RULERSHIPS
+- p. 285: IN THE PREVIOUS SECTION WE SAW HOW A PLANET, IN ACCORDANCE WITH
+- p. 286: 856                                 CHAPTER 80
+- p. 286: FIGURE 107. THE CONDITION OF
+- p. 286: THE HOUSE LORD
+- p. 287: PLANETS AND HOUSE RULERSHIPS                            857
+- p. 287: TEMPLATE FOR PLANETARY RULERS OF THE HOUSES
+- p. 288: 858                                  CHAPTER 80
+- p. 289: PLANETS AND HOUSE RULERSHIPS                            859
+- p. 289: CHART I: SCORPIO-RISING TEMPLATE
+- p. 290: CHART IE LEO-RISING TEMPLATE
+- p. 291: PLANETS AND HOUSE RULERSHIPS                           861
+- p. 292: 862                                 CHAPTER 80
+- p. 292: EXERCISE 42
+- p. 292: THE SUN RULES LEO
+- p. 292: JUPITER RULES SAGITTARIUS AND PISCES
+- p. 293: PLANETS AND HOUSE RULERSHIPS                       863
+- p. 293: SATURN RULES CAPRICORN AND AQUARIUS
+- p. 293: MERCURY RULES GEMINI AND VIRGO
+- p. 294: 864                                 CHAPTER 80
+- p. 294: THE MOON RULES CANCER
+- p. 294: VENUS RULES TAURUS AND LIBRA
+- p. 295: PLANETS AND HOUSE RULERSHIPS                           865
+- p. 295: MARS RULES ARIES AND SCORPIO
+- p. 295: REFLECTION AND ANALYSIS

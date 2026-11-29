@@ -1,0 +1,20 @@
+{
+  "id": "ibn-ezra-introductions",
+  "file": "abraham-ibn-ezras-introductions-to-astrologypdf.pdf",
+  "title": "Abraham Ibn Ezra's Introductions to Astrology (Beginning of Wisdom; Book of Judgments of the Signs)",
+  "author": "Abraham ibn Ezra",
+  "published": "12th c.; modern English translation",
+  "subject": "astrology",
+  "period": "medieval",
+  "tradition": "Western traditional (Hellenistic-Arabic-Hebrew)",
+  "language": "en",
+  "pages": 836,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-western.md",
+    "knowledge/astrology-synthesis.md"
+  ],
+  "domain": "western-astrology",
+  "researchFolder": "research/western-astrology/ibn-ezra-introductions"
+}

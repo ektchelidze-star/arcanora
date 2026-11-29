@@ -1,0 +1,19 @@
+{
+  "id": "dee-monas",
+  "file": "dr-john-dee-monas-hieroglyphica_compress.pdf",
+  "title": "Monas Hieroglyphica",
+  "author": "John Dee",
+  "published": "1564",
+  "subject": "hermeticism",
+  "period": "Renaissance",
+  "tradition": "Hermetic",
+  "language": "la/en",
+  "pages": 107,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/dee-monas"
+}

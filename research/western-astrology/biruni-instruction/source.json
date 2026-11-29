@@ -1,0 +1,19 @@
+{
+  "id": "biruni-instruction",
+  "file": "ilide.info-arab-biruni-v4-the-book-of-instruction-on-the-elements-of-the-art-of-astrology-w-pr_eef40469d6b3d8c9457fd4aeb2beb83e.pdf",
+  "title": "The Book of Instruction in the Elements of the Art of Astrology (excerpt, 49 pp.)",
+  "author": "al-Biruni",
+  "published": "1029; R. Ramsay Wright translation (1934)",
+  "subject": "astrology",
+  "period": "medieval",
+  "tradition": "Western traditional (Arabic)",
+  "language": "en",
+  "pages": 49,
+  "textLayer": "scan",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-western.md"
+  ],
+  "domain": "western-astrology",
+  "researchFolder": "research/western-astrology/biruni-instruction"
+}

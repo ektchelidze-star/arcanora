@@ -1,0 +1,193 @@
+# Ashtakavarga
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: ASHTAKAVARGA
+- p. 1: CHANDULAL SAKARALAL PATEL, B. A.
+- p. 1: BOMBAY 2
+- p. 3: FOREWORD
+- p. 7: YESHWANT K. PRADHAN
+- p. 8: AUTHORS' NOTE
+- p. 9: chapter on Ashtakavarga from the manuscript of the Brihatyavana-
+- p. 9: C. S. PATEL.
+- p. 9: C. A. S. AIYAR.
+- p. 10: PROLOGUE
+- p. 11: NATAL ASTROLOGY
+- p. 13: JUDGMENT OF THE HOROSCOPE.
+- p. 16: part is calculated for the untraversed portion in the Navamsa oc-
+- p. 16: part corresponding to the untraversed portion in the Nakshatra
+- p. 26: XXVI
+- p. 31: POSTSCRIPT
+- p. 32: VIII   4   3    4    6      5     6   3                           31
+- p. 32: IMPORTANT EVENTS
+- p. 35: CONTENTS
+- p. 35: V   PR AST ARASIIT AKAVARGA AND
+- p. 36: ASHTAKAVARGA
+- p. 37: CHAPTER I
+- p. 37: INTRODUCING THE SUBJECT
+- p. 38: 4                                                      CHAP. I
+- p. 43: CHAPTER II
+- p. 43: METHOD OF COMPUTING ASHTAKAVARGA
+- p. 44: 10                                                       CHAP. II
+- p. 45: ASHTAKAVARGA                                         11
+- p. 47: ASHTAKAVARGA                                    13
+- p. 54: 20                                                           CHAP. II
+- p. 57: ASHTAKAVARGA                                                   23
+- p. 63: ASHTAKAVARGA                        29
+- p. 65: ASHTAKAVARGA                           31
+- p. 68: 34                                                         CHAP. II
+- p. 70: CHAP 11
+- p. 71: CHAPTER III
+- p. 75: ASHTAKAVARGA                                   41
+- p. 77: ASHTAKAVARGA                                 43
+- p. 78: DEFINITIONS.
+- p. 79: ASHT AKAVARGA                              45
+- p. 81: ASHTAKAVARGA                                          47
+- p. 82: CHAPTER IV
+- p. 82: BHAVA AND BINDU PHALA
+- p. 84: 50                                                   CHAP. IV
+- p. 86: 52                                                    CHAP, VI
+- p. 88: 54                                                       CHAP. IV
+- p. 90: 56                                                       CHAP. IV
+- p. 92: 58                                                       CHAP. IV
+- p. 93: ASHTAKAVARGA                        59
+- p. 94: CHAPTER V
+- p. 94: PR AST ARASHT AKA V ARG A           AND
+- p. 94: SARVACHANCHACHAKRA.
+- p. 96: 62                                                     CHAP. V
+- p. 97: part of that bhava) and similarly make 4 equal parts from Bhava*
+- p. 98: 64                                                       CHAP. V
+- p. 98: SARVACHANCHACHAKRA
+- p. 100: ASHTAKAVARGA                          65
+- p. 101: 66                                                      CHAP. V
+- p. 103: 68                                                    CHAP. V
+- p. 105: 70                                                  CHAP, V
+- p. 106: CHAPTER VI
+- p. 106: ASHTAKAVARGA OF THE SUN
+- p. 107: 72                                                   CHAP. VI
+- p. 109: 74                                                    CHAP. VI
+- p. 111: 76                                                  CHAP. VI
+- p. 115: 80                                                      CHAP. VI
+- p. 117: CHAPTER VII
+- p. 117: ASHTAKAVARGA           OF       THE MOON
+- p. 121: 86                                                   CHAP. VII
+- p. 125: 90                                                    CHAP. VII
+- p. 126: CHAPTER VIII
+- p. 126: ASHTAKAVARGA OF MARS
+- p. 129: IUII
+- p. 131: 96                                                CHAP. VIII
+- p. 132: ASHTAKAVARGA                         97
+- p. 133: 98                                                       CHAP, VIII
+- p. 135: CHAPTER IX
+- p. 135: ASHTAKAVARGA              OF   MERCURY
+- p. 137: 102                                                       CHAP. IX
+- p. 139: 104                                                    CHAP. IX
+- p. 142: ASHTAKAVARGA                          107
+- p. 143: 108                                                    CHAP. IX
+- p. 145: CHAPTER X
+- p. 145: ASHTAKAVARGA OF JUPITER
+- p. 147: 112                                                    CHAP. X
+- p. 149: 114                                                      CHAP. X
+- p. 149: Chapter II, verse 8) and character and nature according to
+- p. 150: Chapter II, should be followed to ascertain the donors of the
+- p. 151: 116                                                       CHAP. X
+- p. 155: 120                                                   CHAP. X
+- p. 157: 122                                                       CHAP. X
+- p. 159: 124                                                      CHAP. X
+- p. 161: 126                                                       CHAP. X
+- p. 163: 128                                                 CHAP. X
+- p. 165: 130                                                         CHAP. X
+- p. 167: 132                                                 CHAP. X
+- p. 168: ASHTAKAVARGA                          133
+- p. 169: CHAPTER XI
+- p. 169: ASHTAKAVARGA OF VENUS
+- p. 171: 136                                                  CHAP. XI
+- p. 173: CHAP. XI
+- p. 175: 140                                                     CHAP. XI
+- p. 177: CHAP. XI
+- p. 178: AS HTAKAVARGA                       143
+- p. 181: 146                                                   CHAP. XI
+- p. 183: CHAPTER XII
+- p. 183: ASHTAKAVARGA OF SATURN
+- p. 185: CHAP. XII
+- p. 189: 154                                              CHAP. XII
+- p. 190: ASHTAKAVARGA                      155
+- p. 191: CHAP. XII
+- p. 194: CHAPTER XIII
+- p. 194: MISCELLANEOUS MATTERS
+- p. 195: 160                                               CHAP. XIII
+- p. 203: 168                                                 CHAP. XIII
+- p. 204: NAVAMSA MULTIPLICATION METHOD.
+- p. 207: CHAPTER XIV
+- p. 207: S AMUD A Y ASHT AK AVARGA
+- p. 212: I 4-11                   ASHTAKAVARGA                    177
+- p. 212: IIUII
+- p. 215: 180                                                       CHAP. XIV
+- p. 217: 182                                                   CHAP. XIV
+- p. 223: 188                                               CHAP. XIV
+- p. 224: JRRJ II   II
+- p. 225: 190                                               CHAP. XIV
+- p. 226: part of the life one may undergo royal displeasure such as
+- p. 227: 192                                                        CHAP. XIV
+- p. 229: 194                                                   CHAP. XIV
+- p. 231: 196                                                      CHAP. XIV
+- p. 233: 198                                                      CHAP. XIV
+- p. 235: 200                                                      CHAP. XIV
+- p. 238: ASHT AK AVARG A                   203-
+- p. 240: ASHTAKAVARGA                           205
+- p. 241: 205                                                 CHAP. XIV
+- p. 242: ASHT AK AVARGA                     207
+- p. 243: CHAPTER XV
+- p. 243: AYUS AND DASAS
+- p. 245: 210                                                   CHAP. XV
+- p. 247: 212                                                     CHAP. XV
+- p. 251: 216                                                     CHAP. XV
+- p. 253: 218                                                      CHAP. XV
+- p. 257: 222                                                  CHAP. XV
+- p. 259: 224                                                    CHAP. XV
+- p. 261: 226                                                     CHAP. XV
+- p. 263: 228                                                 CHAP. XV
+- p. 265: IIHV II
+- p. 267: CHAPTER XVI
+- p. 271: 236                                                   CHAP. XVI
+- p. 273: 238                                                     CHAP. XVI
+- p. 274: . 29-40             ASHT AKAVARGA                         239
+- p. 275: 240                                                      CHAP, XVI
+- p. 277: 242                                                         CHAP. XVI
+- p. 281: 246                                                CHAP. XVI
+- p. 283: 248                                                   CHAP. XVI
+- p. 285: 250                                                   CHAP. XVI
+- p. 289: 254                                               CHAP. XVI
+- p. 291: 256                                                   CHAP. XVI
+- p. 295: 260                                                    CHAP. XVI
+- p. 301: 266                                                    CHAP. XVI
+- p. 302: CHAPTER XVII
+- p. 302: EFFECTS ARISING FROM PLANETARY POSITIONS
+- p. 302: AT BIRTH
+- p. 303: 268                                              CHAP. XVII
+- p. 305: 270                                                CHAP. XVII
+- p. 319: 284                                                      CHAP. XVII
+- p. 323: 288                                                    CHAP. XVII
+- p. 324: APPENDICES
+- p. 334: B. THE ANTARDASA PERIODS OF THE VARIOUS NAKSHATRA DASAS
+- p. 335: XIII-22 R
+- p. 336: XIV-67 R                                   XVII-23
+- p. 336: XVII-55
+- p. 337: XVI-137                                    XVII-56
+- p. 339: XVII-74
+- p. 339: XVII-2
+- p. 340: XVI-62                                XVII-77
+- p. 340: XVII-58
+- p. 341: VIII-9                             XVII-43
+- p. 341: IX-4                             VIII-7 R
+- p. 342: VIII-13R                                 XII-8 R
+- p. 343: XI-5                          XVII-33
+- p. 346: VI-1                               XVJI-20
+- p. 346: 11-22                               XVII-16
+- p. 347: -                         XVII-70
+- p. 348: INDEX
+- p. 353: XIII-4.
+- p. 353: book in preparation of A.V. Chart     prosperity — After 40th year —
+- p. 357: BIBLIOGRAPHY
+- p. 360: GLOSSARY
+- p. 363: ERRATA

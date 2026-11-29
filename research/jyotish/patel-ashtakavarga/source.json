@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "period": "modern",
+  "id": "patel-ashtakavarga",
+  "file": "VEDIC ASTROLOGY/Ashtakavarga_C.S. Patel_1957 ed.pdf",
+  "title": "Ashtakavarga",
+  "author": "C. S. Patel",
+  "published": "1957 ed. (per file name; TO VERIFY)",
+  "techniques": [
+    "ashtakavarga"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 366,
+  "textLayer": "text",
+  "researchFolder": "research/jyotish/patel-ashtakavarga"
+}

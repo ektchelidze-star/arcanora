@@ -1,0 +1,19 @@
+{
+  "id": "brihat-jataka",
+  "file": "Varaha_Mihira_-_Brihat_Jataka.pdf",
+  "title": "Brihat Jataka",
+  "author": "Varahamihira",
+  "published": "6th c.; English translation",
+  "subject": "astrology",
+  "period": "classical Indian",
+  "tradition": "Jyotisha",
+  "language": "en",
+  "pages": 115,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-jyotish.md"
+  ],
+  "domain": "jyotish",
+  "researchFolder": "research/jyotish/brihat-jataka"
+}

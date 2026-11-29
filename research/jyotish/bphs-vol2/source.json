@@ -1,0 +1,19 @@
+{
+  "id": "bphs-vol2",
+  "file": "964841311-Brihat-Parasara-Hora-Sastra-With-English-Translation-Girish-Chand-Sharma-Volume-2.pdf",
+  "title": "Brihat Parasara Hora Sastra, Vol. 2",
+  "author": "Parashara (trans. Girish Chand Sharma)",
+  "published": "classical; modern Sanskrit-English edition",
+  "subject": "astrology",
+  "period": "classical Indian",
+  "tradition": "Jyotisha (Parashari)",
+  "language": "sa/en",
+  "pages": 818,
+  "textLayer": "scan",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/astro-sources-jyotish.md"
+  ],
+  "domain": "jyotish",
+  "researchFolder": "research/jyotish/bphs-vol2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "reed-witches-tarot",
+  "file": "witchestarot0000reed.pdf",
+  "title": "The Witches Tarot",
+  "author": "Ellen Cannon Reed",
+  "published": "1989",
+  "subject": "tarot",
+  "period": "contemporary",
+  "tradition": "Qabalistic Witchcraft",
+  "language": "en",
+  "pages": 324,
+  "textLayer": "scan",
+  "copyright": "modern — internal use only",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/reed-witches-tarot-qabalistic-method.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/reed-witches-tarot"
+}

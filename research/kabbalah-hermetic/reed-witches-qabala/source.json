@@ -1,0 +1,20 @@
+{
+  "id": "reed-witches-qabala",
+  "file": "witchesqabala00reed.pdf",
+  "title": "The Witches Qabala",
+  "author": "Ellen Cannon Reed",
+  "published": "1985",
+  "subject": "kabbalah / tarot",
+  "period": "contemporary",
+  "tradition": "Qabalistic Witchcraft",
+  "language": "en",
+  "pages": 194,
+  "textLayer": "scan",
+  "copyright": "modern — internal use only",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/reed-witches-qabala-spheres.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/reed-witches-qabala"
+}

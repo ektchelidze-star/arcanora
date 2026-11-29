@@ -1,0 +1,404 @@
+# Chinese Astrology: Interpreting the Revelations of the Celestial Messengers
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: CHINESE
+- p. 1: ASTROLOGY
+- p. 1: HANDBOOK
+- p. 3: CHINESE ASTROLOGY
+- p. 4: THE T’AI HSUAN CHING
+- p. 4: FORTUNE TELLING BY THE MAH JONGG
+- p. 5: CHINESE
+- p. 5: ASTROLOGY
+- p. 5: THE AQUARIAN PRESS
+- p. 6: ISBN 0-85030-382-6
+- p. 7: CONTENTS
+- p. 7: PART ONE: Basic Principles            11
+- p. 7: PART TWO: The Source Material          133
+- p. 7: PART THREE: The Apparatus             233
+- p. 9: FREDERICK WALTERS
+- p. 11: ACKNOWLEDGEMENTS
+- p. 12: 10                     CHINESE ASTROLOGY
+- p. 13: PART ONE:
+- p. 15: INTRODUCING
+- p. 15: CHINESE ASTROLOGY
+- p. 16: 14                       CHINESE ASTROLOGY
+- p. 17: INTRODUCING CHINESE ASTROLOGY                        15
+- p. 18: 16                       CHINESE ASTROLOGY
+- p. 19: INTRODUCING CHINESE ASTROLOGY     17
+- p. 20: 18                        CHINESE ASTROLOGY
+- p. 21: INTRODUCING CHINESE ASTROLOGY                             19
+- p. 22: 20                     CHINESE ASTROLOGY
+- p. 23: INTRODUCING CHINESE ASTROLOGY                    21
+- p. 24: 22                       CHINESE ASTROLOGY
+- p. 24: Book of Poetry, is regarded as a compilation made by Confucius.
+- p. 25: INTRODUCING CHINESE ASTROLOGY                       23
+- p. 26: 24                     CHINESE ASTROLOGY
+- p. 27: PENTOLOGY
+- p. 28: 26                      CHINESE ASTROLOGY
+- p. 29: PENTOLOGY                               27
+- p. 30: 28                     CHINESE ASTROLOGY
+- p. 31: PENTOLOGY                                29
+- p. 32: 30                       CHINESE ASTROLOGY
+- p. 33: PENTOLOGY                                31
+- p. 34: 32                       CHINESE ASTROLOGY
+- p. 35: PENTOLOGY                                         33
+- p. 35: EARTH
+- p. 35: EARTH        1       METAL         WATER WOOD   FIRE
+- p. 36: 34                                 CHINESE ASTROLOGY
+- p. 36: EARTH         METAL        WATER       WOOD   FIRE
+- p. 36: EARTH         METAL        WATER
+- p. 36: CO     SUMMER   Q
+- p. 37: PENTOLOGY                                   35
+- p. 37: EARTH             METAL
+- p. 37: EARTH      METAL        WATER            WOOD           FIRE
+- p. 38: 36                          CHINESE ASTROLOGY
+- p. 39: PENTOLOGY                                37
+- p. 40: 38                    CHINESE ASTROLOGY
+- p. 41: PENTOLOGY                               39
+- p. 42: 40                       CHINESE ASTROLOGY
+- p. 43: PENTOLOGY                               41
+- p. 44: 42                   CHINESE ASTROLOGY
+- p. 44: WATER
+- p. 45: PENTOLOGY                             43
+- p. 46: 44                       CHINESE ASTROLOGY
+- p. 47: PENTOLOGY                                45
+- p. 48: 46                       CHINESE ASTROLOGY
+- p. 49: PENTOLOGY                              47
+- p. 50: 48   CHINESE ASTROLOGY
+- p. 51: PENTOLOGY                              49
+- p. 53: THE CHINESE CALENDAR
+- p. 54: 52                      CHINESE ASTROLOGY
+- p. 55: THE CHINESE CALENDAR                      53
+- p. 56: 54                       CHINESE ASTROLOGY
+- p. 57: THE CHINESE CALENDAR                          55
+- p. 58: 56                     CHINESE ASTROLOGY
+- p. 59: THE CHINESE CALENDAR                            57
+- p. 60: 58                       CHINESE ASTROLOGY
+- p. 61: THE CHINESE CALENDAR                          59
+- p. 62: 60                      CHINESE ASTROLOGY
+- p. 63: THE CHINESE CALENDAR                       61
+- p. 64: 62                         CHINESE ASTROLOGY
+- p. 65: THE CHINESE CALENDAR                             63
+- p. 66: 64                      CHINESE ASTROLOGY
+- p. 68: 66                       CHINESE ASTROLOGY
+- p. 69: THE CHINESE CALENDAR                           67
+- p. 70: 68                       CHINESE ASTROLOGY
+- p. 71: THE CHINESE CALENDAR                              69
+- p. 72: 70                        CHINESE ASTROLOGY
+- p. 73: THE CHINESE CALENDAR                            71
+- p. 74: 72                         CHINESE ASTROLOGY
+- p. 75: THE CHINESE CAIENDAR                            73
+- p. 76: 74                       CHINESE ASTROLOGY
+- p. 77: THE CHINESE CALENDAR                               75
+- p. 78: 76                        CHINESE ASTROLOGY
+- p. 79: THE CHINESE CALENDAR                               77
+- p. 80: 78                           CHINESE ASTROLOGY
+- p. 81: THE CHINESE CALENDAR                            79
+- p. 82: 80                           CHINESE ASTROLOGY
+- p. 83: THE CHINESE CALENDAR                                81
+- p. 84: 82                             CHINESE ASTROLOGY
+- p. 85: THE CHINESE CALENDAR                                83
+- p. 85: WOOD            FIRE       EARTH            METAL    WATER
+- p. 86: 84                        CHINESE ASTROLOGY
+- p. 86: WOOD            FIRE     EARTH       METAL      WATER
+- p. 87: THE CHINESE CALENDAR                          85
+- p. 88: 86                            CHINESE ASTROLOGY
+- p. 89: THE CHINESE CALENDAR                                87
+- p. 90: 88                                  CHINESE ASTROLOGY
+- p. 90: VIII
+- p. 91: THE CHINESE CALENDAR   89
+- p. 92: 90                       CHINESE ASTROLOGY
+- p. 93: THE CHINESE CALENDAR                        91
+- p. 94: THE TWENTY-EIGHT
+- p. 94: LUNAR MANSIONS
+- p. 95: THE TWENTY-EIGHT LUNAR MANSIONS                      93
+- p. 96: 94                       CHINESE ASTROLOGY
+- p. 97: THE TWENTY-EIGHT LUNAR MANSIONS                        95
+- p. 98: 96                      CHINESE ASTROLOGY
+- p. 100: 98                      CHINESE ASTROLOGY
+- p. 101: THE TWENTY-EIGHT LUNAR MANSIONS                       99
+- p. 102: 100                     CHINESE ASTROLOGY
+- p. 103: THE TWENTY-EIGHT LUNAR MANSIONS                       101
+- p. 104: 102                           CHINESE ASTROLOGY
+- p. 105: THE TWENTY-EIGHT LUNAR MANSIONS                          103
+- p. 105: part of the throat of the ‘Dragon’ mega-constellation. The Chinese
+- p. 106: 104                     CHINESE ASTROLOGY
+- p. 107: THE TWENTY-EIGHT LUNAR MANSIONS                         105
+- p. 108: 106                      CHINESE ASTROLOGY
+- p. 109: THE TWENTY-EIGHT LUNAR MANSIONS                          107
+- p. 110: 108                     CHINESE ASTROLOGY
+- p. 111: THE TWENTY-EIGHT LUNAR MANSIONS                          109
+- p. 112: 110                       CHINESE ASTROLOGY
+- p. 113: THE TWENTY-EIGHT LUNAR MANSIONS                            111
+- p. 113: VEGA
+- p. 113: LYRA
+- p. 113: HSIU 10
+- p. 113: AQUARIUS
+- p. 113: CAPRICORNUS         41
+- p. 113: HSIU 9
+- p. 114: 112                     CHINESE ASTROLOGY
+- p. 115: THE TWENTY-EIGHT LUNAR MANSIONS                           113
+- p. 116: 114                     CHINESE ASTROLOGY
+- p. 116: EQUATOR
+- p. 117: THE TWENTY-EIGHT LUNAR MANSIONS                           115
+- p. 118: 116                     CHINESE ASTROLOGY
+- p. 119: THE TWENTY-EIGHT LUNAR MANSIONS                        117
+- p. 119: ANDROMEDA
+- p. 120: 118                    CHINESE ASTROLOGY
+- p. 120: PALACE         .          PALACE
+- p. 121: THE TWENTY-EIGHT LUNAR MANSIONS                           119
+- p. 122: 120                      CHINESE ASTROLOGY
+- p. 123: THE TWENTY-EIGHT LUNAR MANSIONS                             121
+- p. 123: HSIU 17
+- p. 124: 122                      CHINESE ASTROLOGY
+- p. 125: THE TWENTY-EIGHT LUNAR MANSIONS                      123
+- p. 125: part of the character represented a closed door surmounted by the
+- p. 126: 124                CHINESE ASTROLOGY
+- p. 127: THE TWENTY-EIGHT LUNAR MANSIONS                           125
+- p. 128: 126                     CHINESE ASTROLOGY
+- p. 129: THE TWENTY-EIGHT LUNAR MANSIONS                            127
+- p. 130: 128                    CHINESE ASTROLOGY
+- p. 131: THE TWENTY-EIGHT LUNAR MANSIONS                            129
+- p. 132: 130                  CHINESE ASTROLOGY
+- p. 132: HSIU 23
+- p. 132: HSIU 24
+- p. 132: HSIU 25
+- p. 133: THE TWENTY-EIGHT LUNAR MANSIONS                          131
+- p. 134: 132                     CHINESE ASTROLOGY
+- p. 135: THE TWENTY-EIGHT LUNAR MANSIONS                         133
+- p. 136: 134                    CHINESE ASTROLOGY
+- p. 136: HSIU 27
+- p. 137: THE TWENTY-EIGHT LUNAR MANSIONS                       135
+- p. 138: 136                       CHINESE ASTROLOGY
+- p. 139: THE TWENTY-EIGHT LUNAR MANSIONS                         137
+- p. 140: 138                     CHINESE ASTROLOGY
+- p. 141: THE TWENTY-EIGHT LUNAR MANSIONS                         139
+- p. 142: 140                                               CHINESE ASTROLOGY
+- p. 144: 142                         CHINESE ASTROLOGY
+- p. 145: THE TWENTY-EIGHT LUNAR MANSIONS                         143
+- p. 146: 144                     CHINESE ASTROLOGY
+- p. 147: THE TWENTY-EIGHT LUNAR MANSIONS                          145
+- p. 148: 146                       CHINESE ASTROLOGY
+- p. 149: THE TWENTY-EIGHT LUNAR MANSIONS                   147
+- p. 150: 148                     CHINESE ASTROLOGY
+- p. 151: THE TWENTY-EIGHT LUNAR MANSIONS                          149
+- p. 152: 150                        CHINESE ASTROLOGY
+- p. 153: THE TWENTY-EIGHT LUNAR MANSIONS                         151
+- p. 154: 152                    CHINESE ASTROLOGY
+- p. 155: THE TWENTY-EIGHT LUNAR MANSIONS                          153
+- p. 157: PART TWO:
+- p. 159: EARLY CHINESE
+- p. 159: ASTRONOMICAL TEXTS
+- p. 160: SELL
+- p. 161: EARLY CHINESE ASTRONOMICAL TEXTS                             159
+- p. 162: 160                      CHINESE ASTROLOGY
+- p. 163: EARLY CHINESE ASTRONOMICAL TEXTS                          161
+- p. 164: 162                      CHINESE ASTROLOGY
+- p. 164: EAST
+- p. 165: EARLY CHINESE ASTRONOMICAL TEXTS                     163
+- p. 166: 164                      CHINESE ASTROLOGY
+- p. 167: EARLY CHINESE ASTRONOMICAL TEXTS                     165
+- p. 168: 166                         CHINESE ASTROLOGY
+- p. 169: EARLY CHINESE ASTRONOMICAL TEXTS                          167
+- p. 170: 168                         CHINESE ASTROLOGY
+- p. 171: EARLY CHINESE ASTRONOMICAL TEXTS                           169
+- p. 172: 170                       CHINESE ASTROLOGY
+- p. 173: EARLY CHINESE ASTRONOMICAL TEXTS                        171
+- p. 174: 172                     CHINESE ASTROLOGY
+- p. 175: EARLY CHINESE ASTRONOMICAL TEXTS                             173
+- p. 176: 174                     CHINESE ASTROLOGY
+- p. 176: YUEH             LING
+- p. 177: EARLY CHINESE ASTRONOMICAL TEXTS                      175
+- p. 178: 176                    CHINESE ASTROLOGY
+- p. 179: EARLY CHINESE ASTRONOMICAL TEXTS                          177
+- p. 180: 178                     CHINESE ASTROLOGY
+- p. 180: YUEH LING
+- p. 181: EARLY CHINESE ASTRONOMICAL TEXTS                        179
+- p. 182: 180                     CHINESE ASTROLOGY
+- p. 183: EARLY CHINESE ASTRONOMICAL TEXTS                     181
+- p. 184: 182                      CHINESE ASTROLOGY
+- p. 185: EARLY CHINESE ASTRONOMICAL TEXTS                     183
+- p. 186: 184                      CHINESE ASTROLOGY
+- p. 187: EARLY CHINESE ASTRONOMICAL TEXTS                     185
+- p. 188: 186                     CHINESE ASTROLOGY
+- p. 189: EARLY CHINESE ASTRONOMICAL TEXTS                       187
+- p. 190: 188                    CHINESE ASTROLOGY
+- p. 192: 190                      CHINESE ASTROLOGY
+- p. 193: EARLY CHINESE ASTRONOMICAL TEXTS                     191
+- p. 194: 192                    CHINESE ASTROLOGY
+- p. 195: EARLY CHINESE ASTRONOMICAL TEXTS                  193
+- p. 196: THE ASTROLOGICAL TREATISE
+- p. 197: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                  195
+- p. 198: 196                     CHINESE ASTROLOGY
+- p. 199: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN               197
+- p. 201: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                199
+- p. 202: 200                        CHINESE ASTROLOGY
+- p. 203: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                  201
+- p. 204: 202                       CHINESE ASTROLOGY
+- p. 205: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN               203
+- p. 206: 204                       CHINESE ASTROLOGY
+- p. 207: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                     205
+- p. 208: 206                       CHINESE ASTROLOGY
+- p. 209: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                 207
+- p. 211: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                 209
+- p. 212: 210                       CHINESE ASTROLOGY
+- p. 213: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN              211
+- p. 214: 212                       CHINESE ASTROLOGY
+- p. 215: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                 213
+- p. 216: 214                                 CHINESE ASTROLOGY
+- p. 218: 216                        CHINESE ASTROLOGY
+- p. 218: PLANET
+- p. 218: MARS
+- p. 219: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                     217
+- p. 220: 218                         CHINESE ASTROLOGY
+- p. 221: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                     219
+- p. 222: 220                         CHINESE ASTROLOGY
+- p. 222: VENUS
+- p. 223: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN              221
+- p. 224: 222                     CHINESE ASTROLOGY
+- p. 226: 224                        CHINESE ASTROLOGY
+- p. 228: 226                         CHINESE ASTROLOGY
+- p. 229: THE ASTROLOGICAL TREATISE OF SSU MA CHTEN                    227
+- p. 230: 228                       CHINESE ASTROLOGY
+- p. 230: MERCURY
+- p. 231: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                      229
+- p. 232: 230                        CHINESE ASTROLOGY
+- p. 233: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                      231
+- p. 234: 232                        CHINESE ASTROLOGY
+- p. 235: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                    233
+- p. 236: 234                        CHINESE ASTROLOGY
+- p. 237: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                    235
+- p. 238: 236                       CHINESE ASTROLOGY
+- p. 240: 238                       CHINESE ASTROLOGY
+- p. 241: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                       239
+- p. 242: 240                          CHINESE ASTROLOGY
+- p. 243: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                     241
+- p. 244: 242                        CHINESE ASTROLOGY
+- p. 245: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                       243
+- p. 246: 244                        CHINESE ASTROLOGY
+- p. 247: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                  245
+- p. 248: 246                       CHINESE ASTROLOGY
+- p. 249: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                    247
+- p. 250: 248                        CHINESE ASTROLOGY
+- p. 251: THE ASTROLOGICAL TREATISE OF SSU MA CH’IEN                     249
+- p. 255: PART THREE:
+- p. 257: DIVINATION PLATES
+- p. 258: 256                          CHINESE ASTROLOGY
+- p. 259: DIVINATION PLATES                        257
+- p. 260: 258                        CHINESE ASTROLOGY
+- p. 261: DIVINATION PLATES                         259
+- p. 261: SOUTH-EAST               SOUTH        SOUTH-WEST
+- p. 261: EAST      1   3    5                                          WEST
+- p. 261: NORTH-EAST            NORTH           NORTH-WEST
+- p. 262: 260                      CHINESE ASTROLOGY
+- p. 263: DIVINATION PLATES                           261
+- p. 264: 262                     CHINESE ASTROLOGY
+- p. 265: DIVINATION PLATES                              263
+- p. 265: CXEX-CXXI.
+- p. 266: 264                          CHINESE ASTROLOGY
+- p. 267: DIVINATION PLATES                       265
+- p. 268: 266                       CHINESE ASTROLOGY
+- p. 269: DIVINATION PLATES                        267
+- p. 270: 268                     CHINESE ASTROLOGY
+- p. 271: DIVINATION PLATES                           269
+- p. 271: STAGE 2
+- p. 271: STAGE 3
+- p. 272: 270                     CHINESE ASTROLOGY
+- p. 273: DIVINATION PLATES                         271
+- p. 274: 272                     CHINESE ASTROLOGY
+- p. 275: DIVINATION PLATES                          273
+- p. 276: 274                      CHINESE ASTROLOGY
+- p. 277: DIVINATION PLATES   275
+- p. 278: 276                     CHINESE ASTROLOGY
+- p. 279: DIVINATION PLATES                          277
+- p. 280: 278                    CHINESE ASTROLOGY
+- p. 281: DIVINATION PLATES                            279
+- p. 282: 280                    CHINESE ASTROLOGY
+- p. 283: DIVINATION PLATES                            281
+- p. 284: 282                    CHINESE ASTROLOGY
+- p. 285: THE EMERGENCE OF PERSONAL
+- p. 285: HOROSCOPES IN CHINA
+- p. 286: 284                      CHINESE ASTROLOGY
+- p. 288: 286                     CHINESE ASTROLOGY
+- p. 289: SUNG DYNASTY
+- p. 289: CALENDAR ALMANACS IN
+- p. 289: THE BRITISH LIBRARY
+- p. 290: 288                     CHINESE ASTROLOGY
+- p. 291: THE BRITISH LIBRARY                        289
+- p. 292: 290                    CHINESE ASTROLOGY
+- p. 293: CHINESE HOROSCOPES
+- p. 293: FROM THE FOURTEENTH TO THE
+- p. 293: TWENTIETH CENTURIES
+- p. 294: 292                     CHINESE ASTROLOGY
+- p. 295: CHINESE HOROSCOPES                          293
+- p. 296: 294                     CHINESE ASTROLOGY
+- p. 297: CHINESE HOROSCOPES                    295
+- p. 298: 296                   CHINESE ASTROLOGY
+- p. 299: CHINESE HOROSCOPES   297
+- p. 300: 298                    CHINESE ASTROLOGY
+- p. 301: CHINESE HOROSCOPES                          299
+- p. 302: 300                CHINESE ASTROLOGY
+- p. 303: CHINESE HOROSCOPES                           301
+- p. 304: 302                      CHINESE ASTROLOGY
+- p. 305: CHINESE HOROSCOPES                          303
+- p. 306: 304                     CHINESE ASTROLOGY
+- p. 308: 306                      CHINESE ASTROLOGY
+- p. 309: CHINESE HOROSCOPES                          307
+- p. 310: 308             CHINESE ASTROLOGY
+- p. 311: CHINESE HOROSCOPES                                 309
+- p. 313: CHINESE HOROSCOPES                            311
+- p. 314: 312                       CHINESE ASTROLOGY
+- p. 315: CHINESE HOROSCOPES                           313
+- p. 316: 314                     CHINESE ASTROLOGY
+- p. 317: CHINESE HOROSCOPES                          315
+- p. 317: VII             VIII
+- p. 318: CHINESE ASTROLOGY
+- p. 319: CHINESE HOROSCOPES                          317
+- p. 320: 318                                   CHINESE ASTROLOGY
+- p. 321: CHINESE HOROSCOPES                         319
+- p. 322: 320                          CHINESE ASTROLOGY
+- p. 323: CHINESE HOROSCOPES                            321
+- p. 324: 322                       CHINESE ASTROLOGY
+- p. 326: 324                         CHINESE ASTROLOGY
+- p. 327: CHINESE HOROSCOPES                          325
+- p. 329: APPENDIX I
+- p. 329: 5 SOLSTICE
+- p. 330: 328                                          CHINESE ASTROLOGY
+- p. 331: APPENDIX I                                     329
+- p. 332: 330                       CHINESE ASTROLOGY
+- p. 338: 336                       CHINESE ASTROLOGY
+- p. 339: APPENDIX III
+- p. 341: BIBLIOGRAPHY
+- p. 342: 340                    CHINESE ASTROLOGY
+- p. 343: BIBLIOGRAPHY                          341
+- p. 344: 342                       CHINESE ASTROLOGY
+- p. 345: BIBLIOGRAPHY                          343
+- p. 346: 344                    CHINESE ASTROLOGY
+- p. 347: BIBLIOGRAPHY                          345
+- p. 348: 346                       CHINESE ASTROLOGY
+- p. 348: part II.
+- p. 349: BIBLIOGRAPHY                            347
+- p. 350: 348                     CHINESE ASTROLOGY
+- p. 351: BIBLIOGRAPHY                            349
+- p. 352: 350                      CHINESE ASTROLOGY
+- p. 353: BIBLIOGRAPHY                               351
+- p. 354: 352                      CHINESE ASTROLOGY
+- p. 355: BIBLIOGRAPHY                             353
+- p. 356: 354                      CHINESE ASTROLOGY
+- p. 357: BIBLIOGRAPHY                          355
+- p. 358: 356                        CHINESE ASTROLOGY
+- p. 359: BIBLIOGRAPHY                               357
+- p. 360: 358                   CHINESE ASTROLOGY
+- p. 361: BIBLIOGRAPHICAL APPENDIX
+- p. 362: 360                        CHINESE ASTROLOGY
+- p. 363: INDEX
+- p. 364: 362                          CHINESE ASTROLOGY
+- p. 365: INDEX                                  363
+- p. 366: 364                          CHINESE ASTROLOGY
+- p. 367: INDEX                                    365
+- p. 368: 366                          CHINESE ASTROLOGY
+- p. 369: INDEX                                    367
+- p. 370: 368                        CHINESE ASTROLOGY
+- p. 372: ASTROLOGY
+- p. 372: ISBN 0-A503D-3AE-L

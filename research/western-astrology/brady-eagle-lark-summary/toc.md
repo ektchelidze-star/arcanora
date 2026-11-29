@@ -1,0 +1,53 @@
+# The Eagle and the Lark — summary booklet (not the original book)
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 3: book serves as an essential guide for serious astrologers.
+- p. 6: Chapter 1 : The Fable of the Eagle and the Lark
+- p. 6: Chapter 2 : 1 - The Alphabet
+- p. 6: Chapter 3 : 2 - Working with Transits
+- p. 6: Chapter 4 : 3 - Secondary Progressions
+- p. 6: Chapter 5 : 4 - Time Maps
+- p. 6: Chapter 6 : 5 - Eclipses and the Saros Cycle
+- p. 6: Chapter 7 : 6 - Older Systems
+- p. 6: Chapter 8 : 7 - Once the Lark Sings (Conclusion)
+- p. 7: Chapter 1 Summary : The Fable of the
+- p. 7: THE FABLE OF THE EAGLE AND THE LARK
+- p. 10: Chapter 2 Summary : 1 - The Alphabet
+- p. 18: Chapter 3 Summary : 2 - Working with
+- p. 18: Chapter 3: Working with Transits
+- p. 21: Chapter 4 Summary : 3 - Secondary
+- p. 21: CHAPTER 4 SUMMARY: SECONDARY
+- p. 21: PROGRESSIONS
+- p. 28: Chapter 5 Summary : 4 - Time Maps
+- p. 28: Chapter 5 Summary: Time Maps
+- p. 32: Chapter 6 Summary : 5 - Eclipses and
+- p. 32: Chapter 6 Summary: Eclipses and the Saros Cycles
+- p. 35: Chapter 7 Summary : 6 - Older Systems
+- p. 35: Chapter 7 Summary: Older Systems of Predictive
+- p. 39: Chapter 8 Summary : 7 - Once the Lark
+- p. 39: Chapter Eight Summary
+- p. 43: Chapter 1 | Quotes From Pages 472-486
+- p. 43: Chapter 2 | Quotes From Pages 487-561
+- p. 44: Chapter 3 | Quotes From Pages 562-636
+- p. 47: Chapter 4 | Quotes From Pages 637-745
+- p. 47: Chapter 5 | Quotes From Pages 746-801
+- p. 48: Chapter 6 | Quotes From Pages 802-867
+- p. 51: Chapter 7 | Quotes From Pages 868-927
+- p. 52: Chapter 8 | Quotes From Pages 928-1011
+- p. 54: Chapter 1 | The Fable of the Eagle and the Lark|
+- p. 58: Chapter 2 | 1 - The Alphabet| Q&A
+- p. 62: Chapter 3 | 2 - Working with Transits| Q&A
+- p. 68: Chapter 4 | 3 - Secondary Progressions| Q&A
+- p. 72: Chapter 5 | 4 - Time Maps| Q&A
+- p. 77: Chapter 6 | 5 - Eclipses and the Saros Cycle| Q&A
+- p. 83: Chapter 7 | 6 - Older Systems| Q&A
+- p. 88: Chapter 8 | 7 - Once the Lark Sings (Conclusion)|
+- p. 94: Chapter 1 | The Fable of the Eagle and the Lark|
+- p. 94: Chapter 2 | 1 - The Alphabet| Quiz and Test
+- p. 94: Chapter 3 | 2 - Working with Transits| Quiz and Test
+- p. 97: Chapter 4 | 3 - Secondary Progressions| Quiz and
+- p. 97: Chapter 5 | 4 - Time Maps| Quiz and Test
+- p. 97: Chapter 6 | 5 - Eclipses and the Saros Cycle| Quiz
+- p. 100: Chapter 7 | 6 - Older Systems| Quiz and Test
+- p. 100: Chapter 8 | 7 - Once the Lark Sings (Conclusion)|

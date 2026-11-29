@@ -1,0 +1,18 @@
+{
+  "id": "wirth-tarot-imagiers",
+  "file": "le-tarot-des-imagiers-du-...-wirth-oswald-bpt-6k-3112874_1.pdf",
+  "title": "Le Tarot des imagiers du Moyen Âge",
+  "author": "Oswald Wirth",
+  "published": "1927",
+  "subject": "tarot",
+  "period": "20th c.",
+  "tradition": "French occult / Marseille",
+  "language": "fr",
+  "pages": 399,
+  "textLayer": "text",
+  "textQuality": "very little text; needs OCR",
+  "researchStatus": "new",
+  "related": [],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/wirth-tarot-imagiers"
+}

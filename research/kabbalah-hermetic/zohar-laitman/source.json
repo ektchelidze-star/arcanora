@@ -1,0 +1,19 @@
+{
+  "id": "zohar-laitman",
+  "file": "eng_t_ml-sefer-zohar.pdf",
+  "title": "The Book of Zohar (Laitman / Ashlag commentary)",
+  "author": "Michael Laitman",
+  "published": "modern",
+  "subject": "kabbalah",
+  "period": "medieval text; modern commentary",
+  "tradition": "Ashlag school",
+  "language": "en",
+  "pages": 520,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/zohar-laitman"
+}

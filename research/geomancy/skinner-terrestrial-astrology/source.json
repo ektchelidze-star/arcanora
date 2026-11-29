@@ -1,0 +1,23 @@
+{
+  "language": "en",
+  "period": "modern",
+  "researchStatus": "new",
+  "id": "skinner-terrestrial-astrology",
+  "file": "GEOMANCY/1980_Stephen_Skinner_-_Terrestrial_Astrology_Divination_Geomancy.pdf",
+  "title": "Terrestrial Astrology: Divination by Geomancy",
+  "author": "Stephen Skinner",
+  "published": "1980, Routledge & Kegan Paul",
+  "techniques": [
+    "history",
+    "sixteen-figures",
+    "shield-chart",
+    "house-chart"
+  ],
+  "domain": "geomancy",
+  "subject": "divination",
+  "tradition": "Western geomancy (Arabic → Latin → Renaissance)",
+  "copyright": "modern — internal use only",
+  "pages": 151,
+  "textLayer": "text",
+  "researchFolder": "research/geomancy/skinner-terrestrial-astrology"
+}

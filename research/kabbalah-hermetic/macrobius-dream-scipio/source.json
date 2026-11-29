@@ -1,0 +1,20 @@
+{
+  "id": "macrobius-dream-scipio",
+  "file": "macrobius-commentary-on-the-dream-of-scipio-9780231880046_compress.pdf",
+  "title": "Commentary on the Dream of Scipio",
+  "author": "Macrobius (trans. W. H. Stahl)",
+  "published": "5th c.; Columbia UP 1952",
+  "subject": "cosmology / number symbolism",
+  "period": "late antiquity",
+  "tradition": "Neoplatonic",
+  "language": "en",
+  "pages": 296,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/kabbalah-hermetic-sources.md",
+    "knowledge/correspondence-synthesis.md"
+  ],
+  "domain": "kabbalah-hermetic",
+  "researchFolder": "research/kabbalah-hermetic/macrobius-dream-scipio"
+}

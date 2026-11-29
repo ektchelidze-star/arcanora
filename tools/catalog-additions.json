@@ -1,0 +1,1020 @@
+{
+  "note": "Books added by the owner 2026-11-28/29. 'TO VERIFY' = not confirmed from the file itself.",
+  "domainsForExisting": {
+    "astrology": "western-astrology",
+    "tarot": "tarot",
+    "card history": "tarot",
+    "occultism / tarot": "tarot",
+    "tarot origins / comparative mythology": "tarot",
+    "kabbalah": "kabbalah-hermetic",
+    "kabbalah / tarot": "kabbalah-hermetic",
+    "occultism / kabbalah": "kabbalah-hermetic",
+    "hermeticism": "kabbalah-hermetic",
+    "hermeticism / natural magic": "grimoires",
+    "alchemy": "grimoires",
+    "cosmology / number symbolism": "kabbalah-hermetic",
+    "number philosophy": "numerology",
+    "numerology": "numerology",
+    "cosmology / number": "numerology"
+  },
+  "jyotishIds": [
+    "bphs-vol2",
+    "saravali-vol2",
+    "brihat-jataka"
+  ],
+  "books": [
+    {
+      "id": "merriman-solar-returns-ru",
+      "file": "-_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Солярные возвращения (Solar Returns), Russian translation",
+      "author": "Raymond Merriman",
+      "published": "original 1977 (TO VERIFY); RU edition ISBN 978-966-…",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "ru",
+      "techniques": [
+        "solar-return"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "george-aatp-vol1",
+      "file": "ancient-astrology-in-theory-and-practice-pdf_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Ancient Astrology in Theory and Practice, Vol. I: Assessing Planetary Condition",
+      "author": "Demetra George",
+      "published": "2019",
+      "subject": "astrology",
+      "period": "modern study of Hellenistic sources",
+      "tradition": "Hellenistic (modern reconstruction)",
+      "language": "en",
+      "techniques": [
+        "sect",
+        "dignities",
+        "accidental-dignities",
+        "joys",
+        "reception",
+        "aspects",
+        "lots"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new",
+      "note": "Verify this is the full book, not a summary booklet."
+    },
+    {
+      "id": "george-aatp-vol1-dup",
+      "file": "Ancient Astrology in Theory and Practice PDF.pdf",
+      "domain": "western-astrology",
+      "title": "Ancient Astrology in Theory and Practice (duplicate copy)",
+      "author": "Demetra George",
+      "subject": "astrology",
+      "language": "en",
+      "techniques": [],
+      "researchStatus": "duplicate",
+      "note": "Same title and page count (677) as george-aatp-vol1; not ingested separately."
+    },
+    {
+      "id": "george-aatp-vol2",
+      "file": "ancient-astrology-in-theory-and-practice-a-manual-of-traditional-techniques-volume-ii-delineating-planetary-meaning-demetra-george-wizardforums-co_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Ancient Astrology in Theory and Practice, Vol. II: Delineating Planetary Meaning",
+      "author": "Demetra George",
+      "published": "2022 (TO VERIFY)",
+      "subject": "astrology",
+      "period": "modern study of Hellenistic sources",
+      "tradition": "Hellenistic (modern reconstruction)",
+      "language": "en",
+      "techniques": [
+        "houses",
+        "house-rulers",
+        "delineation",
+        "profections",
+        "zodiacal-releasing"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "ptolemy-tetrabiblos-1",
+      "file": "Claudius Ptolemy - Tetrabiblos, Book I_text.pdf",
+      "domain": "western-astrology",
+      "title": "Tetrabiblos, Book I",
+      "author": "Claudius Ptolemy (trans. Robert Schmidt, ed. Robert Hand)",
+      "published": "2nd c.; Project Hindsight 1994",
+      "subject": "astrology",
+      "period": "antiquity",
+      "tradition": "Hellenistic / Ptolemaic",
+      "language": "en",
+      "techniques": [
+        "planets",
+        "signs",
+        "aspects",
+        "dignities",
+        "terms"
+      ],
+      "copyright": "modern translation — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "mason-delineation-progressions",
+      "file": "delineation-of-progressions-sophia-mason_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Delineation of Progressions",
+      "author": "Sophia Mason",
+      "published": "1985 (TO VERIFY)",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "en",
+      "techniques": [
+        "secondary-progressions"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "dorotheus-carmen-1",
+      "file": "dorotheus1.pdf",
+      "domain": "western-astrology",
+      "title": "Carmen Astrologicum, Book I",
+      "author": "Dorotheus of Sidon (trans. David Pingree)",
+      "published": "1st c.; Pingree 1976; reproduction D. Houlding",
+      "subject": "astrology",
+      "period": "antiquity",
+      "tradition": "Hellenistic",
+      "language": "en",
+      "techniques": [
+        "triplicity-rulers",
+        "sect",
+        "lots"
+      ],
+      "copyright": "modern translation — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "brennan-hellenistic-summary",
+      "file": "Hellenistic Astrology PDF.pdf",
+      "domain": "western-astrology",
+      "title": "Hellenistic Astrology — summary booklet (not the original book)",
+      "author": "summary of Chris Brennan, Hellenistic Astrology (2017)",
+      "subject": "astrology",
+      "language": "en",
+      "techniques": [
+        "profections",
+        "zodiacal-releasing",
+        "sect",
+        "lots"
+      ],
+      "researchStatus": "secondary-summary",
+      "note": "Commercial summary ('Scan to Download'); not a primary or full source. Use only as a pointer; the full book is needed for research."
+    },
+    {
+      "id": "eshelman-solar-returns",
+      "file": "interpreting-solar-returns-james-a-z-library_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Interpreting Solar Returns",
+      "author": "James A. Eshelman",
+      "published": "1985 (TO VERIFY)",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western (sidereal / Fagan-Bradley school — TO VERIFY)",
+      "language": "en",
+      "techniques": [
+        "solar-return"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "townley-lunar-return-sample",
+      "file": "LunarReturnSample.pdf",
+      "domain": "western-astrology",
+      "title": "Lunar Return Report — sample (John Townley / Dana Gerhardt)",
+      "author": "John Townley; report by Dana Gerhardt",
+      "published": "2012",
+      "subject": "astrology",
+      "period": "contemporary",
+      "tradition": "Modern Western",
+      "language": "en",
+      "techniques": [
+        "lunar-return"
+      ],
+      "researchStatus": "new",
+      "note": "Commercial sample report naming a client: use for structure only; never reproduce the name or personal data."
+    },
+    {
+      "id": "manilius-astronomica",
+      "file": "manilius-astronomica_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Astronomica",
+      "author": "Marcus Manilius (trans. G. P. Goold — TO VERIFY)",
+      "published": "1st c. CE",
+      "subject": "astrology",
+      "period": "antiquity",
+      "tradition": "Roman / Hellenistic",
+      "language": "en",
+      "techniques": [
+        "signs",
+        "houses",
+        "lots",
+        "dodecatemoria"
+      ],
+      "researchStatus": "new"
+    },
+    {
+      "id": "hand-planets-in-composite",
+      "file": "planets-in-composite-analyzing-human-relationships_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Planets in Composite: Analyzing Human Relationships",
+      "author": "Robert Hand",
+      "published": "1975",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "en",
+      "techniques": [
+        "composite"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "hand-planets-in-transit",
+      "file": "planets-in-transit-life-cycles-for-living_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Planets in Transit: Life Cycles for Living",
+      "author": "Robert Hand",
+      "published": "1976",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "en",
+      "techniques": [
+        "transits"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "sullivan-retrograde-planets",
+      "file": "retrograde-planets-traversing-the-inner-landscape_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Retrograde Planets: Traversing the Inner Landscape",
+      "author": "Erin Sullivan",
+      "published": "2000 (Weiser)",
+      "subject": "astrology",
+      "period": "contemporary",
+      "tradition": "Modern psychological",
+      "language": "en",
+      "techniques": [
+        "retrograde",
+        "stations"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "hastings-secondary-progressions",
+      "file": "secondary-progressions-time-to-remember-hastings-nancy-anne-1984-york-beach-me-s-weiser-0877285993-annax27s-archive_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Secondary Progressions: Time to Remember",
+      "author": "Nancy Anne Hastings",
+      "published": "1984 (Weiser)",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "en",
+      "techniques": [
+        "secondary-progressions",
+        "progressed-lunar-phases"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "davison-synastry-bg-mt",
+      "file": "synastry-understanding-human-relations-through-astrology-ronald-c-davison_compress.pdf",
+      "domain": "western-astrology",
+      "title": "Synastry: Understanding Human Relations Through Astrology — MACHINE-TRANSLATED (Bulgarian)",
+      "author": "Ronald C. Davison",
+      "published": "1977 (original)",
+      "subject": "astrology",
+      "period": "modern",
+      "tradition": "Modern Western",
+      "language": "bg (Google machine translation)",
+      "techniques": [
+        "synastry",
+        "composite"
+      ],
+      "researchStatus": "unreliable",
+      "note": "Machine translation: terms may be wrong. Use only to locate topics; the English original is needed."
+    },
+    {
+      "id": "brady-eagle-lark-summary",
+      "file": "the-eagle-and-the-lark-pdf_compress.pdf",
+      "domain": "western-astrology",
+      "title": "The Eagle and the Lark — summary booklet (not the original book)",
+      "author": "summary of Bernadette Brady (1992)",
+      "subject": "astrology",
+      "language": "en",
+      "techniques": [
+        "transits",
+        "progressions",
+        "returns"
+      ],
+      "researchStatus": "secondary-summary",
+      "note": "Commercial summary; the full book is needed for research."
+    },
+    {
+      "id": "valens-anthologies-riley",
+      "file": "Vettius_Valens_Riley.pdf",
+      "domain": "western-astrology",
+      "title": "Anthologies",
+      "author": "Vettius Valens (trans. Mark Riley)",
+      "published": "2nd c. CE; Riley 2010 (free online translation)",
+      "subject": "astrology",
+      "period": "antiquity",
+      "tradition": "Hellenistic",
+      "language": "en",
+      "techniques": [
+        "zodiacal-releasing",
+        "lots",
+        "profections",
+        "sect",
+        "triplicity-rulers"
+      ],
+      "researchStatus": "new"
+    },
+    {
+      "id": "lilly-christian-astrology",
+      "file": "william-lilly-christian-astrology-all-three-books.pdf",
+      "domain": "western-astrology",
+      "title": "Christian Astrology, Books I–III",
+      "author": "William Lilly",
+      "published": "1647",
+      "subject": "astrology",
+      "period": "17th c.",
+      "tradition": "Renaissance / horary and natal",
+      "language": "en",
+      "techniques": [
+        "dignities",
+        "accidental-dignities",
+        "horary",
+        "natal",
+        "fixed-stars",
+        "reception"
+      ],
+      "researchStatus": "new",
+      "note": "Image scan, no text layer: needs OCR."
+    },
+    {
+      "id": "greer-tarot-for-yourself-summary",
+      "file": "Tarot for Your Self PDF.pdf",
+      "domain": "tarot",
+      "title": "Tarot for Your Self — summary booklet (not the original book)",
+      "author": "summary of Mary K. Greer (1984)",
+      "subject": "tarot",
+      "language": "en",
+      "techniques": [],
+      "researchStatus": "secondary-summary",
+      "note": "Commercial summary; the full book is needed for research."
+    },
+    {
+      "id": "ladini-destiny-matrix-en",
+      "file": "ilide.info-pdfcoffee-com-ladini-n-destiny-matrix-pdf-free-pr_5e6a1b431bd1ec1c3eaea559d8ef035b.pdf",
+      "domain": "destiny-matrix",
+      "title": "Destiny Matrix: The 22 Ultimate Life-Changing Codes",
+      "author": "Natalia Ladini",
+      "published": "21st c. (TO VERIFY)",
+      "subject": "destiny matrix",
+      "period": "contemporary",
+      "tradition": "Destiny Matrix (modern system based on the 22 major arcana)",
+      "language": "en",
+      "techniques": [
+        "destiny-matrix"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "id": "ladini-destiny-matrix-ru-excerpt",
+      "file": "ilide.info-pr_41d10d48845580f439c415ee216cfb0d.pdf",
+      "domain": "destiny-matrix",
+      "title": "Матрица судьбы. Первоисточник (excerpt, 17 pp.)",
+      "author": "Наталия Ладини",
+      "published": "Эксмо, 2025",
+      "subject": "destiny matrix",
+      "period": "contemporary",
+      "tradition": "Destiny Matrix",
+      "language": "ru",
+      "techniques": [
+        "destiny-matrix"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "new",
+      "note": "Publisher excerpt only."
+    },
+    {
+      "id": "matrix-destiny-matrix-a-z-ru",
+      "file": "ilide.info-a4-pr_da17612ed10bb0972532fd22d351fa27.pdf",
+      "domain": "destiny-matrix",
+      "title": "Матрица судьбы от А до Я",
+      "author": "Альбина Матрикс",
+      "published": "«Автор», 2022",
+      "subject": "destiny matrix",
+      "period": "contemporary",
+      "tradition": "Destiny Matrix",
+      "language": "ru",
+      "techniques": [
+        "destiny-matrix"
+      ],
+      "copyright": "modern — internal use only",
+      "researchStatus": "partial",
+      "note": "Calculation chapter pp. 13–36 studied and implemented (2026-11-29); interpretation chapters pending."
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "patel-ashtakavarga",
+      "file": "VEDIC ASTROLOGY/Ashtakavarga_C.S. Patel_1957 ed.pdf",
+      "title": "Ashtakavarga",
+      "author": "C. S. Patel",
+      "published": "1957 ed. (per file name; TO VERIFY)",
+      "techniques": [
+        "ashtakavarga"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "classical",
+      "id": "bphs-english",
+      "file": "VEDIC ASTROLOGY/brihat_parashara_hora_shastra_english_v.pdf",
+      "title": "Brihat Parashara Hora Shastra (English translation)",
+      "author": "Parashara (trad.); translator TO VERIFY",
+      "published": "classical text; translation date TO VERIFY",
+      "techniques": [
+        "natal-chart-d1",
+        "divisional-charts",
+        "vimshottari-dasha",
+        "yogas",
+        "ashtakavarga",
+        "shadbala"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "raman-hindu-predictive",
+      "file": "VEDIC ASTROLOGY/hindu-predictive-astrology-bv-raman.pdf",
+      "title": "Hindu Predictive Astrology",
+      "author": "B. V. Raman",
+      "published": "1938 (TO VERIFY)",
+      "techniques": [
+        "natal-chart-d1",
+        "yogas",
+        "vimshottari-dasha",
+        "gochara"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "raman-judge-horoscope-1",
+      "file": "VEDIC ASTROLOGY/raman-how-to-judge-horoscope-1.pdf",
+      "title": "How to Judge a Horoscope, Vol. 1",
+      "author": "B. V. Raman",
+      "published": "TO VERIFY",
+      "techniques": [
+        "natal-chart-d1",
+        "bhava-analysis"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "svoboda-light-on-life",
+      "file": "VEDIC ASTROLOGY/Robert_Svoboda_-_Light_on_life_An_Introduction_to_the_Astrology_of_India.pdf",
+      "title": "Light on Life: An Introduction to the Astrology of India",
+      "author": "Hart de Fouw, Robert Svoboda",
+      "published": "1996",
+      "techniques": [
+        "natal-chart-d1",
+        "nakshatras",
+        "divisional-charts",
+        "vimshottari-dasha",
+        "yogas"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "harness-nakshatras",
+      "file": "VEDIC ASTROLOGY/The Nakshatras _ the lunar mansions of Vedic astrology.pdf",
+      "title": "The Nakshatras: The Lunar Mansions of Vedic Astrology",
+      "author": "Dennis M. Harness",
+      "published": "1999",
+      "techniques": [
+        "nakshatras"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "id": "rao-vedic-integrated",
+      "file": "VEDIC ASTROLOGY/vedic-astrology-an-integrated-approach2.pdf",
+      "title": "Vedic Astrology: An Integrated Approach",
+      "author": "P. V. R. Narasimha Rao",
+      "published": "2000",
+      "techniques": [
+        "divisional-charts",
+        "jaimini",
+        "vimshottari-dasha",
+        "yogas",
+        "ashtakavarga",
+        "shadbala",
+        "tajika"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "hi",
+      "period": "classical",
+      "id": "bphs-hindi",
+      "file": "VEDIC ASTROLOGY/पराशरहोराशास्त्र Brihat Parashar Hora Shastra.pdf",
+      "title": "Brihat Parashara Hora Shastra (Sanskrit with Hindi commentary)",
+      "author": "Parashara (trad.); commentator TO VERIFY",
+      "published": "TO VERIFY",
+      "techniques": [
+        "classical-texts"
+      ],
+      "domain": "jyotish",
+      "subject": "astrology",
+      "tradition": "Jyotish (Vedic)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "summary-only",
+      "id": "yap-destiny-code-summary",
+      "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/Bazi - The Destiny Code PDF.pdf",
+      "title": "BaZi — The Destiny Code (chapter summaries, not the full book)",
+      "author": "Joey Yap (summary by unknown third party)",
+      "published": "original 2006 (TO VERIFY)",
+      "techniques": [
+        "four-pillars"
+      ],
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "walters-chinese-astrology",
+      "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/chinese-astrology-interpreting-the-revelationhe-celestial-messengers_compress.pdf",
+      "title": "Chinese Astrology: Interpreting the Revelations of the Celestial Messengers",
+      "author": "Derek Walters",
+      "published": "1987, Aquarian Press",
+      "techniques": [
+        "chinese-calendar",
+        "sexagenary-cycle",
+        "four-pillars"
+      ],
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "yap-power-of-x-10-gods",
+      "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/document_compress.pdf",
+      "title": "The Power of X: Enter the 10 Gods (file content TO VERIFY)",
+      "author": "Joey Yap",
+      "published": "TO VERIFY",
+      "techniques": [
+        "ten-gods"
+      ],
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "zh",
+      "period": "classical",
+      "researchStatus": "new",
+      "id": "yuan-hai-zi-ping-zhen-quan",
+      "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/NTL-9900014379_淵海子平子平真詮_v.1.pdf",
+      "title": "淵海子平 · 子平真詮 (Yuan Hai Zi Ping · Zi Ping Zhen Quan), vol. 1",
+      "author": "Xu Dasheng (Yuan Hai Zi Ping); Shen Xiaozhan (Zi Ping Zhen Quan)",
+      "published": "classical (Song / Qing); this edition TO VERIFY",
+      "techniques": [
+        "classical-sources"
+      ],
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "classical text; edition rights TO VERIFY"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "yap-destiny-code-revealed",
+      "file": "BaZi-ს ფუნდამენტური ბიბლიოთეკა/_OceanofPDF.com_Bazi_-_The_Destiny_Code_Revealed_The_Destiny_Code_2_-_Joey_Yap.pdf",
+      "title": "BaZi — The Destiny Code Revealed",
+      "author": "Joey Yap",
+      "published": "2007 (TO VERIFY)",
+      "techniques": [
+        "four-pillars",
+        "ten-gods",
+        "useful-god",
+        "interactions",
+        "luck-pillars"
+      ],
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "skinner-terrestrial-astrology",
+      "file": "GEOMANCY/1980_Stephen_Skinner_-_Terrestrial_Astrology_Divination_Geomancy.pdf",
+      "title": "Terrestrial Astrology: Divination by Geomancy",
+      "author": "Stephen Skinner",
+      "published": "1980, Routledge & Kegan Paul",
+      "techniques": [
+        "history",
+        "sixteen-figures",
+        "shield-chart",
+        "house-chart"
+      ],
+      "domain": "geomancy",
+      "subject": "divination",
+      "tradition": "Western geomancy (Arabic → Latin → Renaissance)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "greer-earth-divination",
+      "file": "GEOMANCY/1999_John_Michael-Greer_-_Earth_Divination.pdf",
+      "title": "Earth Divination, Earth Magic: A Practical Guide to Geomancy",
+      "author": "John Michael Greer",
+      "published": "1999, Llewellyn (title TO VERIFY)",
+      "techniques": [
+        "sixteen-figures",
+        "shield-chart",
+        "house-chart",
+        "teaching"
+      ],
+      "domain": "geomancy",
+      "subject": "divination",
+      "tradition": "Western geomancy (Arabic → Latin → Renaissance)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "greer-art-practice-geomancy",
+      "file": "GEOMANCY/2009_John_Michael_Greer_-_The_Art_and_Practice_of_Geomancy_Divination_Magic_and_Earth_Wisdom_of_the_Renaissance.pdf",
+      "title": "The Art and Practice of Geomancy: Divination, Magic, and Earth Wisdom of the Renaissance",
+      "author": "John Michael Greer",
+      "published": "2009, Weiser",
+      "techniques": [
+        "renaissance",
+        "shield-chart",
+        "house-chart",
+        "advanced-methods"
+      ],
+      "domain": "geomancy",
+      "subject": "divination",
+      "tradition": "Western geomancy (Arabic → Latin → Renaissance)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "geomancy-bibliography-1995",
+      "file": "GEOMANCY/bibliography1995-06.pdf",
+      "title": "Geomancy bibliography (1995-06)",
+      "author": "TO VERIFY",
+      "published": "1995",
+      "techniques": [
+        "bibliography"
+      ],
+      "domain": "geomancy",
+      "subject": "divination",
+      "tradition": "Western geomancy (Arabic → Latin → Renaissance)",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "id": "yap-power-of-x-qualifying",
+      "file": "GEOMANCY/feismo.com-the-power-of-x-qualifying-the-10-gods-joey-yap-pr_3f55d7e202ae1b2780db4a8796be3632.pdf",
+      "title": "The Power of X: Qualifying the 10 Gods",
+      "techniques": [
+        "ten-gods",
+        "day-master-strength"
+      ],
+      "author": "Joey Yap",
+      "published": "TO VERIFY",
+      "language": "en",
+      "period": "modern",
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new",
+      "note": "file stored in books/GEOMANCY by the owner; belongs to BaZi"
+    },
+    {
+      "id": "yap-power-of-x-analysing",
+      "file": "GEOMANCY/toaz.info-the-power-of-x-analysing-the-10-gods-joey-yap-pr_7f6411c76af45589812b00cb49485c1c.pdf",
+      "title": "The Power of X: Analysing the 10 Gods",
+      "techniques": [
+        "ten-gods",
+        "interpretation"
+      ],
+      "author": "Joey Yap",
+      "published": "TO VERIFY",
+      "language": "en",
+      "period": "modern",
+      "domain": "bazi",
+      "subject": "astrology",
+      "tradition": "Chinese — BaZi (Zi Ping)",
+      "copyright": "modern — internal use only",
+      "researchStatus": "new",
+      "note": "file stored in books/GEOMANCY by the owner; belongs to BaZi"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "blum-new-book-of-runes",
+      "file": "runes/68af376100d90-the-new-book-of-runes-by-ralph-blum.pdf",
+      "title": "The New Book of Runes",
+      "author": "Ralph Blum",
+      "published": "2008 (TO VERIFY)",
+      "techniques": [
+        "modern-divination",
+        "blank-rune"
+      ],
+      "tradition": "Modern esoteric (Blum)",
+      "domain": "runes",
+      "subject": "divination",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "thorsson-runecasters-handbook",
+      "file": "runes/feismo.com-edred-thorsson-runecasterx27s-handbookpdf-pr_036be8427a88e12de6fb03258354bed3.pdf",
+      "title": "The Runecaster's Handbook (At the Well of Wyrd)",
+      "author": "Edred Thorsson",
+      "published": "1988/1999 (TO VERIFY)",
+      "techniques": [
+        "casting-methods",
+        "spreads",
+        "rune-meanings"
+      ],
+      "tradition": "Modern esoteric (Rune-Gild)",
+      "domain": "runes",
+      "subject": "divination",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "thorsson-futhark",
+      "file": "runes/Futhark-A-Handbook-of-Rune-Magic-Edred-Thorsson-1984.pdf",
+      "title": "Futhark: A Handbook of Rune Magic",
+      "author": "Edred Thorsson",
+      "published": "1984",
+      "techniques": [
+        "rune-meanings",
+        "rune-poems",
+        "correspondences"
+      ],
+      "tradition": "Modern esoteric (Rune-Gild)",
+      "domain": "runes",
+      "subject": "divination",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "thorsson-runelore",
+      "file": "runes/Runelore PDF.pdf",
+      "title": "Runelore: A Handbook of Esoteric Runology",
+      "author": "Edred Thorsson",
+      "published": "1987",
+      "techniques": [
+        "history",
+        "rune-poems",
+        "alphabets"
+      ],
+      "tradition": "Modern esoteric (Rune-Gild)",
+      "domain": "runes",
+      "subject": "divination",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "new",
+      "id": "taking-up-the-runes",
+      "file": "runes/Taking Up The Runes PDF.pdf",
+      "title": "Taking Up the Runes",
+      "author": "Diana L. Paxson",
+      "published": "2005",
+      "techniques": [
+        "rune-meanings",
+        "rune-poems",
+        "casting-methods"
+      ],
+      "tradition": "Modern Heathen",
+      "domain": "runes",
+      "subject": "divination",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "partial",
+      "id": "steinbach-secrets-lenormand",
+      "file": "LENORMAND/toaz.info-sylvie-steinbach-the-secrets-of-the-lenormand-oracle-pr_5c31ad23bac31f923a313bad513be0db.pdf",
+      "title": "The Secrets of the Lenormand Oracle (partial copy: cards 2–36 without 27, 29, 32)",
+      "author": "Sylvie Steinbach",
+      "published": "2007 (TO VERIFY)",
+      "techniques": [
+        "card-meanings",
+        "playing-card-insets",
+        "combinations"
+      ],
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "pt",
+      "period": "modern",
+      "researchStatus": "partial",
+      "id": "sutton-petit-lenormand-pt",
+      "file": "LENORMAND/x27the-petit-lenormand-oracle-a-comprehensive-manual-for-the-21st-century-card-reader-lisa-young-sutton-z-library-compactado-compressed-1-x27-com-voce_compress.pdf",
+      "title": "The Petit Lenormand Oracle (Portuguese translation)",
+      "author": "Lisa Young Sutton",
+      "published": "TO VERIFY",
+      "techniques": [
+        "card-meanings",
+        "houses",
+        "grand-tableau"
+      ],
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "en",
+      "period": "modern",
+      "researchStatus": "summary-only",
+      "id": "george-essential-lenormand-summary",
+      "file": "LENORMAND/The Essential Lenormand PDF.pdf",
+      "title": "The Essential Lenormand (third-party summary, not the book)",
+      "author": "Rana George (summary by Bookey)",
+      "published": "original 2014",
+      "techniques": [
+        "grand-tableau"
+      ],
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "language": "fr",
+      "period": "historical",
+      "researchStatus": "new",
+      "id": "lenormand-souvenirs-prophetiques",
+      "file": "LENORMAND/b29337768.pdf",
+      "title": "Les Souvenirs prophétiques d'une sibylle",
+      "author": "Marie-Anne Lenormand",
+      "published": "1814",
+      "techniques": [
+        "history"
+      ],
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "public domain"
+    },
+    {
+      "language": "en",
+      "period": "historical",
+      "researchStatus": "scan-needs-ocr",
+      "id": "lenormand-memoirs-josephine",
+      "file": "LENORMAND/Historical_and_Secret_Memoirs_of_the_Empress_Josephine-_(Marie_Rose_Tascher_de_La_Pagerie_..._(IA_historicalandse04howagoog).pdf",
+      "title": "Historical and Secret Memoirs of the Empress Josephine (English translation)",
+      "author": "Marie-Anne Lenormand",
+      "published": "1820s translation (TO VERIFY)",
+      "techniques": [
+        "history"
+      ],
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "public domain"
+    },
+    {
+      "id": "ray-old-style-lenormand",
+      "file": "LENORMAND/old-style-lenormand-booklet-lo-pdf_compress.pdf",
+      "title": "Old Style Lenormand Fortune-Telling Booklet",
+      "author": "Alexander Ray",
+      "published": "2019, U.S. Games Systems",
+      "techniques": [
+        "card-meanings-by-context",
+        "significator",
+        "question-craft"
+      ],
+      "researchStatus": "partial",
+      "language": "en",
+      "period": "modern",
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "modern — internal use only"
+    },
+    {
+      "id": "vodden-lenormand-companion",
+      "file": "LENORMAND/a-lenormand-companion-2.pdf",
+      "title": "A Lenormand Companion (for his Extended 52-card Lenormand deck)",
+      "author": "Peter Vodden",
+      "published": "TO VERIFY",
+      "techniques": [
+        "extended-deck",
+        "playing-card-correspondences"
+      ],
+      "researchStatus": "new",
+      "language": "en",
+      "period": "modern",
+      "domain": "lenormand",
+      "subject": "divination",
+      "tradition": "Petit Lenormand",
+      "copyright": "modern — internal use only"
+    }
+  ]
+}

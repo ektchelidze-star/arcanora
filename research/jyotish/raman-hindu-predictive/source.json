@@ -1,0 +1,23 @@
+{
+  "language": "en",
+  "period": "modern",
+  "id": "raman-hindu-predictive",
+  "file": "VEDIC ASTROLOGY/hindu-predictive-astrology-bv-raman.pdf",
+  "title": "Hindu Predictive Astrology",
+  "author": "B. V. Raman",
+  "published": "1938 (TO VERIFY)",
+  "techniques": [
+    "natal-chart-d1",
+    "yogas",
+    "vimshottari-dasha",
+    "gochara"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 300,
+  "textLayer": "scan",
+  "researchFolder": "research/jyotish/raman-hindu-predictive"
+}

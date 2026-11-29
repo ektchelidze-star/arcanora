@@ -1,0 +1,20 @@
+{
+  "id": "brennan-hellenistic-summary",
+  "file": "Hellenistic Astrology PDF.pdf",
+  "domain": "western-astrology",
+  "title": "Hellenistic Astrology — summary booklet (not the original book)",
+  "author": "summary of Chris Brennan, Hellenistic Astrology (2017)",
+  "subject": "astrology",
+  "language": "en",
+  "techniques": [
+    "profections",
+    "zodiacal-releasing",
+    "sect",
+    "lots"
+  ],
+  "researchStatus": "secondary-summary",
+  "note": "Commercial summary ('Scan to Download'); not a primary or full source. Use only as a pointer; the full book is needed for research.",
+  "pages": 31,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/brennan-hellenistic-summary"
+}

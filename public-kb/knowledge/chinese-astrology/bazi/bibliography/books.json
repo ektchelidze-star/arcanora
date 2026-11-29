@@ -1,0 +1,37 @@
+[
+  {
+    "id": "yap-destiny-code-revealed",
+    "title": "BaZi — The Destiny Code Revealed",
+    "author": "joey-yap",
+    "kind": "modern",
+    "status": "partial"
+  },
+  {
+    "id": "yap-destiny-code-summary",
+    "title": "BaZi — The Destiny Code (summary booklet)",
+    "author": "joey-yap",
+    "kind": "summary",
+    "status": "summary-only"
+  },
+  {
+    "id": "yap-power-of-x-10-gods",
+    "title": "The Power of X: Enter the 10 Gods",
+    "author": "joey-yap",
+    "kind": "modern",
+    "status": "file content to verify"
+  },
+  {
+    "id": "walters-chinese-astrology",
+    "title": "Chinese Astrology: Interpreting the Revelations of the Celestial Messengers",
+    "author": "derek-walters",
+    "kind": "modern",
+    "status": "new"
+  },
+  {
+    "id": "yuan-hai-zi-ping-zhen-quan",
+    "title": "淵海子平 · 子平真詮 vol. 1",
+    "author": "xu-dasheng; shen-xiaozhan",
+    "kind": "classical",
+    "status": "scan — needs Chinese OCR"
+  }
+]

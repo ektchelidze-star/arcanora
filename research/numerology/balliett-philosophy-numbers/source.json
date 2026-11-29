@@ -1,0 +1,24 @@
+{
+  "id": "balliett-philosophy-numbers",
+  "file": "philosophyofnum00ball.pdf",
+  "title": "The Philosophy of Numbers",
+  "author": "L. Dow Balliett",
+  "published": "1908",
+  "subject": "numerology",
+  "period": "20th c.",
+  "tradition": "modern Western numerology (Pythagorean revival)",
+  "language": "en",
+  "pages": 166,
+  "textLayer": "text",
+  "researchStatus": "partial",
+  "related": [
+    "knowledge/correspondence-synthesis.md"
+  ],
+  "domain": "numerology",
+  "researchFolder": "research/numerology/balliett-philosophy-numbers",
+  "techniques": [
+    "name-number",
+    "birth-vibration",
+    "free-numbers"
+  ]
+}

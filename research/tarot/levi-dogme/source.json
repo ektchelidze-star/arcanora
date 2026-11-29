@@ -1,0 +1,19 @@
+{
+  "id": "levi-dogme",
+  "file": "Dogme.pdf",
+  "title": "Dogme et Rituel de la Haute Magie, Tome I (Dogme)",
+  "author": "Éliphas Lévi",
+  "published": "1854–56",
+  "subject": "occultism / tarot",
+  "period": "19th c.",
+  "tradition": "French occult",
+  "language": "fr",
+  "pages": 479,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/levi-dogme-rituel.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/levi-dogme"
+}

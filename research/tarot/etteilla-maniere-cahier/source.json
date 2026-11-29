@@ -1,0 +1,20 @@
+{
+  "id": "etteilla-maniere-cahier",
+  "file": "b28777323_1.pdf",
+  "title": "Manière de se récréer avec le jeu de cartes nommées tarots (Cahier, Amsterdam/Paris)",
+  "author": "Etteilla (Alliette)",
+  "published": "1783–85 (which cahier: TO VERIFY)",
+  "subject": "tarot",
+  "period": "18th c.",
+  "tradition": "Etteilla school (original)",
+  "language": "fr",
+  "pages": 400,
+  "textLayer": "text",
+  "textQuality": "poor (18th-c. typography OCR)",
+  "researchStatus": "new",
+  "related": [
+    "knowledge/etteilla-grand-etteilla.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/etteilla-maniere-cahier"
+}

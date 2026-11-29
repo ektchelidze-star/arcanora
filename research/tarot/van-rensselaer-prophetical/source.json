@@ -1,0 +1,19 @@
+{
+  "id": "van-rensselaer-prophetical",
+  "file": "propheticaleduca00vanr.pdf",
+  "title": "Prophetical, Educational and Playing Cards",
+  "author": "Mrs. John King Van Rensselaer",
+  "published": "1912",
+  "subject": "card history",
+  "period": "20th c.",
+  "tradition": "historical survey",
+  "language": "en",
+  "pages": 432,
+  "textLayer": "text",
+  "researchStatus": "synthesized",
+  "related": [
+    "knowledge/van-rensselaer-prophetical-cards.md"
+  ],
+  "domain": "tarot",
+  "researchFolder": "research/tarot/van-rensselaer-prophetical"
+}

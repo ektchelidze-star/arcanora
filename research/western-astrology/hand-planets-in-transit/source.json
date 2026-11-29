@@ -1,0 +1,20 @@
+{
+  "id": "hand-planets-in-transit",
+  "file": "planets-in-transit-life-cycles-for-living_compress.pdf",
+  "domain": "western-astrology",
+  "title": "Planets in Transit: Life Cycles for Living",
+  "author": "Robert Hand",
+  "published": "1976",
+  "subject": "astrology",
+  "period": "modern",
+  "tradition": "Modern Western",
+  "language": "en",
+  "techniques": [
+    "transits"
+  ],
+  "copyright": "modern — internal use only",
+  "researchStatus": "new",
+  "pages": 540,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/hand-planets-in-transit"
+}

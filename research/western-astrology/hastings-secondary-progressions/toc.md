@@ -1,0 +1,314 @@
+# Secondary Progressions: Time to Remember
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 1: REMEMBER
+- p. 5: TIME
+- p. 5: REMEMBER
+- p. 6: ISBN   0-87728-599-3
+- p. 7: CONTENTS
+- p. 9: LIST            OF     CHARTS
+- p. 11: FOREWORD
+- p. 17: ACKNOWLEDGMENTS
+- p. 18: book. I hope that you can use this bibliography to round out your
+- p. 19: INTRODUCTION
+- p. 21: chapter, the analysis of Marjorie Singer’s chart demonstrates that
+- p. 23: FOUNDATION             TRILOGY:
+- p. 25: BEGIN        AT       THE     BEGINNING
+- p. 25: SUN, MOON,            AND      ASCENDANT
+- p. 27: OUR       BALANCING              ACT:
+- p. 27: POLARITIES           OF SUN,      MOON,       AND     ASCENDANT
+- p. 27: POLARITY
+- p. 30: THE       PROGRESSED              SUN
+- p. 35: YOU      CAN’T       BLAME       YOUR       MOTHER
+- p. 35: THE    PROGRESSED          MOON
+- p. 36: AGES         AND       STAGES:
+- p. 36: CHILDHOOD
+- p. 38: THE     FIRST    SEMI-SEXTILE
+- p. 38: THE     FIRST     SEXTILE
+- p. 39: THE FIRST SQUARE
+- p. 41: PROBLEMS          WITH      THE   FIRST    MOON        SQUARE:
+- p. 41: A CASE       STUDY
+- p. 46: THE FIRST TRINE
+- p. 47: FIRE SIGN MOON
+- p. 47: EARTH       SIGN    MOON
+- p. 48: AIR   SIGN   MOON
+- p. 48: WATER     SIGN   MOON
+- p. 49: ADOLESCENCE
+- p. 49: PROGRESSIONS           AS INDICATORS            OF GROWTH
+- p. 49: THE    FIRST    INCONJUNCT
+- p. 51: TENSIONS AND            THE    INCONJUNCT
+- p. 51: A CASE STUDY
+- p. 54: THE       FIRST      OPPOSITION
+- p. 59: THE       SECOND              INCONJUNCT
+- p. 60: REBELLIOUSNESS              AND THE SECOND            INCONJUNCT
+- p. 60: A CASE          STUDY
+- p. 63: THE     SECOND        TRINE
+- p. 65: TRADITIONAL USE            OF THE            SECOND     TRINE
+- p. 65: A CASE STUDY
+- p. 67: THE    SECOND        SQUARE
+- p. 68: THE SECOND PROGRESSED                    MOON        SQUARE
+- p. 68: ASGASE-SLUDY
+- p. 71: THE      SECOND               SEXTILE
+- p. 71: THE        SECOND              SEMI-SEXTILE
+- p. 72: FACING         THE     SECOND         SEMI-SEXTILE
+- p. 72: A CASE         STUDY
+- p. 74: THE CONJUNCTION                      OF PROGRESSED
+- p. 74: AND NATAL MOON
+- p. 75: THE    PROGRESSED          ASCENDANT
+- p. 78: SIAY
+- p. 78: SUSI
+- p. 80: CHANGING           COMBINATIONS
+- p. 80: CASE      STUDIES
+- p. 85: BASIC     ANATOMY:
+- p. 85: THE   CHART   AS A WHOLE
+- p. 87: GIVING        AND       TAKING
+- p. 87: HEMISPHERE          DIVISION
+- p. 100: FOCUS           ON       THE       WORLD:
+- p. 100: CHART           SHAPE
+- p. 100: BOWL
+- p. 101: BUNDLE
+- p. 101: BUCKET
+- p. 101: SEESAW
+- p. 102: LOCOMOTIVE
+- p. 102: PROGRESSED                  CHART     SHAPE
+- p. 103: MIXED              REVIEWS:
+- p. 104: ME      AND       OTHERS
+- p. 105: MINE AND YOURS
+- p. 106: I THINK AND THEY THINK
+- p. 106: WHERE        I COME      FROM       AND     WHERE        I’M GOING
+- p. 107: MY    PLEASURES         AND     GROUP       ACTIVITIES
+- p. 108: DAILY RESPONSIBILITIES               AND     PERSONAL
+- p. 108: IRRESPONSIBILITY
+- p. 109: ITCHY         UNDERWEAR:
+- p. 109: THE     VOID       OF COURSE            PLANET
+- p. 110: VOID OF COURSE PLANETS
+- p. 110: AND THE PROGRESSED CHART
+- p. 113: OUR      IDEAL        PERSON
+- p. 113: SIGNATURE
+- p. 116: QUADRUPLICITY             DIFFERENCES
+- p. 116: TRIPLICITY        DIFFERENCES
+- p. 120: EXPRESSING                ENERGIES
+- p. 125: COMING   ON   STRONG:
+- p. 125: ANGULARITY
+- p. 127: THE       ANGLES:
+- p. 127: THE     CROSS        OF LIFE
+- p. 128: PLANETS         CONJUNCT             THE      MIDHEAVEN
+- p. 136: THE OUTER PLANETS CONJUNCT THE MIDHEAVEN
+- p. 139: PLANETS        CONJUNCT         THE    ASCENDANT
+- p. 146: THE      OUTER       PLANETS           AND   THE     ASCENDANT
+- p. 149: PLANETS        CONJUNCT            THE     NADIR
+- p. 155: THE      OUTER           PLANETS        AND        THE        NADIR
+- p. 157: PLANETS         CONJUNCT             THE      DESCENDANT
+- p. 164: THE      OUTER       PLANETS      AND     THE     DESCENDANT
+- p. 167: CHANGING
+- p. 167: EXPRESSIONS:
+- p. 167: PLANETS   IN PROGRESSION
+- p. 168: : DMIDVAR
+- p. 169: SIGN       CHANGES
+- p. 171: PROGRESSIONS FOR                            ARIES
+- p. 171: NATAL POSITIONS
+- p. 171: NATAL         SUN      IN ARIES
+- p. 173: NATAL        MOON        IN ARIES
+- p. 178: NATAL           MERCURY         IN ARIES
+- p. 179: NATAL       VENUS      IN ARIES
+- p. 181: NATAL      MARS      IN ARIES
+- p. 182: NATAL           JUPITER         IN ARIES
+- p. 182: NATAL           SATURN          IN ARIES
+- p. 183: NATAL URANUS IN ARIES
+- p. 183: NATAL           NEPTUNE          IN ARIES
+- p. 183: NATAL           PLUTO          IN ARIES
+- p. 183: PROGRESSIONS FOR                           TAURUS
+- p. 183: NATAL POSITIONS
+- p. 183: NATAL           SUN     IN TAURUS
+- p. 185: NATAL          MOON            IN TAURUS
+- p. 186: Chapter 1, “You Can't Blame Your Mother,” page 13, for further
+- p. 189: NATAL      MERCURY          IN TAURUS
+- p. 190: NATAL           VENUS       IN TAURUS
+- p. 191: NATAL       MARS       IN TAURUS
+- p. 192: NATAL           JUPITER       IN TAURUS
+- p. 192: NATAL           SATURN            IN TAURUS
+- p. 193: NATAL        URANUS       IN TAURUS
+- p. 193: NATAL        NEPTUNE       IN TAURUS
+- p. 193: NATAL        PLUTO     IN TAURUS
+- p. 194: PROGRESSIONS FOR                           GEMINI
+- p. 194: NATAL POSITIONS
+- p. 194: NATAL           SUN   IN GEMINI
+- p. 194: NATAL           MOON         IN GEMINI
+- p. 195: Chapter 1, “You Can’t Blame Your Mother,” page 13, for further
+- p. 198: NATAL           MERCURY    IN GEMINI
+- p. 199: NATAL       VENUS        IN GEMINI
+- p. 200: NATAL           MARS        IN GEMINI
+- p. 201: NATAL         JUPITER      IN GEMINI
+- p. 201: NATAL         SATURN       IN GEMINI
+- p. 202: NATAL           URANUS        IN GEMINI
+- p. 203: NATAL      NEPTUNE         IN GEMINI
+- p. 203: NATAL      PLUTO       IN GEMINI
+- p. 203: PROGRESSIONS FOR                    CANCER
+- p. 203: NATAL POSITIONS
+- p. 203: NATAL      SUN    IN CANCER
+- p. 204: NATAL           MOON       IN CANCER
+- p. 205: part of your emotional growth cycle. (See Chapter 1, “You Can’t Blame
+- p. 208: NATAL           MERCURY            IN CANCER
+- p. 209: NATAL       VENUS       IN CANCER
+- p. 210: NATAL           MARS       IN CANCER
+- p. 210: NATAL           JUPITER          IN CANCER
+- p. 211: NATAL            SATURN       IN CANCER
+- p. 211: NATAL            URANUS       IN CANCER
+- p. 212: NATAL           NEPTUNE       IN CANCER
+- p. 212: NATAL           PLUTO       IN CANCER
+- p. 213: PROGRESSIONS FOR                     LEO
+- p. 213: NATAL POSITIONS
+- p. 213: NATAL         SUN     IN LEO
+- p. 214: NATAL           MOON        IN LEO
+- p. 217: NATAL        MERCURY           IN LEO
+- p. 218: NATAL           VENUS       IN LEO
+- p. 219: NATAL       MARS        IN LEO
+- p. 220: NATAL         JUPITER       IN LEO
+- p. 220: NATAL          SATURN           IN LEO
+- p. 221: NATAL         URANUS      IN LEO
+- p. 221: NATAL         NEPTUNE      IN LEO
+- p. 222: NATAL           PLUTO       IN LEO
+- p. 222: PROGRESSIONS FOR VIRGO
+- p. 222: NATAL POSITIONS
+- p. 222: NATAL           SUN   IN VIRGO
+- p. 223: NATAL        MOON         IN VIRGO
+- p. 226: NATAL       MERCURY        IN VIRGO
+- p. 227: NATAL         VENUS         IN VIRGO
+- p. 228: NATAL           MARS     IN VIRGO
+- p. 229: NATAL        JUPITER      IN VIRGO
+- p. 229: NATAL        SATURN       IN VIRGO
+- p. 230: NATAL           URANUS       IN VIRGO
+- p. 230: NATAL           NEPTUNE       IN VIRGO
+- p. 231: NATAL          PLUTO          IN VIRGO
+- p. 231: PROGRESSIONS FOR                               LIBRA
+- p. 231: NATAL POSITIONS
+- p. 231: NATAL          SUN       IN LIBRA
+- p. 232: NATAL           MOON         IN LIBRA
+- p. 235: NATAL      MERCURY          IN LIBRA
+- p. 236: NATAL           VENUS         IN LIBRA
+- p. 237: NATAL         MARS        IN LIBRA
+- p. 238: NATAL           JUPITER     IN LIBRA
+- p. 238: NATAL           SATURN      IN LIBRA
+- p. 239: NATAL            URANUS             IN LIBRA
+- p. 239: NATAL            NEPTUNE             IN LIBRA
+- p. 240: NATAL           PLUTO       IN LIBRA
+- p. 240: PROGRESSIONS FOR                          SCORPIO
+- p. 240: NATAL POSITIONS
+- p. 240: NATAL SUN IN SCORPIO
+- p. 241: NATAL       MOON        IN SCORPIO
+- p. 243: NATAL      MERCURY          IN SCORPIO
+- p. 244: NATAL           VENUS      IN SCORPIO
+- p. 245: NATAL          MARS        IN SCORPIO
+- p. 246: NATAL           JUPITER        IN SCORPIO
+- p. 246: NATAL           SATURN         IN SCORPIO
+- p. 247: NATAL        URANUS      IN SCORPIO
+- p. 248: NATAL           NEPTUNE       IN SCORPIO
+- p. 248: NATAL           PLUTO       IN SCORPIO
+- p. 248: PROGRESSIONS FOR SAGITTARIUS
+- p. 248: NATAL POSITIONS
+- p. 248: SUN IN SAGITTARIUS
+- p. 249: NATAL      MOON        IN SAGITTARIUS
+- p. 252: NATAL           MERCURY              IN SAGITTARIUS
+- p. 253: NATAL        VENUS       IN SAGITTARIUS
+- p. 254: NATAL           MARS     IN SAGITTARIUS
+- p. 254: NATAL           JUPITER      IN SAGITTARIUS
+- p. 255: NATAL        SATURN       IN SAGITTARIUS
+- p. 256: NATAL            URANUS        IN SAGITTARIUS
+- p. 256: NATAL            NEPTUNE        IN SAGITTARIUS
+- p. 256: NATAL            PLUTO        IN SAGITTARIUS
+- p. 257: PROGRESSIONS FOR                      CAPRICORN
+- p. 257: NATAL POSITIONS
+- p. 257: NATAL       SUN    IN CAPRICORN
+- p. 257: NATAL       MOON         IN CAPRICORN
+- p. 260: NATAL           MERCURY           IN CAPRICORN
+- p. 261: NATAL       VENUS       IN CAPRICORN
+- p. 262: NATAL           MARS     IN CAPRICORN
+- p. 263: NATAL        JUPITER     IN CAPRICORN
+- p. 263: NATAL        SATURN      IN CAPRICORN
+- p. 264: NATAL           URANUS        IN CAPRICORN
+- p. 265: NATAL       NEPTUNE           IN CAPRICORN:
+- p. 265: NATAL       PLUTO         IN CAPRICORN
+- p. 265: PROGRESSIONS FOR                         AQUARIUS
+- p. 265: NATAL POSITIONS
+- p. 265: NATAL       SUN     IN AQUARIUS
+- p. 266: NATAL           MOON        IN AQUARIUS
+- p. 268: NATAL           MERCURY         IN AQUARIUS
+- p. 269: NATAL       VENUS          IN AQUARIUS
+- p. 270: NATAL           MARS        IN AQUARIUS
+- p. 271: NATAL        JUPITER      IN AQUARIUS
+- p. 272: NATAL           SATURN      IN AQUARIUS
+- p. 272: NATAL           URANUS      IN AQUARIUS
+- p. 273: NATAL         NEPTUNE        IN AQUARIUS
+- p. 273: NATAL         PLUTO       IN AQUARIUS
+- p. 273: PROGRESSIONS FOR                        PISCES
+- p. 273: NATAL POSITIONS
+- p. 273: NATAL         SUN     IN PISCES
+- p. 274: NATAL           MOON        IN PISCES
+- p. 277: NATAL       MERCURY          IN PISCES
+- p. 278: NATAL           VENUS       IN PISCES
+- p. 279: NATAL        MARS         IN PISCES
+- p. 280: NATAL           JUPITER     IN PISCES
+- p. 281: NATAL         SATURN           IN PISCES
+- p. 281: NATAL         URANUS            IN PISCES
+- p. 282: NATAL            NEPTUNE        IN PISCES
+- p. 282: NATAL            PLUTO       IN PISCES
+- p. 282: PROGRESSING               THE     NODES          OF THE         MOON
+- p. 283: WHERE
+- p. 283: WHERE I
+- p. 283: HOW    I THINK             COME FROM
+- p. 285: part of your concept of where you come from. How you finish your
+- p. 286: NATAL           NORTH NODE IN THE FIRST HOUSE,
+- p. 286: SOUTH           NODE IN THE SEVENTH
+- p. 287: NORTH       NODE      IN THE TWELFTH            HOUSE,
+- p. 287: SOUTH       NODE      IN THE SIXTH
+- p. 288: NORTH           NODE   IN THE ELEVENTH           HOUSE,
+- p. 288: SOUTH           NODE   IN THE FIFTH
+- p. 289: NORTH         NODE      IN THE TENTH HOUSE,
+- p. 289: SOUTH         NODE      IN THE FOURTH
+- p. 290: NORTH           NODE   IN THE NINTH HOUSE,
+- p. 290: SOUTH           NODE   IN THE THIRD
+- p. 291: NORTH      NODE IN THE EIGHTH HOUSE,
+- p. 291: SOUTH      NODE IN THE SECOND
+- p. 292: NORTH           NODE   IN THE SEVENTH            HOUSE,
+- p. 292: SOUTH           NODE   IN THE FIRST
+- p. 293: NORTH       NODE      IN THE SIXTH HOUSE,
+- p. 293: SOUTH       NODE      IN THE TWELFTH
+- p. 295: NORTH       NODE      IN THE FIFTH HOUSE,
+- p. 295: SOUTH       NODE      IN THE ELEVENTH
+- p. 296: NORTH           NODE   IN THE FOURTH          HOUSE,
+- p. 296: SOUTH           NODE   IN THE TENTH
+- p. 297: NORTH       NODE      IN THE THIRD             HOUSE,
+- p. 297: SOUTH       NODE      IN THE NINTH
+- p. 298: NORTH           NODE       IN THE SECOND                 HOUSE,
+- p. 298: SOUTH           NODE       IN THE EIGHTH
+- p. 301: PROOF
+- p. 301: OF THE         PUDDING:
+- p. 301: LOOKING   AT    AN   EXAMPLE
+- p. 303: READING              PROGRESSIONS
+- p. 303: BEGIN        WITH           THE    NATAL        CHART
+- p. 304: BRIEF      ANALYSIS        OF THE      NATAL       CHART
+- p. 307: A HOUSE-BY-HOUSE LOOK
+- p. 307: AT THE NATAL CHART
+- p. 312: GOING            TO     THE         ALTAR:
+- p. 315: COMPARING THE SECONDARY PROGRESSED
+- p. 315: CHART TO THE NATAL CHART
+- p. 316: INTEGRATING                   THE       TRANSITS
+- p. 316: PROGRESSIONS                AND      TRANSITS          TOGETHER
+- p. 320: EIGHT               YEARS       LATER:
+- p. 323: APPENDIX
+- p. 323: THE MATH:
+- p. 323: PROGRESSIONS   MADE   EASY
+- p. 325: HOW          TO   DO      THE     MATH
+- p. 325: PROGRESSIONS              MADE     EASY
+- p. 325: QUOTIDIAN              PROGRESSION        OF MIDHEAVEN
+- p. 326: A DEGREE                FOR      A YEAR
+- p. 326: SOLAR           ARC       MIDHEAVEN
+- p. 326: NAIBOD ARC
+- p. 327: TRADITIONAL METHOD
+- p. 327: THE ADJUSTED           CALCULATION           DATE
+- p. 329: EXAMPLE
+- p. 330: MOON:            SEPT.      26, 1984
+- p. 330: SEPT. 26, 1985
+- p. 333: BIBLIOGRAPHY
+- p. 335: INDEX

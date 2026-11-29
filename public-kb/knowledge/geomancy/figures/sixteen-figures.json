@@ -1,0 +1,325 @@
+{
+  "note": "rows: head, neck, body, feet; 1 = single point, 2 = double. planet: Skinner 1980 fig. 14 (printed pp. 186–187). bartholomew: Bartholomew of Parma via Skinner (a simplification). sign: Greer 2009 (sources differ; Skinner uses the Golden Dawn set). element: pending.",
+  "figures": [
+    {
+      "id": "via",
+      "latin": "Via",
+      "rows": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": {
+        "ka": "გზა",
+        "en": "The Way",
+        "ru": "Путь"
+      },
+      "planet": "Moon",
+      "bartholomew": "unfavourable",
+      "sign": "Cancer",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 64"
+    },
+    {
+      "id": "populus",
+      "latin": "Populus",
+      "rows": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "name": {
+        "ka": "ხალხი",
+        "en": "The People",
+        "ru": "Народ"
+      },
+      "planet": "Moon",
+      "bartholomew": "favourable",
+      "sign": "Cancer",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 45"
+    },
+    {
+      "id": "conjunctio",
+      "latin": "Conjunctio",
+      "rows": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "name": {
+        "ka": "შეერთება",
+        "en": "Conjunction",
+        "ru": "Соединение"
+      },
+      "planet": "Mercury",
+      "bartholomew": "favourable",
+      "sign": "Virgo",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 49"
+    },
+    {
+      "id": "carcer",
+      "latin": "Carcer",
+      "rows": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "name": {
+        "ka": "საპყრობილე",
+        "en": "Prison",
+        "ru": "Темница"
+      },
+      "planet": "Saturn",
+      "bartholomew": "unfavourable",
+      "sign": "Capricorn",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 55"
+    },
+    {
+      "id": "fortuna-major",
+      "latin": "Fortuna Major",
+      "rows": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "name": {
+        "ka": "დიდი ბედი",
+        "en": "Greater Fortune",
+        "ru": "Большая удача"
+      },
+      "planet": "Sun",
+      "bartholomew": "favourable",
+      "sign": "Leo",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 47"
+    },
+    {
+      "id": "fortuna-minor",
+      "latin": "Fortuna Minor",
+      "rows": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "name": {
+        "ka": "მცირე ბედი",
+        "en": "Lesser Fortune",
+        "ru": "Малая удача"
+      },
+      "planet": "Sun",
+      "bartholomew": "unfavourable",
+      "sign": "Leo",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 63"
+    },
+    {
+      "id": "acquisitio",
+      "latin": "Acquisitio",
+      "rows": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "name": {
+        "ka": "შეძენა",
+        "en": "Gain",
+        "ru": "Приобретение"
+      },
+      "planet": "Jupiter",
+      "bartholomew": "favourable",
+      "sign": "Sagittarius",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 53"
+    },
+    {
+      "id": "amissio",
+      "latin": "Amissio",
+      "rows": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "name": {
+        "ka": "დანაკარგი",
+        "en": "Loss",
+        "ru": "Утрата"
+      },
+      "planet": "Venus",
+      "bartholomew": "unfavourable",
+      "sign": "Taurus",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 42"
+    },
+    {
+      "id": "laetitia",
+      "latin": "Laetitia",
+      "rows": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "name": {
+        "ka": "სიხარული",
+        "en": "Joy",
+        "ru": "Радость"
+      },
+      "planet": "Jupiter",
+      "bartholomew": "favourable",
+      "sign": "Pisces",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 58"
+    },
+    {
+      "id": "tristitia",
+      "latin": "Tristitia",
+      "rows": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "name": {
+        "ka": "მწუხარება",
+        "en": "Sorrow",
+        "ru": "Печаль"
+      },
+      "planet": "Saturn",
+      "bartholomew": "unfavourable",
+      "sign": "Aquarius",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 56"
+    },
+    {
+      "id": "puella",
+      "latin": "Puella",
+      "rows": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "name": {
+        "ka": "გოგონა",
+        "en": "Girl",
+        "ru": "Девушка"
+      },
+      "planet": "Venus",
+      "bartholomew": "favourable",
+      "sign": "Libra",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 50"
+    },
+    {
+      "id": "puer",
+      "latin": "Puer",
+      "rows": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "name": {
+        "ka": "ბიჭი",
+        "en": "Boy",
+        "ru": "Юноша"
+      },
+      "planet": "Mars",
+      "bartholomew": "unfavourable",
+      "sign": "Aries",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 40"
+    },
+    {
+      "id": "rubeus",
+      "latin": "Rubeus",
+      "rows": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "name": {
+        "ka": "წითელი",
+        "en": "Red",
+        "ru": "Красный"
+      },
+      "planet": "Mars",
+      "bartholomew": "unfavourable",
+      "sign": "Scorpio",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 52"
+    },
+    {
+      "id": "albus",
+      "latin": "Albus",
+      "rows": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "name": {
+        "ka": "თეთრი",
+        "en": "White",
+        "ru": "Белый"
+      },
+      "planet": "Mercury",
+      "bartholomew": "favourable",
+      "sign": "Gemini",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 44"
+    },
+    {
+      "id": "caput-draconis",
+      "latin": "Caput Draconis",
+      "rows": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "name": {
+        "ka": "დრაკონის თავი",
+        "en": "Dragon's Head",
+        "ru": "Голова дракона"
+      },
+      "planet": "North Node",
+      "bartholomew": "favourable",
+      "sign": "Virgo",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 61"
+    },
+    {
+      "id": "cauda-draconis",
+      "latin": "Cauda Draconis",
+      "rows": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "name": {
+        "ka": "დრაკონის კუდი",
+        "en": "Dragon's Tail",
+        "ru": "Хвост дракона"
+      },
+      "planet": "South Node",
+      "bartholomew": "unfavourable",
+      "sign": "Sagittarius",
+      "element": null,
+      "signSource": "Greer 2009, PDF p. 60"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+# BaZi — The Destiny Code (chapter summaries, not the full book)
+
+_Auto-detected heading candidates (verify by hand). Replace with the real table of contents._
+
+- p. 6: Chapter 1 :
+- p. 6: Chapter 2 :
+- p. 6: Chapter 3 :
+- p. 6: Chapter 4 :
+- p. 6: Chapter 5 :
+- p. 6: Chapter 6 :
+- p. 6: Chapter 7 :
+- p. 6: Chapter 8 :
+- p. 6: Chapter 9 :
+- p. 6: Chapter 10 : Chapter 10
+- p. 7: Chapter 1 Summary :
+- p. 13: Chapter 2 Summary :
+- p. 13: Chapter Two Title      The Heavenly Stems and Earthly Branches
+- p. 13: Chapter Two: The Heavenly Stems and Earthly
+- p. 17: Chapter 3 Summary :
+- p. 17: Chapter 3: Unveiling the Code of Heaven
+- p. 20: Chapter 4 Summary :
+- p. 20: Chapter Four: Have You Got the Luck?
+- p. 28: Chapter 5 Summary :
+- p. 28: Chapter 5: BaZi Fundamentals
+- p. 32: Chapter 6 Summary :
+- p. 32: Chapter Six: Finding the Favourable Element
+- p. 35: Chapter 7 Summary :
+- p. 35: Chapter Seven: The Five Factors
+- p. 39: Chapter 8 Summary :
+- p. 39: Chapter Eight: Will I Be Rich?
+- p. 43: Chapter 9 Summary :
+- p. 43: Chapter Nine: Prince Charming and Ms Right
+- p. 46: Chapter 10 Summary : Chapter 10
+- p. 46: Chapter Summary: The Power of BaZi
+- p. 50: Chapter 1 | Quotes From Pages 8-27
+- p. 51: DESTINY CODE.
+- p. 51: Chapter 2 | Quotes From Pages 28-43
+- p. 52: Chapter 3 | Quotes From Pages 44-79
+- p. 55: Chapter 4 | Quotes From Pages 80-117
+- p. 56: Chapter 5 | Quotes From Pages 118-135
+- p. 56: Chapter 6 | Quotes From Pages 136-167
+- p. 59: Chapter 7 | Quotes From Pages 168-201
+- p. 60: Chapter 8 | Quotes From Pages 202-233
+- p. 61: Chapter 9 | Quotes From Pages 234-265
+- p. 64: Chapter 10 | Quotes From Pages 266-316
+- p. 67: Chapter 1 | Q&A
+- p. 70: Chapter 2 | Q&A
+- p. 76: Chapter 3 | Q&A
+- p. 81: Chapter 4 | Q&A
+- p. 86: Chapter 5 | Q&A
+- p. 91: Chapter 6 | Q&A
+- p. 97: Chapter 7 | Q&A
+- p. 102: Chapter 8 | Q&A
+- p. 106: Chapter 9 | Q&A
+- p. 112: Chapter 10 | Chapter 10| Q&A
+- p. 118: Chapter 1 | Quiz and Test
+- p. 118: Chapter 2 | Quiz and Test
+- p. 118: Chapter 3 | Quiz and Test
+- p. 121: Chapter 4 | Quiz and Test
+- p. 121: Chapter 5 | Quiz and Test
+- p. 121: Chapter 6 | Quiz and Test
+- p. 124: Chapter 7 | Quiz and Test
+- p. 124: Chapter 8 | Quiz and Test
+- p. 124: Chapter 9 | Quiz and Test
+- p. 127: Chapter 10 | Chapter 10| Quiz and Test

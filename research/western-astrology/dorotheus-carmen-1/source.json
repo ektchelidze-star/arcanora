@@ -1,0 +1,22 @@
+{
+  "id": "dorotheus-carmen-1",
+  "file": "dorotheus1.pdf",
+  "domain": "western-astrology",
+  "title": "Carmen Astrologicum, Book I",
+  "author": "Dorotheus of Sidon (trans. David Pingree)",
+  "published": "1st c.; Pingree 1976; reproduction D. Houlding",
+  "subject": "astrology",
+  "period": "antiquity",
+  "tradition": "Hellenistic",
+  "language": "en",
+  "techniques": [
+    "triplicity-rulers",
+    "sect",
+    "lots"
+  ],
+  "copyright": "modern translation — internal use only",
+  "researchStatus": "new",
+  "pages": 21,
+  "textLayer": "text",
+  "researchFolder": "research/western-astrology/dorotheus-carmen-1"
+}

@@ -1,0 +1,15 @@
+BPG Glaho GPL&GNU (2011), Regular
+Copyright (c) 2011 by BPG InfoTech (Bessarion Paata Gugushvili). All rights reserved.
+Embedded licence string: "May be distributed under the terms of General Public License (GPL).
+http://www.gnu.org/licenses/gpl.html"
+
+Obtained from the Debian package fonts-bpg-georgian 2012-5 (file "BPG_Glaho_GPL&GNU_2011.ttf"),
+whose debian/copyright states: Files: *  License: GPL-2 — "The fonts have been kindly provided under
+the GPL by BPG-InfoTech thanks to Vissarion Gougouchvili." Upstream contact: besarioni@gmail.com.
+Source: https://sources.debian.org/src/fonts-bpg-georgian/2012-5/
+
+The font file is redistributed unmodified under GPL-2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+Note: the Bold cut ("BPG Glaho Bold", 2004, "BPG-InfoTech free font") is NOT included: its terms for
+self-hosted commercial web use are unclear. Headings use this Regular with browser-synthesised bold
+until written permission for the Bold is obtained from the author.

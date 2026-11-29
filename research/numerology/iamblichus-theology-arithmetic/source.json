@@ -1,0 +1,25 @@
+{
+  "id": "iamblichus-theology-arithmetic",
+  "file": "iamblichus-theologyarithmetic_text.pdf",
+  "title": "The Theology of Arithmetic",
+  "author": "attributed to Iamblichus (trans. R. Waterfield)",
+  "published": "4th c.; Phanes Press 1988",
+  "subject": "number philosophy",
+  "period": "late antiquity",
+  "tradition": "Neopythagorean",
+  "language": "en",
+  "pages": 136,
+  "textLayer": "text",
+  "copyright": "modern translation — internal use only",
+  "researchStatus": "studied",
+  "note": "Pentad (5) and ennead (9) read 2026-11-28; other chapters pending.",
+  "related": [
+    "knowledge/iamblichus-theology-arithmetic.md",
+    "knowledge/correspondence-synthesis.md#VII-ბ"
+  ],
+  "domain": "numerology",
+  "researchFolder": "research/numerology/iamblichus-theology-arithmetic",
+  "techniques": [
+    "number-epithets-1-10"
+  ]
+}

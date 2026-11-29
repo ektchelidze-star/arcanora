@@ -1,0 +1,26 @@
+{
+  "language": "en",
+  "period": "classical",
+  "id": "bphs-english",
+  "file": "VEDIC ASTROLOGY/brihat_parashara_hora_shastra_english_v.pdf",
+  "title": "Brihat Parashara Hora Shastra (English translation)",
+  "author": "Parashara (trad.); translator TO VERIFY",
+  "published": "classical text; translation date TO VERIFY",
+  "techniques": [
+    "natal-chart-d1",
+    "divisional-charts",
+    "vimshottari-dasha",
+    "yogas",
+    "ashtakavarga",
+    "shadbala",
+    "yogini-dasha"
+  ],
+  "domain": "jyotish",
+  "subject": "astrology",
+  "tradition": "Jyotish (Vedic)",
+  "copyright": "modern — internal use only",
+  "researchStatus": "partial",
+  "pages": 302,
+  "textLayer": "text",
+  "researchFolder": "research/jyotish/bphs-english"
+}
