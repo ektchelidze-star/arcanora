@@ -396,14 +396,14 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .home { position: relative; }
 .icon-rail { display: none; }
 @media (min-width: 1280px) {
-  .icon-rail { display: flex; flex-direction: column; gap: 2px; position: fixed; left: 14px; top: 50%; translate: 0 -50%; z-index: 20; padding: 8px 6px; border-radius: 999px;
-    background: color-mix(in oklab, var(--surface) 80%, transparent); border: 1px solid var(--border); backdrop-filter: blur(8px); }
+  .icon-rail { display: flex; flex-direction: column; gap: 4px; position: fixed; left: 16px; top: 50%; translate: 0 -50%; z-index: 20; }
 }
-.icon-rail__item { position: relative; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: var(--text-muted); text-decoration: none; font-size: .95rem; }
-.icon-rail__item:hover, .icon-rail__item:focus-visible { color: var(--accent); background: color-mix(in oklab, var(--accent) 12%, transparent); }
-.icon-rail__sep { height: 1px; margin: 4px 8px; background: var(--border); }
-.icon-rail__tip { position: absolute; left: calc(100% + 10px); top: 50%; translate: 0 -50%; white-space: nowrap; display: grid; padding: 6px 10px; border-radius: 8px;
-  background: var(--surface); border: 1px solid var(--border); opacity: 0; pointer-events: none; transition: opacity .15s; font-size: .82rem; }
+.icon-rail__item { position: relative; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: var(--text-muted); text-decoration: none; font-size: .95rem; outline: none; }
+.icon-rail__item:hover, .icon-rail__item:focus-visible { color: var(--accent); background: color-mix(in oklab, var(--accent) 14%, transparent); }
+.icon-rail__item:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+.icon-rail__sep { width: 4px; height: 4px; margin: 4px auto; border-radius: 50%; background: var(--border); }
+.icon-rail__tip { position: absolute; left: calc(100% + 12px); top: 50%; translate: 0 -50%; white-space: nowrap; display: grid; padding: 7px 12px; border-radius: 10px;
+  background: var(--bg); box-shadow: 0 6px 24px rgb(0 0 0 / .35); opacity: 0; pointer-events: none; transition: opacity .15s; font-size: .82rem; line-height: 1.35; }
 .icon-rail__tip b { font-weight: 600; color: var(--text); } .icon-rail__tip i { font-style: normal; color: var(--text-muted); font-size: .72rem; }
 .icon-rail__item:hover .icon-rail__tip, .icon-rail__item:focus-visible .icon-rail__tip { opacity: 1; }
 .bubbles { position: fixed; inset: 0; pointer-events: none; z-index: -1; overflow: hidden; }
