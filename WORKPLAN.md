@@ -138,3 +138,9 @@ Credit usage cannot be read from inside the session, so: work in small, complete
    - Runes: there are no images yet; Unicode glyphs only. Option: draw our own SVG rune staves/stones (free, no licence issue). Ask the owner which style they want.
    - Runes, an illustrated book was added on 2026-11-30 in `books/runes/`; the newest file is probably `runes-0714180297…` (ISBN 9780714180298, British Museum "Runes", M. Findell). It is copyrighted, so do not copy its images. Use it only as a visual reference for our own SVG rune staves and stones and for the forms on real inscriptions.
    - Decision (owner, a Georgian lawyer with LL.M. degrees in EU and international law, 2026-11-30): use the book photos, but crop each one tightly to the single rune itself (a factual image of the monument, not the photographer's full composition). No caption or credit is needed for these crops. Never use a full book photo.
+
+### Done 2026-11-30 (night)
+- All 5 audit fixes: `ai_usage` atomic quota with refund on error, `moduleClosed()` in module APIs, settings upsert, opening-page focus/Escape/reduced motion, privacy mailto (`NEXT_PUBLIC_CONTACT_EMAIL`, fallback privacy@arcanora.com, which must be created or replaced).
+- Lenormand picker shows card photos (160px thumbnails in `public/lenormand/thumb/`).
+- Runes: our own carved SVG drawings (`components/runes/RuneGlyph.tsx`). Owner chose drawings over book crops to save credits.
+- Schedule: Google Cloud next session with the owner. Chart texts start 2026-12-01 13:00; the owner approved the "Sun in Aries" sample style (≈170 words + 3 bullets + "გაიგე მეტი — სრულიად უფასოდ"). Write in Georgian first, then EN/RU after the owner checks.
