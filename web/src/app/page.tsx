@@ -5,6 +5,8 @@ import { fmt, type Key } from "@/lib/i18n";
 import { useEffect, useState } from "react";
 import { SIGN_IDS } from "@/data/correspondences";
 import { BODY_NAME, SIGN_NAME } from "@/data/names";
+import { OpeningPage } from "@/components/home/OpeningPage";
+import { IconRail, Bubbles } from "@/components/home/HomeExtras";
 
 /**
  * Home (UI polish 2026-11-29): hero → the Astrology Lab with its three schools → Numbers → Divination → Library.
@@ -42,10 +44,26 @@ const GROUPS: { title: T3; heading: T3; intro: T3; cta: T3; href: string; items:
   ] },
 ];
 
+/** First visit to "/" each local day shows the Opening Page; later visits go straight to Home. */
+const OPEN_KEY = "arc-opening";
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
 export default function Home() {
+  const [state, setState] = useState<"check" | "opening" | "home">("check");
+  useEffect(() => {
+    let seen = false;
+    try { seen = localStorage.getItem(OPEN_KEY) === today(); localStorage.setItem(OPEN_KEY, today()); } catch { seen = true; }
+    setState(seen ? "home" : "opening");
+  }, []);
+  if (state === "opening") return <OpeningPage onHome={() => { setState("home"); window.scrollTo(0, 0); }} />;
+  return <div style={{ visibility: state === "check" ? "hidden" : undefined }}><HomeContent /></div>;
+}
+
+function HomeContent() {
   const { t, lang, user } = useLang();
   return (
-    <div className="stack" style={{ ["--stack-gap" as string]: "var(--section)" }}>
+    <div className="stack home" style={{ ["--stack-gap" as string]: "var(--section)" }}>
+      <IconRail />
+      <Bubbles />
       {user && <PersonalSky name={user.displayName} />}
       <section className="home-hero">
         <div>

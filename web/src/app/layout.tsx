@@ -7,7 +7,6 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { LangProvider, type SessionUser, type Theme } from "@/components/LangProvider";
 import { currentUser } from "@/lib/auth/session";
-import { IntroSplash } from "@/components/brand/IntroSplash";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/Footer";
 import { SiteState } from "@/components/SiteState";
@@ -54,7 +53,6 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       <body>
         <LangProvider initialLang={lang} initialTheme={theme} initialUser={sessionUser}>
           <a href="#main" className="visually-hidden">Skip to content</a>
-          <IntroSplash />
           <SiteHeader />
           <main id="main" className="container" style={{ paddingBlock: "var(--space-7)", minHeight: "70vh" }}><SiteState>{children}</SiteState></main>
           <Footer />
