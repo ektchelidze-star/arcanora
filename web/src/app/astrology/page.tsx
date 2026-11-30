@@ -75,7 +75,7 @@ import {
 } from "@/data/correspondences";
 import { ANGULARITY_NAME, ASPECT_NAME, BODY_NAME, DIGNITY_NAME, FACULTY_NAME, SIGN_NAME, trumpName } from "@/data/names";
 import { DIGNITY_IMAGE, HOUSE_TOPIC, SOLAR_PHASE_TEXT } from "@/data/astro-texts";
-import { MOON_IN, SUN_IN, type PlacementText } from "@/data/big-three";
+import { ASC_IN, MOON_IN, SUN_IN, type PlacementText } from "@/data/big-three";
 
 type Selected = { kind: "body"; id: BodyId } | { kind: "metric"; id: "lifePath" | "nameNumber" | "hourLord" | "chartRuler" } | null;
 
@@ -510,6 +510,8 @@ function ChartTexts({ chart }: { chart: DualChart }) {
   if (sun) { const tx = SUN_IN[SIGN_IDS[Math.floor(sun.lon / 30)]]?.[lang]; if (tx) items.push(tx); }
   const moon = chart.western.planets.find((x) => lowerId(x.name) === "moon");
   if (moon) { const tx = MOON_IN[SIGN_IDS[Math.floor(moon.lon / 30)]]?.[lang]; if (tx) items.push(tx); }
+  const asc = chart.western.angles?.ascendant;
+  if (asc != null) { const tx = ASC_IN[SIGN_IDS[Math.floor(asc / 30)]]?.[lang]; if (tx) items.push(tx); }
   if (!items.length) return null;
   const L = { plus: { ka: "ძლიერი მხარე", en: "Strengths", ru: "Сильные стороны" }, minus: { ka: "გამოწვევა", en: "Challenge", ru: "Вызов" },
     advice: { ka: "რჩევა", en: "Advice", ru: "Совет" }, more: { ka: "გაიგე მეტი — სრულიად უფასოდ →", en: "Learn more — completely free →", ru: "Узнать больше — бесплатно →" },
