@@ -159,7 +159,7 @@ Kabbalah & Gematria · Palmistry · Dreams · Hermeticism · Chaldean numerology
 - Not-yet-built modules show „ეს კარი მალე გაიღება".
 
 Order (deterministic first; the AI parts wait for the Anthropic key):
-1. Personal year/month/day engine and page.
+1. ✅ Personal year/month/day: engine and page live on 2026-11-30 (/personal-cycles; no master numbers; stage names marked as a modern convention).
 2. Chaldean engine with editable Georgian→Latin transliteration.
 3. Compatibility (no percentages).
 4. Gematria engine (Hechrechi, Gadol, Siduri, Katan) and interactive Tree of Life.
