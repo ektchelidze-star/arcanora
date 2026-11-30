@@ -8,7 +8,13 @@ import { createUser, getUserWithHash, linkOAuth, userForOAuth } from "@/lib/db/u
 export const runtime = "nodejs";
 
 const FLOW_COOKIE = "mm-oauth";
-const origin = (req: Request) => process.env.APP_URL ?? new URL(req.url).origin;
+/** Public origin: APP_URL, else the proxy's forwarded host (Render/Cloud Run), else the request URL (local dev). */
+const origin = (req: Request) => {
+  if (process.env.APP_URL) return process.env.APP_URL.replace(/\/+$/, "");
+  const host = req.headers.get("x-forwarded-host") ?? req.headers.get("host");
+  const proto = req.headers.get("x-forwarded-proto")?.split(",")[0];
+  return host && proto ? `${proto}://${host}` : new URL(req.url).origin;
+};
 
 /** /api/auth/oauth/<google|facebook>/start  and  /api/auth/oauth/<google|facebook>/callback */
 export async function GET(req: Request, { params }: { params: Promise<{ provider: string; step: string }> }) {
