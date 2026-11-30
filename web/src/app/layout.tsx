@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import {
-  Noto_Sans, Noto_Sans_Georgian, Noto_Sans_Hebrew, Noto_Sans_Symbols, Noto_Sans_Symbols_2, Noto_Serif_Georgian, Playfair_Display,
-} from "next/font/google";
+import "./fonts.css"; // self-hosted Google Fonts (scripts/vendor-fonts.mjs): builds no longer download fonts
 import localFont from "next/font/local";
 import "./globals.css";
 import { LangProvider, type SessionUser, type Theme } from "@/components/LangProvider";
@@ -14,17 +12,10 @@ import type { Lang } from "@/lib/i18n";
 
 // Fonts listed in theme.css §0. FiraGO (text face) must be self-hosted; until its files are added the
 // theme's own fallback, Noto Sans Georgian + Noto Sans, is used.
-const playfair = Playfair_Display({ subsets: ["latin", "cyrillic"], weight: ["500", "600"], display: "swap" });
-const serifKa = Noto_Serif_Georgian({ subsets: ["georgian"], weight: ["500", "600"], display: "swap" });
-const sansKa = Noto_Sans_Georgian({ subsets: ["georgian"], weight: ["400", "600"], display: "swap" });
-const sans = Noto_Sans({ subsets: ["latin", "cyrillic"], weight: ["400", "600"], display: "swap" });
-const symbols2 = Noto_Sans_Symbols_2({ subsets: ["symbols"], weight: "400", display: "swap" });
-const symbols = Noto_Sans_Symbols({ subsets: ["symbols"], weight: "400", display: "swap" });
 // Georgian headings: BPG Glaho (GPL edition, self-hosted; see src/fonts/LICENSE-BPG-Glaho.txt). Playfair has no
 // Georgian glyphs, so Georgian letters fall through to Glaho while Latin/Cyrillic stay in Playfair — per glyph,
 // so the switch follows the language automatically.
 const glaho = localFont({ src: "../fonts/BPG_Glaho_GPL_2011.ttf", weight: "400", style: "normal", display: "swap", fallback: ["Noto Serif Georgian", "serif"] });
-const hebrew = Noto_Sans_Hebrew({ subsets: ["hebrew"], weight: "400", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://arcanora.com"),
@@ -43,9 +34,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
 
   // Bind the theme's font tokens to the self-hosted next/font families (same order as theme.css).
   const fontTokens = {
-    "--font-display": `${playfair.style.fontFamily}, ${glaho.style.fontFamily}, ${serifKa.style.fontFamily}, Georgia, serif`,
-    "--font-text": `"FiraGO", ${sansKa.style.fontFamily}, ${sans.style.fontFamily}, system-ui, sans-serif`,
-    "--font-symbol": `${symbols2.style.fontFamily}, ${symbols.style.fontFamily}, ${hebrew.style.fontFamily}, "Segoe UI Symbol", sans-serif`,
+    "--font-display": `"Playfair Display", ${glaho.style.fontFamily}, "Noto Serif Georgian", Georgia, serif`,
+    "--font-text": `"FiraGO", "Noto Sans Georgian", "Noto Sans", system-ui, sans-serif`,
+    "--font-symbol": `"Noto Sans Symbols 2", "Noto Sans Symbols", "Noto Sans Hebrew", "Segoe UI Symbol", sans-serif`,
   } as React.CSSProperties;
 
   return (
