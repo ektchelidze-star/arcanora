@@ -181,3 +181,54 @@ Book inventory 2026-11-30:
   - Dreams: Jung *Dreams*, von Franz *The Way of the Dream*.
   - Hermeticism: real Emerald Tablet translation, Splendor Solis, Copenhaver *Hermetica*, Fowden *Egyptian Hermes*, Hanegraaff full, Mead vol. 1.
   - Chaldean: Goodman *Star Signs*.
+
+## PHASE III — Feng Shui Laboratory (owner directive, 2026-11-30)
+The full directive is in the chat of 2026-11-30.
+- Four products: Feng Shui Vision (photo AI) · Classical Feng Shui · Space Studio (plans) · Academy.
+- Levels: I form (photos), II direction (plan + compass), III full (dates + Flying Stars + optional BaZi).
+- Rules:
+  - keep schools apart (classical vs. BTB);
+  - no promises of wealth or health;
+  - no compass from photos;
+  - no pressure to buy remedies.
+
+Order (deterministic first, AI after the key):
+1. Personal Gua: Li Chun boundary from the BaZi engine's solar longitude; documented gender convention; Gua 5 substitution; tests from book examples.
+2. Annual and monthly flying stars: solar-term boundaries from the BaZi engine.
+3. Natal Flying Star chart: period, facing/sitting, 24 mountains; validate against Skinner's worked examples.
+4. Form School and room protocols (KB).
+5. Floor plan with compass, Bagua and Nine Palaces overlays.
+6. Photo analysis (AI).
+7. Academy school.
+
+Books in `books/ფენ შუის ლაბორატორია/`:
+- **Present:**
+  - Bruun, *Fengshui in China* (full) and *An Introduction to Feng Shui* (preview only, 22 pp);
+  - Feuchtwang, *Chinese Geomancy* (Vithagna);
+  - Eitel, *Feng-Shui*;
+  - Skinner, *Flying Star Feng Shui*;
+  - Lillian Too, *Feng Shui* (192 pp);
+  - Erlewine, *The Art of Feng Shui*;
+  - Jampa Ludrup;
+  - Xi Lu, Xuan Kong intro;
+  - "Real Feng Shui" (Xuan Kong history);
+  - I Ching (Legge?);
+  - an LLS article.
+- **Wrong files:**
+  - "English_version_ebook" = *Huangdi Neijing Suwen* (medicine), NOT *Huangdi Zhaijing* (dwellings);
+  - "Qing Jing Jing" = Daoist *Scripture of Clarity and Tranquility*, NOT *Qing Nang Jing*;
+  - Jayme Barrett is a 29-page summary.
+- **Missing (priority first):**
+  - Paton, *Five Classics of Fengshui* (contains *Zang Shu*, *Qing Nang Jing* etc.);
+  - Eva Wong, *A Master Course in Feng-Shui*;
+  - Skinner, *Guide to the Feng Shui Compass*;
+  - Shen Zhu-Reng, *Shen Shi Xuan Kong Xue* (or Joseph Yu's materials);
+  - Eva Wong, *Feng-Shui*;
+  - Skinner, *Living Earth Manual*;
+  - Walters, *The Feng Shui Handbook*;
+  - Field, *Ancient Chinese Divination*;
+  - Too, *Complete Illustrated Guide*;
+  - Joey Yap;
+  - *Ba Zhai Ming Jing*;
+  - *Yang Zhai San Yao*;
+  - *Di Li Bian Zheng*.
