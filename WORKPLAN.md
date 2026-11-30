@@ -144,3 +144,9 @@ Credit usage cannot be read from inside the session, so: work in small, complete
 - Lenormand picker shows card photos (160px thumbnails in `public/lenormand/thumb/`).
 - Runes: our own carved SVG drawings (`components/runes/RuneGlyph.tsx`). Owner chose drawings over book crops to save credits.
 - Schedule: Google Cloud next session with the owner. Chart texts start 2026-12-01 13:00; the owner approved the "Sun in Aries" sample style (≈170 words + 3 bullets + "გაიგე მეტი — სრულიად უფასოდ"). Write in Georgian first, then EN/RU after the owner checks.
+
+### 2026-11-30 (day)
+- Live on Render: https://arcanora.onrender.com (service srv-dc6j5615efls7391pf4g; auto-deploys from GitHub main). Env vars set via API; Google and Facebook sign-in redirects verified. The owner should delete the Render API key (it was pasted in chat; also stored in web/.env.local).
+- Fonts are self-hosted (`scripts/vendor-fonts.mjs` → `public/fonts`, `src/app/fonts.css`). next/font/google is no longer used.
+- Lenormand: the owner said "add it", which I read as keep the current card photos. Confirm with the owner.
+- Chart texts: Sun and Moon in 12 signs (Georgian) under the chart (`data/big-three.ts`, `ChartTexts`). The real length is 43–67 Georgian words of body text (~70–95 with the bullets). I told the owner "≈170" by mistake. Ask whether to expand them to 150+. Next: Ascendant in 12 signs (needs a birth time), then planets in signs and houses, then EN/RU after the owner's review.
