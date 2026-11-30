@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { clientIpFrom, defaultLang } from "@/lib/geo-lang";
 import "./fonts.css"; // self-hosted Google Fonts (scripts/vendor-fonts.mjs): builds no longer download fonts
 import localFont from "next/font/local";
 import "./globals.css";
@@ -29,7 +30,11 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   const jar = await cookies();
   const u = await currentUser();
   const sessionUser: SessionUser | null = u ? { id: u.id, displayName: u.display_name, email: u.email, defaultDeck: u.default_deck as SessionUser["defaultDeck"] } : null;
-  const lang = (["ka", "en", "ru"].includes(jar.get("mm-lang")?.value ?? "") ? jar.get("mm-lang")!.value : "ka") as Lang;
+  // First visit (no saved choice): Georgia → ka, elsewhere the browser language (ru/en). See lib/geo-lang.ts.
+  const saved = jar.get("mm-lang")?.value ?? "";
+  const h = await headers();
+  const lang = (["ka", "en", "ru"].includes(saved) ? saved
+    : defaultLang(clientIpFrom(h.get("x-forwarded-for"), h.get("x-real-ip")), h.get("accept-language"))) as Lang;
   const theme = (jar.get("mm-theme")?.value === "light" ? "light" : "dark") as Theme;
 
   // Bind the theme's font tokens to the self-hosted next/font families (same order as theme.css).

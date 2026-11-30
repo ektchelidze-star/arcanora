@@ -27,6 +27,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "4. Cookies", p: [
         "We use only the cookies needed to keep you signed in and to remember your preferences. We do not use advertising or tracking cookies.",
+        "On your first visit the site picks a language from your IP address (Georgia or elsewhere) and your browser language. The address is compared on our server with a public list of Georgian IP ranges; it is not stored or sent to anyone.",
       ] },
       { h: "5. Service providers", p: [
         "Data is stored with our hosting and database providers (for example Neon). Sign-in may go through Google or Facebook, under their own privacy policies. These providers process data only to provide their service to us.",
@@ -62,6 +63,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "4. ქუქი-ფაილები", p: [
         "ვიყენებთ მხოლოდ იმ ქუქი-ფაილებს, რომლებიც საჭიროა სისტემაში დარჩენისა და პარამეტრების დასამახსოვრებლად. სარეკლამო ან თვალთვალის ქუქი-ფაილებს არ ვიყენებთ.",
+        "პირველი ვიზიტისას საიტი ენას IP მისამართისა (საქართველო თუ სხვა ქვეყანა) და ბრაუზერის ენის მიხედვით ირჩევს. მისამართი ჩვენს სერვერზე საქართველოს IP მისამართების საჯარო სიას შედარდება; ის არ ინახება და არავის გადაეცემა.",
       ] },
       { h: "5. მომსახურების მიმწოდებლები", p: [
         "მონაცემები ინახება ჩვენი ჰოსტინგისა და მონაცემთა ბაზის მიმწოდებლებთან (მაგ. Neon). შესვლა შეიძლება მოხდეს Google-ის ან Facebook-ის მეშვეობით, მათივე კონფიდენციალურობის პოლიტიკის შესაბამისად. ეს მიმწოდებლები მონაცემებს მხოლოდ ჩვენთვის მომსახურების გასაწევად ამუშავებენ.",
@@ -97,6 +99,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
       ] },
       { h: "4. Файлы cookie", p: [
         "Мы используем только cookie, необходимые для входа в аккаунт и запоминания настроек. Рекламные и отслеживающие cookie не используются.",
+        "При первом посещении сайт выбирает язык по IP-адресу (Грузия или другая страна) и языку браузера. Адрес сравнивается на нашем сервере с публичным списком грузинских IP-диапазонов; он не сохраняется и никому не передаётся.",
       ] },
       { h: "5. Поставщики услуг", p: [
         "Данные хранятся у наших поставщиков хостинга и базы данных (например, Neon). Вход может выполняться через Google или Facebook согласно их собственным политикам конфиденциальности. Эти поставщики обрабатывают данные только для оказания нам своих услуг.",
