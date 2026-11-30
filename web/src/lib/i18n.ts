@@ -174,7 +174,7 @@ const dict = d({
   settings: { ka: "გამოთვლის პარამეტრები", en: "Calculation settings", ru: "Параметры расчёта" },
   wheel_label: { ka: "ნატალური რუკის ბორბალი", en: "Natal chart wheel", ru: "Колесо натальной карты" },
   hour_lord_hint: { ka: "ქალდეური საათები: დღე მზის ამოსვლიდან ჩასვლამდე 12 ნაწილად, ღამე 12 ნაწილად. იბნ ეზრა ნატივიტეტს ასცენდენტის და საათის პატრონით იწყებს.", en: "Chaldean hours: day from sunrise to sunset in 12 parts, night in 12 parts. Ibn Ezra begins a nativity with the lord of the Ascendant and the lord of the hour.", ru: "Халдейские часы: день от восхода до заката на 12 частей, ночь — на 12. Ибн Эзра начинает натив с управителя асцендента и управителя часа." },
-  chart_ruler_hint: { ka: "ასცენდენტის ნიშნის პატრონი: ხასიათის მთავარი მოწმე.", en: "The ruler of the Ascendant's sign: the main witness of character.", ru: "Управитель знака асцендента: главный свидетель характера." },
+  chart_ruler_hint: { ka: "ასცენდენტის ნიშნის პატრონი: ხასიათის მთავარი მოწმე. მისი ნიშანი და სახლი გვიჩვენებს, საით მიემართება შენი ცხოვრების ენერგია და სად ვლინდება ის ყველაზე მეტად.", en: "The ruler of the Ascendant's sign: the main witness of character. Its sign and house show where your life energy is directed and where it shows most.", ru: "Управитель знака асцендента: главный свидетель характера. Его знак и дом показывают, куда направлена ваша жизненная энергия и где она проявляется сильнее всего." },
 
   // ---------- numerology ----------
   num_title: { ka: "ქართული ნუმეროლოგია", en: "Georgian numerology", ru: "Грузинская нумерология" },
