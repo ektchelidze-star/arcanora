@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { PlaceField } from "@/components/PlaceField";
@@ -74,6 +75,7 @@ import {
 } from "@/data/correspondences";
 import { ANGULARITY_NAME, ASPECT_NAME, BODY_NAME, DIGNITY_NAME, FACULTY_NAME, SIGN_NAME, trumpName } from "@/data/names";
 import { DIGNITY_IMAGE, HOUSE_TOPIC, SOLAR_PHASE_TEXT } from "@/data/astro-texts";
+import { MOON_IN, SUN_IN, type PlacementText } from "@/data/big-three";
 
 type Selected = { kind: "body"; id: BodyId } | { kind: "metric"; id: "lifePath" | "nameNumber" | "hourLord" | "chartRuler" } | null;
 
@@ -290,6 +292,8 @@ function ChartView({ chart, selected, setSelected, onReadAll, busy }: {
       </div>
       {!wide && <Sheet open={!!selected} onClose={() => setSelected(null)} title={panelTitle}>{panel}</Sheet>}
 
+      <ChartTexts chart={chart} />
+
       <section className="card" aria-labelledby="asp-h">
         <h2 id="asp-h" style={{ fontSize: "var(--fs-h3)" }}>{t("aspects")}</h2>
         <Aspectarian aspects={w.aspects} />
@@ -496,4 +500,35 @@ function MetricDetail({ chart, id }: { chart: DualChart; id: "lifePath" | "nameN
   }
   if (id === "chartRuler" && m.chartRuler) return <div className="stack small"><p>{BODY_NAME[lowerId(m.chartRuler)][lang]}</p><p className="caption">{t("chart_ruler_hint")}</p></div>;
   return null;
+}
+
+/** Chart texts before AI (owner 2026-11-30): ~150 words + strengths / challenge / advice, then a free "learn more". */
+function ChartTexts({ chart }: { chart: DualChart }) {
+  const { lang } = useLang();
+  const sun = chart.western.planets.find((x) => lowerId(x.name) === "sun");
+  const items: PlacementText[] = [];
+  if (sun) { const tx = SUN_IN[SIGN_IDS[Math.floor(sun.lon / 30)]]?.[lang]; if (tx) items.push(tx); }
+  const moon = chart.western.planets.find((x) => lowerId(x.name) === "moon");
+  if (moon) { const tx = MOON_IN[SIGN_IDS[Math.floor(moon.lon / 30)]]?.[lang]; if (tx) items.push(tx); }
+  if (!items.length) return null;
+  const L = { plus: { ka: "ძლიერი მხარე", en: "Strengths", ru: "Сильные стороны" }, minus: { ka: "გამოწვევა", en: "Challenge", ru: "Вызов" },
+    advice: { ka: "რჩევა", en: "Advice", ru: "Совет" }, more: { ka: "გაიგე მეტი — სრულიად უფასოდ →", en: "Learn more — completely free →", ru: "Узнать больше — бесплатно →" },
+    head: { ka: "შენი რუკის მთავარი ხაზები", en: "The main lines of your chart", ru: "Главные линии вашей карты" } };
+  return (
+    <section className="card stack chart-texts" aria-labelledby="ct-h">
+      <h2 id="ct-h" style={{ fontSize: "var(--fs-h3)" }}>{L.head[lang]}</h2>
+      {items.map((x) => (
+        <article key={x.title} className="chart-text">
+          <h3>{x.title}</h3>
+          {x.body.map((b, i) => <p key={i}>{b}</p>)}
+          <ul>
+            <li><strong>{L.plus[lang]}:</strong> {x.plus}</li>
+            <li><strong>{L.minus[lang]}:</strong> {x.minus}</li>
+            <li><strong>{L.advice[lang]}:</strong> {x.advice}</li>
+          </ul>
+        </article>
+      ))}
+      <Link href="/library" className="chart-texts__more">{L.more[lang]}</Link>
+    </section>
+  );
 }
