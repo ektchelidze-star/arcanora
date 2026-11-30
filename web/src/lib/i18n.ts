@@ -86,8 +86,8 @@ const dict = d({
   diagrams_title: { ka: "დიაგრამების გადახედვა", en: "Diagram review", ru: "Просмотр диаграмм" },
 
   // ---------- home ----------
-  hero_overline: { ka: "ARCANORA", en: "ARCANORA", ru: "ARCANORA" },
-  hero_title: { ka: "შეადგინე შენი პირადი ასტროლოგიური რუკა", en: "Create your personal astrology chart", ru: "Составьте свою персональную астрологическую карту" },
+  hero_overline: { ka: "ARCANORA · Sapientia Ultra Tempus", en: "ARCANORA · Sapientia Ultra Tempus", ru: "ARCANORA · Sapientia Ultra Tempus" },
+  hero_title: { ka: "ცოდნა დროის მიღმა.", en: "Knowledge Beyond Time.", ru: "Знание за пределами времени." },
   hero_lead: {
     ka: "ნახე, სად მდებარეობდნენ პლანეტები შენი დაბადების დროს და რას ნიშნავს მათი მდებარეობა დასავლურ ასტროლოგიაში. თუ სხვა ტრადიციებიც გაინტერესებს, შეგიძლია გაეცნო ვედურ ასტროლოგიას — ჯიოტიშს — და ჩინურ ბა-ძის.",
     en: "See where the planets stood when you were born and what their positions mean in Western astrology. If other traditions interest you, explore Vedic astrology (Jyotish) and Chinese BaZi too.",

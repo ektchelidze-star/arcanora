@@ -6,7 +6,7 @@ import { useLang } from "@/components/LangProvider";
 import { LogoMark, Wordmark } from "@/components/brand/Logo";
 
 /** Opening page (sky-atlas concept, owner 2026-11-30): shown on the first visit to "/" each day. */
-const H: Record<Lang, string> = { ka: "წაიკითხე რუკა.", en: "Read the chart.", ru: "Читай карту." };
+const H: Record<Lang, string> = { ka: "ცოდნა დროის მიღმა.", en: "Knowledge Beyond Time.", ru: "Знание за пределами времени." };
 const HOME: Record<Lang, string> = { ka: "მთავარ გვერდზე გადასვლა →", en: "Go to the Home page →", ru: "Перейти на главную →" };
 const SAMPLE: Record<Lang, string> = { ka: "რუკის შედგენა", en: "Create the chart", ru: "Составить карту" };
 const EXPLORE: Record<Lang, string> = { ka: "აღმოაჩინე", en: "Explore", ru: "Исследуйте" };

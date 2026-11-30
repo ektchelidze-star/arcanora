@@ -53,10 +53,14 @@ Tone by channel:
 | შებრუნებული ბარათი | — |
 | უფროსი ფუტარკი | — |
 
-## Tiers (proposal, not decided)
-- Names: ნეოფიტი (free) · ადეპტი · მაგისტრი; alternative: მოსწავლე · მკვლევარი · ოსტატი.
-- Sell depth, not "unlocking secrets".
-- On a locked item write: „ამ რუკის სრული განმარტება ადეპტის სივრცეშია."
+## Tiers (owner decision 2026-11-30)
+Names with a short explanation in brackets under the name:
+- **ნეოფიტი** (უფასო — პირველი ნაბიჯი: ძირითადი რუკები და საბაზისო ცოდნა)
+- **ადეპტი** (ვისაც სიღრმე უნდა: სრული ინტერპრეტაციები, ყველა სისტემა, შენახული რუკები)
+- **მაგისტრი** (პრაქტიკოსებისთვის: მოწინავე გამოთვლები, სკოლების შედარება, პირველწყაროები)
+Sell depth, not "unlocking secrets". Locked item: „ამ რუკის სრული განმარტება ადეპტის სივრცეშია."
+Not-yet-built features: show with „ეს კარი მალე გაიღება." (owner approved), never as if they exist.
+Headline: „ცოდნა დროის მიღმა." on Home and the Opening page ("წაიკითხე რუკა" removed); Opening page main action „მთავარ გვერდზე გადასვლა →".
 
 ## UI texts
 | UI element | Text |
