@@ -150,3 +150,34 @@ Credit usage cannot be read from inside the session, so: work in small, complete
 - Fonts are self-hosted (`scripts/vendor-fonts.mjs` → `public/fonts`, `src/app/fonts.css`). next/font/google is no longer used.
 - Lenormand: the owner said "add it", which I read as keep the current card photos. Confirm with the owner.
 - Chart texts: Sun and Moon in 12 signs (Georgian) under the chart (`data/big-three.ts`, `ChartTexts`). The real length is 43–67 Georgian words of body text (~70–95 with the bullets). I told the owner "≈170" by mistake. Ask whether to expand them to 150+. Next: Ascendant in 12 signs (needs a birth time), then planets in signs and houses, then EN/RU after the owner's review.
+
+## PHASE II — 8 new modules (owner directive, 2026-11-30)
+Kabbalah & Gematria · Palmistry · Dreams · Hermeticism · Chaldean numerology · Personal year/month/day · Numerological compatibility · Academy. The full directive is in the chat of 2026-11-30. Key rules:
+- Keep traditions apart. No invented sources, quotes or page numbers.
+- Calculations are deterministic and tested.
+- Georgian texts follow VOICE.md.
+- Not-yet-built modules show „ეს კარი მალე გაიღება".
+
+Order (deterministic first; the AI parts wait for the Anthropic key):
+1. Personal year/month/day engine and page.
+2. Chaldean engine with editable Georgian→Latin transliteration.
+3. Compatibility (no percentages).
+4. Gematria engine (Hechrechi, Gadol, Siduri, Katan) and interactive Tree of Life.
+5. Knowledge syntheses from the books.
+6. Dreams form and private journal.
+7. Palmistry atlas and photo upload (AI later).
+8. Hermeticism study paths.
+9. Academy skeleton (departments, lesson schema, progress).
+
+Book inventory 2026-11-30:
+- Notes:
+  - "Emerald Tablets of Thoth" = Doreal (20th c., channelled), NOT the Tabula Smaragdina.
+  - Hanegraaff is only a 46-page preview.
+  - The Goodman file is "Sun Signs", not "Star Signs".
+  - Jung "Archetypes" sits in the GEOMANCY folder.
+- Missing:
+  - Kabbalah: Sefer HaBahir, Zohar, Idel *Kabbalah: New Perspectives*, Fortune *Mystical Qabalah*, Regardie *Garden of Pomegranates*.
+  - Palmistry: Aristotle (attributed), Hartlieb, Benham, Gettings, Fincham.
+  - Dreams: Jung *Dreams*, von Franz *The Way of the Dream*.
+  - Hermeticism: real Emerald Tablet translation, Splendor Solis, Copenhaver *Hermetica*, Fowden *Egyptian Hermes*, Hanegraaff full, Mead vol. 1.
+  - Chaldean: Goodman *Star Signs*.
