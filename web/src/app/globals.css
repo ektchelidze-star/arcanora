@@ -420,3 +420,20 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .chart-text p { max-width: var(--measure); }
 .chart-text ul { margin: var(--space-3) 0 0; padding-left: 1.1rem; display: grid; gap: 4px; }
 .chart-texts__more { justify-self: start; color: var(--accent); text-decoration: none; font-weight: 600; border-bottom: 1px solid color-mix(in oklab, var(--accent) 40%, transparent); }
+
+/* ── Personal cycles ── */
+.cyc-form { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.cyc-trio { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.cyc-card { display: grid; gap: var(--space-2); align-content: start; }
+.cyc-num { font-family: var(--font-display); font-size: 3.4rem; line-height: 1; color: var(--accent); }
+.cyc-stage { font-size: var(--fs-h4, 1.2rem); margin: 0; }
+.cyc-strip { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.cyc-strip li { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; border-radius: 10px; border: 1px solid var(--border); text-align: center; }
+.cyc-strip b { font-size: 1.3rem; color: var(--accent); } .cyc-strip span { font-size: .75rem; color: var(--text-muted); } .cyc-strip i { font-style: normal; font-size: .68rem; line-height: 1.2; }
+.cyc-strip li[data-on], .cyc-grid li[data-on] { border-color: var(--accent); background: color-mix(in oklab, var(--accent) 14%, transparent); }
+.cyc-cal { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.cyc-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cyc-grid--m { grid-template-columns: repeat(4, minmax(0, 1fr)); } .cyc-grid--d { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.cyc-grid li { display: grid; justify-items: center; padding: 6px 2px; border-radius: 8px; border: 1px solid var(--border); }
+.cyc-grid span { font-size: .72rem; color: var(--text-muted); } .cyc-grid b { color: var(--accent); }
+@media (max-width: 640px) { .cyc-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
