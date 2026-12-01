@@ -297,6 +297,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Feng Shui overview: what it covers, sub-option cards with anchors, five-phases table, fuller explanations.
   - Best-days chip wraps; mansion rows aligned.
 - Owner preference: when interrupted mid-task, do the new request, then resume the unfinished one (tracked here).
+- ⏳ 2026-12-02 05:00 (owner): start embedding the astrology texts (planets in signs and houses, aspects) into the chart page.
 - ⏳ Pending, in order:
   1. StepCards and photo recognition for runes and geomancy.
   2. Dreams journal.
