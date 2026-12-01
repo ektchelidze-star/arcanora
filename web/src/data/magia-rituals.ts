@@ -35,6 +35,7 @@ const SWORD = { work: "Ḥarba de-Moshe (The Sword of Moses)", edition: "tr. M. 
 const ARB = { work: "Arbatel of Magick (Arbatel De Magia Veterum, Basel 1575)", edition: "tr. Robert Turner, London 1655 (in Agrippa's Fourth Book; Askin facsimile)", publicDomain: true };
 const ALB = { work: "The Secrets of Albertus Magnus (pseudo-Albertus, De virtutibus herbarum, lapidum et animalium)", edition: "English edition, printed by R. Cotes, London, 17th c. (black-letter scan; OCR uncertain)", publicDomain: true };
 const ABRA = { work: "The Book of the Sacred Magic of Abra-Melin the Mage (15th c., attributed to Abraham of Worms)", edition: "tr. S. L. MacGregor Mathers, London 1898", publicDomain: true };
+const PSALMS = { work: "Sepher Schimmusch Tehillim, or Use of the Psalms (in The Sixth and Seventh Books of Moses)", edition: "tr. Godfrey Selig 1788; English edition, New York 1880", publicDomain: true };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -546,6 +547,107 @@ export const RITUALS: Ritual[] = [
     steps: [],
     gaps: [
       L("მხოლოდ ისტორიული ჩანაწერი: ამ თავების კვადრატებს არ ვაქვეყნებთ. ჩანაწერი აჩვენებს, რომ იმავე წიგნში, რომელიც ზნეობრივ მომზადებას ითხოვს, ზიანის „ინსტრუმენტებიცაა“ — და რომ თავად ავტორი (თ. II.XX) მათ გამოყენებას კრძალავს.", "Historical record only: the squares of these chapters are not published. The record shows that the same book that demands moral preparation also contains “instruments” of harm — and that the author himself (II.XX) forbids their use.", "Только историческая запись: квадраты этих глав не публикуются. Запись показывает, что в той же книге, что требует нравственной подготовки, есть и «инструменты» вреда — и что сам автор (II.XX) запрещает их применять."),
+    ],
+  },
+  {
+    id: "psalm-4-luck", category: "favour", cls: "C",
+    source: { ...PSALMS, ref: "Psalm 4", pages: "82–83 (New York 1880)" },
+    title: L("მე-4 ფსალმუნი: როცა წარმატება არ გწყალობს", "Psalm 4: when luck has been against you", "Псалом 4: когда удача не сопутствует"),
+    purpose: L("„თუ აქამდე უიღბლო იყავი, მიუხედავად ყველა ძალისხმევისა“ — წამოწყების წინ კეთილი ბედისთვის; ვარიანტი — სხვისგან თხოვნის შესრულებისთვის.", "“If you have been unlucky hitherto, in spite of every effort” — for a good outcome before an undertaking; a variant — for having a request granted by another.", "«Если до сих пор тебе не везло, несмотря на все усилия» — для доброго исхода перед начинанием; вариант — чтобы другой исполнил твою просьбу."),
+    timing: L("მზის ამოსვლამდე, სამჯერ; მაღალ თანამდებობის პირთან საქმისთვის — შვიდჯერ ზედიზედ.", "Before sunrise, three times; for a matter before high officials — seven times in succession.", "До восхода солнца, трижды; для дела перед высокими властями — семь раз подряд."),
+    steps: [
+      L("მზის ამოსვლამდე სამჯერ წაიკითხე მე-4 ფსალმუნი თავმდაბლად და ერთგულებით.", "Before sunrise, pray Psalm 4 three times with humility and devotion.", "До восхода солнца трижды прочти 4-й псалом со смирением и благоговением."),
+      L("კითხვისას გონებაში გქონდეს წმინდა სახელი „იჰეიე“ (Jiheje — „არის და იქნება“) და ყოველ ჯერზე წარმოთქვი თანმხლები ლოცვა (იხ. ორიგინალი).", "While praying, keep the holy name Jiheje (“He is and will be”) in mind and each time say the accompanying prayer (see the original).", "Во время чтения держи в уме святое имя Jiheje («Он есть и будет») и каждый раз произноси сопутствующую молитву (см. оригинал)."),
+      L("შემდეგ მშვიდად შეუდექი ჩაფიქრებულ საქმეს.", "Then go in peace to carry out your intended undertaking.", "Затем спокойно приступай к задуманному делу."),
+      L("თუ საქმე სხვის ნებაზეა დამოკიდებული, ლოცვა შეცვალე ვარიანტით: „მომეცი მადლი, კეთილგანწყობა და წყალობა N.-ის თვალში…“.", "If the matter depends on another person, change the prayer to the variant: “Let me find grace, favor and mercy in the eyes of N.…”.", "Если дело зависит от другого человека, замени молитву вариантом: «Дай мне найти благодать, благосклонность и милость в глазах N.…»."),
+    ],
+    words: [
+      { label: L("ლოცვა (ორიგინალი)", "The prayer (original)", "Молитва (оригинал)"), text: "May it please Thee, oh, Jiheje, to prosper my ways, steps and doings. Grant that my desire may be amply fulfilled, and let my wishes be satisfied even this day, for the sake of Thy great, mighty and praiseworthy name. Amen! — Selah!" },
+      { label: L("ვარიანტი სხვის მიმართ (ორიგინალი)", "The variant towards another (original)", "Вариант к другому (оригинал)"), text: "Let me find grace, favor and mercy in the eyes of N., son of R., so that he may grant my petition, etc." },
+      { label: L("სახელის წყარო", "Source of the name", "Источник имени"), text: "The holy name is called: Jiheje, (He is and will be,) and is composed of the four final letters of the words. Teppillati, verse 2; Selah, verse 5; Jehovah, verse 6; and Toschiweni, verse 9." },
+    ],
+    gaps: [
+      L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
+    ],
+  },
+  {
+    id: "psalm-57-undertakings", category: "favour", cls: "C",
+    source: { ...PSALMS, ref: "Psalm 57", pages: "94 (New York 1880)" },
+    title: L("57-ე ფსალმუნი: წარმატება ყველა საქმეში", "Psalm 57: good fortune in all undertakings", "Псалом 57: удача во всех начинаниях"),
+    purpose: L("ვისაც სურს, „ყველა წამოწყებაში იღბლიანი იყოს“.", "For whoever “wishes to be fortunate in all his undertakings”.", "Для того, кто «желает быть удачливым во всех своих начинаниях»."),
+    timing: L("ყოველდღე, დილის ლოცვის შემდეგ.", "Daily, after the morning prayer.", "Ежедневно, после утренней молитвы."),
+    steps: [
+      L("ყოველდღე, დილის ლოცვის შემდეგ, წაიკითხე 57-ე ფსალმუნი.", "Every day, after the morning prayer, pray Psalm 57.", "Каждый день после утренней молитвы читай 57-й псалом."),
+      L("მუდმივად გონებაში გქონდეს წმინდა სახელი „ხაი“ (Chai — „ცოცხალი“).", "Keep the holy name Chai (“Living”) constantly in mind.", "Постоянно держи в уме святое имя Chai («Живой»)."),
+    ],
+    words: [
+      { label: L("ორიგინალი", "Original", "Оригинал"), text: "Whosoever wishes to be fortunate in all his undertakings should pray this Psalm daily after the morning prayer in the church, and with it the holy name Chai, signifying Living, which name he should keep constantly in his mind. The two letters of this name are contained in the words: Chonneni, verse 2, and in Elohim, verse 6." },
+    ],
+    gaps: [
+      L("ამ ფსალმუნისთვის წიგნი ცალკე ლოცვას არ იძლევა. ორიგინალში — „ეკლესიაში დილის ლოცვის შემდეგ“.", "The book gives no separate prayer for this psalm. The original says “after the morning prayer in the church”.", "Отдельной молитвы для этого псалма книга не даёт. В оригинале — «после утренней молитвы в церкви»."),
+      L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
+    ],
+  },
+  {
+    id: "psalm-5-favour", category: "favour", cls: "C",
+    source: { ...PSALMS, ref: "Psalm 5", pages: "83 (New York 1880)" },
+    title: L("მე-5 ფსალმუნი: ხელმძღვანელის კეთილგანწყობა", "Psalm 5: the favour of those in authority", "Псалом 5: благосклонность начальства"),
+    purpose: L("როცა საქმე გაქვს ხელისუფალთან ან უფროსთან და მისი კეთილგანწყობა გინდა; ასევე — როცა გულმოდგინების მიუხედავად საქმე არ მიდის.", "When you have business with those in authority and want their favour; also when, despite all industry, your business does not prosper.", "Когда у тебя дело к власти или начальству и ты хочешь их благосклонности; также — когда, несмотря на усердие, дело не идёт."),
+    timing: L("მზის ამოსვლისას და ჩასვლისას, სამჯერ (ზეთით).", "At sunrise and at sunset, three times (with the oil).", "На восходе и на закате солнца, трижды (с маслом)."),
+    materials: L("სუფთა ზეითუნის ზეთი.", "Pure olive oil.", "Чистое оливковое масло."),
+    steps: [
+      L("მზის ამოსვლისას და ჩასვლისას წაიკითხე მე-5 ფსალმუნი სუფთა ზეითუნის ზეთზე — სამჯერ.", "At sunrise and at sunset pray Psalm 5 over pure olive oil — three times.", "На восходе и закате прочти 5-й псалом над чистым оливковым маслом — трижды."),
+      L("კითხვისას განუწყვეტლივ იფიქრე წმინდა სახელზე „ხანანია“ (Chananjah — „მოწყალე ღმერთი“).", "While praying, think unceasingly of the holy name Chananjah (“merciful God”).", "Во время чтения непрестанно думай о святом имени Chananjah («милосердный Бог»)."),
+      L("ზეთით სცხე სახე, ხელები და ფეხები და წარმოთქვი ლოცვა (იხ. ორიგინალი).", "Anoint your face, hands and feet with the oil and say the prayer (see the original).", "Помажь маслом лицо, руки и ноги и произнеси молитву (см. оригинал)."),
+      L("თუ საქმე არ მიდის და „ცუდი მაზალის“ (ბედის) გეშინია — ფსალმუნი ყოველდღე ბოლო მუხლამდე წაიკითხე.", "If your business does not prosper and you fear an “evil Masal” (ill star), pray the psalm daily to the last verse.", "Если дело не идёт и ты боишься «злого мазаля» (дурной звезды), читай псалом ежедневно до последнего стиха."),
+    ],
+    words: [
+      { label: L("ლოცვა (ორიგინალი)", "The prayer (original)", "Молитва (оригинал)"), text: "Be merciful unto me, for the sake of thy great, adorable and holy name, Chananjah, turn the heart of my prince to me, and grant that he may regard me with gracious eyes, and let me find favor and courtesy with him. Amen! Selah!" },
+      { label: L("სახელის წყარო", "Source of the name", "Источник имени"), text: "The holy name is found in the words; Chapez, verse 5; Nechini, verse 9; Nechona, verse 10; Hadichemo, verse 12; and Kazinna, verse 14." },
+    ],
+    gaps: [
+      L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
+    ],
+  },
+  {
+    id: "psalm-8-goodwill", category: "favour", cls: "C",
+    source: { ...PSALMS, ref: "Psalm 8 (and 47)", pages: "85, 93 (New York 1880)" },
+    title: L("მე-8 ფსალმუნი: ადამიანების სიყვარული და კეთილგანწყობა საქმეში", "Psalm 8: people's love and good will in business", "Псалом 8: любовь и расположение людей в делах"),
+    purpose: L("„თუ გინდა, ყველა ადამიანის სიყვარული და კეთილგანწყობა მოიპოვო საქმიან ურთიერთობაში“.", "“If you wish to secure the love and good will of all men in your business transactions”.", "«Если хочешь снискать любовь и расположение всех людей в своих делах»."),
+    timing: L("სამი დღე ზედიზედ, მზის ჩასვლის შემდეგ.", "Three days in succession, after sundown.", "Три дня подряд, после заката."),
+    materials: L("ცოტაოდენი ზეითუნის ზეთი.", "A small quantity of olive oil.", "Немного оливкового масла."),
+    steps: [
+      L("სამი დღე ზედიზედ, მზის ჩასვლის შემდეგ, წაიკითხე მე-8 ფსალმუნი.", "For three days in succession, after sundown, pray Psalm 8.", "Три дня подряд после заката читай 8-й псалом."),
+      L("განუწყვეტლივ იფიქრე სახელზე „რეხმიალ“ (Rechmial — „სიყვარულის, მადლისა და წყალობის დიდი და ძლიერი ღმერთი“).", "Think continually of the name Rechmial (“great and strong God of love, of grace and mercy”).", "Непрестанно думай об имени Rechmial («великий и сильный Бог любви, благодати и милости»)."),
+      L("ყოველ ჯერზე ლოცვა წარმოთქვი ცოტაოდენ ზეითუნის ზეთზე და ზეთით სცხე სახე, ხელები და ფეხები.", "Each time say the prayer over a little olive oil and anoint your face, hands and feet.", "Каждый раз произноси молитву над небольшим количеством оливкового масла и помажь лицо, руки и ноги."),
+    ],
+    words: [
+      { label: L("ლოცვა (ორიგინალი)", "The prayer (original)", "Молитва (оригинал)"), text: "May it please thee, Oh, Rechmial Eel, to grant that I may obtain love, grace and favor in the eyes of men according to thy holy will. Amen! — Selah!" },
+      { label: L("სახელის წყარო", "Source of the name", "Источник имени"), text: "The letters composing the holy name are found in the words: Addir, verse 2; Jareach, verse 4; Adam, verse 5; Melohim, verse 6; Tanischilehu, verse 7." },
+      { label: L("47-ე ფსალმუნი (ორიგინალი)", "Psalm 47 (original)", "Псалом 47 (оригинал)"), text: "Do you wish to be beloved, respected and well received by all your fellow-men, pray this Psalm seven times daily." },
+    ],
+    gaps: [
+      L("ეს „სიყვარული“ ზოგადი კეთილგანწყობაა და არა კონკრეტული ადამიანის გრძნობის მოპოვება; სხვის ნებაზე ზემოქმედების რეცეპტებს ARCANORA ნაბიჯებად არ აქვეყნებს.", "This “love” is general good will, not winning a particular person's feelings; ARCANORA does not publish recipes that act on another person's will as steps.", "Эта «любовь» — общее расположение, а не завоевание чувств конкретного человека; рецепты воздействия на чужую волю ARCANORA шагами не публикует."),
+      L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
+    ],
+  },
+  {
+    id: "psalm-17-traveller", category: "protection", cls: "C",
+    source: { ...PSALMS, ref: "Psalm 17", pages: "87 (New York 1880)" },
+    title: L("მე-17 ფსალმუნი: მოგზაურის დაცვა", "Psalm 17: protection for the traveller", "Псалом 17: защита путника"),
+    purpose: L("მოგზაურის დაცვა გზაში — წიგნის მიხედვით, ოცდაოთხი საათით.", "Protection on the road for a traveller — according to the book, for twenty-four hours.", "Защита путника в дороге — по книге, на двадцать четыре часа."),
+    timing: L("დილით ადრე, გზის დაწყებამდე.", "Early in the morning, before setting out.", "Рано утром, перед дорогой."),
+    steps: [
+      L("დილით ადრე, მგზნებარედ წაიკითხე მე-17 ფსალმუნი.", "Early in the morning, pray Psalm 17 with ardour.", "Рано утром с жаром прочти 17-й псалом."),
+      L("წარმოთქვი ლოცვა სახელით „იაჰ“ (Jah) (იხ. ორიგინალი).", "Say the prayer in the name Jah (see the original).", "Произнеси молитву с именем Jah (см. оригинал)."),
+    ],
+    words: [
+      { label: L("ლოცვა (ორიგინალი)", "The prayer (original)", "Молитва (оригинал)"), text: "May it be thy holy will, Oh, Jah, Jenora, to make my journey prosperous, to lead me in pleasant paths, to protect me from all evil, and to bring me safely back to my loved ones, for thy mighty and adorable name's sake. Amen." },
+      { label: L("სახელის წყარო", "Source of the name", "Источник имени"), text: "The two letters of the holy name Jah are taken from the words, Shoddini, verse 9, and Mirmah, verse 1." },
+    ],
+    gaps: [
+      L("ლოცვა უსაფრთხოების ჩვეულ ზომებს არ ცვლის. იმავე წიგნში მოგზაურებისთვის მოხსენიებულია 22-ე და 33-ე ფსალმუნებიც.", "The prayer does not replace ordinary safety precautions. The same book also names Psalms 22 and 33 for travellers.", "Молитва не заменяет обычных мер безопасности. Та же книга называет для путников также псалмы 22 и 33."),
+      L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
     ],
   },
   {
