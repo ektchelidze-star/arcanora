@@ -2,6 +2,8 @@
 import { useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
+import { PlaceField } from "@/components/PlaceField";
+import type { Place } from "@/data/places";
 import { BODY_NAME, SIGN_NAME } from "@/data/names";
 import { SIGN_IDS } from "@/data/correspondences";
 import { postJson } from "@/lib/client";
@@ -51,6 +53,11 @@ const F: Record<Factor, T3> = {
   cardinal: L("მთვარე მოძრავ ნიშანშია — სწრაფი ცვლილება", "The Moon is in a cardinal sign — quick change", "Луна в кардинальном знаке — быстрая перемена"),
   bodySign: L("მთვარე იმ ნიშანშია, რომელიც ოპერაციის ან მკურნალობის ადგილს მართავს", "The Moon is in the sign that rules the treated body part", "Луна в знаке, управляющем частью тела, где проводится операция или лечение"),
   moonDebilitated: L("მთვარე სუსტ ნიშანშია (მორიელი ან თხის რქა)", "The Moon is weak in sign (Scorpio or Capricorn)", "Луна ослаблена в знаке (Скорпион или Козерог)"),
+  chandrashtama: L("მთვარე შენი ნატალური მთვარიდან მერვე ნიშანშია (ვედური ჩანდრაშტამა) — თვის ყველაზე ნაკლებად ხელსაყრელი დღეები შენთვის", "The Moon is in the 8th sign from your natal Moon (Vedic chandrashtama) — the least suitable days of the month for you", "Луна в 8-м знаке от твоей натальной Луны (ведическая чандраштама) — самые неподходящие для тебя дни месяца"),
+  moonHardPlace: L("მთვარე შენი ნატალური მთვარიდან მეექვსე ან მეთორმეტე ნიშანშია", "The Moon is in the 6th or 12th sign from your natal Moon", "Луна в 6-м или 12-м знаке от твоей натальной Луны"),
+  ascHardPlace: L("მთვარე შენი ასცენდენტიდან მე-6, მე-8 ან მე-12 ნიშანშია (სირთულის ადგილები)", "The Moon is in the 6th, 8th or 12th sign from your Ascendant (places of hardship)", "Луна в 6-м, 8-м или 12-м знаке от твоего асцендента (места трудностей)"),
+  natalHelp: L("მთვარე შენს ნატალურ მზესთან ან მთვარესთან ჰარმონიულ კავშირშია", "The Moon is in harmony with your natal Sun or Moon", "Луна в гармонии с твоими натальными Солнцем или Луной"),
+  natalHard: L("მთვარე შენს ნატალურ მზესთან ან მთვარესთან დაძაბულ კავშირშია, ან მარსს ან სატურნს ფარავს", "The Moon is in tension with your natal Sun or Moon, or crosses your Mars or Saturn", "Луна в напряжении с твоими натальными Солнцем или Луной или проходит над твоими Марсом или Сатурном"),
 };
 const T = {
   title: L("საუკეთესო დღეები შენი მცირე და დიდი გადაწყვეტილებებისთვის", "The best days for your big and small decisions", "Лучшие дни для больших и малых решений"),
@@ -62,6 +69,10 @@ const T = {
   best: L("ყველაზე ხელსაყრელი დღეები", "The most suitable days", "Самые подходящие дни"), all: L("ყველა დღე", "All days", "Все дни"), none: L("ამ პერიოდში აშკარად ხელსაყრელი დღე ვერ მოიძებნა — სცადე უფრო გრძელი პერიოდი.", "No clearly suitable day in this period — try a longer span.", "В этот период явно подходящих дней нет — попробуй более длинный срок."),
   good: L("ხელსაყრელი", "Suitable", "Подходит"), neutral: L("ნეიტრალური", "Neutral", "Нейтрально"), poor: L("ნაკლებად ხელსაყრელი", "Less suitable", "Менее подходит"),
   hours: L("უკეთესი საათები", "Better hours", "Лучшие часы"), moonIn: L("მთვარე", "Moon in", "Луна в"), next: L("შემდეგი ასპექტი", "Next aspect", "Следующий аспект"),
+  me: L("შენი პირადი რუკა (არასავალდებულო)", "Your personal chart (optional)", "Твоя личная карта (необязательно)"),
+  meLead: L("ტრადიციით, არჩეული დრო დაბადების რუკასაც უნდა ეთანხმებოდეს. დაამატე შენი მონაცემები და დღეები პირადად შენთვის შეფასდება. დრო და ადგილი ასცენდენტისთვის გვჭირდება.", "By tradition an elected time should also agree with the birth chart. Add your data and the days are weighed for you personally. Time and place are needed for the Ascendant.", "По традиции выбранное время должно согласовываться и с картой рождения. Добавь свои данные — и дни будут оценены лично для тебя. Время и место нужны для асцендента."),
+  bDate: L("დაბადების თარიღი", "Birth date", "Дата рождения"), bTime: L("დაბადების დრო", "Birth time", "Время рождения"), bPlace: L("დაბადების ადგილი", "Birthplace", "Место рождения"),
+  personal: L("შეფასებულია შენი რუკის მიხედვით", "Weighed against your chart", "Оценено по твоей карте"),
   tz: L("საათის სარტყელი", "Time zone", "Часовой пояс"),
   medical: L("მნიშვნელოვანი: ოპერაციისა და მკურნალობის დროს შენი ექიმი განსაზღვრავს. ასტროლოგიური მიზეზით სამედიცინო დახმარებას არასოდეს გადადო — ეს გვერდი მხოლოდ ტრადიციის სიმბოლურ ენას გაჩვენებს.",
     "Important: the timing of surgery and treatment is decided by your doctor. Never delay medical care for astrological reasons — this page only shows the symbolic language of a tradition.",
@@ -83,13 +94,17 @@ export default function ElectionsPage() {
   const [span, setSpan] = useState(30);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<unknown>(null);
+  const [bDate, setBDate] = useState("");
+  const [bTime, setBTime] = useState("");
+  const [bPlace, setBPlace] = useState<Place | "other" | null>(null);
   const [res, setRes] = useState<{ days: DayResult[]; weights: Partial<Record<Factor, number>> } | null>(null);
   const tz = typeof Intl !== "undefined" ? Intl.DateTimeFormat().resolvedOptions().timeZone : "UTC";
   const medical = activity === "surgery" || activity === "treatment";
 
   async function run() {
     setBusy(true); setError(null);
-    try { setRes(await postJson("/api/elections", { activity, from, days: span, timeZone: tz, bodyPart: medical ? part : undefined })); }
+    try { setRes(await postJson("/api/elections", { activity, from, days: span, timeZone: tz, bodyPart: medical ? part : undefined,
+      natal: bDate ? { date: bDate, time: bTime || undefined, place: bPlace && bPlace !== "other" ? { lat: bPlace.lat, lon: bPlace.lon, tz: bPlace.tz } : undefined } : undefined })); }
     catch (e) { setError(e); } finally { setBusy(false); }
   }
   // Own Georgian names: browsers often lack the ka-GE locale data.
@@ -137,6 +152,15 @@ export default function ElectionsPage() {
           <label className="field"><span className="label">{T.span[lang]}</span>
             <select className="input" value={span} onChange={(e) => setSpan(Number(e.target.value))}>{[7, 14, 30, 60].map((n) => <option key={n} value={n}>{n}</option>)}</select></label>
         </div>
+        <details className="el-me" open={!!bDate}>
+          <summary>{T.me[lang]}</summary>
+          <p className="caption">{T.meLead[lang]}</p>
+          <div className="cyc-form">
+            <label className="field"><span className="label">{T.bDate[lang]}</span><input className="input" type="date" value={bDate} onChange={(e) => setBDate(e.target.value)} /></label>
+            <label className="field"><span className="label">{T.bTime[lang]}</span><input className="input" type="time" value={bTime} onChange={(e) => setBTime(e.target.value)} /></label>
+            <div className="field"><span className="label">{T.bPlace[lang]}</span><PlaceField value={bPlace} onChange={setBPlace} /></div>
+          </div>
+        </details>
         <p className="caption" style={{ margin: 0 }}>{T.tz[lang]}: {tz}</p>
         {medical && <p className="el-warn">{T.medical[lang]}</p>}
         <div className="form-actions"><button className="btn btn--primary btn--lg" onClick={run} disabled={busy}>{busy ? T.working[lang] : T.calc[lang]}</button></div>
@@ -147,6 +171,7 @@ export default function ElectionsPage() {
         <section className="stack rise" style={{ ["--stack-gap" as string]: "var(--space-5)" }}>
           <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
             <h2 style={{ fontSize: "var(--fs-h3)" }}>{T.best[lang]}</h2>
+            {bDate && <p className="caption" style={{ margin: 0 }}>✦ {T.personal[lang]}</p>}
             {best.length ? <ul className="el-list">{best.map((d) => <Day key={d.date} d={d} />)}</ul> : <p>{T.none[lang]}</p>}
           </div>
           <details className="card"><summary style={{ cursor: "pointer" }}>{T.all[lang]} ({res.days.length})</summary>

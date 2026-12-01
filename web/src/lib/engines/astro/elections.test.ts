@@ -43,3 +43,23 @@ describe("day ratings", () => {
     expect(weigh("surgery", ["bodySign", "waning"])).toBeLessThan(-2);
   });
 });
+
+describe("personal chart (optional)", () => {
+  it("flags chandrashtama when the Moon is in the 8th sign from the natal Moon", async () => {
+    const { natalFrom, stateAt: st } = await import("./elections");
+    const natal = natalFrom(new Date(Date.UTC(1990, 7, 14, 8)), { lat: 41.7, lon: 44.8 });
+    // find an instant in the timeline when the Moon is in the 8th sign from the natal Moon
+    const natalSign = Math.floor(natal.moon / 30), target = (natalSign + 7) % 12;
+    const hit = tl.samples.find((s) => s.t > start && s.t < end && Math.floor(s.moon / 30) === target);
+    if (hit) expect(st(tl, hit.t, undefined, natal).factors).toContain("chandrashtama");
+    expect(natal.asc).not.toBeNull();
+    expect(natalFrom(new Date(Date.UTC(1990, 7, 14, 8)), null).asc).toBeNull();
+  });
+  it("personal factors change the result only when a chart is given", () => {
+    const natal = { sun: 0, moon: 0, mars: 200, saturn: 300, asc: null };
+    const a = electDays("project", "2026-12-01", 10, "Asia/Tbilisi");
+    const b = electDays("project", "2026-12-01", 10, "Asia/Tbilisi", undefined, natal);
+    expect(a.some((d) => d.best.factors.includes("chandrashtama"))).toBe(false);
+    expect(b.length).toBe(10);
+  });
+});

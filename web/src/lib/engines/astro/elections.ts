@@ -14,7 +14,7 @@
  * Mercury / Venus / Mars, sign quality, and for surgery/treatment the Moon in the sign ruling the body part
  * (zodiacal melothesia: Manilius, Astronomica II; medieval medical astrology).
  */
-import { bodyEcliptic, norm360, tzOffsetMinutes } from "./ephemeris";
+import { ascendant, bodyEcliptic, norm360, obliquity, ramc, tzOffsetMinutes } from "./ephemeris";
 import type { Planet } from "./tables";
 
 const PLANETS: Planet[] = ["Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn"] as Planet[];
@@ -30,13 +30,18 @@ export const ACTIVITIES = ["project", "contract", "marriage", "divorce", "surger
 export type Activity = (typeof ACTIVITIES)[number];
 
 export type Factor = "voc" | "viaCombusta" | "beams" | "full" | "waxing" | "waning" | "helped" | "afflicted"
-  | "mercuryRx" | "venusRx" | "marsRx" | "fixed" | "cardinal" | "bodySign" | "moonDebilitated";
+  | "mercuryRx" | "venusRx" | "marsRx" | "fixed" | "cardinal" | "bodySign" | "moonDebilitated"
+  | "chandrashtama" | "moonHardPlace" | "ascHardPlace" | "natalHelp" | "natalHard";
 export const FACTOR_SOURCE: Record<Factor, "classical" | "folk" | "modern"> = {
   voc: "classical", viaCombusta: "classical", beams: "classical", full: "classical", waxing: "classical", waning: "classical",
   helped: "classical", afflicted: "classical", mercuryRx: "classical", venusRx: "classical", marsRx: "classical",
   fixed: "classical", cardinal: "classical", bodySign: "classical", moonDebilitated: "classical",
+  chandrashtama: "classical", moonHardPlace: "classical", ascHardPlace: "classical", natalHelp: "classical", natalHard: "classical",
 };
-const COMMON: Partial<Record<Factor, number>> = { voc: -4, viaCombusta: -2, beams: -2, helped: 2, afflicted: -2 };
+const COMMON: Partial<Record<Factor, number>> = { voc: -4, viaCombusta: -2, beams: -2, helped: 2, afflicted: -2,
+  // Personal (optional natal chart): an election should agree with the nativity — Vedic chandrabala / chandrashtama
+  // (the transiting Moon in the 8th sign from the natal Moon) and the Western rule of the radix (6th/8th/12th places).
+  chandrashtama: -4, moonHardPlace: -1, ascHardPlace: -1, natalHelp: 1, natalHard: -1 };
 /** Activity weights on top of COMMON. Hair rules are folk (modern almanacs) and are tagged so in the UI. */
 export const RULES: Record<Activity, Partial<Record<Factor, number>>> = {
   project: { waxing: 2, fixed: 1, mercuryRx: -1 },
@@ -117,8 +122,26 @@ function lonAt(tl: Timeline, t: number, key: "moon" | "sun" | string) {
 }
 const retro = (tl: Timeline, t: number, pl: string) => { let d = lonAt(tl, t + 12 * H, pl) - lonAt(tl, t - 12 * H, pl); if (d > 180) d -= 360; if (d < -180) d += 360; return d < 0; };
 
+/** The person's chart, if given: natal longitudes; ascendant only when the birth time and place are known. */
+export interface Natal { sun: number; moon: number; mars: number; saturn: number; asc: number | null }
+export function natalFrom(utc: Date, place?: { lat: number; lon: number } | null): Natal {
+  const lon = (p: string) => bodyEcliptic(p as Planet, utc).lon;
+  const asc = place ? ascendant(ramc(utc, place.lon), obliquity(utc), place.lat) : null;
+  return { sun: lon("Sun"), moon: lon("Moon"), mars: lon("Mars"), saturn: lon("Saturn"), asc };
+}
+const signsFrom = (from: number, to: number) => ((signOf(to) - signOf(from) + 12) % 12) + 1; // whole-sign count, 1 = same sign
+function personal(moon: number, n: Natal, f: Factor[]) {
+  const fromMoon = signsFrom(n.moon, moon);
+  if (fromMoon === 8) f.push("chandrashtama"); else if (fromMoon === 6 || fromMoon === 12) f.push("moonHardPlace");
+  if (n.asc !== null && [6, 8, 12].includes(signsFrom(n.asc, moon))) f.push("ascHardPlace");
+  const near = (x: number, a: number) => Math.abs(offFrom(angle(moon, x), a)) <= 6;
+  const soft = [n.sun, n.moon].some((x) => near(x, 60) || near(x, 300) || near(x, 120) || near(x, 240) || near(x, 0));
+  const hard = [n.sun, n.moon].some((x) => near(x, 90) || near(x, 270) || near(x, 180)) || [n.mars, n.saturn].some((x) => near(x, 0));
+  if (hard) f.push("natalHard"); else if (soft) f.push("natalHelp");
+}
+
 export interface InstantState { t: number; moonSign: number; elongation: number; factors: Factor[]; next: MoonEvent | null }
-export function stateAt(tl: Timeline, t: number, bodyPart?: BodyPart): InstantState {
+export function stateAt(tl: Timeline, t: number, bodyPart?: BodyPart, natal?: Natal | null): InstantState {
   const moon = lonAt(tl, t, "moon"), el = angle(moon, lonAt(tl, t, "sun"));
   const sign = signOf(moon), f: Factor[] = [];
   if (tl.voc.some(([s, e]) => t >= s && t < e)) f.push("voc");
@@ -140,6 +163,7 @@ export function stateAt(tl: Timeline, t: number, bodyPart?: BodyPart): InstantSt
   if (sign % 3 === 1) f.push("fixed"); if (sign % 3 === 0) f.push("cardinal");
   if (sign === 7 || sign === 9) f.push("moonDebilitated"); // Scorpio (fall), Capricorn (detriment)
   if (bodyPart && BODY_PARTS.indexOf(bodyPart) === sign) f.push("bodySign");
+  if (natal) personal(moon, natal, f);
   return { t, moonSign: sign, elongation: el, factors: f, next };
 }
 
@@ -156,7 +180,7 @@ export interface DayResult { date: string; rating: Rating; best: InstantState; w
  * Evaluates each local day in [fromDate, fromDate + days) at 08:00–22:00 every two hours (the hours people act in).
  * The day takes its best instant; the window is the run of instants sharing that best weight.
  */
-export function electDays(activity: Activity, fromDate: string, days: number, timeZone: string, bodyPart?: BodyPart): DayResult[] {
+export function electDays(activity: Activity, fromDate: string, days: number, timeZone: string, bodyPart?: BodyPart, natal?: Natal | null): DayResult[] {
   const [y, m, d] = fromDate.split("-").map(Number);
   const localToUtc = (yy: number, mm: number, dd: number, hh: number) => {
     const guess = Date.UTC(yy, mm - 1, dd, hh);
@@ -169,7 +193,7 @@ export function electDays(activity: Activity, fromDate: string, days: number, ti
     const day = new Date(Date.UTC(y, m - 1, d + i));
     const iso = day.toISOString().slice(0, 10);
     const hours = [8, 10, 12, 14, 16, 18, 20, 22].map((hh) => localToUtc(day.getUTCFullYear(), day.getUTCMonth() + 1, day.getUTCDate(), hh));
-    const states = hours.map((t) => stateAt(tl, t, bodyPart));
+    const states = hours.map((t) => stateAt(tl, t, bodyPart, natal));
     const weights = states.map((s) => weigh(activity, s.factors));
     const top = Math.max(...weights), idx = weights.indexOf(top);
     let a = idx, b = idx; while (a > 0 && weights[a - 1] === top) a--; while (b < weights.length - 1 && weights[b + 1] === top) b++;
