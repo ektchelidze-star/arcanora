@@ -316,3 +316,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   4. Voice pass.
   5. Home page texts.
   6. Domain.
+- ✅ 2026-12-01: Dreams (/dreams, in the "Tarot & more" menu):
+  - Private journal in the additive `dreams` table, scoped to its owner. CRUD tested on SQLite.
+  - AI reading by separate frameworks (`knowledge/dream-protocol.md`). Live page 200; API 401 for guests.
+  - Not done: editing an entry, tagged statistics over time.
