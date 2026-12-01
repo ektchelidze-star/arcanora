@@ -339,4 +339,5 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - [ ] Sigil Studio (needs Agrippa Book II)
 - [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text
 
+- ✅ 2026-12-01 (night): AI readings deepened (explain every factor, „შენ“), saved readings on own page + banner, Destiny Matrix AI, streamed numerology; site-wide „შენ“ voice pass (77 strings); /hermeticism study path (8 stations, Mead 1906 + Newton). Found: books/DeOccultaPhilosophiaLoc1533_1.pdf is EMPTY (0 bytes); PALMISTRY folder has Cheiro, Heron-Allen, Saunders 1664.
 - ✅ 2026-12-01: Tarot, six spreads from the books: Gypsy Seven, Astrological Circle, Council, Lucky Thirteen, Fan (Buckland), Etteilla line of seven (Papus).

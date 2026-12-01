@@ -591,3 +591,4 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
   body{background:white!important;color:black!important}
   .reading-page{max-width:none!important}
 }
+.herm-path{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-4)}
