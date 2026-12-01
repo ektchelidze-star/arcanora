@@ -30,6 +30,7 @@ const DIV = [
   { href: "/runes", key: "nav_runes", glyph: "ᚱ" },
   { href: "/geomancy", key: "nav_geomancy", glyph: "⁘" },
   { href: "/coffee", key: "nav_coffee", glyph: "◎" },
+  { href: "/dreams", key: "nav_dreams", glyph: "☾" },
 ] as const;
 const GROUPS = [
   { title: "nav_astrology", items: [{ href: "/astrology-lab", key: "nav_lab_overview", glyph: "✧" }, ...LAB] },

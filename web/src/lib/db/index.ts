@@ -36,6 +36,11 @@ const SCHEMA = [
     key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at TEXT NOT NULL, updated_by TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS ai_usage (
     user_id TEXT NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (user_id, day))`,
+  // Private dream journal (Phase II module 03, 2026-12-01): never part of any public knowledge base.
+  `CREATE TABLE IF NOT EXISTS dreams (
+    id TEXT PRIMARY KEY, user_id TEXT NOT NULL, dream_date TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL,
+    symbols TEXT NOT NULL, emotions TEXT NOT NULL, recurring INTEGER NOT NULL, reading TEXT, created_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_dreams_user ON dreams(user_id)`,
   `CREATE TABLE IF NOT EXISTS admin_log (
     id TEXT PRIMARY KEY, at TEXT NOT NULL, admin_email TEXT NOT NULL, action TEXT NOT NULL, target TEXT)`,
   `CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)`,

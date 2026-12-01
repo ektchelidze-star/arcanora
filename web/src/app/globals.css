@@ -537,3 +537,4 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .fs-offer a { display: grid; gap: 4px; text-decoration: none; color: inherit; } .fs-offer__icon { font-size: 1.4rem; color: var(--accent); }
 .fs-wx td, .fs-wx th { text-align: start; font-size: .9rem; }
 #gua, #calendar, #consult, #wuxing, #schools, #soon { scroll-margin-top: 80px; }
+.dream-card__head { display: flex; justify-content: space-between; gap: var(--space-3); align-items: baseline; flex-wrap: wrap; background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: start; cursor: pointer; }

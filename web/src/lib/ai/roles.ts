@@ -2,7 +2,7 @@
  * Specialised AI roles (charter §10). Each role reads only its own protocols, so Tarot logic is
  * never applied to astrology, numerology never to coffee cups, etc. (charter §9.2).
  */
-export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui";
+export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui" | "dreams";
 
 export interface RoleDef {
   id: RoleId;
@@ -74,6 +74,14 @@ Only then interpret, through position, neighbouring symbols, density and directi
 Observations first, clearly separated from interpretation; never invent anything outside the frame; never infer compass directions from photos.
 Then what already works, then prioritised recommendations — each with: what, where, how, why, the school, the information used, an alternative, limits — then the four-group implementation plan and a short synthesis.
 No promises of wealth, health or relationships; no pushing of remedies or purchases; nothing unsafe. Use clear headings.`,
+  },
+  dreams: {
+    id: "dreams",
+    title: "Dream Interpretation",
+    knowledge: ["knowledge/dream-protocol.md"],
+    instructions: `Follow the dream protocol exactly. Work only from the dream as the person wrote it (VERIFIED DATA: text, symbols, emotions, whether it recurs, personal associations).
+Keep the frameworks separate and name each one (ancient dream books, mythological, Jungian, Freudian, contemporary psychology, the dreamer's own associations — these first).
+Never treat a dream as prediction, as proof about another person, or as a diagnosis. End with 3–5 reflection questions. Use clear headings.`,
   },
 };
 
