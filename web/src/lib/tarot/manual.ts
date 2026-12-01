@@ -59,7 +59,7 @@ export function validateManualSpread(input: ManualSpreadInput):
   for (const c of input.cards) {
     if (c.position < 1 || c.position > keys.length || positions.has(c.position)) errors.push({ code: "position", position: c.position });
     positions.add(c.position);
-    if (seen.has(c.cardId)) errors.push({ code: "duplicate", position: c.position });
+    if (seen.has(c.cardId) && !def.allowRepeats) errors.push({ code: "duplicate", position: c.position });
     seen.add(c.cardId);
     if (!allowedFor(input.spread, c.position, input.suit)(c.cardId)) errors.push({ code: "pool", position: c.position });
   }

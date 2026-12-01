@@ -80,6 +80,14 @@ export const SPREAD_TEXT: Record<SpreadId, { name: T3; howTo: T3; tradition: T3 
       "For a major event or the path of a life. Three circles: outside, 12 minors (providence; 1–4 past, 4–7 present, 7–12 future); in the middle, 4 majors (fate: the character of beginning, apogee, fall and end); in the centre, 3 majors (will: past, present, future) and your significator.",
       "Для большого события или жизненного пути. Три круга: снаружи 12 младших (провидение; 1–4 прошлое, 4–7 настоящее, 7–12 будущее), в середине 4 старших (судьба: характер начала, апогея, спада и конца), в центре 3 старших (воля: прошлое, настоящее, будущее) и ваш сигнификатор."),
   },
+  "wirth-cross": {
+    name: t3("ვირტის ჯვარი", "Wirth's cross", "Крест Вирта"),
+    tradition: t3("ვირტი, 1927 (პელადანი — დე გუაიტა)", "Wirth, 1927 (Péladan — de Guaita)", "Вирт, 1927 (Пеладан — де Гуаита)"),
+    howTo: t3(
+      "მხოლოდ 22 დიდი არკანი. კითხვა აწმყოს ეხებოდეს: სწორია თუ არა ჩემი გადაწყვეტილება? ვენდო თუ არა ამ ადამიანს? აურიე და, პირველი რიცხვი, რომელიც გონებაში მოგივა (1–22), იმდენი ბარათი გადადე; ბოლო გადააბრუნე — ეს „მომხრეა“ (მარცხნივ). დააბრუნე ყველა ბარათი, ხელახლა აურიე და ასევე ამოიღე „მოწინააღმდეგე“ (მარჯვნივ), შემდეგ „მსაჯული“ (ზემოთ) და „განაჩენი“ (ქვემოთ). ერთი და იგივე არკანი შეიძლება განმეორდეს. ცენტრში „სინთეზს“ ARCANORA თავად გამოითვლის.",
+      "Only the 22 majors. The question should be about the present: is my decision right? should I trust this person? Shuffle; set aside as many cards as the first number (1–22) that comes to mind and turn up the last — that is “for” (left). Return all cards, reshuffle, and draw “against” (right) the same way, then the “judge” (top) and the “sentence” (bottom). The same arcanum may recur. ARCANORA works out the central “synthesis” itself.",
+      "Только 22 старших аркана. Вопрос — о настоящем: верно ли моё решение? стоит ли доверять этому человеку? Перетасуйте; отложите столько карт, какое число (1–22) первым придёт на ум, и откройте последнюю — это «за» (слева). Верните все карты, снова перетасуйте и так же вытяните «против» (справа), затем «судью» (сверху) и «приговор» (снизу). Один и тот же аркан может повториться. Центральный «синтез» ARCANORA вычислит сама."),
+  },
   "waite-42": {
     name: t3("უეიტის 42-ბარათიანი მეთოდი", "Waite: the 42-card method", "Метод Уэйта на 42 карты"),
     tradition: t3("უეიტი, 1910", "Waite, 1910", "Уэйт, 1910"),
@@ -123,6 +131,10 @@ const GENERATED: Record<string, T3> = Object.fromEntries([
 
 export const POSITION_TEXT: Record<string, T3> = {
   ...GENERATED,
+  "wirth-for": t3("მომხრე — რაც საქმის სასარგებლოდაა", "For — what pleads in favour", "За — что говорит в пользу"),
+  "wirth-against": t3("მოწინააღმდეგე — რაც წინააღმდეგაა", "Against — what opposes", "Против — что препятствует"),
+  "wirth-judge": t3("მსაჯული — რაც საქმეს განიხილავს", "The judge — what weighs the case", "Судья — что рассматривает дело"),
+  "wirth-sentence": t3("განაჩენი", "The sentence", "Приговор"),
   answer: t3("პასუხი", "Answer", "Ответ"),
   past: t3("წარსული", "Past", "Прошлое"), present: t3("აწმყო", "Present", "Настоящее"), future: t3("მომავალი", "Future", "Будущее"),
   "surprise-1": t3("სიურპრიზი 1", "Surprise 1", "Сюрприз 1"), "surprise-2": t3("სიურპრიზი 2", "Surprise 2", "Сюрприз 2"),

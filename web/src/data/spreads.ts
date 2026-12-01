@@ -20,6 +20,8 @@ export interface SpreadDef {
   groups: { pool: PoolKind; positions: string[] }[];
   /** One slot per drawn card, in draw order. */
   layout: LayoutSlot[];
+  /** The deck is reshuffled between draws, so the same card may come up again (Wirth). */
+  allowRepeats?: boolean;
   /** Order in which positions are read, if different from draw order (1-based). */
   readingOrder?: number[];
   /** Cards that belong to the same pile (Seven Star). */
@@ -121,6 +123,12 @@ const SPREADS_RAW = {
     source: "tarot-reading-protocol.md — Dean: year ahead, 12 months starting from the current month",
     groups: [{ pool: "full", positions: pos("month", 12) }],
     layout: ring(12, 40, 60, -30), // position k at k o'clock
+  },
+  "wirth-cross": {
+    id: "wirth-cross", minutes: 10, reversals: false, aspect: 1, allowRepeats: true,
+    source: "Wirth, Le Tarot des imagiers du moyen âge (1927), pp. 266–268 — method of Péladan via de Guaita: 22 majors, reshuffled before each of four draws; for, against, judge, sentence; the synthesis is the sum of their numbers (Fool = 22), digits added if over 22",
+    groups: [{ pool: "majors", positions: ["wirth-for", "wirth-against", "wirth-judge", "wirth-sentence"] }],
+    layout: [{ x: 22, y: 50 }, { x: 78, y: 50 }, { x: 50, y: 20 }, { x: 50, y: 80 }],
   },
   "waite-42": {
     id: "waite-42", minutes: 40, reversals: true, aspect: 1.03,

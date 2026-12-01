@@ -8,6 +8,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { SpreadBoard, SpreadPreview, positionLabel, type BoardEntry } from "@/components/diagrams/tarot/SpreadBoard";
 import { CardPicker } from "@/components/diagrams/tarot/CardPicker";
 import { SpreadGuide } from "@/components/diagrams/tarot/SpreadGuide";
+import { wirthSynthesis } from "@/lib/engines/tarot/wirth";
 import { TreeOfLifeFigure } from "@/components/diagrams/tree/TreeOfLife";
 import { postJson } from "@/lib/client";
 import { spreadSummary } from "@/lib/tarot/summary";
@@ -43,7 +44,7 @@ export default function TarotPage() {
   const text = SPREAD_TEXT[spreadId];
   const complete = entries.every(Boolean);
   const filled = entries.filter(Boolean) as BoardEntry[];
-  const used = useMemo(() => new Set([...filled.map((e) => e.cardId), ...(def.significator ? [significator] : [])]), [filled, def.significator, significator]);
+  const used = useMemo(() => def.allowRepeats ? new Set<string>() : new Set([...filled.map((e) => e.cardId), ...(def.significator ? [significator] : [])]), [filled, def.significator, significator, def.allowRepeats]);
 
   function chooseSpread(id: SpreadId) {
     setSpreadId(id); setEntries(positionKeys(id).map(() => null)); setReading(null); setError(null);
@@ -158,6 +159,11 @@ export default function TarotPage() {
           <SpreadBoard def={def} keys={keys} entries={entries} deck={deck} selected={slot} onSlot={setSlot}
             significator={def.significator ? significator : null} startMonth={startMonth} />
         </div>
+        {spreadId === "wirth-cross" && filled.length === 4 && (() => {
+          const w = wirthSynthesis(filled.map((e) => e.cardId));
+          return <p className="card" style={{ margin: 0 }}><strong>{({ ka: "სინთეზი (ცენტრი)", en: "Synthesis (centre)", ru: "Синтез (центр)" } as Record<string, string>)[lang]}:</strong>{" "}
+            {cardLabel(w.cardId, lang, deck).title} <span className="caption">({w.path.join(" → ")})</span></p>;
+        })()}
       </section>
 
       {complete && summary && (
