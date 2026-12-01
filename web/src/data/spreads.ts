@@ -38,6 +38,11 @@ const ring = (count: number, r: number, startDeg: number, stepDeg: number, cx = 
   });
 const round = (v: number) => Math.round(v * 10) / 10;
 
+/** 13 cards on a wide, flat arc (Lucky Thirteen, the Fan): ellipse rx 47, ry 34 (width units), 165° → 15°, board aspect 0.62. */
+const arc13 = (): LayoutSlot[] => Array.from({ length: 13 }, (_, k) => {
+  const a = ((165 - k * 12.5) * Math.PI) / 180;
+  return { x: round(50 + 47 * Math.cos(a)), y: round((52 - 34 * Math.sin(a)) / 0.62) };
+});
 const pos = (prefix: string, n: number) => Array.from({ length: n }, (_, i) => `${prefix}-${i + 1}`);
 
 const SPREADS_RAW = {
@@ -143,6 +148,46 @@ const SPREADS_RAW = {
     source: "Waite, Pictorial Key to the Tarot (1910), Part III §9 'The Method of Reading by Means of Thirty-Five Cards' (p. 124): packets of 7, 6, 5, 4, 2 and 11 cards laid in six lines, read left to right from the top",
     groups: [{ pool: "full", positions: [7, 6, 5, 4, 2, 11].flatMap((n, l) => Array.from({ length: n }, (_, k) => `w35-${l + 1}-${k + 1}`)) }],
     layout: [7, 6, 5, 4, 2, 11].flatMap((n, l) => Array.from({ length: n }, (_, k) => ({ x: round(50 - ((n - 1) * 9) / 2 + k * 9), y: round((10 + l * 16.5) / 1.03) }))),
+  },
+  "gypsy-seven": {
+    id: "gypsy-seven", minutes: 7, reversals: false, aspect: 0.32,
+    source: "buckland-romani-tarot-method.md §3.9 — 7 cards in a line to the right of the significator; no reversals (Buckland §1.2)",
+    groups: [{ pool: "full", positions: pos("gypsy7", 7) }],
+    layout: Array.from({ length: 7 }, (_, i) => ({ x: round(8 + i * 14), y: 50 })),
+  },
+  "astro-circle": {
+    id: "astro-circle", minutes: 15, reversals: false, aspect: 1,
+    source: "buckland-romani-tarot-method.md §3.11 — 12 cards in a circle from 9 o'clock, counter-clockwise = the 12 houses",
+    groups: [{ pool: "full", positions: pos("house", 12) }],
+    layout: ring(12, 40, 180, 30),
+  },
+  council: {
+    id: "council", minutes: 15, reversals: false, aspect: 1.15,
+    source: "buckland-romani-tarot-method.md §3.8 — 12 cards around the significator; read in groups 7 → [10,3,9] → 6 → [10,2,12] → [9,1,11] → 5 → [12,4,11] → 8",
+    groups: [{ pool: "full", positions: pos("council", 12) }],
+    layout: [
+      { x: 66, y: 50 }, { x: 34, y: 50 }, { x: 50, y: 30 }, { x: 50, y: 70 }, { x: 88, y: 50 }, { x: 12, y: 50 },
+      { x: 50, y: 9 }, { x: 50, y: 91 }, { x: 66, y: 30 }, { x: 34, y: 30 }, { x: 66, y: 70 }, { x: 34, y: 70 },
+    ].map((q) => ({ x: q.x, y: round(q.y / 1.15) })),
+  },
+  "lucky-thirteen": {
+    id: "lucky-thirteen", minutes: 12, reversals: false, aspect: 0.62,
+    source: "buckland-romani-tarot-method.md §3.5 — 13 cards in a half-circle, read in threes, the last card of each three opening the next: six threes from distant past to distant future",
+    groups: [{ pool: "full", positions: pos("lucky13", 13) }],
+    layout: arc13(),
+  },
+  fan: {
+    id: "fan", minutes: 12, reversals: false, aspect: 0.62,
+    source: "buckland-romani-tarot-method.md §3.6 — 13 cards fanned above the significator, read in fives (last of one five opens the next): past, present, future; then the middle cards 3, 7, 11 together as a summary",
+    groups: [{ pool: "full", positions: pos("fan", 13) }],
+    layout: arc13(),
+  },
+  "etteilla-seven": {
+    id: "etteilla-seven", minutes: 6, reversals: true, aspect: 0.32,
+    source: "papus-tarot-of-the-bohemians.md §6 D, IV — Etteilla's auxiliary method for a precise question (after the Livre de Thoth): shuffle, cut, lay the first 7 in a line; read from the right",
+    groups: [{ pool: "full", positions: pos("ett7", 7) }],
+    readingOrder: [7, 6, 5, 4, 3, 2, 1],
+    layout: Array.from({ length: 7 }, (_, i) => ({ x: round(8 + i * 14), y: 50 })),
   },
 } satisfies Record<string, SpreadDef>;
 

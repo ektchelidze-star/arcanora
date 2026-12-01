@@ -335,5 +335,8 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - [x] Archive: success/favour and love categories
 - [x] /magia/talismans: 22 Black Pullet talismans and rings by purpose (engravings, magic words verbatim, steps paraphrased; harmful ones archival)
 - [ ] More ritual catalogues by purpose (love, success, protection, divination, healing…) with step cards: Abramelin (Mathers 1898), Grimoire du Pape Honorius, Grand Grimoire, Black Pullet, Sixth & Seventh Books of Moses, Agrippa III, Key of Solomon Book I experiments
-- [ ] Talisman Atelier, Sigil Studio (need Agrippa Book II)
+- [x] Talisman Atelier /magia/atelier (purpose → planet → matter, kamea, pentacles, next proper hours)
+- [ ] Sigil Studio (needs Agrippa Book II)
 - [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text
+
+- ✅ 2026-12-01: Tarot, six spreads from the books: Gypsy Seven, Astrological Circle, Council, Lucky Thirteen, Fan (Buckland), Etteilla line of seven (Papus).
