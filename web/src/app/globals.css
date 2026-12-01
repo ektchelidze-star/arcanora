@@ -437,3 +437,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .cyc-grid li { display: grid; justify-items: center; padding: 6px 2px; border-radius: 8px; border: 1px solid var(--border); }
 .cyc-grid span { font-size: .72rem; color: var(--text-muted); } .cyc-grid b { color: var(--accent); }
 @media (max-width: 640px) { .cyc-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.wn-word { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.wn-letter { display: grid; justify-items: center; min-width: 2.2rem; padding: 4px 6px; border: 1px solid var(--border); border-radius: 8px; }
+.wn-letter b { font-family: var(--font-display); color: var(--text); } .wn-letter i { font-style: normal; font-size: .75rem; color: var(--accent); }
+.wn-letter[data-vowel] { border-color: color-mix(in oklab, var(--accent) 50%, transparent); }
+.wn-sum { margin-left: 6px; color: var(--accent); font-weight: 600; }

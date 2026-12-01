@@ -178,11 +178,11 @@ const dict = d({
   chart_ruler_hint: { ka: "ასცენდენტის ნიშნის პატრონი: ხასიათის მთავარი მოწმე. მისი ნიშანი და სახლი გვიჩვენებს, საით მიემართება შენი ცხოვრების ენერგია და სად ვლინდება ის ყველაზე მეტად.", en: "The ruler of the Ascendant's sign: the main witness of character. Its sign and house show where your life energy is directed and where it shows most.", ru: "Управитель знака асцендента: главный свидетель характера. Его знак и дом показывают, куда направлена ваша жизненная энергия и где она проявляется сильнее всего." },
 
   // ---------- numerology ----------
-  num_title: { ka: "ქართული ნუმეროლოგია", en: "Georgian numerology", ru: "Грузинская нумерология" },
+  num_title: { ka: "ნუმეროლოგია", en: "Numerology", ru: "Нумерология" },
   num_lead: {
-    ka: "ქართული ანბანის ისტორიული რიცხვითი მნიშვნელობები. რიცხვი ხასიათს აღწერს; ის მოვლენებს და მათ დროს არ წინასწარმეტყველებს.",
-    en: "The historical numerical values of the Georgian alphabet. A number describes character; it does not predict events or their timing.",
-    ru: "Исторические числовые значения грузинского алфавита. Число описывает характер; оно не предсказывает события и их сроки.",
+    ka: "სამი მეთოდი, თითო თავისი წესით: ქართული ანბანის ისტორიული რიცხვითი მნიშვნელობები, პითაგორასეული ცხრილი და კეიროს ქალდეური ცხრილი. რიცხვი ხასიათს აღწერს; ის მოვლენებს და მათ დროს არ წინასწარმეტყველებს.",
+    en: "Three methods, each with its own rules: the historical numerical values of the Georgian alphabet, the Pythagorean table and Cheiro's Chaldean table. A number describes character; it does not predict events or their timing.",
+    ru: "Три метода, каждый со своими правилами: исторические числовые значения грузинского алфавита, пифагорейская таблица и халдейская таблица Хейро. Число описывает характер; оно не предсказывает события и их сроки.",
   },
   name_ka: { ka: "სახელი ქართული ასოებით", en: "Name in Georgian letters", ru: "Имя грузинскими буквами" },
   name_hint: { ka: "მაგალითად: ნინო, გიორგი. ლათინური ასოები არ ითვლება.", en: "For example: ნინო, გიორგი. Latin letters are not counted.", ru: "Например: ნინო, გიორგი. Латинские буквы не считаются." },

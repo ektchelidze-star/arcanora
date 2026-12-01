@@ -7,6 +7,7 @@ import { postJson } from "@/lib/client";
 import type { LifePathResult, NameResult } from "@/lib/engines/numerology/georgian";
 import { LoginPrompt } from "@/components/LoginPrompt";
 import { ClassicalNumber } from "@/components/NumberMeaning";
+import { WesternMethods } from "@/components/numerology/WesternMethods";
 
 type Result = { name: NameResult; lifePath: LifePathResult | null };
 
@@ -18,6 +19,10 @@ export default function NumerologyPage() {
   const [reading, setReading] = useState<string | null>(null);
   const [busy, setBusy] = useState<"calc" | "read" | null>(null);
   const [error, setError] = useState<unknown>(null);
+  // Method (2026-12-01): Georgian alphabet is the default in Georgian; Pythagorean in English and Russian.
+  const [method, setMethod] = useState<"georgian" | "pythagorean" | "chaldean">(lang === "ka" ? "georgian" : "pythagorean");
+  const M = { georgian: { ka: "ქართული ანბანი", en: "Georgian alphabet", ru: "Грузинский алфавит" },
+    pythagorean: { ka: "პითაგორასეული", en: "Pythagorean", ru: "Пифагорейская" }, chaldean: { ka: "ქალდეური", en: "Chaldean", ru: "Халдейская" } };
 
   async function run(withReading: boolean) {
     setBusy(withReading ? "read" : "calc"); setError(null); if (!withReading) setReading(null);
@@ -36,6 +41,12 @@ export default function NumerologyPage() {
         <p className="lead">{t("num_lead")}</p>
       </header>
 
+      <div className="seg" role="radiogroup" aria-label="Method" style={{ justifySelf: "start" }}>
+        {(["georgian", "pythagorean", "chaldean"] as const).map((m) => (
+          <label key={m}><input type="radio" name="num-method" checked={method === m} onChange={() => setMethod(m)} />{M[m][lang]}</label>))}
+      </div>
+
+      {method !== "georgian" ? <WesternMethods key={method} method={method} /> : <>
       <form className="card" onSubmit={(e) => { e.preventDefault(); if (name.trim()) run(false); }}
         style={{ display: "grid", gap: "var(--space-5)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 15rem), 1fr))" }}>
         <div className="field">
@@ -85,6 +96,7 @@ export default function NumerologyPage() {
         </section>
       )}
       <ReadingPanel text={reading} error={result ? error : null} loading={busy === "read"} />
+      </>}
     </div>
   );
 }
