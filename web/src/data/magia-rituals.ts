@@ -31,6 +31,8 @@ export interface Ritual {
 
 const PGM = { work: "The Greek Magical Papyri in Translation", edition: "ed. H. D. Betz, Chicago 1986 (translation under copyright — paraphrase only)", publicDomain: false };
 const SHR = { work: "Sepher ha-Razim: The Book of the Mysteries", edition: "tr. M. A. Morgan, Scholars Press 1983 (translation under copyright — paraphrase only)", publicDomain: false };
+const SWORD = { work: "Ḥarba de-Moshe (The Sword of Moses)", edition: "tr. M. Gaster, London 1896 (digital edition with editorial notes)", publicDomain: true };
+const ARB = { work: "Arbatel of Magick (Arbatel De Magia Veterum, Basel 1575)", edition: "tr. Robert Turner, London 1655 (in Agrippa's Fourth Book; Askin facsimile)", publicDomain: true };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -291,6 +293,76 @@ export const RITUALS: Ritual[] = [
     gaps: [
       L("არქივში მხოლოდ ისტორიული ჩანაწერია: რიტუალი სხვა ადამიანის ნებას აიძულებს და ცხოველის მოკვლას მოითხოვს. ასეთი რიტუალების ნაბიჯებს არ ვაქვეყნებთ.", "Kept as a historical record only: the rite seeks to override another person's will and requires killing an animal. We do not publish steps for such rites.", "Только историческая запись: ритуал направлен на подавление воли другого человека и требует убийства животного. Шаги таких ритуалов мы не публикуем."),
       L("ისტორიულად საინტერესოა, რომ იგივე ტიპის სასიყვარულო შელოცვები ბერძნულ მაგიურ პაპირუსებშიც გვხვდება.", "Historically notable: love compulsions of the same type also appear in the Greek Magical Papyri.", "Исторически примечательно: любовные принуждения того же типа встречаются и в греческих магических папирусах."),
+    ],
+  },
+  {
+    id: "sword-preparation", category: "preparation", cls: "B",
+    source: { ...SWORD, ref: "Part I, the angels' instruction to Moses", pages: "PDF pp. 3–7" },
+    title: L("„მახვილის“ გამოყენებისთვის სამდღიანი მომზადება", "The three-day preparation for using the “Sword”", "Трёхдневная подготовка к использованию «Меча»"),
+    purpose: L("განწმენდა, რის შემდეგაც, ტექსტის მიხედვით, „მახვილის“ — ღვთის სახელების გრძელი ფორმულის — გამოყენება შეიძლება.", "Purification after which, according to the text, the “Sword” — a long formula of divine names — may be used.", "Очищение, после которого, по тексту, можно пользоваться «Мечом» — длинной формулой божественных имён."),
+    timing: L("სამი დღე.", "Three days.", "Три дня."),
+    materials: L("ტყავი და მელანი (სახელების ჩასაწერად).", "Leather and ink (for writing the names).", "Кожа и чернила (для записи имён)."),
+    steps: [
+      L("სამი დღით ადრე განთავისუფლდი შემთხვევითი „წაბილწვისა“ და ყოველივე უწმინდურისგან.", "Three days beforehand, free yourself from accidental pollution and from everything unclean.", "За три дня освободись от случайной нечистоты и от всего нечистого."),
+      L("ჭამე და სვი მხოლოდ საღამოობით, ერთხელ; პური — წმინდა ადამიანის ხელიდან, ან ჯერ ხელი მარილით დაიბანე (მთარგმნელს „მარილი“ საეჭვოდ მიაჩნია); სვი მხოლოდ წყალი.", "Eat and drink once, each evening; bread from a pure man, or first wash your hands in salt (the translator marks “salt” as uncertain); drink only water.", "Ешь и пей один раз, вечером; хлеб — от чистого человека, или сначала омой руки солью (переводчик помечает «соль» как сомнительное); пей только воду."),
+      L("არავინ უნდა იცოდეს შენი განზრახვა — ტექსტის თქმით, ეს საიდუმლოებები მხოლოდ ფარულად სრულდება.", "No one may know your intention — the text says these mysteries are practised only in secret.", "Никто не должен знать о твоём намерении — по тексту, эти тайны совершаются лишь втайне."),
+      L("პირველ დღეს ერთხელ (და მეტი არა) იბანავე; ლოცულობ დღეში სამჯერ და ყოველი ლოცვის შემდეგ ამბობ კურთხევას (ქვემოთ).", "On the first day bathe once and no more; pray three times daily and after each prayer say the Blessing (below).", "В первый день омойся один раз, не более; молись трижды в день и после каждой молитвы произноси благословение (ниже)."),
+      L("სამი დღის განმავლობაში ტყავზე მელნით დაწერილ სახელებს თან ატარებ და ლოცვის წინ და მერე წარმოთქვამ.", "During the three days carry the names written in ink on leather and invoke them before and after prayer.", "В течение трёх дней носи с собой имена, написанные чернилами на коже, и призывай их до и после молитвы."),
+    ],
+    words: [
+      { label: L("კურთხევა (დასაწყისი)", "The Blessing (opening)", "Благословение (начало)"), text: "Blessed art thou, QWSYM, O Lord our God, King of the Universe, who openest the gates of the East and cleavest the windows of the firmament of the Orient, and givest light to the whole world and its inhabitants, with the multitude of His mercies, with His mysteries and secrets, and teachest Thy people Thy secrets and mysteries…" },
+    ],
+    gaps: [
+      L("სახელების სრული სია ტექსტში არ არის გადმოცემული — გამომცემელი წერს, რომ დანარჩენი H, Waw და Yod ასოების „გიგანტური რიგია“. ჩვენც არ ვავსებთ.", "The full list of names is not reproduced — the editor notes that the rest is a “gigantic string” of the letters H, Waw and Yod. We do not fill it in either.", "Полный список имён не воспроизведён — издатель пишет, что остальное — «гигантская цепочка» букв Хе, Вав и Йуд. Мы тоже не дополняем."),
+      L("ციფრულ გამოცემაში გასტერის ტექსტს რედაქტორის ჩანართები ერთვის (ფრჩხილებში); ორიგინალის გვერდები გამოცემაში დაკარგულია, ამიტომ PDF-ის გვერდს ვუთითებთ.", "The digital edition adds editorial insertions (in brackets) to Gaster's text; the original page numbers are lost, so we cite the PDF page.", "В цифровом издании к тексту Гастера добавлены вставки редактора (в скобках); исходные страницы утеряны, поэтому указываем страницу PDF."),
+    ],
+  },
+  {
+    id: "sword-ii-8-dream", category: "divination", cls: "B",
+    source: { ...SWORD, ref: "Part II, no. 8", pages: "PDF p. 23" },
+    title: L("ცნობის მიღება სიზმრით", "To get information through a dream", "Получить сведения через сон"),
+    purpose: L("სიზმარში ცნობის მიღება.", "To receive information in a dream.", "Получить сведения во сне."),
+    materials: L("ბალზამი; პაპირუსი („ხარტის ჰიერატიკონ“); ლამპარი; ზეთისხილის ჯოხი.", "Balm; papyrus (“khartis hieratikon”); a light; a stick of olive wood.", "Бальзам; папирус («хартис иератикон»); светильник; палочка оливкового дерева."),
+    steps: [
+      L("ბალზამით დაწერე პაპირუსზე „მახვილი“.", "With balm, write the “Sword” on papyrus.", "Бальзамом напиши «Меч» на папирусе."),
+      L("სინათლის წინ წარმოთქვი „მახვილი“.", "Recite the “Sword” in front of a light.", "Произнеси «Меч» перед светильником."),
+      L("სინათლე ზეთისხილის ჯოხით ჩააქრე და დაწექი.", "Put out the light with a stick of olive wood and lie down.", "Погаси свет палочкой оливкового дерева и ложись."),
+    ],
+    gaps: [
+      L("ტექსტი ცალსახად არ ამბობს, რა იწერება პაპირუსზე — „მახვილი“ (მთლიანი ფორმულა) თუ მისი ნაწილი.", "The text does not say unambiguously what is written on the papyrus — the whole “Sword” formula or part of it.", "Текст не говорит однозначно, что пишется на папирусе — вся формула «Меча» или её часть."),
+      L("სამდღიანი მომზადება (იხ. ზემოთ) „მახვილის“ ყოველი გამოყენების წინაპირობაა.", "The three-day preparation (above) is the precondition for any use of the “Sword”.", "Трёхдневная подготовка (выше) — условие любого использования «Меча»."),
+    ],
+  },
+  {
+    id: "arbatel-21-olympic", category: "invocation", cls: "B",
+    source: { ...ARB, ref: "Aphorism 21 (Second Septenary)", pages: "194–195" },
+    title: L("ოლიმპიური სულის მოხმობა", "Calling an Olympic Spirit", "Призыв олимпийского духа"),
+    purpose: L("„ოლიმპიური სულისგან“ (ცის შვიდი მმართველიდან ერთ-ერთი — არატრონი, ბეთორი, ფალეგი, ოხი, ჰაგითი, ოფიელი, ფული) სწავლება ან დახმარება.", "Teaching or help from an Olympic Spirit (one of the seven governors of the heavens — Aratron, Bethor, Phaleg, Och, Hagith, Ophiel, Phul).", "Наставление или помощь от олимпийского духа (одного из семи правителей неба — Аратрон, Бетор, Фалег, Ох, Хагит, Офиэль, Фул)."),
+    timing: L("მზის ამოსვლის დაკვირვებით, სულის „ბუნების“ შესაბამის დღესა და საათზე (მაგ., არატრონი — შაბათის პირველ საათზე, აფორიზმი 16).", "Observing the sunrise of that day and the nature of the Spirit (e.g. Aratron appears in the first hour of Saturday, Aphorism 16).", "Наблюдая восход Солнца в тот день и природу духа (напр., Аратрон является в первый час субботы, афоризм 16)."),
+    steps: [
+      L("დააკვირდი იმ დღის მზის ამოსვლას და გაარკვიე, რა „ბუნებისაა“ სასურველი სული (მისი პლანეტა — პლანეტარული საათები ამ საიტის საკურთხევლის გვერდზეა).", "Observe the sunrise of that day and determine the nature of the Spirit you desire (its planet — planetary hours are on this site's Sanctuary page).", "Наблюдай восход Солнца того дня и определи природу желаемого духа (его планету — планетарные часы есть на странице Святилища)."),
+      L("წარმოთქვი ლოცვა (ქვემოთ).", "Say the prayer (below).", "Произнеси молитву (ниже)."),
+      L("სული არ შეაჩერო სრულ საათზე მეტხანს, თუ ის შენდამი „შინაურულად“ არ არის განწყობილი.", "Do not detain the Spirit longer than a full hour, unless he is familiarly attached to you.", "Не удерживай духа дольше полного часа, если он не расположен к тебе «по-домашнему»."),
+      L("გაუშვი დამშვიდობების სიტყვებით (ქვემოთ).", "Dismiss him with the words of licence (below).", "Отпусти его словами прощания (ниже)."),
+    ],
+    words: [
+      { label: L("ლოცვა (მართლწერა განახლებულია)", "The prayer (spelling modernised)", "Молитва (орфография осовременена)"), text: "Omnipotent and eternal God, who hast ordained the whole creation for thy praise and glory, and for the salvation of man, I beseech thee that thou wouldst send thy Spirit N. N. of the solar order, who shall inform and teach me those things which I shall ask of him; or, that he may bring me medicine against the dropsy, &c. Nevertheless not my will be done, but thine, through Jesus Christ thy only begotten Son, our Lord. Amen." },
+      { label: L("გაშვება", "The licence to depart", "Отпускание"), text: "Forasmuch as thou camest in peace, and quietly, and hast answered unto my petitions; I give thanks unto God, in whose Name thou camest: and now thou mayst depart in peace unto thy orders; and return to me again when I shall call thee by thy name, or by thy order, or by thy office, which is granted from the Creator. Amen." },
+    ],
+    gaps: [
+      L("„მზის რიგი“ და „წყალმანკის წამალი“ ლოცვაში მაგალითებია — საჭიროა სულის რიგისა და თხოვნის ჩანაცვლება.", "“Of the solar order” and “medicine against the dropsy” are examples in the prayer, to be replaced by the Spirit's order and the request.", "«Солнечного чина» и «лекарство от водянки» — примеры в молитве, их заменяют чином духа и просьбой."),
+      L("ტექსტი ხაზს უსვამს, რომ მაგი უნდა იყოს ღვთისმოშიში, პატიოსანი და „სიბრძნის გარდა არაფრის მოსურნე“ (აფ. 21-ის დასაწყისი). სულების ნიშნები ჯერ არ არის გადმოტანილი.", "The text stresses that the magician must be godly, honest and “covetous of nothing but wisdom” (start of Aph. 21). The Spirits' characters are not yet reproduced.", "Текст подчёркивает, что маг должен быть благочестивым, честным и «не жаждущим ничего, кроме мудрости» (начало аф. 21). Знаки духов пока не воспроизведены."),
+      L("ტექსტი სკანის OCR-ით არის წაკითხული; ძველი „ſ“ შეცვლილია „s“-ით.", "Read from the scan's OCR; the old long “ſ” is rendered as “s”.", "Прочитано по OCR скана; старое длинное «ſ» передано как «s»."),
+    ],
+  },
+  {
+    id: "sword-ii-10-strife", category: "invocation", cls: "B", archival: true,
+    source: { ...SWORD, ref: "Part II, nos. 6, 10, 11", pages: "PDF p. 23" },
+    title: L("მავნე რეცეპტები „მახვილის“ კრებულში", "Harmful recipes in the “Sword” collection", "Вредоносные рецепты в собрании «Меча»"),
+    purpose: L("კრებულის ნაწილი მიზნად ისახავს სხვისი ნების იძულებას, ცოლ-ქმრის დაშორებას და საზოგადოებაში შუღლის გაღვივებას.", "Part of the collection aims to compel another's will, separate a husband and wife, and stir strife in a community.", "Часть собрания направлена на принуждение чужой воли, разлучение мужа и жены и разжигание раздора в общине."),
+    steps: [],
+    gaps: [
+      L("მხოლოდ ისტორიული ჩანაწერი: ამ რეცეპტების ნაბიჯებს არ ვაქვეყნებთ. მათი არსებობა აჩვენებს, რომ ერთსა და იმავე კრებულში სამკურნალო, დამცავი და მავნე ფორმულები ერთად იყო — ეს გვიანანტიკური და შუა საუკუნეების „პრაქტიკული“ მაგიისთვის ტიპურია.", "Historical record only: we do not publish the steps of these recipes. Their presence shows that healing, protective and harmful formulas stood side by side in one collection — typical of late-antique and medieval practical magic.", "Только историческая запись: шаги этих рецептов не публикуем. Их наличие показывает, что лечебные, защитные и вредоносные формулы стояли рядом в одном собрании — типично для позднеантичной и средневековой практической магии."),
     ],
   },
 ];
