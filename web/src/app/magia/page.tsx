@@ -59,6 +59,7 @@ const ROOMS: { t: T3; open?: boolean; href?: string }[] = [
   { t: L("მთვარის მაგია: სადგომები", "Lunar Magic: mansions", "Лунная магия: стоянки"), open: true },
   { t: L("კამეა", "Kamea", "Камеа"), open: true },
   { t: L("სოლომონის 44 პენტაკლი", "The 44 Pentacles of Solomon", "44 пентакля Соломона"), open: true, href: "/magia/pentacles" },
+  { t: L("„შავი ქათმის“ 22 თალისმანი", "The 22 Talismans of the Black Pullet", "22 талисмана «Чёрной курочки»"), open: true, href: "/magia/talismans" },
   { t: L("რიტუალების არქივი", "Ritual Archive", "Архив ритуалов"), open: true, href: "/magia/archive" },
   { t: L("გრიმუარების ბიბლიოთეკა", "Grimoire Library", "Библиотека гримуаров") },
   { t: L("მკვლევარი", "Explorer", "Исследователь") },

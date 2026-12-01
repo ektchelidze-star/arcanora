@@ -570,3 +570,6 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .mg-pent-detail{display:grid;gap:var(--space-4);grid-template-columns:minmax(0,300px) 1fr;align-items:start}
 @media (max-width:640px){.mg-pent-detail{grid-template-columns:1fr}}
 .mg-swatch{display:inline-block;width:.9em;height:.9em;border-radius:50%;vertical-align:-.1em;border:1px solid var(--border)}
+.mg-tal{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:var(--space-4);align-items:start}
+.mg-tal img{width:100%;height:auto;border-radius:8px;background:white;padding:6px}
+@media (max-width:640px){.mg-tal{grid-template-columns:1fr}.mg-tal img{max-width:260px;margin-inline:auto}}

@@ -1,0 +1,657 @@
+{
+ "3": {
+  "cat": "invocation",
+  "satin": "Sky-blue satin embroidered in silver",
+  "title": "To summon celestial and infernal powers",
+  "purpose": "To call up spirits who will carry out your orders.",
+  "steps": [
+   "Put the ring on your finger.",
+   "Lay the talisman over your heart.",
+   "Say the words.",
+   "To dismiss the spirits, take off the ring and remove the talisman: they return to their sphere."
+  ],
+  "words": "Siras, Etar, Besanar",
+  "ka": {
+   "title": "ზეციური და ჯოჯოხეთური ძალების გამოძახება",
+   "purpose": "სულების გამოძახება, რომლებიც შენს ბრძანებებს შეასრულებენ.",
+   "satin": "ცისფერი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "ბეჭედი თითზე გაიკეთე.",
+    "თილისმა გულზე დაიდე.",
+    "წარმოთქვი სიტყვები.",
+    "სულების გასაშვებად ბეჭედი ჩამოიძრე და თილისმა მოიშორე: ისინი თავიანთ სფეროში ბრუნდებიან."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Призвать небесные и адские силы",
+   "purpose": "Вызвать духов, которые исполнят твои приказы.",
+   "satin": "Небесно-голубой атлас, вышитый серебром",
+   "steps": [
+    "Надень кольцо на палец.",
+    "Положи талисман на сердце.",
+    "Произнеси слова.",
+    "Чтобы отпустить духов, сними кольцо и убери талисман: они вернутся в свою сферу."
+   ],
+   "omitted": ""
+  }
+ },
+ "4": {
+  "cat": "love",
+  "satin": "Black satin embroidered in silver",
+  "title": "To be loved",
+  "purpose": "To be loved and sought after by women, according to the text.",
+  "steps": [
+   "Put the ring on the second finger of the left hand.",
+   "Press the talisman to your lips.",
+   "Whisper the first words tenderly; in the story a spirit then appears.",
+   "Give the spirit your order with the second words."
+  ],
+  "words": "Nades, Suradis, Manier  ·  Sader, Prostas, Solaster",
+  "ka": {
+   "title": "რომ შეგიყვარონ",
+   "purpose": "რომ ქალებს უყვარდე და გეძებდნენ, ტექსტის მიხედვით.",
+   "satin": "შავი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "ბეჭედი მარცხენა ხელის მეორე თითზე გაიკეთე.",
+    "თილისმა ტუჩებზე მიიდე.",
+    "პირველი სიტყვები ნაზად ჩაიჩურჩულე; ამბავში ამის შემდეგ სული ჩნდება.",
+    "მეორე სიტყვებით სულს ბრძანება მიეცი."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Чтобы тебя любили",
+   "purpose": "Чтобы тебя любили и добивались женщины, согласно тексту.",
+   "satin": "Чёрный атлас, вышитый серебром",
+   "steps": [
+    "Надень кольцо на второй палец левой руки.",
+    "Прижми талисман к губам.",
+    "Нежно прошепчи первые слова; в истории после этого появляется дух.",
+    "Отдай духу приказ вторыми словами."
+   ],
+   "omitted": ""
+  }
+ },
+ "5": {
+  "cat": "fortune",
+  "satin": "Green satin embroidered in gold",
+  "title": "To discover treasures",
+  "purpose": "To find hidden treasures and secure their possession.",
+  "steps": [
+   "Put the ring on the second finger of the right hand.",
+   "Hold the talisman between the thumb and little finger of the left hand.",
+   "Say the words."
+  ],
+  "words": "Onaim, Perantes, Rasonastos",
+  "ka": {
+   "title": "საგანძურების აღმოჩენა",
+   "purpose": "დამალული საგანძურების პოვნა და მათი ფლობის უზრუნველყოფა.",
+   "satin": "მწვანე ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "ბეჭედი მარჯვენა ხელის მეორე თითზე გაიკეთე.",
+    "თილისმა მარცხენა ხელის ცერა და ნეკა თითებს შორის დაიჭირე.",
+    "წარმოთქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Найти сокровища",
+   "purpose": "Найти скрытые сокровища и обеспечить себе обладание ими.",
+   "satin": "Зелёный атлас, вышитый золотом",
+   "steps": [
+    "Надень кольцо на второй палец правой руки.",
+    "Зажми талисман между большим пальцем и мизинцем левой руки.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "6": {
+  "cat": "knowledge",
+  "satin": "Violet satin embroidered in silver",
+  "title": "To learn hidden secrets",
+  "purpose": "To learn the most hidden secrets and hear what is said anywhere.",
+  "steps": [
+   "Hold the ring tightly in the left hand.",
+   "Place the talisman near your ear.",
+   "Say the words."
+  ],
+  "words": "Nitrae, Radou, Sunandam",
+  "ka": {
+   "title": "დაფარული საიდუმლოებების გაგება",
+   "purpose": "ყველაზე დაფარული საიდუმლოებების გაგება და იმის გაგონება, რაც სადმე ითქმის.",
+   "satin": "იისფერი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "ბეჭედი მარცხენა ხელში მაგრად მოიქციე.",
+    "თილისმა ყურთან მიიტანე.",
+    "წარმოთქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Узнать скрытые тайны",
+   "purpose": "Узнать самые сокровенные тайны и слышать, что говорится где бы то ни было.",
+   "satin": "Фиолетовый атлас, вышитый серебром",
+   "steps": [
+    "Крепко сожми кольцо в левой руке.",
+    "Поднеси талисман к уху.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "7": {
+  "cat": "knowledge",
+  "satin": "Golden-yellow satin embroidered in gold",
+  "title": "To learn others' hidden thoughts",
+  "purpose": "That even the most discreet person reveals his hidden thoughts; with a third word, that enemies reveal their plans.",
+  "steps": [
+   "Put the ring on the little finger of the left hand.",
+   "Hold the talisman to your right ear.",
+   "Say the two words; add the third to make enemies reveal their plans."
+  ],
+  "words": "Noctar, Raiban  ·  Biranther",
+  "ka": {
+   "title": "სხვების დაფარული ფიქრების გაგება",
+   "purpose": "რომ ყველაზე თავშეკავებულმაც კი გამოამჟღავნოს თავისი დაფარული ფიქრები; მესამე სიტყვით კი — რომ მტრებმა გამოამჟღავნონ თავიანთი გეგმები.",
+   "satin": "ოქროსფერ-ყვითელი ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "ბეჭედი მარცხენა ხელის ნეკა თითზე გაიკეთე.",
+    "თილისმა მარჯვენა ყურთან მიიტანე.",
+    "წარმოთქვი ორივე სიტყვა; მესამე დაამატე, რომ მტრებმა თავიანთი გეგმები გამოამჟღავნონ."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Узнать чужие тайные мысли",
+   "purpose": "Чтобы даже самый скрытный человек раскрыл свои тайные мысли; с третьим словом — чтобы враги раскрыли свои планы.",
+   "satin": "Золотисто-жёлтый атлас, вышитый золотом",
+   "steps": [
+    "Надень кольцо на мизинец левой руки.",
+    "Поднеси талисман к правому уху.",
+    "Произнеси два слова; добавь третье, чтобы враги раскрыли свои планы."
+   ],
+   "omitted": ""
+  }
+ },
+ "8": {
+  "cat": "protection",
+  "satin": "Lilac satin with shaded silk",
+  "title": "To set spirits to work or stop hostile operations",
+  "purpose": "To set spirits to work, or to stop operations that would go against you.",
+  "steps": [
+   "Carry the talisman and ring.",
+   "Say the words."
+  ],
+  "words": "Zorami, Zaitux, Elastot",
+  "ka": {
+   "title": "სულების სამუშაოზე დაყენება ან მტრული ქმედებების შეჩერება",
+   "purpose": "სულების სამუშაოზე დასაყენებლად ან იმ ქმედებების შესაჩერებლად, რომლებიც შენს საწინააღმდეგოდ წავიდოდა.",
+   "satin": "ლილისფერი ატლასი, ტონალური გადასვლების მქონე აბრეშუმით",
+   "steps": [
+    "თან ატარე თილისმა და ბეჭედი.",
+    "წარმოთქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Приводить духов в действие или останавливать враждебные действия",
+   "purpose": "Привести духов в действие или остановить действия, которые пошли бы против тебя.",
+   "satin": "Сиреневый атлас с шёлком с плавными переходами оттенков",
+   "steps": [
+    "Носи с собой талисман и кольцо.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "9": {
+  "cat": "harm",
+  "satin": "Poppy-red satin embroidered in silver",
+  "title": "To command the elements",
+  "purpose": "To command the elements, call down storms and earthquakes, and also to preserve friends from accidents.",
+  "steps": [],
+  "words": "",
+  "ka": {
+   "title": "ელემენტებისთვის ბრძანების გაცემა",
+   "purpose": "ელემენტებისთვის ბრძანების გაცემა, ქარიშხლებისა და მიწისძვრების გამოწვევა, აგრეთვე მეგობრების უბედური შემთხვევებისგან დაცვა.",
+   "satin": "ყაყაჩოსფერი წითელი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Повелевать стихиями",
+   "purpose": "Повелевать стихиями, вызывать бури и землетрясения, а также оберегать друзей от несчастных случаев.",
+   "satin": "Маково-красный атлас, вышитый серебром",
+   "steps": [],
+   "omitted": ""
+  }
+ },
+ "10": {
+  "cat": "knowledge",
+  "satin": "Yellow satin embroidered in black silk",
+  "title": "Invisibility",
+  "purpose": "To be invisible to all eyes and see what is hidden.",
+  "steps": [
+   "Carry the talisman and ring.",
+   "Say the words.",
+   "For the other powers the text mentions, move the ring to the other fingers of the right hand in turn."
+  ],
+  "words": "Benatir, Cararkau, Dedos, Etinarmi",
+  "ka": {
+   "title": "უხილავობა",
+   "purpose": "ყველა თვალისთვის უხილავი რომ იყო და დაფარულის დანახვა შეგეძლოს.",
+   "satin": "ყვითელი ატლასი, შავი აბრეშუმით ნაქარგი",
+   "steps": [
+    "თან ატარე თილისმა და ბეჭედი.",
+    "თქვი სიტყვები.",
+    "ტექსტში ნახსენები სხვა ძალებისთვის ბეჭედი რიგრიგობით გადაიტანე მარჯვენა ხელის სხვა თითებზე."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Невидимость",
+   "purpose": "Быть невидимым для всех глаз и видеть скрытое.",
+   "satin": "Жёлтый атлас, вышитый чёрным шёлком",
+   "steps": [
+    "Носи с собой талисман и кольцо.",
+    "Произнеси слова.",
+    "Для других сил, о которых говорится в тексте, по очереди переставляй кольцо на другие пальцы правой руки."
+   ],
+   "omitted": ""
+  }
+ },
+ "11": {
+  "cat": "travel",
+  "satin": "Puce satin embroidered in gold",
+  "title": "To travel anywhere in the world",
+  "purpose": "To be carried to any part of the world without danger.",
+  "steps": [
+   "Carry the talisman and ring.",
+   "Say the words."
+  ],
+  "words": "Raditus, Polastrien, Terpandu, Ostrata, Pericatur, Ermas",
+  "ka": {
+   "title": "მსოფლიოს ნებისმიერ წერტილში მოგზაურობა",
+   "purpose": "საფრთხის გარეშე გადაგიყვანონ მსოფლიოს ნებისმიერ კუთხეში.",
+   "satin": "მუქი მოწითალო-მოყავისფრო (პუსის ფერის) ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "თან ატარე თილისმა და ბეჭედი.",
+    "თქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Путешествовать в любое место мира",
+   "purpose": "Быть перенесённым в любую часть света без опасности.",
+   "satin": "Пюсовый атлас, вышитый золотом",
+   "steps": [
+    "Носи с собой талисман и кольцо.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "12": {
+  "cat": "fortune",
+  "satin": "Dark blue satin embroidered in silver",
+  "title": "To open every lock",
+  "purpose": "To open any lock without a key.",
+  "steps": [
+   "Touch the lock with the ring.",
+   "Say the three words."
+  ],
+  "words": "Saritap, Pernisox, Ottarim",
+  "ka": {
+   "title": "ყველა საკეტის გაღება",
+   "purpose": "ნებისმიერი საკეტის გაღება გასაღების გარეშე.",
+   "satin": "მუქი ლურჯი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "ბეჭედი შეახე საკეტს.",
+    "თქვი სამი სიტყვა."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Открыть любой замок",
+   "purpose": "Открыть любой замок без ключа.",
+   "satin": "Тёмно-синий атлас, вышитый серебром",
+   "steps": [
+    "Коснись замка кольцом.",
+    "Произнеси три слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "13": {
+  "cat": "knowledge",
+  "satin": "Pale grey satin embroidered in gold",
+  "title": "To see into houses and read thoughts",
+  "purpose": "To see what happens in houses and read the thoughts of people near you; also to bring prosperity to those who deserve it.",
+  "steps": [
+   "Place the talisman on your head.",
+   "Blow on the ring and say the first words (to know thoughts).",
+   "To bring prosperity to those who deserve it, say the second words."
+  ],
+  "words": "Tarot, Nizael, Estarnas, Tantarez  ·  Nista, Saper, Visnos",
+  "omitted": "The text also gives words “to punish enemies with torment”; we do not reproduce them.",
+  "ka": {
+   "title": "სახლებში ჩახედვა და ფიქრების კითხვა",
+   "purpose": "ნახო, რა ხდება სახლებში, და წაიკითხო შენთან ახლოს მყოფი ადამიანების ფიქრები; ასევე კეთილდღეობა მოუტანო მათ, ვინც იმსახურებს.",
+   "satin": "ღია ნაცრისფერი ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "თილისმა თავზე დაიდე.",
+    "ბეჭედს ჩაუბერე და თქვი პირველი სიტყვები (ფიქრების გასაგებად).",
+    "კეთილდღეობის მოსატანად მათთვის, ვინც იმსახურებს, თქვი მეორე სიტყვები."
+   ],
+   "omitted": "ტექსტში ასევე მოცემულია სიტყვები „მტრების ტანჯვით დასასჯელად“; ჩვენ მათ არ გადმოვცემთ."
+  },
+  "ru": {
+   "title": "Видеть внутри домов и читать мысли",
+   "purpose": "Видеть, что происходит в домах, и читать мысли людей рядом с тобой; также приносить процветание тем, кто его заслуживает.",
+   "satin": "Светло-серый атлас, вышитый золотом",
+   "steps": [
+    "Положи талисман себе на голову.",
+    "Подуй на кольцо и произнеси первые слова (чтобы узнать мысли).",
+    "Чтобы принести процветание тем, кто его заслуживает, произнеси вторые слова."
+   ],
+   "omitted": "В тексте также приводятся слова «для наказания врагов мучениями»; мы их не воспроизводим."
+  }
+ },
+ "14": {
+  "cat": "protection",
+  "satin": "Rose satin embroidered in silver",
+  "title": "To defeat plans made against you",
+  "purpose": "To destroy every plan made against you and make an opposing spirit submit.",
+  "steps": [
+   "Place the talisman on a table under your left hand.",
+   "Put the ring on the second finger of the right hand.",
+   "Bow your head and say the words in a low voice."
+  ],
+  "words": "Senapos, Terfita, Estamos, Perfiter, Notarin",
+  "ka": {
+   "title": "შენ წინააღმდეგ დაგეგმილის მარცხი",
+   "purpose": "შენ წინააღმდეგ შედგენილი ყველა გეგმის მოსპობა და მოწინააღმდეგე სულის დამორჩილება.",
+   "satin": "ვარდისფერი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "თილისმა მაგიდაზე დადე მარცხენა ხელის ქვეშ.",
+    "ბეჭედი მარჯვენა ხელის მეორე თითზე წაიცვი.",
+    "თავი დახარე და სიტყვები ხმადაბლა თქვი."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Сорвать планы, составленные против тебя",
+   "purpose": "Разрушить любой план, составленный против тебя, и подчинить враждебного духа.",
+   "satin": "Розовый атлас, вышитый серебром",
+   "steps": [
+    "Положи талисман на стол под левую руку.",
+    "Надень кольцо на второй палец правой руки.",
+    "Склони голову и произнеси слова тихим голосом."
+   ],
+   "omitted": ""
+  }
+ },
+ "15": {
+  "cat": "fortune",
+  "satin": "Golden-yellow satin embroidered in silver",
+  "title": "All virtues and talents",
+  "purpose": "To gain all virtues and talents and the inclination to do good; second operation: to turn bad substances into excellent ones.",
+  "steps": [
+   "Put the ring on the first joint of the third finger of the left hand.",
+   "Raise the talisman and say the first words.",
+   "For the second operation, say the second words."
+  ],
+  "words": "Turan, Estonos, Fuza  ·  Vazotas, Testanar",
+  "ka": {
+   "title": "ყველა სათნოება და ნიჭი",
+   "purpose": "ყველა სათნოებისა და ნიჭის, ასევე სიკეთისკენ მიდრეკილების მოპოვება; მეორე ოპერაცია: ცუდი ნივთიერებების შესანიშნავად გადაქცევა.",
+   "satin": "ოქროსფერ-ყვითელი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "ბეჭედი მარცხენა ხელის მესამე თითის პირველ სახსარზე წაიცვი.",
+    "თილისმა ასწიე და თქვი პირველი სიტყვები.",
+    "მეორე ოპერაციისთვის თქვი მეორე სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Все добродетели и таланты",
+   "purpose": "Обрести все добродетели и таланты и склонность к добру; вторая операция: превращать плохие вещества в превосходные.",
+   "satin": "Золотисто-жёлтый атлас, вышитый серебром",
+   "steps": [
+    "Надень кольцо на первый сустав третьего пальца левой руки.",
+    "Подними талисман и произнеси первые слова.",
+    "Для второй операции произнеси вторые слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "16": {
+  "cat": "healing",
+  "satin": "Orange satin embroidered in silver",
+  "title": "To know the virtues of plants and minerals",
+  "purpose": "To know the virtues of minerals and plants and the “universal medicine”.",
+  "steps": [
+   "Say the words.",
+   "When near a sick person, carry the talisman on the stomach.",
+   "Hang the ring, with a St Andrew's cross, around your neck on a fire-coloured ribbon."
+  ],
+  "words": "Reterrem, Salibat, Cratares, Hisater",
+  "ka": {
+   "title": "მცენარეებისა და მინერალების თვისებების შეცნობა",
+   "purpose": "მინერალებისა და მცენარეების თვისებებისა და „უნივერსალური წამლის“ შეცნობა.",
+   "satin": "ნარინჯისფერი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "თქვი სიტყვები.",
+    "ავადმყოფთან ახლოს ყოფნისას თილისმა მუცელზე ატარე.",
+    "ბეჭედი წმინდა ანდრიას ჯვართან ერთად ცეცხლისფერ ლენტზე ყელზე ჩამოიკიდე."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Познать свойства растений и минералов",
+   "purpose": "Познать свойства минералов и растений и «универсальное лекарство».",
+   "satin": "Оранжевый атлас, вышитый серебром",
+   "steps": [
+    "Произнеси слова.",
+    "Находясь рядом с больным, носи талисман на животе.",
+    "Повесь кольцо вместе с андреевским крестом на шею на ленте огненного цвета."
+   ],
+   "omitted": ""
+  }
+ },
+ "17": {
+  "cat": "protection",
+  "satin": "Dark green satin embroidered in gold",
+  "title": "Safety among wild animals",
+  "purpose": "To be safe among fierce animals, master them and understand their cries.",
+  "steps": [
+   "Carry the talisman and ring.",
+   "Say the words of the first operation."
+  ],
+  "words": "Hocatos, Imorad, Surater, Markila",
+  "omitted": "The words of the second operation are meant to kill animals; we do not reproduce them.",
+  "ka": {
+   "title": "უსაფრთხოება ველურ ცხოველებს შორის",
+   "purpose": "იყო უსაფრთხოდ მძვინვარე ცხოველებს შორის, დაიმორჩილო ისინი და გაიგო მათი ხმები.",
+   "satin": "მუქი მწვანე ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "ატარე თილისმა და ბეჭედი.",
+    "წარმოთქვი პირველი ოპერაციის სიტყვები."
+   ],
+   "omitted": "მეორე ოპერაციის სიტყვები ცხოველების მოსაკლავადაა განკუთვნილი; ჩვენ მათ არ ვიმეორებთ."
+  },
+  "ru": {
+   "title": "Безопасность среди диких зверей",
+   "purpose": "Быть в безопасности среди свирепых зверей, покорять их и понимать их крики.",
+   "satin": "Тёмно-зелёный атлас, вышитый золотом",
+   "steps": [
+    "Носи с собой талисман и кольцо.",
+    "Произнеси слова первой операции."
+   ],
+   "omitted": "Слова второй операции предназначены для убийства животных; мы их не приводим."
+  }
+ },
+ "18": {
+  "cat": "knowledge",
+  "satin": "Black satin embroidered in gold",
+  "title": "To know people's intentions",
+  "purpose": "To know the good or bad intentions of everyone you meet.",
+  "steps": [
+   "Place the talisman on your heart.",
+   "Put the ring on the little finger of the right hand.",
+   "Say the words."
+  ],
+  "words": "Crostes, Furinot, Katipa, Garinos",
+  "ka": {
+   "title": "ადამიანების განზრახვების გასაგებად",
+   "purpose": "იცოდე ყველა შემხვედრის კარგი ან ცუდი განზრახვა.",
+   "satin": "შავი ატლასი, ოქროთი ნაქარგი",
+   "steps": [
+    "დაიდე თილისმა გულზე.",
+    "წაიცვი ბეჭედი მარჯვენა ხელის ნეკა თითზე.",
+    "წარმოთქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Чтобы узнавать намерения людей",
+   "purpose": "Знать добрые или дурные намерения каждого, кого ты встретишь.",
+   "satin": "Чёрный атлас, вышитый золотом",
+   "steps": [
+    "Приложи талисман к сердцу.",
+    "Надень кольцо на мизинец правой руки.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ },
+ "19": {
+  "cat": "fortune",
+  "satin": "White satin embroidered in black silk",
+  "title": "Talent in the arts",
+  "purpose": "To gain every talent and a deep understanding of the arts.",
+  "steps": [
+   "Carry the talisman and ring as you see fit.",
+   "Say the seven words.",
+   "Then name the art or talent you wish to have."
+  ],
+  "words": "Ritas, Onalun, Tersorit, Ombas, Serpitas, Quitathar, Zamarath",
+  "ka": {
+   "title": "ნიჭი ხელოვნებაში",
+   "purpose": "მოიპოვო ყოველგვარი ნიჭი და ხელოვნების ღრმა გაგება.",
+   "satin": "თეთრი ატლასი, შავი აბრეშუმით ნაქარგი",
+   "steps": [
+    "ატარე თილისმა და ბეჭედი, როგორც საჭიროდ მიიჩნევ.",
+    "წარმოთქვი შვიდი სიტყვა.",
+    "შემდეგ დაასახელე ხელოვნება ან ნიჭი, რომელიც გსურს გქონდეს."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Талант в искусствах",
+   "purpose": "Обрести все таланты и глубокое понимание искусств.",
+   "satin": "Белый атлас, вышитый чёрным шёлком",
+   "steps": [
+    "Носи талисман и кольцо так, как сочтёшь нужным.",
+    "Произнеси семь слов.",
+    "Затем назови искусство или талант, которым ты хочешь обладать."
+   ],
+   "omitted": ""
+  }
+ },
+ "20": {
+  "cat": "luck",
+  "satin": "Cherry satin embroidered in silver",
+  "title": "To win at lotteries and games",
+  "purpose": "To win at lotteries and games.",
+  "steps": [
+   "Fix the talisman to your left arm with a white ribbon.",
+   "Put the ring on the little finger of the right hand.",
+   "Say the word for your kind of bet (see below).",
+   "In card games, say the words at each shuffle; before starting, touch the talisman on your left arm with your right hand and kiss the ring — unnoticed by your opponent."
+  ],
+  "words": "Rokes (1) · Pilatus (2) · Zotas (⚄) · Tulitas (4) · Xatanitos (5)",
+  "ka": {
+   "title": "ლატარეებსა და თამაშებში მოსაგებად",
+   "purpose": "მოიგო ლატარეებსა და თამაშებში.",
+   "satin": "ალუბლისფერი ატლასი, ვერცხლით ნაქარგი",
+   "steps": [
+    "მიამაგრე თილისმა მარცხენა მკლავზე თეთრი ლენტით.",
+    "წაიცვი ბეჭედი მარჯვენა ხელის ნეკა თითზე.",
+    "წარმოთქვი შენი ფსონის სახეობის შესაბამისი სიტყვა (იხილე ქვემოთ).",
+    "ბანქოს თამაშში წარმოთქვი სიტყვები ყოველი ტასვისას; დაწყებამდე მარჯვენა ხელით შეეხე მარცხენა მკლავზე მიმაგრებულ თილისმას და აკოცე ბეჭედს — ისე, რომ მოწინააღმდეგემ ვერ შეგამჩნიოს."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Чтобы выигрывать в лотереях и играх",
+   "purpose": "Выигрывать в лотереях и играх.",
+   "satin": "Вишнёвый атлас, вышитый серебром",
+   "steps": [
+    "Прикрепи талисман к левой руке белой лентой.",
+    "Надень кольцо на мизинец правой руки.",
+    "Произнеси слово, подходящее для твоего вида ставки (см. ниже).",
+    "В карточных играх произноси слова при каждой тасовке; перед началом коснись правой рукой талисмана на левой руке и поцелуй кольцо — незаметно для соперника."
+   ],
+   "omitted": ""
+  }
+ },
+ "21": {
+  "cat": "harm",
+  "satin": "Grey-white satin, shaded",
+  "title": "To turn infernal powers against enemies",
+  "purpose": "To direct infernal powers against enemies.",
+  "steps": [],
+  "words": "",
+  "ka": {
+   "title": "ჯოჯოხეთური ძალების მტრების წინააღმდეგ მოსაქცევად",
+   "purpose": "მიმართო ჯოჯოხეთური ძალები მტრების წინააღმდეგ.",
+   "satin": "რუხ-თეთრი ატლასი, შეჩრდილული",
+   "steps": [],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Чтобы обратить адские силы против врагов",
+   "purpose": "Направить адские силы против врагов.",
+   "satin": "Серо-белый атлас с оттенением",
+   "steps": [],
+   "omitted": ""
+  }
+ },
+ "22": {
+  "cat": "protection",
+  "satin": "Red satin, gold in the middle, silver border, signs in black and white silk",
+  "title": "To foil the projects of infernal powers",
+  "purpose": "To learn what the infernal powers intend and abort their projects.",
+  "steps": [
+   "Place the talisman on your chest.",
+   "Put the ring on the first joint of the little finger of the left hand.",
+   "Say the words."
+  ],
+  "words": "Actatos, Catipta, Bejouran, Itapan, Marnutus",
+  "ka": {
+   "title": "ჯოჯოხეთური ძალების გეგმების ჩასაშლელად",
+   "purpose": "გაიგო, რას აპირებენ ჯოჯოხეთური ძალები, და ჩაშალო მათი გეგმები.",
+   "satin": "წითელი ატლასი, შუაში ოქრო, ვერცხლის არშია, ნიშნები შავი და თეთრი აბრეშუმით",
+   "steps": [
+    "დაიდე თილისმა მკერდზე.",
+    "წაიცვი ბეჭედი მარცხენა ხელის ნეკა თითის პირველ ფალანგზე.",
+    "წარმოთქვი სიტყვები."
+   ],
+   "omitted": ""
+  },
+  "ru": {
+   "title": "Чтобы сорвать замыслы адских сил",
+   "purpose": "Узнать, что замышляют адские силы, и сорвать их планы.",
+   "satin": "Красный атлас, посередине золото, серебряная кайма, знаки из чёрного и белого шёлка",
+   "steps": [
+    "Положи талисман на грудь.",
+    "Надень кольцо на первую фалангу мизинца левой руки.",
+    "Произнеси слова."
+   ],
+   "omitted": ""
+  }
+ }
+}

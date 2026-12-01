@@ -333,6 +333,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - [x] "Magia" in the top menu + its own group in the ☰ codex
 - [x] /magia/pentacles: 44 pentacles of the Key of Solomon (plates cropped, Mathers 1889 PD), original text + ka/ru translation, step-by-step "how a pentacle is made" (I.8, I.18)
 - [x] Archive: success/favour and love categories
-- [ ] Ritual catalogues by purpose (love, success, protection, divination, healing…) with step cards: Abramelin (Mathers 1898), Grimoire du Pape Honorius, Grand Grimoire, Black Pullet, Sixth & Seventh Books of Moses, Agrippa III, Key of Solomon Book I experiments
+- [x] /magia/talismans: 22 Black Pullet talismans and rings by purpose (engravings, magic words verbatim, steps paraphrased; harmful ones archival)
+- [ ] More ritual catalogues by purpose (love, success, protection, divination, healing…) with step cards: Abramelin (Mathers 1898), Grimoire du Pape Honorius, Grand Grimoire, Black Pullet, Sixth & Seventh Books of Moses, Agrippa III, Key of Solomon Book I experiments
 - [ ] Talisman Atelier, Sigil Studio (need Agrippa Book II)
 - [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text
