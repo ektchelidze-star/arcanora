@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
@@ -81,6 +82,10 @@ export default function TarotPage() {
 
       <section aria-labelledby="choose">
         <h2 id="choose" style={{ fontSize: "var(--fs-h3)" }}>{t("choose_spread")}</h2>
+        <Link href="/tarot/opening-of-the-key" className="card card--interactive ok-link">
+          <strong style={{ fontFamily: "var(--font-display)" }}>{({ ka: "გასაღების გახსნა — ოქროს განთიადი / თოთი", en: "The Opening of the Key — Golden Dawn / Thoth", ru: "Открытие Ключа — Золотая Заря / Тот" } as Record<string, string>)[lang]}</strong>
+          <span className="caption">{({ ka: "ხუთი ოპერაცია და თვლის დამხმარე (კროული, „თოთის წიგნი“) →", en: "Five operations and a counting assistant (Crowley, The Book of Thoth) →", ru: "Пять операций и помощник счёта (Кроули, «Книга Тота») →" } as Record<string, string>)[lang]}</span>
+        </Link>
         <div role="radiogroup" aria-labelledby="choose" style={{ display: "grid", gap: "var(--space-3)", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 13rem), 1fr))" }}>
           {SPREAD_IDS.map((id) => {
             const d = SPREADS[id], on = id === spreadId;

@@ -252,3 +252,9 @@ Books in `books/ფენ შუის ლაბორატორია/`:
      - The user enters the stack in its laid-out order plus the significator and the direction it faces.
   2. Card dictionary for Tarot (78) and Lenormand (36) from the old books, with a note that old and modern meanings differ.
   3. Feng Shui: Gua calculator → annual and monthly flying stars → layout consultation (AI photos).
+- ✅ 2026-12-01: Opening of the Key (/tarot/opening-of-the-key):
+  - five operations explained, plus a counting and pairing assistant;
+  - linked at the top of the spread chooser.
+- ⏳ Owner requests (2026-12-01):
+  - (a) Clicking a spread enlarges its diagram, and a detailed side panel opens: how to shuffle and cut, how to choose the significator, what to hold in mind, how to lay out.
+  - (b) More spread styles and standards from the old books (Mathers 1888, Papus, Etteilla, de Laurence, Golden Dawn). "Thoth not visible" → make it prominent; the deck selector already has Thoth.
