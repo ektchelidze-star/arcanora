@@ -29,6 +29,7 @@ export interface Ritual {
   archival?: boolean;
 }
 
+const PGM = { work: "The Greek Magical Papyri in Translation", edition: "ed. H. D. Betz, Chicago 1986 (translation under copyright — paraphrase only)", publicDomain: false };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -191,6 +192,57 @@ export const RITUALS: Ritual[] = [
     gaps: [
       L("ფსალმუნების სიაში OCR კითხულობს „cli.“ (151-ე ფსალმუნი მხოლოდ ბერძნულ ბიბლიაშია) — ფაქსიმილესთან შესამოწმებელია, ამიტომ ნომრებს აქ არ ვასახელებთ.", "In the Psalm list the OCR reads “cli.” (Psalm 151 exists only in the Greek Bible) — to be checked against the facsimile, so we do not list the numbers here.", "В списке псалмов OCR читает «cli.» (151-й псалом есть только в греческой Библии) — нужно сверить с факсимиле, поэтому номера здесь не приводим."),
       L("სურ. 84 ჯერ არ არის გადმოტანილი.", "Figure 84 is not yet reproduced.", "Рисунок 84 пока не воспроизведён."),
+    ],
+  },
+  {
+    id: "pgm-vii-359-dream-wick", category: "divination", cls: "A",
+    source: { ...PGM, ref: "PGM VII. 359–69 (tr. W. C. Grese)", pages: "PDF p. 172" },
+    title: L("სიზმრისეული ორაკულის თხოვნა: სელის პატრუქი", "Request for a dream oracle: the linen wick", "Просьба о сновидческом оракуле: льняной фитиль"),
+    purpose: L("სიზმარში პასუხის მიღება იმაზე, რისი გაგებაც გსურს.", "To receive in a dream an answer about what you wish to know.", "Получить во сне ответ о том, что хочешь узнать."),
+    timing: L("საღამოს, დაძინების წინ.", "In the evening, before going to sleep.", "Вечером, перед сном."),
+    materials: L("სუფთა სელის ზოლი; სუფთა ზეითუნის ზეთი; ლამპარი.", "A strip of clean linen; pure olive oil; a lamp.", "Полоска чистого льна; чистое оливковое масло; лампа."),
+    steps: [
+      L("სუფთა სელის ზოლზე დაწერე პაპირუსში მოცემული სახელი (მაგიური სიტყვების რიგი).", "On a strip of clean linen write the name given in the papyrus (a sequence of magical words).", "На полоске чистого льна напиши имя, данное в папирусе (ряд магических слов)."),
+      L("ზოლი დაახვიე პატრუქად, დაასხი სუფთა ზეითუნის ზეთი და აანთე.", "Roll it into a wick, pour pure olive oil over it and light it.", "Сверни её в фитиль, полей чистым оливковым маслом и зажги."),
+      L("საღამოს, დაძინების წინ, „ყოველმხრივ სუფთა“ მიდი ლამპართან და შვიდჯერ წარმოთქვი პაპირუსის ფორმულა.", "In the evening, before sleep, being “pure in every respect”, go to the lamp and say the papyrus's formula seven times.", "Вечером перед сном, будучи «чистым во всех отношениях», подойди к лампе и семь раз произнеси формулу папируса."),
+      L("ჩააქრე სინათლე და დაიძინე.", "Put out the light and go to sleep.", "Погаси свет и ложись спать."),
+    ],
+    gaps: [
+      L("ფორმულის ტექსტს არ ვაქვეყნებთ: ბეცის თარგმანი საავტორო უფლებით არის დაცული. ის ღმერთს მიმართავს — „ვინც აზანზარებს, ქუხს… მთვარეს გარს ერტყმის“ — და სთხოვს, გაუმხილოს ის, რისი ცოდნაც სურს.", "We do not publish the formula: Betz's translation is under copyright. It addresses a god who “shakes, thunders… surrounds the moon” and asks him to reveal what one wishes to know.", "Текст формулы не публикуем: перевод Бетца защищён авторским правом. Она обращается к богу, который «сотрясает, гремит… окружает луну», и просит открыть желаемое."),
+      L("რას ნიშნავს „სიწმინდე“, პაპირუსი არ აზუსტებს.", "The papyrus does not specify what “purity” involves.", "Папирус не уточняет, в чём состоит «чистота»."),
+      L("სარჩევში ეს ტექსტი სხვა ნომრით (VII. 335–47) იკითხება; ვეყრდნობით ტექსტის სათაურსა და აშიის სტრიქონების ნომრებს (360, 365).", "The table of contents reads a different number (VII. 335–47); we follow the heading above the text and the margin line numbers (360, 365).", "В оглавлении читается другой номер (VII. 335–47); мы следуем заголовку над текстом и номерам строк на полях (360, 365)."),
+    ],
+  },
+  {
+    id: "pgm-xxiib-27-lamp", category: "divination", cls: "A",
+    source: { ...PGM, ref: "PGM XXIIb. 27–31 (tr. D. E. Aune)", pages: "PDF p. 303" },
+    title: L("სიზმრისეული ორაკულის თხოვნა ლამპარისადმი", "Request for a dream oracle, to a lamp", "Просьба о сновидческом оракуле, к лампе"),
+    purpose: L("სიზმრით გაიგო, მიზანშეწონილია თუ არა შენი თხოვნა.", "To learn through a dream whether your petition is appropriate.", "Узнать во сне, уместна ли твоя просьба."),
+    timing: L("ღამით, ჩვეულებრივი ლამპრის წინ.", "At night, before your everyday lamp.", "Ночью, перед обычной лампой."),
+    materials: L("შენი ყოველდღიური ლამპარი.", "Your everyday lamp.", "Твоя обычная лампа."),
+    steps: [
+      L("განიწმინდე შენი ყოველდღიური ლამპრის წინ.", "Purify yourself before your everyday lamp.", "Очисться перед своей обычной лампой."),
+      L("ელაპარაკე ლამპრის ალს, სანამ ის არ ჩაქრება: მიესალმე და მოიხსენიე ღვთაებები, რომლებისკენაც ის გზას „უნათებს“ (ჰარსენტეფთა, ჰარსენტეხთა, ოსირის-მიქაელი).", "Speak to the lamplight until it goes out: greet it and name the gods to whom it “lights the way” (Harsentephtha, Harsentechtha, Osiris-Michael).", "Говори с пламенем лампы, пока оно не погаснет: приветствуй его и назови богов, к которым оно «освещает путь» (Харсентефта, Харсентехта, Осирис-Михаил)."),
+      L("სთხოვე ნიშანი: თუ თხოვნა მიზანშეწონილია — გაჩვენოს წყალი და კორომი; თუ არა — წყალი და ქვა.", "Ask for a sign: if the petition is appropriate, to be shown water and a grove; if not, water and a stone.", "Попроси знак: если просьба уместна — показать воду и рощу; если нет — воду и камень."),
+    ],
+    gaps: [
+      L("როგორ უნდა „განიწმინდო“, ტექსტი არ ამბობს. ფორმულის ტექსტს არ ვაქვეყნებთ (თარგმანი დაცულია).", "The text does not say how to purify oneself. We do not publish the formula (the translation is under copyright).", "Текст не говорит, как очищаться. Формулу не публикуем (перевод защищён)."),
+    ],
+  },
+  {
+    id: "pgm-xxiib-32-morsel", category: "divination", cls: "A",
+    source: { ...PGM, ref: "PGM XXIIb. 32–35 (tr. D. E. Aune)", pages: "PDF p. 303" },
+    title: L("სიზმრისეული ორაკული: ბოლო ლუკმა", "Dream oracle: the last morsel", "Сновидческий оракул: последний кусок"),
+    purpose: L("სიზმარში მოლაპარაკე ფიგურისგან პასუხი „კი“ ან „არა“.", "A “yes” or “no” answer from a figure speaking in a dream.", "Ответ «да» или «нет» от фигуры, говорящей во сне."),
+    timing: L("ღამით, დაძინების წინ.", "At night, before sleep.", "Ночью, перед сном."),
+    materials: L("ვახშმის ბოლო ლუკმა; ღვინო; ლამპარი.", "The last morsel of your meal; wine; a lamp.", "Последний кусок еды; вино; лампа."),
+    steps: [
+      L("აიღე საჭმლის ბოლო ლუკმა და აჩვენე ლამპარს; ჩვენებისას წარმოთქვი მოხმობა.", "Take your last morsel of food and show it to the lamp, saying the invocation as you do.", "Возьми последний кусок еды и покажи его лампе, произнося при этом призывание."),
+      L("შემდეგ დაღეჭე ლუკმა, ზემოდან დალიე ღვინო და დაიძინე ისე, რომ არავის ელაპარაკო.", "Then chew the morsel, drink wine on top of it, and go to sleep without speaking to anyone.", "Затем разжуй кусок, запей вином и ложись спать, ни с кем не разговаривая."),
+      L("ნიშანი: თუ საქმე „ნებადართულია“, სიზმარში გამოჩნდება კურტიზანი; თუ არა — ჯარისკაცი.", "The sign: if the matter is granted, a courtesan appears in the dream; if not, a soldier.", "Знак: если дело «дозволено», во сне явится куртизанка; если нет — солдат."),
+    ],
+    gaps: [
+      L("მოხმობის ტექსტი პაპირუსში დაზიანებულია — მხოლოდ ფრაგმენტები და სახელი LAMPSYS იკითხება. დაკარგულ ნაწილს არ ვავსებთ.", "The invocation is damaged in the papyrus — only fragments and the name LAMPSYS survive. We do not fill in what is lost.", "Текст призывания в папирусе повреждён — сохранились лишь фрагменты и имя LAMPSYS. Утраченное мы не дополняем."),
     ],
   },
 ];
