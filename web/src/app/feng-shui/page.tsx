@@ -4,6 +4,7 @@ import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
 import { Consult } from "./Consult";
 import { BuildingChart } from "./BuildingChart";
+import { BaziLink, type BaziLinkData } from "./BaziLink";
 import { postJson } from "@/lib/client";
 import type { Lang } from "@/lib/i18n";
 import type { Dir, Mansion, Palace } from "@/lib/engines/fengshui/fengshui";
@@ -108,7 +109,7 @@ const MORE = {
     "Школа летящих звёзд говорит, что качество пространства меняется во времени. Каждый год и месяц девять звёзд по-разному «летают» по девяти клеткам Ло Шу — девяти частям дома. Сетка показывает, какая звезда в какой части: где стоит 5, традиционно избегают ремонта и шума, а 9 и 8 благоприятны для активной жизни."),
 };
 const GRID: Palace[][] = [["SE", "S", "SW"], ["E", "C", "W"], ["NE", "N", "NW"]];
-type Res = { personal: null | { solarYear: number; nearLiChun: boolean; kua: { value: number; raw: number; replaced5: boolean }; east: boolean; directions: Record<Mansion, Dir> };
+type Res = { personal: null | { bazi: BaziLinkData; solarYear: number; nearLiChun: boolean; kua: { value: number; raw: number; replaced5: boolean }; east: boolean; directions: Record<Mansion, Dir> };
   year: number; period: number; annual: { centre: number; chart: Record<Palace, number> }; months: { start: string; centre: number; chart: Record<Palace, number> }[] };
 
 function LoShu({ chart, small }: { chart: Record<Palace, number>; small?: boolean }) {
@@ -168,6 +169,7 @@ export default function FengShuiPage() {
                 </div>))}
             </div>
             <p className="caption" style={{ margin: 0 }}>{T.use[lang]}</p>
+            <BaziLink bazi={p.bazi} directions={p.directions} />
           </div>); })()}
       </section>
 
