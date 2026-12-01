@@ -8,6 +8,7 @@ import { aiConfigured, interpret } from "@/lib/ai/reader";
 import { aiUnavailable, errorResponse, loginRequired, sameOrigin } from "@/lib/http";
 import { currentUser } from "@/lib/auth/session";
 import { saveReading } from "@/lib/db/readings";
+import { STREAM_ERROR } from "@/lib/stream";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -27,6 +28,24 @@ export async function POST(req: Request) {
     reserved = user.id;
     // The chart is always recomputed here: the AI never sees client-supplied positions.
     const chart = computeDualChart(birth, { name });
+    if (req.headers.get("x-stream") === "1") {
+      // Stream the text as it is written: the reader sees it at once and the connection never sits idle for minutes.
+      const enc = new TextEncoder(), uid = user.id;
+      const body = new ReadableStream<Uint8Array>({
+        async start(ctrl) {
+          try {
+            const r = await interpret({ role: "astrology", language, verifiedData: chart, question, onText: (d) => ctrl.enqueue(enc.encode(d)) });
+            await safeSave(() => saveReading(uid, "astrology", `${birth.date}${birth.time ? " " + birth.time : ""}`, { birth, question }, r.text));
+          } catch (e) {
+            await releaseQuota(uid);
+            ctrl.enqueue(enc.encode(STREAM_ERROR + (e instanceof Error ? e.message : "error")));
+          }
+          ctrl.close();
+        },
+      });
+      reserved = null; // the stream owns the quota from here
+      return new Response(body, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store", "x-accel-buffering": "no" } });
+    }
     const reading = await interpret({ role: "astrology", language, verifiedData: chart, question });
     const saved = await safeSave(() => saveReading(user.id, "astrology", `${birth.date}${birth.time ? " " + birth.time : ""}`, { birth, question }, reading.text));
     return NextResponse.json({ chart, reading, saved });

@@ -21,6 +21,8 @@ export interface ReadingRequest {
   verifiedData: unknown;
   question?: string;
   images?: { mediaType: "image/jpeg" | "image/png" | "image/webp"; base64: string }[];
+  /** Called with each piece of visible text as it is generated (streaming to the browser). */
+  onText?: (delta: string) => void;
 }
 
 export interface ReadingResult {
@@ -58,10 +60,12 @@ export async function interpret(req: ReadingRequest): Promise<ReadingResult> {
     max_tokens: 32000,
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
-    output_config: { effort: "high" },
+    // "medium" (2026-12-01): "high" spent most of the 32k budget on thinking — a full chart took 4+ minutes and the text was cut off.
+    output_config: { effort: "medium" },
     system: [{ type: "text", text: system, cache_control: { type: "ephemeral", ttl: "1h" } }],
     messages: [{ role: "user", content }],
   });
+  if (req.onText) stream.on("text", (d) => req.onText!(d));
   const msg = await stream.finalMessage();
 
   if (msg.stop_reason === "refusal") {

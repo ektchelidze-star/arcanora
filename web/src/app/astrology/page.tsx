@@ -8,7 +8,7 @@ import { NumberMeaning } from "@/components/NumberMeaning";
 import { Sheet } from "@/components/ui/Sheet";
 import { NatalWheel, type WheelChart } from "@/components/diagrams/natal/NatalWheel";
 import { formatDegMin } from "@/components/diagrams/natal/geometry";
-import { postJson } from "@/lib/client";
+import { postJson, postStream } from "@/lib/client";
 import { fmt } from "@/lib/i18n";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 import { PLACES, type Place } from "@/data/places";
@@ -151,8 +151,10 @@ function AstrologyInner() {
   async function readAll() {
     setBusy("reading"); setReadingError(null);
     try {
-      const r = await postJson<{ reading: { text: string } }>("/api/astrology/reading", { birth, name: name || undefined, language: lang });
-      setReading(r.reading.text);
+      setReading(null);
+      await postStream("/api/astrology/reading", { birth, name: name || undefined, language: lang }, (full) => {
+        if (full) { setReading(full); setBusy(null); }
+      });
     } catch (err) { setReadingError(err); }
     finally { setBusy(null); }
   }
