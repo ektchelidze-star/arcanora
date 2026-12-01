@@ -58,7 +58,7 @@ export default function ArchivePage() {
             {r.materials && <p><strong>{T.materials[lang]}:</strong> {r.materials[lang]}</p>}
             {r.archival ? <p><em>{T.archival[lang]}</em></p> : <>
               <h3>{T.steps[lang]}</h3>
-              <ol>{r.steps.map((s, i) => <li key={i} style={{ marginBottom: ".4rem" }}>{s[lang]}</li>)}</ol>
+              <ol style={{ listStyle: "decimal", paddingInlineStart: "1.4rem" }}>{r.steps.map((s, i) => <li key={i} style={{ marginBottom: ".4rem" }}>{s[lang]}</li>)}</ol>
               {r.words && r.source.publicDomain && <details>
                 <summary style={{ cursor: "pointer" }}><strong>{T.words[lang]}</strong></summary>
                 {r.words.map((w, i) => <div key={i} style={{ marginTop: ".6rem" }}><p className="caption">{w.label[lang]}</p><blockquote lang="en" style={{ margin: 0, paddingInlineStart: "1rem", borderInlineStart: "2px solid var(--accent)" }}>{w.text}</blockquote></div>)}
