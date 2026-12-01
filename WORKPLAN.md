@@ -292,3 +292,15 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   2. Dreams journal.
   3. Georgian translation of the dictionary.
   4. Voice pass ("შენ").
+- ✅ 2026-12-01:
+  - Destiny matrix redesign: explanations for every point and key, keys under the diagram, personal summary with recurring energies; matrix texts moved to "შენ".
+  - Feng Shui overview: what it covers, sub-option cards with anchors, five-phases table, fuller explanations.
+  - Best-days chip wraps; mansion rows aligned.
+- Owner preference: when interrupted mid-task, do the new request, then resume the unfinished one (tracked here).
+- ⏳ Pending, in order:
+  1. StepCards and photo recognition for runes and geomancy.
+  2. Dreams journal.
+  3. Georgian translation of the tarot dictionary.
+  4. Voice pass ("შენ") across the site.
+  5. Home page texts from site-texts.md.
+  6. Domain arcanora.com.
