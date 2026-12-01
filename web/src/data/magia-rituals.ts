@@ -36,6 +36,7 @@ const ARB = { work: "Arbatel of Magick (Arbatel De Magia Veterum, Basel 1575)", 
 const ALB = { work: "The Secrets of Albertus Magnus (pseudo-Albertus, De virtutibus herbarum, lapidum et animalium)", edition: "English edition, printed by R. Cotes, London, 17th c. (black-letter scan; OCR uncertain)", publicDomain: true };
 const ABRA = { work: "The Book of the Sacred Magic of Abra-Melin the Mage (15th c., attributed to Abraham of Worms)", edition: "tr. S. L. MacGregor Mathers, London 1898", publicDomain: true };
 const PSALMS = { work: "Sepher Schimmusch Tehillim, or Use of the Psalms (in The Sixth and Seventh Books of Moses)", edition: "tr. Godfrey Selig 1788; English edition, New York 1880", publicDomain: true };
+const HON = { work: "Grimoire du Pape Honorius, avec un recueil des plus rares secrets (with material shared with the Grand Grimoire)", edition: "French chapbook dated “Rome 1760” (the date is fictitious; printed c. 1800), scan b33028308", publicDomain: true };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -648,6 +649,51 @@ export const RITUALS: Ritual[] = [
     gaps: [
       L("ლოცვა უსაფრთხოების ჩვეულ ზომებს არ ცვლის. იმავე წიგნში მოგზაურებისთვის მოხსენიებულია 22-ე და 33-ე ფსალმუნებიც.", "The prayer does not replace ordinary safety precautions. The same book also names Psalms 22 and 33 for travellers.", "Молитва не заменяет обычных мер безопасности. Та же книга называет для путников также псалмы 22 и 33."),
       L("წყარო: 1880 წლის ნიუ-იორკული გამოცემა, სელიგის 1788 წლის თარგმანიდან; „პრაქტიკული კაბალის“ ფრაგმენტად წარდგენილი გვიანდელი ხალხური ტექსტი. მთარგმნელი ამბობს, რომ ღმერთის სახელი ებრაულად „გონებაში უნდა გქონდეს“ და ხმამაღლა არ წარმოითქმის, დანარჩენი კი — შენს ენაზე. ლოცვაში „N.“-ის ნაცვლად ადამიანის სახელი და დედის სახელი ითქმის.", "Source: the New York edition of 1880, from Selig's translation of 1788; a late folk text presented as a fragment of the “practical Kabbalah”. The translator says the holy name is to be “retained in the mind” in Hebrew and never uttered, everything else in your own language. In the prayer, “N.” stands for a person's name followed by the mother's name.", "Источник: нью-йоркское издание 1880 г., по переводу Зелига 1788 г.; поздний народный текст, поданный как фрагмент «практической каббалы». Переводчик говорит, что святое имя нужно «держать в уме» на иврите и не произносить вслух, всё остальное — на своём языке. В молитве «N.» — имя человека и имя его матери."),
+    ],
+  },
+  {
+    id: "honorius-oraison-protection", category: "protection", cls: "C",
+    source: { ...HON, ref: "Oraison pour se garantir du mauvais esprit", pages: "PDF p. 112" },
+    title: L("ლოცვა ბოროტი სულისგან დასაცავად", "Prayer for protection from the evil spirit", "Молитва для защиты от злого духа"),
+    purpose: L("დაცვა „ბოროტი სულისგან“ — მოკლე ლოცვა „საიდუმლოებების კრებულიდან“.", "Protection “from the evil spirit” — a short prayer from the “collection of secrets”.", "Защита «от злого духа» — краткая молитва из «собрания секретов»."),
+    steps: [
+      L("წარმოთქვი ლოცვა (ფრანგული ორიგინალი ქვემოთაა; შეგიძლია შენს ენაზეც თქვა — თარგმანი: „ო, ყოვლისშემძლე მამაო! ო, დედაო, დედათა შორის უნაზესო! … ო, ძეო, ყველა ძის ყვავილო! ო, ყველა ფორმის ფორმაო! სულო, გონებავ, ყოველივეს ჰარმონიავ და რიცხვო, შეგვინახე, დაგვიცავი, გვიწინამძღვრე და მოწყალე იყავ ჩვენდამი. ამინ.“).", "Say the prayer (the French original is below; you may also say it in your own language — translation: “O Father Almighty! O Mother, tenderest of mothers! … O Son, flower of all sons! O form of all forms! Soul, spirit, harmony and number of all things, keep us, protect us, guide us and be favourable to us. Amen.”).", "Произнеси молитву (французский оригинал ниже; можно и на своём языке — перевод: «О Отче Всемогущий! О Мать, нежнейшая из матерей! … О Сын, цвет всех сыновей! О форма всех форм! Душа, дух, гармония и число всех вещей, сохрани нас, защити нас, веди нас и будь к нам благосклонен. Аминь»)."),
+    ],
+    words: [
+      { label: L("ლოცვა (ფრანგული ორიგინალი)", "The prayer (French original)", "Молитва (французский оригинал)"), text: "O Père Tout-Puissant! O Mère, la plus tendre des Mères! O Exemplaire admirable des sentimens et de la tendresse des mères! O Fils, la fleur de tous les fils! O forme de toutes les formes! Ame, esprit, harmonie et nombre de toutes choses, conservez-nous, protégez-nous, conduisez-nous, et soyez-nous propice. Amen." },
+    ],
+    gaps: [
+      L("წყარო დროს, ადგილსა და მასალას არ უთითებს. ტექსტი OCR-იდანაა, ორთოგრაფია ორიგინალისაა (sentimens).", "The source gives no time, place or materials. The text is from OCR; the spelling is the original's (sentimens).", "Источник не указывает ни времени, ни места, ни материалов. Текст из OCR; орфография оригинала (sentimens)."),
+    ],
+  },
+  {
+    id: "honorius-divining-rod", category: "divination", cls: "C",
+    source: { ...HON, ref: "Pour faire la baguette devinatoire et la faire tourner", pages: "PDF p. 122" },
+    title: L("მკითხაობის ჯოხის მომზადება", "Making the divining rod", "Изготовление гадательной лозы"),
+    purpose: L("თხილის ორკაპა ჯოხი, რომელიც, წიგნის მიხედვით, „ყველაფერს აღმოაჩენს, რისი ცოდნაც მსურს“.", "A forked hazel rod which, according to the book, will “discover all that I would wish to know”.", "Раздвоенная ореховая лоза, которая, по книге, «откроет всё, что я пожелаю знать»."),
+    timing: L("მზის ამოსვლის მომენტში.", "At the moment the sun appears on the horizon.", "В момент появления солнца над горизонтом."),
+    materials: L("ველური თხილის „ქალწული“ (ჯერ არ მოჭრილი) ორკაპა ტოტი; დანა.", "A “virgin” (never cut) forked branch of wild hazel; a blade.", "«Девственная» (ещё не срезанная) раздвоенная ветка лесного орешника; нож."),
+    steps: [
+      L("მზის ამოსვლისას მარცხენა ხელით დაიჭირე ველური თხილის ახალი ორკაპა ტოტი.", "As the sun rises, take hold of a virgin branch of wild hazel with your left hand.", "При восходе солнца возьми левой рукой нетронутую ветку лесного орешника."),
+      L("მარჯვენა ხელით სამი დარტყმით მოჭერი და წარმოთქვი პირველი ფორმულა (იხ. ორიგინალი).", "Cut it with your right hand in three strokes, saying the first formula (see the original).", "Срежь её правой рукой в три удара, произнося первую формулу (см. оригинал)."),
+      L("გამოყენებისას ჯოხი ორივე ხელით ორკაპა ბოლოებით მაგრად დაიჭირე და წარმოთქვი მეორე ფორმულა.", "To use it, hold the rod firmly in both hands by the two ends of the fork and say the second formula.", "Для работы крепко держи лозу обеими руками за концы развилки и произноси вторую формулу."),
+    ],
+    words: [
+      { label: L("მოჭრისას (ფრანგული ორიგინალი)", "When cutting (French original)", "При срезании (французский оригинал)"), text: "Je te ramasse au nom d'Eloïm, Mutrathon, Adonay et Semiphoras, afin que tu aies la vertu de la verge de Moyse et de Jacob, pour découvrir tout ce que je voudrais savoir." },
+      { label: L("გამოყენებისას (ფრანგული ორიგინალი)", "When using (French original)", "При работе (французский оригинал)"), text: "Je te commande au nom d'Eloim, Matrathon, Adonay et Semiphoras de me relever..." },
+    ],
+    gaps: [
+      L("მეორე ფორმულა წყაროშივე წყდება მრავალწერტილით; სახელი ერთგან „Mutrathon“-ად, მეორეგან „Matrathon“-ად იწერება (ორიგინალის მიხედვით). მკითხაობის ჯოხის „ძალა“ მეცნიერულად დადასტურებული არ არის.", "The second formula breaks off with an ellipsis in the source itself; the name is spelt “Mutrathon” once and “Matrathon” once (as in the original). The rod's “power” is not scientifically supported.", "Вторая формула обрывается многоточием в самом источнике; имя написано один раз «Mutrathon», другой — «Matrathon» (как в оригинале). «Сила» лозы научно не подтверждена."),
+    ],
+  },
+  {
+    id: "honorius-sacrifice-pact", category: "invocation", cls: "C", archival: true,
+    source: { ...HON, ref: "Conjuration with a kid; the pact with Lucifuge Rofocale", pages: "PDF p. 56 ff." },
+    title: L("ჰონორიუსის გრიმუარი: შეწირვა და „პაქტი“", "The Grimoire of Pope Honorius: sacrifice and the “pact”", "Гримуар папы Гонория: жертва и «пакт»"),
+    purpose: L("კრებულის ცენტრალური ოპერაცია მოითხოვს ცხოველის (ქალწული თიკნის) დაკვლასა და დაწვას, მისი სისხლით შეღებილი დანით „აფეთქების ჯოხის“ მოჭრას და „პაქტს“ ლუციფუგე როფოკალესთან — ეს მასალა „დიდ გრიმუართან“ საერთოა.", "The collection's central operation requires killing and burning an animal (a virgin kid), cutting a “blasting rod” with the blade still stained with its blood, and a “pact” with Lucifuge Rofocale — material shared with the Grand Grimoire.", "Центральная операция сборника требует убить и сжечь животное (девственного козлёнка), срезать «разящий жезл» ножом, ещё окрашенным его кровью, и заключить «пакт» с Люцифуге Рофокале — материал, общий с «Большим гримуаром»."),
+    steps: [],
+    gaps: [
+      L("მხოლოდ ისტორიული ჩანაწერი: ცხოველის მოკვლისა და „პაქტის“ ნაბიჯებს არ ვაქვეყნებთ. ჩანაწერი აჩვენებს, რომ ერთ პატარა წიგნში გვერდიგვერდ დგას ქრისტიანული ლოცვები და დემონური პაქტი — „შავი“ გრიმუარების ტიპური ნიშანი.", "Historical record only: the steps of killing the animal and of the “pact” are not published. The record shows how one small book puts Christian prayers side by side with a demonic pact — a typical mark of the “black” grimoires.", "Только историческая запись: шаги убийства животного и «пакта» не публикуются. Запись показывает, как в одной маленькой книге христианские молитвы соседствуют с демоническим пактом — типичная черта «чёрных» гримуаров."),
     ],
   },
   {
