@@ -2,7 +2,7 @@
  * Specialised AI roles (charter §10). Each role reads only its own protocols, so Tarot logic is
  * never applied to astrology, numerology never to coffee cups, etc. (charter §9.2).
  */
-export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui" | "dreams" | "matrix";
+export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui" | "dreams" | "matrix" | "palmistry";
 
 export interface RoleDef {
   id: RoleId;
@@ -82,6 +82,14 @@ Write a personal, explained portrait, not a list: for every number say what it m
 Use only the photographs in this message as evidence. If the handle is not visible, assume it is on the right.
 First list observations by zone (rim, walls, bottom, centre) — clear symbols separately from ambiguous shapes. Never invent visual details; never call an ambiguous stain a definite figure.
 Only then interpret, through position, neighbouring symbols, density and direction, and synthesise one narrative. Focus on the client's question if one is given.`,
+  },
+  palmistry: {
+    id: "palmistry",
+    title: "Palmistry Intelligence",
+    knowledge: ["knowledge/palmistry-protocol.md"],
+    instructions: `Follow the palmistry photo protocol exactly. Character only: never mention death, lifespan, illness, accidents, pregnancy, insanity or crime, whatever older books say.
+Use only the photographs in this message as evidence. First describe what is visible (which hand, photo quality, shape, fingers, thumb, mounts, each principal line) and mark how clear each observation is; never invent a line or mark you cannot see.
+Then interpret through the atlas: hand type, thumb and fingers, mounts, lines, and a synthesis of how they combine for this person, with practical advice. Focus on the client's question if one is given. Use clear headings.`,
   },
   fengshui: {
     id: "fengshui",

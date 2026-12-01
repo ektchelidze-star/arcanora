@@ -622,3 +622,6 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .fs-plan__grid>div.fs-facing{background:color-mix(in srgb,var(--accent) 16%,transparent)}
 .fs-plan__grid span{background:color-mix(in srgb,var(--surface) 85%,transparent);padding:1px 6px;border-radius:6px;font-size:.9rem;color:var(--text)}
 .fs-plan__grid small{background:color-mix(in srgb,var(--surface) 85%,transparent);padding:0 5px;border-radius:5px;font-size:.7rem;color:var(--text-muted)}
+
+.palm-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-4); }
+.palm-photos__img { width: 100%; max-height: 280px; object-fit: contain; border-radius: var(--radius-md, 8px); border: 1px solid var(--border); background: var(--surface-2, transparent); }

@@ -12,6 +12,7 @@ const KIND = {
   astrology: { ka: "ასტროლოგია", en: "Astrology", ru: "Астрология" }, tarot: { ka: "ტარო", en: "Tarot", ru: "Таро" },
   numerology: { ka: "ნუმეროლოგია", en: "Numerology", ru: "Нумерология" }, coffee: { ka: "ყავის ნალექი", en: "Coffee cup", ru: "Кофейная гуща" },
   fengshui: { ka: "ფენ შუი", en: "Feng Shui", ru: "Фэн-шуй" }, matrix: { ka: "ბედის მატრიცა", en: "Destiny Matrix", ru: "Матрица судьбы" },
+  palm: { ka: "ქირომანტია", en: "Palmistry", ru: "Хиромантия" },
 } as Record<string, Record<"ka" | "en" | "ru", string>>;
 
 /** A saved AI reading on its own page — readable and printable; visible only to its owner. */

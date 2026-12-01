@@ -354,6 +354,7 @@ const dict = d({
   kind_coffee: { ka: "ყავა", en: "Coffee cup", ru: "Кофе" },
   kind_fengshui: { ka: "ფენ შუი", en: "Feng Shui", ru: "Фэн-шуй" },
   kind_matrix: { ka: "ბედის მატრიცა", en: "Destiny Matrix", ru: "Матрица судьбы" },
+  kind_palm: { ka: "ქირომანტია", en: "Palmistry", ru: "Хиромантия" },
 
   // ---------- coffee ----------
   cup_title: { ka: "ყავის ფინჯანი", en: "Coffee cup", ru: "Кофейная чашка" },

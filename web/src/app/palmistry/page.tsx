@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/lib/i18n";
 import { HAND_TYPES, LINES, MOUNTS } from "@/data/palmistry";
+import { PalmPhoto } from "./PalmPhoto";
 
 /** Palmistry atlas (Phase II): hand types, mounts and lines on an interactive hand — character only. */
 type T3 = Record<Lang, string>;
@@ -80,6 +81,7 @@ export default function PalmistryPage() {
           ))}
         </div>
       </section>
+      <PalmPhoto />
       <p className="caption">{T.src[lang]}</p>
     </div>
   );
