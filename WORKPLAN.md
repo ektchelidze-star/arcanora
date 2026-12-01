@@ -242,3 +242,13 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - verified on the live API;
   - historical time zones come from the IANA database (Tbilisi 1990 = UTC+5 in summer).
 - ✅ 2026-12-01: Kabbalah: 22 letters (Sefer Yetzirah, Saadia recension, ch. VII–VIII) with the Golden Dawn path shown separately.
+- ✅ 2026-12-01:
+  - Header underline centred (✦ separators moved outside the items).
+  - Mobile audit at 390px: 21 pages, no overflow in the initial state. Result states (after calculating) are not checked yet; ask the owner for a screenshot of the page that looks off.
+- ✅ Tarot: Waite's 42-card (§8) and 35-card (§9) methods added (Pictorial Key 1910, pp. 121–124).
+- ⏳ Next, in the owner's order:
+  1. Crowley/Golden Dawn "Opening of the Key" (Book of Thoth pp. 123–125): build a counting-and-pairing assistant.
+     - Count values: Knight/Queen/Prince 4, Princess 7, Ace 11, small cards = number, elemental trumps 3, planetary 9, zodiacal 12.
+     - The user enters the stack in its laid-out order plus the significator and the direction it faces.
+  2. Card dictionary for Tarot (78) and Lenormand (36) from the old books, with a note that old and modern meanings differ.
+  3. Feng Shui: Gua calculator → annual and monthly flying stars → layout consultation (AI photos).
