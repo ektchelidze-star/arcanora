@@ -520,3 +520,6 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .fs-months button { display: grid; justify-items: center; padding: 4px 2px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-sunken); color: var(--text); font: inherit; cursor: pointer; }
 .fs-months button span { font-size: .64rem; color: var(--text-muted); } .fs-months button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 .fs-stars { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; } .fs-stars b { color: var(--accent); }
+.dict-list { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); }
+.dict-card h2 { font-size: var(--fs-h4, 1.2rem); margin: 0 0 var(--space-2); } .dict-card h2 small { font-size: .8rem; color: var(--text-muted); font-weight: 400; }
+.dict-src { border-top: 1px solid var(--border); padding-top: var(--space-2); margin-top: var(--space-2); } .dict-src p { margin: 0 0 6px; font-size: .9rem; }

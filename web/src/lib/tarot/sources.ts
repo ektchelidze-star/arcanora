@@ -62,3 +62,9 @@ export function sourceMeanings(deck: string, cards: Entry[]) {
   if (deck === "thoth") return thothMeanings(cards);
   return undefined;
 }
+
+/** All 78 cards from both research layers, for the public card dictionary (/tarot/dictionary). */
+export function dictionaryData() {
+  const w = load<WaiteFile>("waite-pictorial-key"), t = load<ThothFile>("crowley-book-of-thoth");
+  return { waiteSource: w.source, thothSource: t.source, waite: w.cards, symbolism: w.symbolism, thoth: t.cards };
+}

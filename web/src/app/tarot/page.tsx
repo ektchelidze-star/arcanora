@@ -84,6 +84,9 @@ export default function TarotPage() {
 
       <section aria-labelledby="choose">
         <h2 id="choose" style={{ fontSize: "var(--fs-h3)" }}>{t("choose_spread")}</h2>
+        <Link href="/tarot/dictionary" className="card card--interactive ok-link">
+          <strong style={{ fontFamily: "var(--font-display)" }}>{({ ka: "ტაროს ლექსიკონი — 78 ბარათი ძველი წიგნებით", en: "Tarot dictionary — 78 cards from the old books", ru: "Словарь таро — 78 карт по старым книгам" } as Record<string, string>)[lang]}</strong>
+        </Link>
         <Link href="/tarot/opening-of-the-key" className="card card--interactive ok-link">
           <strong style={{ fontFamily: "var(--font-display)" }}>{({ ka: "გასაღების გახსნა — ოქროს განთიადი / თოთი", en: "The Opening of the Key — Golden Dawn / Thoth", ru: "Открытие Ключа — Золотая Заря / Тот" } as Record<string, string>)[lang]}</strong>
           <span className="caption">{({ ka: "ხუთი ოპერაცია და თვლის დამხმარე (კროული, „თოთის წიგნი“) →", en: "Five operations and a counting assistant (Crowley, The Book of Thoth) →", ru: "Пять операций и помощник счёта (Кроули, «Книга Тота») →" } as Record<string, string>)[lang]}</span>
