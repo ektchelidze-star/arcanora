@@ -538,3 +538,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .fs-wx td, .fs-wx th { text-align: start; font-size: .9rem; }
 #gua, #calendar, #consult, #wuxing, #schools, #soon { scroll-margin-top: 80px; }
 .dream-card__head { display: flex; justify-content: space-between; gap: var(--space-3); align-items: baseline; flex-wrap: wrap; background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+/* iOS Safari gives date/time inputs an intrinsic min-width that overflows narrow cards (owner screenshot 2026-12-02). */
+.field { min-width: 0; }
+.input, .select { max-width: 100%; box-sizing: border-box; min-width: 0; }
+input[type="date"].input, input[type="time"].input, input[type="datetime-local"].input { -webkit-appearance: none; appearance: none; width: 100%; min-width: 0; display: block; min-height: 2.9rem; }
+input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input::-webkit-date-and-time-value { text-align: start; }
