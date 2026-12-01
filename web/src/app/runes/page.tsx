@@ -8,6 +8,8 @@ import { ALPHABETS, ELDER, toElderFuthark, type AlphabetId } from "@/lib/engines
 import { SPREADS, type SpreadId } from "@/lib/engines/runes/spreads";
 import { BLANK_RUNE, RUNE_MEANINGS } from "@/data/runes";
 import { RuneGlyph } from "@/components/runes/RuneGlyph";
+import { MiniBoard, StepCards } from "@/components/diagrams/tarot/StepGuide";
+import { PhotoRecognize } from "@/components/PhotoRecognize";
 
 type Casting = { spread: SpreadId; mode: "physical"; reversals: boolean; blank: boolean; method: string; runes: { position: string; runeId: string; reversed: boolean }[] };
 type Tab = "cast" | "alphabets" | "translit";
@@ -111,6 +113,30 @@ function CastPanel({ lang }: { lang: Lang }) {
         <p className="caption" style={{ margin: 0 }}>{T.steps[lang]}</p>
         <div className="field"><span className="label">{T.spread[lang]}</span>{seg("spread", spread, setSpread, [["single", T.single[lang]], ["three", T.three[lang]], ["five", T.five[lang]], ["norns", T.norns[lang]]])}</div>
         <p className="caption" style={{ margin: 0, color: "var(--accent)" }}>{T.layout[lang]}: {spread === "three" ? T.layThree[lang] : spread === "five" ? T.layFive[lang] : spread === "norns" ? T.layNorns[lang] : T.laySingle[lang]}</p>
+        {(() => {
+          // Illustrated steps (owner 2026-12-01). Placement follows the source: Blum's three runes right to left, five one
+          // below the other; Thorsson's Norns 1-2-3; a single rune in the centre.
+          const n = positions.length;
+          const slots = spread === "three" ? [75, 50, 25].map((x) => ({ x, y: 50 })) : spread === "norns" ? [25, 50, 75].map((x) => ({ x, y: 50 }))
+            : spread === "five" ? Array.from({ length: 5 }, (_, i) => ({ x: 50, y: 10 + i * 20 })) : [{ x: 50, y: 50 }];
+          const aspect = spread === "five" ? 1.1 : 0.45;
+          const S = {
+            q: { ka: "კითხვა", en: "The question", ru: "Вопрос" }, qT: { ka: "ჩაიფიქრე ერთი მკაფიო კითხვა, რომელიც აწმყოს ეხება.", en: "Hold one clear question about the present.", ru: "Задай один ясный вопрос о настоящем." },
+            mix: { ka: "აურიე რუნები", en: "Mix the runes", ru: "Перемешай руны" }, mixT: { ka: "რუნები ქისაში ან ქსოვილზე აურიე, თვალდახუჭული.", en: "Mix the runes in their bag or on a cloth, eyes closed.", ru: "Перемешай руны в мешочке или на ткани, с закрытыми глазами." },
+            draw: { ka: "ამოიღე რუნა", en: "Draw rune", ru: "Вытяни руну" }, read: { ka: "შეიყვანე და წაიკითხე", en: "Enter and read", ru: "Введи и читай" },
+            readT: { ka: "ქვემოთ მიუთითე, რომელი რუნა ამოვიდა თითოეულ ადგილზე და შებრუნებულია თუ არა.", en: "Below, enter which rune came up in each place and whether it is reversed.", ru: "Ниже укажи, какая руна легла на каждое место и перевёрнута ли она." },
+          } as const;
+          const steps = [
+            { title: S.q[lang], text: S.qT[lang] },
+            { title: S.mix[lang], text: S.mixT[lang], figure: <MiniBoard slots={[{ x: 50, y: 50 }]} aspect={0.45} cells={["down"]} /> },
+            ...positions.map((p, k) => ({ title: `${S.draw[lang]} ${k + 1}`, text: p[lang],
+              figure: <MiniBoard slots={slots} aspect={aspect} cells={slots.map((_, i) => (i <= k ? { b: i, label: String(i + 1) } : null))} /> })),
+            { title: S.read[lang], text: S.readT[lang] },
+          ];
+          return n ? <StepCards steps={steps} /> : null;
+        })()}
+        <PhotoRecognize fields={{ kind: "runes", spread }} onResult={(cards) =>
+          setEntered(positions.map((_, i) => { const c = cards.find((x) => x.position === i + 1); return { runeId: c?.cardId ?? "", reversed: Boolean(c?.reversed) }; }))} />
         <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-5)" }}>
           <label className="check"><input type="checkbox" checked={reversals} onChange={(e) => setReversals(e.target.checked)} /> {T.reversals[lang]}</label>
           <label className="check"><input type="checkbox" checked={blank} onChange={(e) => setBlank(e.target.checked)} /> {T.blank[lang]}</label>

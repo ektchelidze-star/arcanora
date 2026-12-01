@@ -22,7 +22,7 @@ export async function recognizeCards(opts: {
   readsReversals: boolean;
 }): Promise<Recognized> {
   const prompt = [
-    `This photo shows a ${opts.system} spread that a person laid out by hand. Deck: ${opts.deckNote}.`,
+    `This photo shows a ${opts.system === "tarot" && opts.deckNote.startsWith("Elder") ? "rune" : opts.system} spread that a person laid out by hand. Set: ${opts.deckNote}.`,
     `Positions (x, y on a 0–100 grid of the layout, read as the person sees the table; 1 = first card dealt):`,
     ...opts.positions.map((p) => `${p.position}: (${p.x.toFixed(0)}, ${p.y.toFixed(0)}) ${p.label}`),
     `Identify the card in each position. Use ONLY these ids:`,

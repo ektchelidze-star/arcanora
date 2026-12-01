@@ -12,6 +12,8 @@ import { positionKeys } from "@/lib/tarot/manual";
 import { fullDeck, cardName, type DeckId } from "@/lib/engines/tarot/deck";
 import { LAYOUTS, type LayoutId } from "@/lib/engines/lenormand/geometry";
 import { LENORMAND } from "@/data/lenormand";
+import { ELDER } from "@/lib/engines/runes/alphabets";
+import { SPREADS as RUNE_SPREADS, type SpreadId as RuneSpreadId } from "@/lib/engines/runes/spreads";
 
 export const runtime = "nodejs";
 export const maxDuration = 120;
@@ -34,7 +36,7 @@ export async function POST(req: Request) {
     if (!(await reserveQuota(user.id))) return quotaResponse();
     reserved = user.id;
     const form = await req.formData();
-    const kind = z.enum(["tarot", "lenormand"]).parse(form.get("kind"));
+    const kind = z.enum(["tarot", "lenormand", "runes"]).parse(form.get("kind"));
     const photo = form.get("photo");
     if (!(photo instanceof File) || photo.size > MAX_IMAGE_BYTES) return NextResponse.json({ error: "invalid_photos" }, { status: 400 });
     const buf = Buffer.from(await photo.arrayBuffer());
@@ -51,6 +53,13 @@ export async function POST(req: Request) {
         image, system: "tarot", deckNote: deck === "rws" ? "Rider–Waite–Smith" : deck === "thoth" ? "Crowley Thoth" : "Tarot de Marseille",
         positions: keys.map((k, i) => ({ position: i + 1, x: def.layout[i].x, y: def.layout[i].y, label: POSITION_TEXT[k]?.en ?? k })),
         vocabulary: fullDeck().map((c) => ({ id: c.id, name: cardName(deck, c) })), readsReversals: def.reversals,
+      });
+    } else if (kind === "runes") {
+      const sp = RUNE_SPREADS[z.enum(Object.keys(RUNE_SPREADS) as [RuneSpreadId, ...RuneSpreadId[]]).parse(form.get("spread"))];
+      cards = await recognizeCards({
+        image, system: "tarot", deckNote: `Elder Futhark rune set (staves or stones); layout: ${sp.layout}`,
+        positions: sp.positions.map((p, i) => ({ position: i + 1, x: 0, y: 0, label: p.en })),
+        vocabulary: [...ELDER.map((x) => ({ id: x.id, name: `${x.char} ${x.name}` })), { id: "blank", name: "blank rune" }], readsReversals: true,
       });
     } else {
       const layout = z.enum(Object.keys(LAYOUTS) as [LayoutId, ...LayoutId[]]).parse(form.get("layout"));
