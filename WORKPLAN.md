@@ -265,3 +265,11 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Etteilla (Cahier, old French OCR with long s);
   - Van Rensselaer;
   - Mathers 1888 (not in the library).
+- ✅ 2026-12-01 Feng Shui lab (/feng-shui, in the Astrology Lab menu):
+  - Personal kua (Skinner ch. 12 formulas, Li Chun boundary via astronomy-engine, kua 5 rule) and the eight directions.
+  - Flying Star calendar: annual and monthly Lo Shu, Period 9, the nine stars.
+  - "Door opens soon" for: photo AI, layout consultation, floor plan, building chart, academy.
+- ✅ 2026-12-01 Illustrated step cards (owner's sample from the Claude app):
+  - `StepGuide.tsx` (MiniBoard + StepCards) auto-generates steps for every spread: question, cut, significator, batches by row/pile, reading order.
+  - `OpeningKeySteps.tsx` illustrates the five operations.
+  - Use the same component for Lenormand, runes and geomancy instructions next.
