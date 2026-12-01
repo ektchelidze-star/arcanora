@@ -89,7 +89,7 @@ export default function GrimoirePage() {
           <label>{T.ritual[lang]}<select className="input" value={f.ritualId} onChange={(e) => setF({ ...f, ritualId: e.target.value })}>
             <option value="">{T.none[lang]}</option>
             {RITUALS.filter((r) => !r.archival).map((r) => <option key={r.id} value={r.id}>{r.title[lang]} — {r.source.ref}</option>)}</select></label>
-          {err && <p role="alert" style={{ color: "var(--danger, #e66)" }}>{T.fail[lang]}</p>}
+          {err && <p role="alert" style={{ color: "var(--danger)" }}>{T.fail[lang]}</p>}
           <div style={{ display: "flex", gap: ".5rem" }}>
             <button className="btn btn--primary" type="button" disabled={busy || !f.title.trim() || !f.body.trim()} onClick={save}>{f.id ? T.update[lang] : T.save[lang]}</button>
             {f.id && <button className="btn btn--secondary btn--sm" type="button" onClick={() => setF({ ...blank, date: today() })}>{T.cancel[lang]}</button>}
