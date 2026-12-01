@@ -80,6 +80,22 @@ export const SPREAD_TEXT: Record<SpreadId, { name: T3; howTo: T3; tradition: T3 
       "For a major event or the path of a life. Three circles: outside, 12 minors (providence; 1–4 past, 4–7 present, 7–12 future); in the middle, 4 majors (fate: the character of beginning, apogee, fall and end); in the centre, 3 majors (will: past, present, future) and your significator.",
       "Для большого события или жизненного пути. Три круга: снаружи 12 младших (провидение; 1–4 прошлое, 4–7 настоящее, 7–12 будущее), в середине 4 старших (судьба: характер начала, апогея, спада и конца), в центре 3 старших (воля: прошлое, настоящее, будущее) и ваш сигнификатор."),
   },
+  "waite-42": {
+    name: t3("უეიტის 42-ბარათიანი მეთოდი", "Waite: the 42-card method", "Метод Уэйта на 42 карты"),
+    tradition: t3("უეიტი, 1910", "Waite, 1910", "Уэйт, 1910"),
+    howTo: t3(
+      "როცა კონკრეტული კითხვა არ გაქვს და ცხოვრების გზის ზოგადი სურათი გინდა. აურიე მთელი დასტა, რამდენიმე ბარათი შეაბრუნე, გადაჭერი მარცხენა ხელით. დაალაგე ექვს რიგად, თითოში შვიდი ბარათი. პირველი რიგის მარჯვნივ დადე შენი ბარათი: მამაკაცისთვის მოგვი, ქალისთვის ქურუმი ქალი. წაიკითხე მარჯვნიდან მარცხნივ, ზედა რიგის №1-დან ქვედა რიგის №7-მდე. თუ კონკრეტული პერიოდი გაინტერესებს, აურევამდე დაასახელე.",
+      "When there is no definite question and you want the general course of a life. Shuffle the whole pack, turn some cards round, cut with the left hand. Lay six lines of seven. Put your card to the right of the first line: the Magician for a man, the High Priestess for a woman. Read right to left, from No. 1 of the top line to No. 7 of the bottom line. If you want a specific period, name it before shuffling.",
+      "Когда нет определённого вопроса и нужна общая картина жизненного пути. Перетасуйте всю колоду, переверните несколько карт, снимите левой рукой. Разложите шесть рядов по семь. Справа от первого ряда положите свою карту: Мага для мужчины, Верховную Жрицу для женщины. Читайте справа налево, от №1 верхнего ряда до №7 нижнего. Если интересует конкретный срок, назовите его до тасования."),
+  },
+  "waite-35": {
+    name: t3("უეიტის 35-ბარათიანი მეთოდი", "Waite: the 35-card method", "Метод Уэйта на 35 карт"),
+    tradition: t3("უეიტი, 1910", "Waite, 1910", "Уэйт, 1910"),
+    howTo: t3(
+      "42-ბარათიანი გაშლის გაგრძელება, როცა რამე გაურკვეველი რჩება. აიღე დარჩენილი 35 ბარათი, აურიე და გადაჭერი. დაალაგე ექვს რიგად: 7, 6, 5, 4, 2 და 11 ბარათი. რიგები: 1. სახლი და გარემო; 2. პიროვნება; 3. გარე მოვლენები; 4. მოულოდნელობა; 5. ნუგეში; 6. გასაღები, რომელიც დანარჩენ რიგებს ხსნის. წაიკითხე მარცხნიდან მარჯვნივ, ზედა რიგიდან.",
+      "A continuation of the 42-card reading when something stays unclear. Take the 35 cards left over, shuffle and cut. Lay six lines of 7, 6, 5, 4, 2 and 11 cards. Lines: 1. house and surroundings; 2. the person; 3. outside events; 4. the unexpected; 5. consolation; 6. the key that explains the others. Read left to right from the top line.",
+      "Продолжение расклада на 42 карты, если что-то осталось неясным. Возьмите оставшиеся 35 карт, перетасуйте и снимите. Разложите шесть рядов: 7, 6, 5, 4, 2 и 11 карт. Ряды: 1. дом и окружение; 2. человек; 3. внешние события; 4. неожиданное; 5. утешение; 6. ключ к остальным рядам. Читайте слева направо, с верхнего ряда."),
+  },
   "year-ahead": {
     name: t3("წელი წინ", "Year ahead", "Год вперёд"),
     tradition: t3("დინი", "Dean", "Дин"),
@@ -90,7 +106,23 @@ export const SPREAD_TEXT: Record<SpreadId, { name: T3; howTo: T3; tradition: T3 
   },
 };
 
+const W35_LINE = [
+  t3("სახლი და გარემო", "the house and surroundings", "дом и окружение"),
+  t3("პიროვნება ან კითხვის საგანი", "the person or subject", "человек или предмет вопроса"),
+  t3("რაც გარეთ ხდება: მოვლენები, ადამიანები", "what passes outside: events, people", "что происходит вовне: события, люди"),
+  t3("მოულოდნელობა", "a surprise, the unexpected", "неожиданность"),
+  t3("ნუგეში — არბილებს წინა რიგების არახელსაყრელს", "consolation — softens what is unfavourable above", "утешение — смягчает неблагоприятное выше"),
+  t3("გასაღები სხვა რიგების გამოცანების ასახსნელად", "the key to the riddles of the other lines", "ключ к загадкам других рядов"),
+];
+const GENERATED: Record<string, T3> = Object.fromEntries([
+  ...Array.from({ length: 42 }, (_, i) => { const l = Math.floor(i / 7) + 1, k = (i % 7) + 1;
+    return [`w42-${l}-${k}`, t3(`რიგი ${l} · №${k}`, `Line ${l} · No. ${k}`, `Ряд ${l} · №${k}`)]; }),
+  ...[7, 6, 5, 4, 2, 11].flatMap((n, l) => Array.from({ length: n }, (_, k) => [`w35-${l + 1}-${k + 1}`,
+    t3(`${l + 1}. ${W35_LINE[l].ka} · ${k + 1}`, `${l + 1}. ${W35_LINE[l].en} · ${k + 1}`, `${l + 1}. ${W35_LINE[l].ru} · ${k + 1}`)])),
+]);
+
 export const POSITION_TEXT: Record<string, T3> = {
+  ...GENERATED,
   answer: t3("პასუხი", "Answer", "Ответ"),
   past: t3("წარსული", "Past", "Прошлое"), present: t3("აწმყო", "Present", "Настоящее"), future: t3("მომავალი", "Future", "Будущее"),
   "surprise-1": t3("სიურპრიზი 1", "Surprise 1", "Сюрприз 1"), "surprise-2": t3("სიურპრიზი 2", "Surprise 2", "Сюрприз 2"),

@@ -122,6 +122,20 @@ const SPREADS_RAW = {
     groups: [{ pool: "full", positions: pos("month", 12) }],
     layout: ring(12, 40, 60, -30), // position k at k o'clock
   },
+  "waite-42": {
+    id: "waite-42", minutes: 40, reversals: true, aspect: 1.03,
+    source: "Waite, Pictorial Key to the Tarot (1910), Part III §8 'An Alternative Method' (pp. 121–123): six lines of seven, read right to left from No. 1 of the top line; the Querent (Magician or High Priestess) to the right of the first line",
+    significator: { choices: ["major-magician", "major-high-priestess"], slot: { x: 93, y: round(10 / 1.03) } },
+    groups: [{ pool: "full", positions: Array.from({ length: 42 }, (_, i) => `w42-${Math.floor(i / 7) + 1}-${(i % 7) + 1}`) }],
+    // card No. k of each line sits k places from the right
+    layout: Array.from({ length: 42 }, (_, i) => ({ x: round(80 - (i % 7) * 11), y: round((10 + Math.floor(i / 7) * 16.5) / 1.03) })),
+  },
+  "waite-35": {
+    id: "waite-35", minutes: 30, reversals: true, aspect: 1.03,
+    source: "Waite, Pictorial Key to the Tarot (1910), Part III §9 'The Method of Reading by Means of Thirty-Five Cards' (p. 124): packets of 7, 6, 5, 4, 2 and 11 cards laid in six lines, read left to right from the top",
+    groups: [{ pool: "full", positions: [7, 6, 5, 4, 2, 11].flatMap((n, l) => Array.from({ length: n }, (_, k) => `w35-${l + 1}-${k + 1}`)) }],
+    layout: [7, 6, 5, 4, 2, 11].flatMap((n, l) => Array.from({ length: n }, (_, k) => ({ x: round(50 - ((n - 1) * 9) / 2 + k * 9), y: round((10 + l * 16.5) / 1.03) }))),
+  },
 } satisfies Record<string, SpreadDef>;
 
 export type SpreadId = keyof typeof SPREADS_RAW;
