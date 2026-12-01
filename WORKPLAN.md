@@ -320,3 +320,11 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Private journal in the additive `dreams` table, scoped to its owner. CRUD tested on SQLite.
   - AI reading by separate frameworks (`knowledge/dream-protocol.md`). Live page 200; API 401 for guests.
   - Not done: editing an entry, tagged statistics over time.
+
+## MAGIA — The Art of Ritual (started 2026-12-01)
+- [x] Source registry: research/magia/SOURCES.md (A–E classes, what is available as text)
+- [x] Engines: planetary hours, 7 kameas (verified by tests), 28 Arabic mansions (separate from nakshatras)
+- [x] /magia Sanctuary: hours for today, the Moon's mansion, kameas, list of environments ("ეს კარი მალე გაიღება")
+- [ ] Ritual Archive: rituals from PGM, Sepher ha-Razim, Sword of Moses, Arbatel, Key of Solomon — with page and class
+- [ ] Correspondence Atlas, Sacred Calendar, Talisman Atelier, Sigil Studio (kamea sigil lines), Personal Grimoire (private)
+- [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text

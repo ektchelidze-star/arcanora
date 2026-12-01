@@ -1,0 +1,46 @@
+# MAGIA: source registry (2026-12-01)
+
+Rule: never invent rituals, seals, names, references or missing steps. Every archived ritual has a source with a page or chapter and an authenticity class:
+- **A**: primary text, reliably dated.
+- **B**: primary text, later copy or edition.
+- **C**: pseudepigraphic grimoire (attributed to Solomon, Moses or a Pope); the text is old but the attribution is legendary.
+- **D**: 19th–20th-century reconstruction or compilation (Golden Dawn, Crowley).
+- **E**: modern or unverified.
+
+Harmful rituals (harm, coercion of a person, necromancy for injury) go to the archive only, with no practical instructions on the site.
+
+## Books in `books/რიტუალები`
+
+| File | Work | Edition | Text | Class |
+|---|---|---|---|---|
+| 243125…pdf | Picatrix? ("mansion" was not found; content to check) | ? | yes | — |
+| Betz | *Greek Magical Papyri in Translation* (PGM) | Betz 1986/1992 | yes | A |
+| cu31924026874523 | *Demotic Magical Papyrus of London and Leiden* | Griffith & Thompson 1904 | yes | A |
+| Sepher ha-Razim | *Sepher ha-Razim* | Morgan tr. 1983 | yes | A/B |
+| Gaster | *Sword of Moses* (Ḥarba de-Moshe) | Gaster 1896 | yes | B |
+| b24884170 | Iamblichus, *De Mysteriis* | Taylor tr. | yes | A (theory, not ritual) |
+| Peterson | *Sworn Book of Honorius* | Peterson | yes | B/C |
+| b24884431 | *Key of Solomon* | Mathers 1889 | yes | C |
+| cu31924006718757 | Agrippa *Fourth Book* + Heptameron + Arbatel | Turner 1655 (scan) | partly | C (Heptameron), B (Arbatel) |
+| Arbatel | *Arbatel* | Peterson | yes | B |
+| cu31924028928236 | Agrippa, *Three Books*, **Book I only** | 1898 | yes | B |
+| Book of Oberon | *Book of Oberon* | Harms, Clark, Peterson 2015 | yes | B |
+| b33028308 | *Grimoire du Pape Honorius* | French | yes | C |
+| Grimoirium Verum / Grand Grimoire | — | — | yes | C |
+| Black Pullet | — | — | yes | C/E |
+| Sixth and Seventh Books of Moses | — | 19th century | yes | C/E |
+| 2301096R | *Secrets of Albertus Magnus* | — | yes | C |
+| Crowley | *Magick in Theory and Practice* | 1929 | yes | D |
+| Abramelin (Dehn) | *Book of Abramelin* | Dehn/Guth 2006 | **no text (scan)** | B |
+| _lcsyIJwV.pdf | unknown, 394 pp. | — | **no text** | ? |
+| Unconfirmed 35303.crdownload | Corpus Hermeticum (incomplete download, duplicate) | — | — | — |
+
+## Missing (requested from the owner)
+- Agrippa, *Three Books*, **Book II** (kameas II.22, mansions II.33, hours II.34): Tyson 1993 or the 1651 facsimile.
+- *Picatrix*: Greer & Warnock 2010/2011 or Attrell & Porreca 2019.
+- An OCR'd or text copy of Abramelin.
+
+## Engines (deterministic, `web/src/lib/engines/magia`)
+- **Planetary hours:** unequal hours; Chaldean order; the day starts at sunrise (Heptameron; Agrippa II.34).
+- **The seven kameas:** checked by tests (15, 34, 65, 111, 175, 260, 369). The arrangement still needs checking against a Book II facsimile.
+- **28 Arabic mansions:** equal 12°51′26″ arcs from 0° Aries. These are separate from the Indian nakshatras. The names follow the Agrippa II.33 spelling and need verification.

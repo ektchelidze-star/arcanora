@@ -543,3 +543,15 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .input, .select { max-width: 100%; box-sizing: border-box; min-width: 0; }
 input[type="date"].input, input[type="time"].input, input[type="datetime-local"].input { -webkit-appearance: none; appearance: none; width: 100%; min-width: 0; display: block; min-height: 2.9rem; }
 input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input::-webkit-date-and-time-value { text-align: start; }
+
+/* MAGIA */
+.mg-hours{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.mg-hours ol{list-style:none;padding:0;margin:0}
+.mg-hours li{display:flex;justify-content:space-between;gap:.5rem;padding:.3rem .5rem;border-bottom:1px solid var(--border, rgba(127,127,127,.2));font-variant-numeric:tabular-nums}
+.mg-hours li.mg-cur{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:6px}
+.mg-kameas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.25rem;margin:1rem 0}
+.mg-kameas figure{margin:0}
+.mg-grid{display:grid;gap:2px;aspect-ratio:1;font-variant-numeric:tabular-nums}
+.mg-grid span{display:flex;align-items:center;justify-content:center;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:clamp(.6rem,1.6vw,.85rem);min-width:0}
+.mg-rooms{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.75rem}
+.mg-rooms li{display:flex;flex-direction:column;gap:.25rem}
