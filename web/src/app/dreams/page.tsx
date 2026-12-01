@@ -32,12 +32,14 @@ const T = {
   privacy: L("დღიური პირადია: მას მხოლოდ შენ ხედავ, საჯარო ცოდნის ბაზაში არასოდეს გადადის და ნებისმიერ ჩანაწერს ერთი დაჭერით წაშლი.", "The journal is private: only you see it, it never enters any public knowledge base, and you can delete any entry with one tap.", "Дневник личный: его видишь только ты, он никогда не попадает в публичную базу знаний, и любую запись можно удалить одним нажатием."),
   note: L("სიზმარი არ არის მომავლის მტკიცებულება, სხვისი განზრახვის საბუთი ან დიაგნოზი. თუ შემაწუხებელი სიზმრები ხშირად მეორდება, ფსიქოლოგთან საუბარი დაგეხმარება.", "A dream is not proof of the future, of another person's intentions, or a diagnosis. If distressing dreams keep recurring, talking to a psychologist can help.", "Сон — не доказательство будущего, чужих намерений и не диагноз. Если тревожные сны повторяются, поможет разговор с психологом."),
 };
+const EDIT = { edit: L("რედაქტირება", "Edit", "Изменить"), update: L("განახლება", "Update", "Обновить"), cancel: L("გაუქმება", "Cancel", "Отмена") };
 const today = () => new Date().toISOString().slice(0, 10);
 
 export default function DreamsPage() {
   const { lang, user } = useLang();
   const [list, setList] = useState<Dream[]>([]), [q, setQ] = useState("");
-  const [f, setF] = useState({ date: today(), title: "", body: "", symbols: "", emotions: [] as string[], recurring: false });
+  const blank = () => ({ id: "", date: today(), title: "", body: "", symbols: "", emotions: [] as string[], recurring: false });
+  const [f, setF] = useState(blank());
   const [busy, setBusy] = useState<string | null>(null), [err, setErr] = useState<unknown>(null), [open, setOpen] = useState<string | null>(null), [assoc, setAssoc] = useState("");
   const load = useCallback(async () => { if (!user) return; const r = await fetch("/api/dreams"); if (r.ok) setList((await r.json()).dreams); }, [user]);
   useEffect(() => { void load(); }, [load]);
@@ -45,8 +47,8 @@ export default function DreamsPage() {
   async function save() {
     setBusy("save"); setErr(null);
     try {
-      await postJson("/api/dreams", { date: f.date, title: f.title.trim(), body: f.body.trim(), symbols: f.symbols.split(/[,،]/).map((x) => x.trim()).filter(Boolean).slice(0, 20), emotions: f.emotions, recurring: f.recurring });
-      setF({ date: today(), title: "", body: "", symbols: "", emotions: [], recurring: false }); await load();
+      await postJson("/api/dreams", { ...(f.id ? { id: f.id } : {}), date: f.date, title: f.title.trim(), body: f.body.trim(), symbols: f.symbols.split(/[,،]/).map((x) => x.trim()).filter(Boolean).slice(0, 20), emotions: f.emotions, recurring: f.recurring });
+      setF(blank()); await load();
     } catch (e) { setErr(e); } finally { setBusy(null); }
   }
   async function interpretDream(id: string) {
@@ -77,7 +79,7 @@ export default function DreamsPage() {
             <div className="el-acts">{EMO.map((e) => { const v = e[lang], on = f.emotions.includes(v); return (
               <button key={v} type="button" aria-pressed={on} onClick={() => setF({ ...f, emotions: on ? f.emotions.filter((x) => x !== v) : [...f.emotions, v] })}>{v}</button>); })}</div></div>
           <label className="check"><input type="checkbox" checked={f.recurring} onChange={(e) => setF({ ...f, recurring: e.target.checked })} /> {T.recurring[lang]}</label>
-          <div className="form-actions"><button className="btn btn--primary btn--lg" disabled={!f.title.trim() || !f.body.trim() || busy !== null} onClick={save}>{T.save[lang]}</button></div>
+          <div className="form-actions"><button className="btn btn--primary btn--lg" disabled={!f.title.trim() || !f.body.trim() || busy !== null} onClick={save}>{f.id ? EDIT.update[lang] : T.save[lang]}</button>{f.id && <button type="button" className="btn btn--ghost btn--lg" onClick={() => setF(blank())}>{EDIT.cancel[lang]}</button>}</div>
           <p className="caption" style={{ margin: 0 }}>{T.privacy[lang]}</p>
         </section>
         {err != null && <ReadingPanel error={err} />}
@@ -98,6 +100,7 @@ export default function DreamsPage() {
                 {!d.reading && <label className="field"><span className="label">{T.assoc[lang]}</span><textarea className="input textarea" rows={2} maxLength={1500} value={assoc} onChange={(e) => setAssoc(e.target.value)} /></label>}
                 <div style={{ display: "flex", gap: "var(--space-2)", flexWrap: "wrap" }}>
                   <button className="btn btn--secondary btn--sm" disabled={busy !== null} onClick={() => interpretDream(d.id)}>{busy === d.id ? T.working[lang] : T.interpret[lang]}</button>
+                  <button className="btn btn--ghost btn--sm" onClick={() => { setF({ id: d.id, date: d.date, title: d.title, body: d.body, symbols: d.symbols.join(", "), emotions: d.emotions, recurring: d.recurring }); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{EDIT.edit[lang]}</button>
                   <button className="btn btn--ghost btn--sm" onClick={() => remove(d.id)}>{T.del[lang]}</button>
                 </div>
                 {d.reading && <ReadingPanel text={d.reading} />}
