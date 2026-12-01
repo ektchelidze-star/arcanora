@@ -592,3 +592,8 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
   .reading-page{max-width:none!important}
 }
 .herm-path{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-4)}
+.palm-map{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:var(--space-5);align-items:start}
+.palm-svg{width:100%;max-width:320px;height:auto;display:block;margin-inline:auto}
+.palm-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.palm-types{display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+@media (max-width:720px){.palm-map{grid-template-columns:1fr}}
