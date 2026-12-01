@@ -7,6 +7,7 @@ import { LoginPrompt } from "@/components/LoginPrompt";
 import { Sheet } from "@/components/ui/Sheet";
 import { SpreadBoard, SpreadPreview, positionLabel, type BoardEntry } from "@/components/diagrams/tarot/SpreadBoard";
 import { CardPicker } from "@/components/diagrams/tarot/CardPicker";
+import { SpreadGuide } from "@/components/diagrams/tarot/SpreadGuide";
 import { TreeOfLifeFigure } from "@/components/diagrams/tree/TreeOfLife";
 import { postJson } from "@/lib/client";
 import { spreadSummary } from "@/lib/tarot/summary";
@@ -91,7 +92,7 @@ export default function TarotPage() {
             const d = SPREADS[id], on = id === spreadId;
             const n = d.groups.reduce((s, g) => s + g.positions.length, 0);
             return (
-              <button key={id} type="button" role="radio" aria-checked={on} onClick={() => chooseSpread(id)}
+              <button key={id} type="button" role="radio" aria-checked={on} onClick={() => { chooseSpread(id); requestAnimationFrame(() => document.getElementById("spread-guide")?.scrollIntoView({ behavior: "smooth", block: "start" })); }}
                 className={`card card--interactive ${on ? "card--selected" : ""}`} style={{ textAlign: "start", font: "inherit", color: "inherit", display: "grid", gap: "var(--space-2)" }}>
                 <div style={{ maxWidth: 140 }}><SpreadPreview def={d} /></div>
                 <strong style={{ fontFamily: "var(--font-display)" }}>{SPREAD_TEXT[id].name[lang]}</strong>
@@ -102,11 +103,10 @@ export default function TarotPage() {
         </div>
       </section>
 
+      <SpreadGuide key={spreadId} def={def} name={text.name[lang]} tradition={text.tradition[lang]} howTo={text.howTo[lang]}
+        cards={def.groups.reduce((s, g) => s + g.positions.length, 0)} />
+
       <section className="card stack" aria-label={t("how_to")}>
-        <p className="overline">{t("how_to")}</p>
-        <h3 style={{ fontSize: "var(--fs-h4)" }}>{text.name[lang]}</h3>
-        <p>{text.howTo[lang]}</p>
-        {def.readingOrder && <p className="caption">{t("reading_order")}: {def.readingOrder.join(" → ")}</p>}
         <div style={{ display: "grid", gap: "var(--space-4)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 12rem), 1fr))" }}>
           <div className="field" style={{ gridColumn: "1 / -1" }}>
             <label className="label" htmlFor="q">{t("question")}</label>
