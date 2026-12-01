@@ -43,9 +43,9 @@ export default function KabbalahPage() {
         </figure>
         <section className="card stack rise" key={sel} style={{ ["--stack-gap" as string]: "var(--space-3)" }} aria-live="polite">
           <p className="overline">{s.n} · {T.jewish[lang]}</p>
-          <h2 className="kb-name"><span lang="he" dir="rtl">{s.hebrew}</span> <small>{s.translit}</small></h2>
+          <h2 className="kb-name"><bdi lang="he" dir="rtl">{s.hebrew}</bdi> <small>{s.translit}</small></h2>
           <p style={{ margin: 0 }}><strong>{T.meaning[lang]}:</strong> {s.meaning[lang]} <span className="caption">({SEPHIRA_NAME[s.id][lang]})</span></p>
-          {s.alt && <p style={{ margin: 0 }}><strong>{T.alt[lang]}:</strong> <span lang="he">{s.alt.hebrew}</span> {s.alt.translit} — {s.alt.meaning[lang]}</p>}
+          {s.alt && <p style={{ margin: 0 }}><strong>{T.alt[lang]}:</strong> <bdi lang="he" dir="rtl">{s.alt.hebrew}</bdi> {s.alt.translit} — {s.alt.meaning[lang]}</p>}
           <p style={{ margin: 0 }}><strong>{T.name[lang]}:</strong> {s.divineName}</p>
           <p style={{ margin: 0 }}><strong>{T.body[lang]}:</strong> {s.body[lang]}</p>
           <p style={{ margin: 0 }}><strong>{T.column[lang]}:</strong> {COLUMN_NAME[s.column][lang]}{s.triad && <> · <strong>{T.triad[lang]}:</strong> {TRIAD_NAME[s.triad][lang]}</>}</p>
@@ -56,7 +56,7 @@ export default function KabbalahPage() {
           </div>
         </section>
       </div>
-      <p className="caption"><span lang="he">{DAAT.hebrew}</span> · {T.daat[lang]}</p>
+      <p className="caption"><bdi lang="he" dir="rtl">{DAAT.hebrew}</bdi> · {T.daat[lang]}</p>
       <p><Link href="/gematria">{T.gem[lang]}</Link></p>
       <p className="caption">{T.src[lang]}</p>
     </div>
