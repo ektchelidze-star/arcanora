@@ -160,7 +160,7 @@ Kabbalah & Gematria · Palmistry · Dreams · Hermeticism · Chaldean numerology
 
 Order (deterministic first; the AI parts wait for the Anthropic key):
 1. ✅ Personal year/month/day: engine and page live on 2026-11-30 (/personal-cycles; no master numbers; stage names marked as a modern convention).
-2. Chaldean engine with editable Georgian→Latin transliteration.
+2. ✅ Chaldean (Cheiro 1926, tested on his own examples) and Pythagorean (Latin + Cyrillic): engine and tabs on /numerology, live 2026-12-01. EN/RU default to Pythagorean. Georgian→Latin is editable.
 3. Compatibility (no percentages).
 4. Gematria engine (Hechrechi, Gadol, Siduri, Katan) and interactive Tree of Life.
 5. Knowledge syntheses from the books.
