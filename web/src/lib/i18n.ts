@@ -26,6 +26,7 @@ const dict = d({
   nav_geomancy: { ka: "გეომანტია", en: "Geomancy", ru: "Геомантия" },
   nav_bazi: { ka: "ბა-ძი — ოთხი სვეტი", en: "BaZi — Four Pillars", ru: "Ба-цзы — четыре столпа" },
   nav_matrix: { ka: "ბედის მატრიცა", en: "Destiny Matrix", ru: "Матрица судьбы" },
+  nav_elections: { ka: "საუკეთესო დღეები", en: "Best days", ru: "Лучшие дни" },
   nav_gematria: { ka: "გემატრია", en: "Gematria", ru: "Гематрия" },
   nav_group_philosophy: { ka: "ეზოთერული ფილოსოფია", en: "Esoteric philosophy", ru: "Эзотерическая философия" },
   nav_compat: { ka: "რიცხვების თავსებადობა", en: "Numerological compatibility", ru: "Совместимость чисел" },

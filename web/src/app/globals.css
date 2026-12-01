@@ -459,3 +459,16 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .gem-letters b { font-family: var(--font-symbol); font-weight: 400; color: var(--text); margin-inline-end: 2px; }
 .gem-table td[data-same], .gem-same-key { color: var(--accent); font-weight: 700; background: color-mix(in oklab, var(--accent) 14%, transparent); }
 .gem-same-key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: middle; }
+/* ── Elections ── */
+.el-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.el-acts button { border: 1px solid var(--border); background: var(--bg-sunken); color: var(--text); border-radius: 999px; padding: 7px 14px; font: inherit; font-size: .9rem; cursor: pointer; }
+.el-acts button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in oklab, var(--accent) 18%, transparent); color: var(--accent); }
+.el-warn { margin: 0; padding: var(--space-3) var(--space-4); border-radius: 10px; border: 1px solid color-mix(in oklab, var(--danger) 50%, transparent); background: color-mix(in oklab, var(--danger) 10%, transparent); }
+.el-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.el-day { display: grid; gap: 6px; padding: var(--space-4); border-radius: 14px; border: 1px solid var(--border); background: var(--surface); }
+.el-day[data-r="good"] { border-color: color-mix(in oklab, var(--accent) 60%, transparent); }
+.el-day__head { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.el-chip { font-size: .72rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-muted); white-space: nowrap; }
+.el-day[data-r="good"] .el-chip { color: var(--accent); border-color: var(--accent); }
+.el-factors { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: .85rem; }
+.el-factors li::before { content: "✓ "; color: var(--accent); } .el-factors li[data-w="minus"]::before { content: "✗ "; color: var(--danger); }
