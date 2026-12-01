@@ -491,7 +491,15 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .ok-chain { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; } .ok-chain i { font-style: normal; color: var(--text-muted); }
 .ok-link { display: grid; gap: 4px; margin-bottom: var(--space-4); text-decoration: none; color: inherit; border-color: color-mix(in oklab, var(--accent) 45%, transparent); }
 /* ── Spread guide (focused spread) ── */
-.sp-guide { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; scroll-margin-top: 80px; }
+.sp-guide { display: grid; gap: var(--space-5); scroll-margin-top: 80px; }
+.sp-guide__head { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 860px) { .sp-guide__head { grid-template-columns: 1fr; } }
+.step-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.step-card { display: grid; gap: var(--space-2); align-content: start; padding: var(--space-4); border-radius: 14px; border: 1px solid var(--border); background: var(--surface); }
+.step-card h4 { margin: 0; font-size: 1.05rem; } .step-card h4 span { color: var(--accent); }
+.step-card p { margin: 0; font-size: .92rem; color: var(--text-muted); }
+.step-card__fig { padding: var(--space-2); border-radius: 10px; background: var(--bg-sunken); }
+.mini-board { width: 100%; height: auto; display: block; }
 .sp-guide__board { padding: var(--space-3); border-radius: 14px; background: var(--bg-sunken); }
 .sp-guide__steps { margin: 0; padding-left: 1.2rem; display: grid; gap: var(--space-3); }
 @media (max-width: 860px) { .sp-guide { grid-template-columns: 1fr; } }

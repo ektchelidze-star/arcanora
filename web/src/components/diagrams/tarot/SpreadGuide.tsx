@@ -3,6 +3,8 @@ import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/lib/i18n";
 import type { SpreadDef } from "@/data/spreads";
 import { SpreadPreview } from "./SpreadBoard";
+import { batchesOf, MiniBoard, StepCards, type Cell } from "./StepGuide";
+import { POSITION_TEXT } from "@/data/spread-texts";
 
 /**
  * Focused view of a chosen spread (owner 2026-12-01): the diagram enlarged on the left, step-by-step preparation on
@@ -31,6 +33,12 @@ const S = {
     "В этом раскладе сигнификатор задан: Маг для мужчины, Верховная Жрица для женщины. Он лежит на доске отдельно."),
   lay: L("გაშლა", "Laying out", "Раскладка"),
   order: L("წაკითხვის რიგი", "Reading order", "Порядок чтения"),
+  you: L("შენ", "you", "ты"),
+  cut3: L("სამჯერ", "three cuts", "три раза"),
+  layN: L("დადე ბარათები", "Lay cards", "Положите карты"), lay1: L("დადე ბარათი", "Lay card", "Положите карту"),
+  readT: L("წაიკითხე", "Read", "Читайте"),
+  readText: L("ბარათები ციფრების მიხედვით წაიკითხე. ჯერ მთლიანი სურათი შეხედე, მერე თითოეული ცალ-ცალკე.", "Read the cards in the numbered order. First take in the whole picture, then each card in turn.", "Читайте карты по номерам. Сначала охватите всю картину, затем каждую карту по очереди."),
+  enterT: L("შეიყვანე ბარათები", "Enter your cards", "Введите карты"),
   enter: L("მერე ქვემოთ, დაფაზე, მიუთითე, რომელი ბარათი ამოვიდა თითოეულ ადგილზე. ARCANORA ზუსტად შენს ბარათებს განმარტავს.",
     "Then enter below, on the board, which card came up in each place. ARCANORA interprets exactly your cards.",
     "Затем ниже, на доске, укажите, какая карта легла на каждое место. ARCANORA толкует именно ваши карты."),
@@ -38,20 +46,39 @@ const S = {
 
 export function SpreadGuide({ def, name, tradition, howTo, cards }: { def: SpreadDef; name: string; tradition: string; howTo: string; cards: number }) {
   const { lang } = useLang();
+  const keys = def.groups.flatMap((g) => g.positions);
+  const batches = batchesOf(def);
+  const batchOf = new Map<number, number>(); batches.forEach((b, k) => b.forEach((i) => batchOf.set(i, k)));
+  const sig = def.significator ? { x: def.significator.slot.x, y: def.significator.slot.y, label: S.you[lang] } : undefined;
+  const board = (cells: Cell[]) => <MiniBoard slots={def.layout} aspect={def.aspect} cells={cells} sig={sig} />;
+  const order = def.readingOrder ?? def.layout.map((_, i) => i + 1);
+  const steps = [
+    { title: S.q[lang], text: S.qText[lang] },
+    { title: S.shuffle[lang], text: S.shuffleText[lang],
+      figure: <MiniBoard slots={[{ x: 22, y: 50 }, { x: 50, y: 50 }, { x: 78, y: 50 }]} aspect={0.42} cells={["down", "down", "down"]} bottom={S.cut3[lang]} /> },
+    { title: S.sig[lang], text: def.significator ? S.sigFixed[lang] : S.sigText[lang],
+      figure: def.significator ? board(def.layout.map(() => null)) : <MiniBoard slots={[]} aspect={0.42} cells={[]} sig={{ x: 50, y: 50, label: S.you[lang] }} /> },
+    ...batches.map((b, k) => ({
+      title: b.length === 1 ? `${S.lay1[lang]} ${b[0] + 1}` : `${S.layN[lang]} ${b[0] + 1}–${b[b.length - 1] + 1}`,
+      text: b.length === 1 ? (POSITION_TEXT[keys[b[0]]]?.[lang] ?? "") : b.length <= 4 ? b.map((i) => `${i + 1}. ${POSITION_TEXT[keys[i]]?.[lang] ?? ""}`).join(" · ")
+        : (POSITION_TEXT[keys[b[0]]]?.[lang] ?? "").replace(/ · (№|No\. )?\d+$/, ""),
+      figure: board(def.layout.map((_, i) => { const bi = batchOf.get(i)!; return bi <= k ? { b: bi, label: String(i + 1) } : null; })),
+    })),
+    { title: S.readT[lang], text: `${S.readText[lang]}${def.readingOrder ? ` ${S.order[lang]}: ${def.readingOrder.join(" → ")}.` : ""}`,
+      figure: board(def.layout.map((_, i) => ({ b: batchOf.get(i)!, label: String(order.indexOf(i + 1) + 1 || i + 1) }))) },
+    { title: S.enterT[lang], text: S.enter[lang] },
+  ];
   return (
     <section className="card sp-guide rise" id="spread-guide" aria-label={name}>
-      <div className="sp-guide__board"><SpreadPreview def={def} /></div>
-      <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
-        <p className="overline" style={{ margin: 0 }}>{tradition} · {cards}</p>
-        <h3 style={{ fontSize: "var(--fs-h3)", margin: 0 }}>{name}</h3>
-        <ol className="sp-guide__steps">
-          <li><strong>{S.q[lang]}.</strong> {S.qText[lang]}</li>
-          <li><strong>{S.shuffle[lang]}.</strong> {S.shuffleText[lang]}</li>
-          <li><strong>{S.sig[lang]}.</strong> {def.significator ? S.sigFixed[lang] : S.sigText[lang]}</li>
-          <li><strong>{S.lay[lang]}.</strong> {howTo}{def.readingOrder ? ` ${S.order[lang]}: ${def.readingOrder.join(" → ")}.` : ""}</li>
-          <li>{S.enter[lang]}</li>
-        </ol>
+      <div className="sp-guide__head">
+        <div className="sp-guide__board"><SpreadPreview def={def} /></div>
+        <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-2)" }}>
+          <p className="overline" style={{ margin: 0 }}>{tradition} · {cards}</p>
+          <h3 style={{ fontSize: "var(--fs-h3)", margin: 0 }}>{name}</h3>
+          <p style={{ margin: 0 }}>{howTo}</p>
+        </div>
       </div>
+      <StepCards steps={steps} />
     </section>
   );
 }

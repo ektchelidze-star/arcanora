@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { CardPicker } from "@/components/diagrams/tarot/CardPicker";
+import { OpeningKeySteps } from "@/components/diagrams/tarot/OpeningKeySteps";
 import { cardLabel } from "@/data/names";
 import type { Lang } from "@/lib/i18n";
 import type { DeckId } from "@/lib/engines/tarot/deck";
@@ -77,7 +78,9 @@ export default function OpeningOfTheKeyPage() {
       <header className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}><h1>{T.title[lang]}</h1><p className="lead">{T.lead[lang]}</p></header>
 
       <section className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
-        {OPS.map((o, i) => <details key={i} className="card" open={i === 0}><summary style={{ cursor: "pointer", fontWeight: 600 }}>{o.title[lang]}</summary><p style={{ marginBottom: 0 }}>{o.steps[lang]}</p></details>)}
+        <OpeningKeySteps />
+        <details className="card"><summary style={{ cursor: "pointer", fontWeight: 600 }}>{({ ka: "სრული ტექსტი ოპერაციების მიხედვით", en: "Full text by operation", ru: "Полный текст по операциям" } as Record<string, string>)[lang]}</summary>
+          {OPS.map((o, i) => <div key={i}><h3 style={{ fontSize: "1rem" }}>{o.title[lang]}</h3><p>{o.steps[lang]}</p></div>)}</details>
         <div className="card"><p className="overline">{T.counting[lang]}</p><p style={{ margin: 0 }}>{T.values[lang]}</p></div>
       </section>
 
