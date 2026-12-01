@@ -56,3 +56,5 @@ Harmful rituals (harm, coercion of a person, necromancy for injury) go to the ar
 | Ambrogio.pdf, Towards A Scientific Understanding Of Fengshui.pdf | feng shui articles (wrong folder) | move to the feng shui folder |
 
 **Still missing:** Agrippa **Book II** (kameas II.22, seals and sigils, mansions II.33, hours II.34). A Picatrix translation (Greer & Warnock, or Attrell & Porreca).
+
+- 2026-12-02: Abramelin (Mathers 1898) Book II ch. XIII (Angel, pp. 81-85), XIV-XVIII (convocation, pp. 86-104; names ch. XIX summarised: 4 Princes, 8 Sub-Princes only), XX (rules, pp. 123-128); Book III harmful chapters VIII, XIII, XX, XXII, XXIII recorded as archival (no squares).
