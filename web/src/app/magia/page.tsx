@@ -70,7 +70,7 @@ const ROOMS: { t: T3; open?: boolean; href?: string }[] = [
   { t: L("ცერემონიული მაგია", "Ceremonial Magic", "Церемониальная магия") },
   { t: L("ჰერმეტული მაგია", "Hermetic Magic", "Герметическая магия") },
   { t: L("სიგილის სტუდია", "Sigil Studio", "Студия сигилов") },
-  { t: L("თალისმანის სახელოსნო", "Talisman Atelier", "Мастерская талисманов") },
+  { t: L("თალისმანის სახელოსნო", "Talisman Atelier", "Мастерская талисманов"), open: true, href: "/magia/atelier" },
   { t: L("შესაბამისობათა ატლასი", "Correspondence Atlas", "Атлас соответствий"), open: true, href: "/magia/atlas" },
   { t: L("საკრალური კალენდარი", "Sacred Calendar", "Священный календарь"), open: true, href: "/magia/calendar" },
   { t: L("ელექციური დრო", "Electional timing", "Элективное время") },

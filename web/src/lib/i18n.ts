@@ -31,6 +31,7 @@ const dict = d({
   nav_magia_archive: { ka: "რიტუალების არქივი", en: "Ritual Archive", ru: "Архив ритуалов" },
   nav_magia_pentacles: { ka: "სოლომონის პენტაკლები", en: "Pentacles of Solomon", ru: "Пентакли Соломона" },
   nav_magia_talismans: { ka: "თალისმანები („შავი ქათამი“)", en: "Talismans (Black Pullet)", ru: "Талисманы («Чёрная курочка»)" },
+  nav_magia_atelier: { ka: "თალისმანის სახელოსნო", en: "Talisman Atelier", ru: "Мастерская талисманов" },
   nav_magia_atlas: { ka: "შესაბამისობათა ატლასი", en: "Correspondence Atlas", ru: "Атлас соответствий" },
   nav_magia_calendar: { ka: "საკრალური კალენდარი", en: "Sacred Calendar", ru: "Священный календарь" },
   nav_magia_grimoire: { ka: "პირადი გრიმუარი", en: "Personal Grimoire", ru: "Личный гримуар" },
