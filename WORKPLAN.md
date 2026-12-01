@@ -162,7 +162,7 @@ Order (deterministic first; the AI parts wait for the Anthropic key):
 1. ✅ Personal year/month/day: engine and page live on 2026-11-30 (/personal-cycles; no master numbers; stage names marked as a modern convention).
 2. ✅ Chaldean (Cheiro 1926, tested on his own examples) and Pythagorean (Latin + Cyrillic): engine and tabs on /numerology, live 2026-12-01. EN/RU default to Pythagorean. Georgian→Latin is editable.
 3. ✅ Compatibility /compatibility, live 2026-12-01: Cheiro birth-number affinities, equality and parity; no percentages.
-4. ✅ Gematria /gematria, live 2026-12-01: 4 methods, Hebrew keyboard, compare up to 6 expressions; non-Hebrew text rejected. ⏳ Interactive Tree of Life is next (reuse SEPHIROT in data/correspondences.ts).
+4. ✅ Gematria /gematria, live 2026-12-01: 4 methods, Hebrew keyboard, compare up to 6 expressions; non-Hebrew text rejected. ✅ Tree of Life /kabbalah (Scholem 1974 pp. 106–109; Golden Dawn layer separate). Next for Kabbalah: paths and letters (Sefer Yetzirah, Kaplan), four worlds, Ein Sof, Tzimtzum, Tikkun (Scholem).
 5. Knowledge syntheses from the books.
 6. Dreams form and private journal.
 7. Palmistry atlas and photo upload (AI later).
@@ -232,3 +232,8 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - *Ba Zhai Ming Jing*;
   - *Yang Zhai San Yao*;
   - *Di Li Bian Zheng*.
+- ✅ 2026-12-01: "Best days for your big and small decisions" (/elections, in the Astrology Lab menu). 15 activities; Moon phase, void of course, Via Combusta, applying aspects, Mercury/Venus/Mars retrograde, melothesia for surgery and treatment.
+  - The classical rules are general principles; the Dorotheus V, Bonatti and Lilly scans are NOT OCR'd yet (their research text files are empty). OCR them and page-cite.
+  - Hair rules are folk (marked as such).
+  - Medical disclaimer shown.
+  - Next: Vedic muhurta variant; caching of the 60-day API.
