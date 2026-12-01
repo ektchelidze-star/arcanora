@@ -17,6 +17,7 @@ const LAB = [
   { href: "/jyotish", key: "nav_jyotish", glyph: "ॐ" },
   { href: "/bazi", key: "nav_bazi", glyph: "八" },
   { href: "/elections", key: "nav_elections", glyph: "☾" },
+  { href: "/feng-shui", key: "nav_fengshui", glyph: "☯" },
 ] as const;
 const NAV = [
   { href: "/numerology", key: "nav_numerology" },

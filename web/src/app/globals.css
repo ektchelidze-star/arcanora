@@ -495,3 +495,20 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .sp-guide__board { padding: var(--space-3); border-radius: 14px; background: var(--bg-sunken); }
 .sp-guide__steps { margin: 0; padding-left: 1.2rem; display: grid; gap: var(--space-3); }
 @media (max-width: 860px) { .sp-guide { grid-template-columns: 1fr; } }
+/* ── Feng Shui ── */
+.fs-schools { margin: 0; padding-left: 1.1rem; display: grid; gap: 6px; }
+.fs-kua { display: flex; gap: var(--space-4); align-items: center; } .fs-kua > b { font-family: var(--font-display); font-size: 3.6rem; line-height: 1; color: var(--accent); }
+.fs-mansions { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.fs-mansions li { display: grid; grid-template-columns: minmax(9rem, auto) 1fr; gap: 2px 10px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); }
+.fs-mansions li span { font-size: .78rem; color: var(--text-muted); } .fs-mansions li i { grid-column: 1 / -1; font-style: normal; font-size: .85rem; }
+.fs-mansions[data-good] li { border-color: color-mix(in oklab, var(--accent) 45%, transparent); }
+.fs-cal { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); align-items: start; }
+.fs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; max-width: 22rem; }
+.fs-grid > div { display: grid; justify-items: center; gap: 2px; padding: 10px 4px; border-radius: 8px; border: 1px solid var(--border); text-align: center; }
+.fs-grid b { font-family: var(--font-display); font-size: 1.6rem; color: var(--accent); } .fs-grid span { font-size: .66rem; color: var(--text-muted); line-height: 1.2; }
+.fs-grid--s { max-width: 14rem; margin-top: var(--space-3); } .fs-grid--s b { font-size: 1.1rem; }
+.fs-grid > div[data-star="5"], .fs-stars li[data-star="5"] b { color: var(--danger); } .fs-grid > div[data-star="9"] { background: color-mix(in oklab, var(--accent) 14%, transparent); }
+.fs-months { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.fs-months button { display: grid; justify-items: center; padding: 4px 2px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-sunken); color: var(--text); font: inherit; cursor: pointer; }
+.fs-months button span { font-size: .64rem; color: var(--text-muted); } .fs-months button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.fs-stars { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; } .fs-stars b { color: var(--accent); }
