@@ -49,14 +49,17 @@ body { overflow-x: clip; }
 .hdr__left, .hdr__right { display: flex; align-items: center; gap: var(--space-2); }
 .hdr__brand { display: flex; align-items: center; gap: var(--space-2); color: var(--text); text-decoration: none; }
 .hdr__nav { display: flex; justify-content: center; align-items: center; flex-wrap: nowrap; font-size: var(--fs-small); min-width: 0; }
+/* The ✦ separator sits outside each item (absolutely), so an item's box — and its underline — is only its own text. */
+.hdr__nav > * { position: relative; }
+.hdr__nav > * + * { margin-inline-start: calc(var(--space-3) * 2 + 0.5rem); }
 .hdr__nav > * + *::before { content: "✦"; font-size: 0.5rem; color: color-mix(in srgb, var(--accent) 60%, transparent);
-  margin-inline: var(--space-3); vertical-align: middle; }
+  position: absolute; left: calc(-1 * (var(--space-3) + 0.4rem)); top: 50%; translate: 0 -50%; pointer-events: none; }
 .hdr-link { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--text-muted); text-decoration: none;
   white-space: nowrap; padding-block: var(--space-2); letter-spacing: 0.02em; cursor: pointer; list-style: none; transition: color .2s; }
 .hdr-link::-webkit-details-marker { display: none; }
 .hdr-link:hover { color: var(--text); }
 .hdr-link[aria-current="page"] { color: var(--accent); }
-.hdr-link[aria-current="page"]::after { content: ""; position: absolute; left: 20%; right: 20%; bottom: 2px; height: 1px; background: var(--accent); }
+.hdr-link[aria-current="page"]::after { content: ""; position: absolute; left: 10%; right: 10%; bottom: 2px; height: 1px; background: var(--accent); }
 .hdr-caret { font-size: 0.8em; opacity: .7; transform: translateY(-2px); }
 .hdr-pop { position: relative; }
 .hdr-pop > summary { list-style: none; }
