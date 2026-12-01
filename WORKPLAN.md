@@ -273,3 +273,11 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - `StepGuide.tsx` (MiniBoard + StepCards) auto-generates steps for every spread: question, cut, significator, batches by row/pile, reading order.
   - `OpeningKeySteps.tsx` illustrates the five operations.
   - Use the same component for Lenormand, runes and geomancy instructions next.
+- ✅ 2026-12-01: Tarot dictionary (/tarot/dictionary):
+  - 78 cards with Waite (1910) upright, reversed and symbolism, and Crowley (1944) summaries, all with page numbers;
+  - shown in English for now with a Georgian note; links to the Lenormand cards tab.
+  - ⏳ Georgian (and RU) translation of the meanings: credit-heavy, do in batches.
+- ⏳ Next (low credits):
+  1. Feng Shui layout consultation (AI photos; reuse the coffee upload pattern).
+  2. StepCards for Lenormand, runes and geomancy.
+  3. Dreams journal.
