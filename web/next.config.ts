@@ -14,6 +14,7 @@ const RUNTIME_FILES = [
   "../public-kb/style/**/*.md",
   "../research/tarot/*/meanings.json",
   "../research/tarot/*/meanings.ka.json",
+  "../research/tarot/*/meanings.ru.json",
 ];
 
 const nextConfig: NextConfig = {

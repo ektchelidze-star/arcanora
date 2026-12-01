@@ -66,9 +66,9 @@ export function sourceMeanings(deck: string, cards: Entry[]) {
 /** All 78 cards from both research layers, for the public card dictionary (/tarot/dictionary). */
 export function dictionaryData() {
   const w = load<WaiteFile>("waite-pictorial-key"), t = load<ThothFile>("crowley-book-of-thoth");
-  const ka = (folder: string): Record<string, Record<string, string>> => {
-    try { return JSON.parse(fs.readFileSync(path.resolve(process.env.KB_DIR ?? path.resolve(process.cwd(), "..", "public-kb"), "..", "research", "tarot", folder, "meanings.ka.json"), "utf8")); }
+  const ka = (folder: string, lang = "ka"): Record<string, Record<string, string>> => {
+    try { return JSON.parse(fs.readFileSync(path.resolve(process.env.KB_DIR ?? path.resolve(process.cwd(), "..", "public-kb"), "..", "research", "tarot", folder, `meanings.${lang}.json`), "utf8")); }
     catch { return {}; }
   };
-  return { waiteSource: w.source, thothSource: t.source, waite: w.cards, symbolism: w.symbolism, thoth: t.cards, waiteKa: ka("waite-pictorial-key"), thothKa: ka("crowley-book-of-thoth") };
+  return { waiteSource: w.source, thothSource: t.source, waite: w.cards, symbolism: w.symbolism, thoth: t.cards, waiteKa: ka("waite-pictorial-key"), thothKa: ka("crowley-book-of-thoth"), waiteRu: ka("waite-pictorial-key", "ru"), thothRu: ka("crowley-book-of-thoth", "ru") };
 }

@@ -15,8 +15,8 @@ const T = {
   title: L("ტაროს ლექსიკონი", "Tarot dictionary", "Словарь таро"),
   lead: L("78 ბარათი ძველი წიგნების მიხედვით: რას წერდნენ ავტორები თითოეულ ბარათზე, გვერდების მითითებით.", "All 78 cards as the old books give them: what the authors wrote on each card, with page references.", "78 карт по старым книгам: что авторы писали о каждой карте, со ссылками на страницы."),
   old: L("ძველი და თანამედროვე განმარტებები ერთმანეთისგან ხშირად განსხვავდება. მაგალითად, უეიტის 1910 წლის მნიშვნელობები ჯერ კიდევ XVIII–XIX საუკუნის კარტომანიას ეყრდნობა და ბევრ თანამედროვე ფსიქოლოგიურ წაკითხვას არ ემთხვევა. აქ ავტორების მნიშვნელობებს ქართული თარგმანით ვაჩვენებთ; ორიგინალი ყოველ ბარათთან იხსნება. უეიტის „სიმბოლიკა“ ჯერ ორიგინალშია.",
-    "Old and modern meanings often differ. Waite's 1910 meanings, for instance, still rest on 18th–19th-century cartomancy and do not match many modern psychological readings. Here we show the originals — for now in the author's language; a Georgian translation is in preparation.",
-    "Старые и современные значения часто расходятся. Например, значения Уэйта 1910 года ещё опираются на картомантию XVIII–XIX веков и не совпадают со многими современными психологическими трактовками. Здесь — оригиналы, пока на языке автора; перевод готовится."),
+    "Old and modern meanings often differ. Waite's 1910 meanings, for instance, still rest on 18th–19th-century cartomancy and do not match many modern psychological readings. Here we show the authors' own meanings in the original English; Georgian and Russian translations appear in those languages.",
+    "Старые и современные значения часто расходятся. Например, значения Уэйта 1910 года ещё опираются на картомантию XVIII–XIX веков и не совпадают со многими современными психологическими трактовками. Здесь значения авторов даны в русском переводе; оригинал открывается у каждой карты. «Символика» Уэйта пока в оригинале."),
   up: L("პირდაპირი", "Upright", "Прямое"), rev: L("შებრუნებული", "Reversed", "Перевёрнутое"), sym: L("სიმბოლიკა", "Symbolism", "Символика"),
   waite: L("უეიტი, „Pictorial Key to the Tarot“ (1910)", "Waite, The Pictorial Key to the Tarot (1910)", "Уэйт, «Pictorial Key to the Tarot» (1910)"),
   thoth: L("კროული, „თოთის წიგნი“ (1944) — ჩვენი შეჯამება", "Crowley, The Book of Thoth (1944) — our summary", "Кроули, «Книга Тота» (1944) — наше резюме"),
@@ -41,7 +41,7 @@ export function Dictionary({ data }: { data: ReturnType<typeof dictionaryData> }
       <div className="dict-list">
         {cards.map((c) => {
           const w = data.waite[c.id], t = data.thoth[c.id], s = data.symbolism[c.id];
-          const wk = lang === "ka" ? data.waiteKa[c.id] : undefined, tk = lang === "ka" ? data.thothKa[c.id] : undefined;
+          const wk = lang === "ka" ? data.waiteKa[c.id] : lang === "ru" ? data.waiteRu[c.id] : undefined, tk = lang === "ka" ? data.thothKa[c.id] : lang === "ru" ? data.thothRu[c.id] : undefined;
           return (
             <article key={c.id} className="card dict-card" id={c.id}>
               <h2>{cardLabel(c.id, lang, "rws").title}{lang !== "en" && <small> · {cardLabel(c.id, "en", "rws").title}</small>}</h2>
