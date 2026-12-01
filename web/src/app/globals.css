@@ -527,3 +527,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .pick-bar { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; justify-content: space-between;
   padding: var(--space-3); margin-inline: calc(-1 * var(--space-2)); border-radius: 12px; background: color-mix(in oklab, var(--surface) 92%, transparent); backdrop-filter: blur(6px); border: 1px solid var(--border); }
 .photo-rec { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; padding: var(--space-3); border-radius: 12px; border: 1px dashed color-mix(in oklab, var(--accent) 45%, transparent); }
+/* ── Destiny matrix ── */
+.mx-grid { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 900px) { .mx-grid { grid-template-columns: 1fr; } }
+.mx-key { display: grid; gap: 2px; padding-bottom: var(--space-3); border-bottom: 1px solid var(--border); }
+.mx-sum p { margin: 0; } .mx-sum strong { color: var(--accent); font-weight: 600; }

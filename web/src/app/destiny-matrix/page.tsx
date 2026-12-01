@@ -35,7 +35,7 @@ const T: Record<string, T3> = {
 /** Position meanings — our own wording of the source's definitions (pp. 13–36). */
 const POS: Record<string, T3> = {
   day: t3("დღე: პიროვნების პორტრეტი, როგორ გხედავენ სხვები", "Day: the portrait of the personality, how others see you", "День: портрет личности, каким вас видят люди"),
-  month: t3("თვე: უმაღლესი არსი, რა გაძლიერებთ ან გასუსტებთ", "Month: the higher essence, what inspires or drains you", "Месяц: высшая суть, что вдохновляет или угнетает"),
+  month: t3("თვე: უმაღლესი არსი — რა გაძლიერებს და რა გასუსტებს", "Month: the higher essence, what inspires or drains you", "Месяц: высшая суть, что вдохновляет или угнетает"),
   year: t3("წელი: განმეორებადი მოვლენების ენერგია", "Year: the energy of recurring events", "Год: энергия повторяющихся событий"),
   bottom: t3("ქვედა წერტილი: მთავარი გაკვეთილი", "Bottom point: the main lesson", "Нижняя точка: главный урок"),
   centre: t3("ცენტრი: ხასიათი, კომფორტის ზონა, მატრიცის შეკრების წერტილი", "Centre: character, comfort zone, the assembly point of the matrix", "Центр: характер, зона комфорта, точка сборки матрицы"),
@@ -54,6 +54,39 @@ const POS: Record<string, T3> = {
   spiritual: t3("სულიერი დანიშნულება", "Spiritual purpose", "Духовное предназначение"),
   planetary: t3("პლანეტარული დანიშნულება", "Planetary purpose", "Планетарное предназначение"),
 };
+
+/** What each position means — one or two sentences in our own words (A. Matrix 2022, pp. 13–36). */
+const EXPLAIN: Record<string, T3> = {
+  day: t3("დაბადების დღიდან გამომდინარე ენერგია: ასე გხედავენ პირველი შეხვედრისას და ასე მოქმედებ, როცა თავს თავისუფლად გრძნობ.", "The energy of your birth day: how people see you at first meeting and how you act when at ease.", "Энергия дня рождения: такой тебя видят при первой встрече и так ты действуешь, когда свободен."),
+  month: t3("თვის ენერგია უმაღლეს არსს აღწერს: რა გავსებს ძალით და რა გართმევს მას.", "The month energy describes your higher essence: what fills you with strength and what takes it away.", "Энергия месяца описывает высшую суть: что наполняет силой и что её отнимает."),
+  year: t3("წლის ენერგია მოვლენებში ვლინდება, რომლებიც ცხოვრებაში მეორდება, სანამ მათ გაკვეთილს არ ისწავლი.", "The year energy shows in events that keep recurring until their lesson is learned.", "Энергия года проявляется в повторяющихся событиях, пока их урок не усвоен."),
+  bottom: t3("ქვედა წერტილი მთავარ გაკვეთილს აჩვენებს — თემას, რომელიც ცხოვრება ხშირად შეგახსენებს.", "The bottom point shows the main lesson — the theme life keeps bringing back.", "Нижняя точка показывает главный урок — тему, к которой жизнь возвращает снова и снова."),
+  centre: t3("ცენტრი ყველა წერტილის ჯამია: შენი ბუნებრივი ხასიათი და ის, სადაც თავს ყველაზე კომფორტულად გრძნობ.", "The centre is the sum of all points: your natural character and where you feel most at home.", "Центр — сумма всех точек: твой природный характер и то, где тебе комфортнее всего."),
+  talents: t3("ზედა გასაღები: ნიჭები, რომლებიც ადვილად გეძლევა, და ინტუიციის არხი.", "Upper key: the gifts that come easily and the channel of intuition.", "Верхний ключ: дары, которые даются легко, и канал интуиции."),
+  karmicTail: t3("ქვედა გასაღები: სისტემის ენაზე „კარმული კუდი“ — ჩვევები და ტვირთი, რომლის გაცნობიერებაც ამ ცხოვრების ამოცანაა.", "Lower key: in the system's language the “karmic tail” — habits and burdens this life asks you to recognise.", "Нижний ключ: на языке системы «кармический хвост» — привычки и груз, которые предстоит осознать."),
+  materialKarma: t3("მარჯვენა გასაღები: როგორ მოდის ფული და რა ბლოკავს მას.", "Right key: how money comes and what blocks it.", "Правый ключ: как приходят деньги и что их блокирует."),
+  personality: t3("მარცხენა გასაღები: მშობლებთან და შვილებთან ურთიერთობის თემა.", "Left key: the theme of relations with parents and children.", "Левый ключ: тема отношений с родителями и детьми."),
+  relations: t3("ურთიერთობების ზონა: რას ეძებ პარტნიორში და რა გეხმარება ურთიერთობის შენარჩუნებაში.", "Relationship zone: what you seek in a partner and what helps a bond last.", "Зона отношений: что ты ищешь в партнёре и что помогает сохранить связь."),
+  finance: t3("ფინანსების ზონა: შემოსავლის ბუნებრივი გზა.", "Finance zone: the natural way income comes.", "Зона финансов: естественный путь дохода."),
+  father: t3("მამის გვარიდან მოსული ნიჭები და ამოცანები.", "Gifts and tasks coming through the father's line.", "Дары и задачи по линии отца."),
+  mother: t3("დედის გვარიდან მოსული ნიჭები და ამოცანები.", "Gifts and tasks coming through the mother's line.", "Дары и задачи по линии матери."),
+};
+const SUM = {
+  title: t3("შენი მატრიცა მოკლედ", "Your matrix in brief", "Твоя матрица кратко"),
+  centre: t3("შენი ბირთვი", "Your core", "Твоё ядро"), day: t3("როგორ გხედავენ", "How others see you", "Как тебя видят"),
+  month: t3("რა გაძლიერებს და რა გასუსტებს", "What strengthens and what drains you", "Что укрепляет и что ослабляет"),
+  bottom: t3("მთავარი გაკვეთილი", "The main lesson", "Главный урок"), purpose: t3("პირადი დანიშნულება", "Personal purpose", "Личное предназначение"),
+  dominant: t3("ენერგიები, რომლებიც შენს მატრიცაში ყველაზე ხშირად მეორდება", "Energies that recur most often in your matrix", "Энергии, чаще всего повторяющиеся в твоей матрице"),
+  times: t3("ჯერ", "times", "раз"),
+  note: t3("ეს შეჯამება ამ სისტემის საკუთარ ჩარჩოს მიჰყვება და არა პროგნოზს. სრული სურათი პოზიციების ერთობლიობით იკითხება.", "This summary follows the system's own framework, not a forecast. The full picture is read from all positions together.", "Это резюме следует собственной рамке системы, а не прогнозу. Полная картина читается по всем позициям вместе."),
+};
+/** Every arcanum number placed in the matrix (for the "recurring energies" note). */
+function allNumbers(x: unknown, out: number[] = []): number[] {
+  if (typeof x === "number") { if (x >= 1 && x <= 22) out.push(x); }
+  else if (Array.isArray(x)) x.forEach((v) => allNumbers(v, out));
+  else if (x && typeof x === "object") Object.values(x).forEach((v) => allNumbers(v, out));
+  return out;
+}
 
 export default function DestinyMatrixPage() {
   return <Suspense><MatrixInner /></Suspense>;
@@ -87,51 +120,72 @@ function MatrixInner() {
         <button className="btn btn--primary btn--lg" disabled={!date}>{T.calc[lang]}</button>
       </form>
 
-      {m && (
-        <section className="rise" style={{ display: "grid", gap: "var(--space-6)", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 22rem), 1fr))", alignItems: "start" }}>
-          <div className="card" style={{ background: "var(--bg-sunken)" }}>
-            <MatrixDiagram m={m} full={!!user} />
-            <p className="caption" style={{ textAlign: "center", marginInline: "auto" }}>{T.source[lang]}</p>
+      {m && (() => {
+        const counts = new Map<number, number>(); allNumbers({ p: m.personal, k: m.keys, l: m.lines, pu: m.purposes }).forEach((n) => counts.set(n, (counts.get(n) ?? 0) + 1));
+        const dominant = [...counts.entries()].filter(([, c]) => c >= 3).sort((x, y) => y[1] - x[1]).slice(0, 4);
+        const keyRows: [string, number[]][] = [
+          ["talents", [m.keys.talents.outer, m.keys.talents.middle, m.keys.talents.inner]], ["karmicTail", [m.keys.karmicTail.outer, m.keys.karmicTail.middle, m.keys.karmicTail.inner]],
+          ["materialKarma", [m.keys.materialKarma.outer, m.keys.materialKarma.middle, m.keys.materialKarma.inner]], ["personality", [m.keys.personality.outer, m.keys.personality.middle, m.keys.personality.inner]],
+          ["relations", [...m.relations.key]], ["finance", [...m.finance.key]],
+          ["father", [m.keys.fatherUpper.outer, m.keys.fatherUpper.middle, m.keys.fatherUpper.inner]], ["mother", [m.keys.motherUpper.outer, m.keys.motherUpper.middle, m.keys.motherUpper.inner]],
+        ];
+        return (
+        <section className="rise mx-grid">
+          <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-5)" }}>
+            <div className="card" style={{ background: "var(--bg-sunken)" }}>
+              <MatrixDiagram m={m} full={!!user} />
+              <p className="caption" style={{ textAlign: "center", marginInline: "auto" }}>{T.source[lang]}</p>
+            </div>
+            {user && <div className="card stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
+              <h3 style={{ fontSize: "var(--fs-h4)", margin: 0 }}>{T.keys[lang]}</h3>
+              <dl style={{ display: "grid", gap: "var(--space-4)", margin: 0 }}>
+                {keyRows.map(([k, v]) => <KeyRow key={k} label={POS[k][lang]} keyv={v} lang={lang} explain={EXPLAIN[k]?.[lang]} />)}
+              </dl>
+            </div>}
           </div>
-          <div className="stack">
-            <dl style={{ display: "grid", gap: "var(--space-3)", margin: 0 }}>
-              {([["day", m.personal.day], ["month", m.personal.month], ["year", m.personal.year], ["bottom", m.personal.bottom], ["centre", m.personal.centre]] as const).map(([k, n]) => (
-                <Row key={k} label={POS[k][lang]} n={n} lang={lang} note={!user ? undefined : k === "month" ? ESSENCE[n]?.[lang] : k === "centre" ? CODE[n]?.[lang] : undefined} />
-              ))}
-            </dl>
-            {user ? (
-              <>
-                <h3 style={{ fontSize: "var(--fs-h4)", margin: 0 }}>{T.keys[lang]}</h3>
-                <dl style={{ display: "grid", gap: "var(--space-3)", margin: 0 }}>
-                  {(["talents", "karmicTail", "materialKarma", "personality"] as const).map((k) => (
-                    <KeyRow key={k} label={POS[k][lang]} keyv={[m.keys[k].outer, m.keys[k].middle, m.keys[k].inner]} lang={lang} />
-                  ))}
-                  <KeyRow label={POS.relations[lang]} keyv={[...m.relations.key]} lang={lang} />
-                  <KeyRow label={POS.finance[lang]} keyv={[...m.finance.key]} lang={lang} />
-                  <KeyRow label={POS.father[lang]} keyv={[m.keys.fatherUpper.outer, m.keys.fatherUpper.middle, m.keys.fatherUpper.inner]} lang={lang} />
-                  <KeyRow label={POS.mother[lang]} keyv={[m.keys.motherUpper.outer, m.keys.motherUpper.middle, m.keys.motherUpper.inner]} lang={lang} />
-                </dl>
-                <h3 style={{ fontSize: "var(--fs-h4)", margin: 0 }}>{T.lines[lang]} · {T.purposes[lang]}</h3>
-                <dl style={{ display: "grid", gap: "var(--space-3)", margin: 0 }}>
-                  <Row label={POS.sky[lang]} n={m.lines.sky} lang={lang} />
-                  <Row label={POS.earth[lang]} n={m.lines.earth} lang={lang} />
-                  {(["personal", "social", "spiritual", "planetary"] as const).map((k) => <Row key={k} label={POS[k][lang]} n={m.purposes[k]} lang={lang} note={purposeNote(m.purposes[k], lang)} />)}
-                </dl>
-                <p className="caption">{T.readingsSource[lang]}</p>
-              </>
-            ) : <LoginPrompt />}
+          <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-5)" }}>
+            {user && <div className="card stack mx-sum" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
+              <h3 style={{ fontSize: "var(--fs-h3)", margin: 0 }}>{SUM.title[lang]}</h3>
+              <p><strong>{SUM.centre[lang]} — {m.personal.centre}, {arcanum(m.personal.centre, lang)}.</strong> {CODE[m.personal.centre]?.[lang]}</p>
+              <p><strong>{SUM.day[lang]} — {m.personal.day}, {arcanum(m.personal.day, lang)}.</strong> {CODE[m.personal.day]?.[lang]}</p>
+              <p><strong>{SUM.month[lang]} — {m.personal.month}, {arcanum(m.personal.month, lang)}.</strong> {ESSENCE[m.personal.month]?.[lang]}</p>
+              <p><strong>{SUM.bottom[lang]} — {m.personal.bottom}, {arcanum(m.personal.bottom, lang)}.</strong> {ESSENCE[m.personal.bottom]?.[lang]}</p>
+              <p><strong>{SUM.purpose[lang]} — {m.purposes.personal}, {arcanum(m.purposes.personal, lang)}.</strong> {purposeNote(m.purposes.personal, lang)}</p>
+              {dominant.length > 0 && <p><strong>{SUM.dominant[lang]}:</strong> {dominant.map(([n, c]) => `${n} ${arcanum(n, lang)} (${c} ${SUM.times[lang]})`).join(" · ")}. {dominant[0] && CODE[dominant[0][0]]?.[lang]}</p>}
+              <p className="caption" style={{ margin: 0 }}>{SUM.note[lang]}</p>
+            </div>}
+            <div className="card stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
+              <dl style={{ display: "grid", gap: "var(--space-4)", margin: 0 }}>
+                {([["day", m.personal.day], ["month", m.personal.month], ["year", m.personal.year], ["bottom", m.personal.bottom], ["centre", m.personal.centre]] as const).map(([k, n]) => (
+                  <Row key={k} label={POS[k][lang]} n={n} lang={lang} explain={EXPLAIN[k]?.[lang]}
+                    note={!user ? undefined : k === "month" || k === "bottom" ? ESSENCE[n]?.[lang] : CODE[n]?.[lang]} />
+                ))}
+              </dl>
+              {!user && <LoginPrompt />}
+            </div>
+            {user && <div className="card stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
+              <h3 style={{ fontSize: "var(--fs-h4)", margin: 0 }}>{T.lines[lang]} · {T.purposes[lang]}</h3>
+              <dl style={{ display: "grid", gap: "var(--space-4)", margin: 0 }}>
+                <Row label={POS.sky[lang]} n={m.lines.sky} lang={lang} note={CODE[m.lines.sky]?.[lang]} />
+                <Row label={POS.earth[lang]} n={m.lines.earth} lang={lang} note={CODE[m.lines.earth]?.[lang]} />
+                {(["personal", "social", "spiritual", "planetary"] as const).map((k) => <Row key={k} label={POS[k][lang]} n={m.purposes[k]} lang={lang} note={purposeNote(m.purposes[k], lang)} />)}
+              </dl>
+              <p className="caption">{T.readingsSource[lang]}</p>
+            </div>}
           </div>
         </section>
-      )}
+        );
+      })()}
     </div>
   );
 }
 
-function Row({ label, n, lang, note }: { label: string; n: number; lang: Lang; note?: string }) {
+function Row({ label, n, lang, note, explain }: { label: string; n: number; lang: Lang; note?: string; explain?: string }) {
   return (
     <div style={{ display: "grid", gridTemplateColumns: "2.5rem 1fr", gap: "var(--space-3)", alignItems: "baseline" }}>
       <dd style={{ margin: 0, fontFamily: "var(--font-display)", fontSize: "var(--fs-h4)", color: "var(--accent)" }} className="tabular">{n}</dd>
       <dt style={{ margin: 0 }}>{label}<br /><span className="caption">{arcanum(n, lang)}</span>
+        {explain && <span style={{ display: "block", marginTop: "var(--space-1)", fontSize: "var(--fs-small)" }}>{explain}</span>}
         {note && <span style={{ display: "block", marginTop: "var(--space-1)", fontSize: "var(--fs-small)", color: "var(--text-muted)" }}>{note}</span>}
       </dt>
     </div>
@@ -139,10 +193,11 @@ function Row({ label, n, lang, note }: { label: string; n: number; lang: Lang; n
 }
 /** Member-only reading of an energy in a purpose (pp. 51–56); the source gives none for 1 and 2. */
 const purposeNote = (n: number, lang: Lang) => PURPOSE[n]?.[lang] ?? T.noReading[lang];
-function KeyRow({ label, keyv, lang }: { label: string; keyv: readonly number[]; lang: Lang }) {
+function KeyRow({ label, keyv, lang, explain }: { label: string; keyv: readonly number[]; lang: Lang; explain?: string }) {
   return (
-    <div>
-      <dt className="caption">{label}</dt>
+    <div className="mx-key">
+      <dt style={{ fontWeight: 600 }}>{label}</dt>
+      {explain && <dd style={{ margin: 0, fontSize: "var(--fs-small)", color: "var(--text-muted)" }}>{explain}</dd>}
       <dd style={{ margin: 0 }}><span className="tabular" style={{ color: "var(--accent)", fontFamily: "var(--font-display)" }}>{keyv.join(" – ")}</span>
         <span className="caption"> · {keyv.map((n) => arcanum(n, lang)).join(" · ")}</span></dd>
     </div>
