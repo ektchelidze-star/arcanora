@@ -29,6 +29,7 @@ const dict = d({
   nav_elections: { ka: "საუკეთესო დღეები", en: "Best days", ru: "Лучшие дни" },
   nav_magia_short: { ka: "მაგია", en: "Magia", ru: "Магия" },
   nav_magia_archive: { ka: "რიტუალების არქივი", en: "Ritual Archive", ru: "Архив ритуалов" },
+  nav_magia_pentacles: { ka: "სოლომონის პენტაკლები", en: "Pentacles of Solomon", ru: "Пентакли Соломона" },
   nav_magia_atlas: { ka: "შესაბამისობათა ატლასი", en: "Correspondence Atlas", ru: "Атлас соответствий" },
   nav_magia_calendar: { ka: "საკრალური კალენდარი", en: "Sacred Calendar", ru: "Священный календарь" },
   nav_magia_grimoire: { ka: "პირადი გრიმუარი", en: "Personal Grimoire", ru: "Личный гримуар" },

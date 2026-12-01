@@ -563,3 +563,10 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .mg-cal li p{margin:.3rem 0}
 .mg-cal-head{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .mg-cal-ev{color:var(--accent);font-weight:600}
+.mg-pent-grid{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.mg-pent-grid button{display:grid;gap:.35rem;width:100%;padding:.5rem;border:1px solid var(--border);border-radius:12px;background:var(--surface);cursor:pointer;color:var(--text)}
+.mg-pent-grid button[aria-pressed="true"]{outline:2px solid var(--accent)}
+.mg-pent-grid img,.mg-pent-detail img{width:100%;height:auto;border-radius:8px;background:white}
+.mg-pent-detail{display:grid;gap:var(--space-4);grid-template-columns:minmax(0,300px) 1fr;align-items:start}
+@media (max-width:640px){.mg-pent-detail{grid-template-columns:1fr}}
+.mg-swatch{display:inline-block;width:.9em;height:.9em;border-radius:50%;vertical-align:-.1em;border:1px solid var(--border)}
