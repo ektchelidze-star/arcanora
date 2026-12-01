@@ -8,7 +8,7 @@ import { useLang } from "./LangProvider";
  * when a module is switched off, replaces its page with a short notice. Admins still see the page.
  */
 type State = { announcement: { ka: string; en: string; ru: string } | null; disabled: string[]; admin: boolean };
-const OFF = { ka: "ეს განყოფილება დროებით მიუწვდომელია. გთხოვთ, სცადოთ მოგვიანებით.", en: "This section is temporarily unavailable. Please try again later.", ru: "Этот раздел временно недоступен. Попробуйте позже." };
+const OFF = { ka: "ეს განყოფილება დროებით მიუწვდომელია. გთხოვ, სცადო მოგვიანებით.", en: "This section is temporarily unavailable. Please try again later.", ru: "Этот раздел временно недоступен. Попробуйте позже." };
 
 export function SiteState({ children }: { children: React.ReactNode }) {
   const { lang } = useLang();

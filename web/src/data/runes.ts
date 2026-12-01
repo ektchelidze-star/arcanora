@@ -49,7 +49,7 @@ export const RUNE_MEANINGS: Record<string, RuneMeaning> = {
     blum: { title: "Isa — Standstill", keynote: t("სულიერი ზამთარი: შეჩერება, მოთმინება; შებრუნებული არ აქვს", "the winter of the spiritual life: standstill, patience; no reversed form", "духовная зима: остановка, терпение; перевёрнутой формы нет"), page: 70 } },
   jera: { nameMeaning: t("წელი, (კარგი) სეზონი", "year, (good) season", "год, (добрый) сезон"),
     thorsson: { keys: t("ციკლური განვითარება · მზის წლიური ციკლი · ჯილდო · ნაყოფი", "cyclical development · solar year cycle · reward · fruition", "циклическое развитие · солнечный годовой цикл · награда · плод"), page: 59 },
-    blum: { title: "Jera — Harvest", keynote: t("სასიკეთო შედეგი, ოღონდ დროში — სწრაფი შედეგი არ მოელოდეთ", "beneficial outcome, but in its time — no quick results", "благой итог, но в своё время — быстрых результатов не ждите"), page: 64 } },
+    blum: { title: "Jera — Harvest", keynote: t("სასიკეთო შედეგი, ოღონდ დროში — სწრაფი შედეგი არ მოელოდე", "beneficial outcome, but in its time — no quick results", "благой итог, но в своё время — быстрых результатов не ждите"), page: 64 } },
   eihwaz: { nameMeaning: t("უთხოვარი (ურთხელი)", "yew tree", "тис"),
     thorsson: { keys: t("ვერტიკალური კოსმოსური ღერძი · ინიციაცია · სიცოცხლე/სიკვდილი · გამძლეობა · დაცვა", "vertical cosmic axis · initiation · life/death · endurance · protection", "вертикальная космическая ось · посвящение · жизнь/смерть · стойкость · защита"), page: 61 },
     blum: { title: "Eihwaz — Defence", keynote: t("გამოცდისას ჩნდება ძალა, დაბრკოლება აირიდო", "as we are tested we find the power to avert blockage", "в испытании находится сила отвести препятствие"), page: 62 } },
@@ -90,5 +90,5 @@ export const RUNE_MEANINGS: Record<string, RuneMeaning> = {
 
 export const BLANK_RUNE = {
   title: t("ცარიელი რუნა (თანამედროვე, ბლუმი 1982)", "Blank rune (modern, Blum 1982)", "Пустая руна (современная, Блюм 1982)"),
-  note: t("არ არის ისტორიული: ბლუმმა დაამატა 24 რუნას. ჩართულია მხოლოდ თქვენი არჩევით.", "Not historical: added to the 24 by Blum. Enabled only if you choose.", "Не историческая: добавлена Блюмом к 24 рунам. Включается только по вашему выбору."),
+  note: t("არ არის ისტორიული: ბლუმმა დაამატა 24 რუნას. ჩართულია მხოლოდ შენი არჩევით.", "Not historical: added to the 24 by Blum. Enabled only if you choose.", "Не историческая: добавлена Блюмом к 24 рунам. Включается только по вашему выбору."),
 };
