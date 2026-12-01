@@ -1,4 +1,5 @@
 "use client";
+import { MiniBoard, StepCards } from "@/components/diagrams/tarot/StepGuide";
 import { useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
@@ -123,11 +124,27 @@ export default function GeomancyPage() {
 
       <section aria-labelledby="geo-steps">
         <h2 id="geo-steps" className="overline" style={{ marginBottom: "var(--space-3)" }}>{T.stepsTitle[lang]}</h2>
-        <ol className="geo-steps">
-          {steps.map(([t, d, g], i) => (
-            <li key={i}><span className="geo-steps__num" aria-hidden>{g}</span><div><strong>{i + 1}. {t[lang]}</strong><p>{d[lang]}</p></div></li>
-          ))}
-        </ol>
+        {(() => {
+          // Illustrated steps (owner 2026-12-01): dots, odd/even, and the shield chart built from the four Mothers.
+          const dots = (
+            <svg viewBox="0 0 100 70" className="mini-board" aria-hidden>{Array.from({ length: 16 }, (_, r) => {
+              const n = [7, 4, 9, 6, 5, 8, 3, 10, 6, 7, 4, 5, 9, 8, 6, 3][r];
+              return <g key={r}>{Array.from({ length: n }, (_, k) => <circle key={k} cx={10 + k * 4} cy={4 + r * 4 + Math.floor(r / 4) * 0.8} r={1.1} fill="var(--accent)" />)}
+                <text x={60} y={5.1 + r * 4 + Math.floor(r / 4) * 0.8} fontSize={3} fill="var(--text-muted)">{n} → {n % 2 ? "●" : "● ●"}</text></g>;
+            })}</svg>);
+          const fig = (
+            <svg viewBox="0 0 100 40" className="mini-board" aria-hidden>{[1, 2, 1, 2].map((v, r) => (
+              <g key={r}>{v === 1 ? <circle cx={50} cy={6 + r * 9} r={2.4} fill="var(--accent)" /> : <><circle cx={44} cy={6 + r * 9} r={2.4} fill="var(--accent)" /><circle cx={56} cy={6 + r * 9} r={2.4} fill="var(--accent)" /></>}</g>))}</svg>);
+          const row = (n: number, y: number) => Array.from({ length: n }, (_, i) => ({ x: 50 + (i - (n - 1) / 2) * (88 / 8), y }));
+          const shield = [...row(8, 14), ...row(4, 38), ...row(2, 62), ...row(1, 86)];
+          const grp = (i: number) => (i < 4 ? 1 : i < 8 ? 0 : i < 12 ? 2 : i < 14 ? 3 : 4);
+          const lab = ["IV", "III", "II", "I", "VIII", "VII", "VI", "V", "XII", "XI", "X", "IX", "B", "A", "⚖"];
+          // Mothers I–IV sit on the right, Daughters V–VIII on the left (right-to-left, as the shield is drawn).
+          const order = [4, 5, 6, 7, 0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14];
+          const figs = [undefined, dots, fig,
+            <MiniBoard key="s" slots={shield} aspect={0.62} cells={order.map((o) => ({ b: grp(o), label: lab[o] }))} bottom={({ ka: "დედები · ქალიშვილები · შვილიშვილები · მოწმეები · მსაჯული", en: "Mothers · Daughters · Nieces · Witnesses · Judge", ru: "Матери · Дочери · Племянницы · Свидетели · Судья" } as Record<string, string>)[lang]} />];
+          return <StepCards steps={steps.map(([t, d], i) => ({ title: t[lang], text: d[lang], figure: figs[i] }))} />;
+        })()}
       </section>
 
       <form className="card stack" onSubmit={cast} noValidate>
