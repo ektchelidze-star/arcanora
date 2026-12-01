@@ -1,5 +1,6 @@
 "use client";
 import { MiniBoard, StepCards } from "@/components/diagrams/tarot/StepGuide";
+import { PhotoRecognize } from "@/components/PhotoRecognize";
 import { useMemo, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/lib/i18n";
@@ -108,6 +109,7 @@ function Reading({ lang }: { lang: Lang }) {
           <textarea id="ln" className="input textarea tabular" rows={Lay.size > 9 ? 3 : 1} value={text} onChange={(e) => { setText(e.target.value); setSel(null); }} />
           <span className="hint">{T.have[lang]}: {nums.length} / {T.need[lang]} {Lay.size}{dup ? ` — ${T.dup[lang]}` : ""}</span>
         </div>
+        <PhotoRecognize fields={{ kind: "lenormand", layout }} onResult={(cards) => setText(cards.map((c) => c.cardId ?? "?").join(" "))} />
         <p className="caption" style={{ margin: 0 }}>{T.pickHelp[lang]}</p>
         <div className="len-picker">
           {LENORMAND.map((c) => <button key={c.n} type="button" disabled={nums.includes(c.n)} onClick={() => add(c.n)} aria-label={`${c.n} ${c.name[lang]}`}><Image src={c.image.replace("/lenormand/", "/lenormand/thumb/")} alt="" width={160} height={236} sizes="72px" /><span><b>{c.n}</b> {c.name[lang]}</span></button>)}

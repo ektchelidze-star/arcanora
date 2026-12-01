@@ -8,6 +8,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { SpreadBoard, SpreadPreview, positionLabel, type BoardEntry } from "@/components/diagrams/tarot/SpreadBoard";
 import { CardPicker } from "@/components/diagrams/tarot/CardPicker";
 import { SpreadGuide } from "@/components/diagrams/tarot/SpreadGuide";
+import { PhotoRecognize } from "@/components/PhotoRecognize";
 import { wirthSynthesis } from "@/lib/engines/tarot/wirth";
 import { TreeOfLifeFigure } from "@/components/diagrams/tree/TreeOfLife";
 import { postJson } from "@/lib/client";
@@ -158,6 +159,8 @@ export default function TarotPage() {
           </div>
           {filled.length > 0 && <button className="btn btn--ghost btn--sm" onClick={() => setEntries(keys.map(() => null))}>{t("restart")}</button>}
         </div>
+        <PhotoRecognize fields={{ kind: "tarot", spread: spreadId, deck }} onResult={(cards) =>
+          setEntries(keys.map((_, i) => { const c = cards.find((x) => x.position === i + 1); return c?.cardId ? { cardId: c.cardId, reversed: Boolean(c.reversed) } : null; }))} />
         <div className="card" style={{ background: "var(--bg-sunken)" }}>
           <SpreadBoard def={def} keys={keys} entries={entries} deck={deck} selected={slot} onSlot={setSlot}
             significator={def.significator ? significator : null} startMonth={startMonth} />
