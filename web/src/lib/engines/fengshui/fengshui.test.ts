@@ -42,3 +42,27 @@ describe("Li Chun and the eight directions", () => {
   });
 });
 const wrap = (n: number) => ((((n - 1) % 9) + 9) % 9) + 1;
+
+import { mountainOf, natalChart, yangFor } from "./fengshui";
+describe("natal Flying Star chart (Skinner ch. 9)", () => {
+  it("24 mountains: Skinner's example, facing 345° = N1, sitting S1", () => {
+    expect(mountainOf(345)).toEqual({ palace: "N", sub: 1 });
+    expect(mountainOf(0)).toEqual({ palace: "N", sub: 2 });
+    expect(mountainOf(165)).toEqual({ palace: "S", sub: 1 });
+    expect(mountainOf(200)).toEqual({ palace: "S", sub: 3 });
+  });
+  it("polarity rule: odd → yang,yin,yin; even → yin,yang,yang; 5 takes the period's parity", () => {
+    expect([1, 2, 3].map((s) => yangFor(3, s as 1, 7))).toEqual([true, false, false]);
+    expect([1, 2, 3].map((s) => yangFor(6, s as 1, 7))).toEqual([false, true, true]); // Skinner: 6 in W2 flies yang
+    expect(yangFor(5, 1, 7)).toBe(true); expect(yangFor(5, 1, 8)).toBe(false);
+  });
+  it("Skinner's cottage (1989 = Period 7, facing 345°): period chart and centre stars", () => {
+    const c = natalChart(7, 345);
+    expect(c.base).toMatchObject({ C: 7, NW: 8, W: 9, NE: 1, S: 2, N: 3, SW: 4, E: 5, SE: 6 });
+    expect(c.mountain.C).toBe(2); expect(c.water.C).toBe(3);
+  });
+  it("Period 8, sitting N2 / facing S2: both 8s meet in the facing palace (double facing)", () => {
+    const c = natalChart(8, 180);
+    expect(c.mountain.S).toBe(8); expect(c.water.S).toBe(8);
+  });
+});

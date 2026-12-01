@@ -605,3 +605,13 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .acad-level li{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;font-size:.92rem}
 .acad-level li.acad-done span{text-decoration:line-through;color:var(--text-muted)}
 .acad-level li a{white-space:nowrap;font-size:.85rem}
+.fs-natal{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:360px}
+.fs-natal>div{position:relative;aspect-ratio:1;border:1px solid var(--border);border-radius:8px;display:grid;place-items:center;background:var(--surface)}
+.fs-natal>div.fs-facing{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.fs-natal>div.fs-sitting{border-style:dashed}
+.fs-natal b{font-size:1.5rem;color:var(--text-muted);font-family:var(--font-display)}
+.fs-natal .fs-m,.fs-natal .fs-w{position:absolute;top:6px;font-weight:700;font-size:1.05rem}
+.fs-natal .fs-m{left:9px}.fs-natal .fs-w{right:9px}
+.fs-natal [data-hot]{color:var(--accent)}
+.fs-natal small{position:absolute;bottom:4px;font-size:.7rem;color:var(--text-muted)}
+.fs-hot-key{color:var(--accent);font-weight:700}

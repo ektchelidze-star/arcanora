@@ -70,3 +70,38 @@ export function solarMonths(solarYearN: number): Date[] {
   return out;
 }
 export const periodOf = (solarYearN: number) => wrap9(Math.floor((solarYearN - 1864) / 20) + 1);
+
+/**
+ * Natal (construction) Flying Star chart — Skinner, Flying Star Feng Shui ch. 9, "Full Method":
+ *  1. the Period Star flies forward from the centre;
+ *  2. the numbers in the Sitting and Facing palaces become the Mountain and Water stars in the centre;
+ *  3. polarity: an odd star flies (yang, yin, yin) and an even star (yin, yang, yang) for sub-sectors 1, 2, 3;
+ *     a 5 takes the parity of the Period Star instead;
+ *  4. each flies from the centre along the same path, forward (yang) or backward (yin).
+ * Sub-sectors: 24 Mountains of 15°, N2 centred on 0° (N1 337.5–352.5°, N2 352.5–7.5°, N3 7.5–22.5° …).
+ */
+const DIRS8: Dir[] = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
+export function mountainOf(deg: number): { palace: Dir; sub: 1 | 2 | 3 } {
+  const d = ((deg % 360) + 360) % 360;
+  const palace = DIRS8[Math.floor(((d + 22.5) % 360) / 45)];
+  const sub = (Math.floor((((d + 22.5) % 360) % 45) / 15) + 1) as 1 | 2 | 3;
+  return { palace, sub };
+}
+const OPP: Record<Dir, Dir> = { N: "S", NE: "SW", E: "W", SE: "NW", S: "N", SW: "NE", W: "E", NW: "SE" };
+const flyDir = (centre: number, forward: boolean): Record<Palace, number> =>
+  Object.fromEntries(FLIGHT.map((p, i) => [p, wrap9(forward ? centre + i : centre - i)])) as Record<Palace, number>;
+/** true = yang (forward) for a star in sub-sector `sub`, per Skinner's rule. */
+export function yangFor(star: number, sub: 1 | 2 | 3, period: number): boolean {
+  const base = star === 5 ? period : star;
+  const pattern = base % 2 === 1 ? [true, false, false] : [false, true, true];
+  return pattern[sub - 1];
+}
+export interface NatalChart { period: number; facing: { palace: Dir; sub: 1 | 2 | 3 }; sitting: { palace: Dir; sub: 1 | 2 | 3 }; base: Record<Palace, number>; mountain: Record<Palace, number>; water: Record<Palace, number>; mountainYang: boolean; waterYang: boolean }
+export function natalChart(period: number, facingDeg: number): NatalChart {
+  const facing = mountainOf(facingDeg);
+  const sitting = { palace: OPP[facing.palace], sub: facing.sub };
+  const base = fly(period);
+  const m = base[sitting.palace], w = base[facing.palace];
+  const mountainYang = yangFor(m, sitting.sub, period), waterYang = yangFor(w, facing.sub, period);
+  return { period, facing, sitting, base, mountain: flyDir(m, mountainYang), water: flyDir(w, waterYang), mountainYang, waterYang };
+}
