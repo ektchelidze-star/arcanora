@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/lib/i18n";
@@ -52,12 +53,12 @@ const T = {
   open: L("ღიაა", "Open", "Открыто"),
 };
 
-const ROOMS: { t: T3; open?: boolean }[] = [
+const ROOMS: { t: T3; open?: boolean; href?: string }[] = [
   { t: L("საკურთხეველი (ეს გვერდი)", "Sanctuary (this page)", "Святилище (эта страница)"), open: true },
   { t: L("პლანეტარული მაგია: საათები", "Planetary Magic: hours", "Планетарная магия: часы"), open: true },
   { t: L("მთვარის მაგია: სადგომები", "Lunar Magic: mansions", "Лунная магия: стоянки"), open: true },
   { t: L("კამეა", "Kamea", "Камеа"), open: true },
-  { t: L("რიტუალების არქივი", "Ritual Archive", "Архив ритуалов") },
+  { t: L("რიტუალების არქივი", "Ritual Archive", "Архив ритуалов"), open: true, href: "/magia/archive" },
   { t: L("გრიმუარების ბიბლიოთეკა", "Grimoire Library", "Библиотека гримуаров") },
   { t: L("მკვლევარი", "Explorer", "Исследователь") },
   { t: L("მართული პრაქტიკა", "Guided Practice", "Практика с проводником") },
@@ -155,7 +156,7 @@ export default function MagiaPage() {
       <section style={{ marginTop: "1.5rem" }}>
         <h2>{T.rooms[lang]}</h2>
         <ul className="mg-rooms">
-          {ROOMS.map((r, i) => <li key={i} className="card"><strong>{r.t[lang]}</strong><span className="caption">{r.open ? T.open[lang] : T.soon[lang]}</span></li>)}
+          {ROOMS.map((r, i) => <li key={i} className="card"><strong>{r.href ? <Link href={r.href}>{r.t[lang]} →</Link> : r.t[lang]}</strong><span className="caption">{r.open ? T.open[lang] : T.soon[lang]}</span></li>)}
         </ul>
       </section>
     </main>
