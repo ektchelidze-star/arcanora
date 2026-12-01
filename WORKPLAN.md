@@ -305,3 +305,14 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   4. Voice pass ("შენ") across the site.
   5. Home page texts from site-texts.md.
   6. Domain arcanora.com.
+- ✅ 2026-12-01 late:
+  - Astrology explanations: life path, name number with how to read each layer, hour lord, and the 8 lab modules.
+  - Runes: illustrated steps and photo recognition.
+  - Geomancy: illustrated steps with the shield diagram.
+- ⏳ Next:
+  1. 05:00 — astrology texts.
+  2. Dreams journal.
+  3. Dictionary translation.
+  4. Voice pass.
+  5. Home page texts.
+  6. Domain.
