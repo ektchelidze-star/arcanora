@@ -329,5 +329,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - [ ] Archive: Sworn Book of Honorius, Book of Oberon, Grimoire du Pape Honorius; reproduce figures (Key fig. 55–58, 81–84) from the facsimile
 - [x] Correspondence Atlas /magia/atlas (Agrippa I.23–29)
 - [x] Sacred Calendar /magia/calendar (Key of Solomon I.2; harmful uses omitted)
-- [ ] Talisman Atelier, Sigil Studio (kamea sigil lines), Personal Grimoire (private)
+- [x] Personal Grimoire /magia/grimoire (private, additive table grimoire_entries)
+- [x] "Magia" in the top menu + its own group in the ☰ codex
+- [ ] Talisman Atelier, Sigil Studio (need Agrippa Book II)
 - [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text

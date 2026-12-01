@@ -41,6 +41,11 @@ const SCHEMA = [
     id TEXT PRIMARY KEY, user_id TEXT NOT NULL, dream_date TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL,
     symbols TEXT NOT NULL, emotions TEXT NOT NULL, recurring INTEGER NOT NULL, reading TEXT, created_at TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS idx_dreams_user ON dreams(user_id)`,
+  // MAGIA — Personal Grimoire (2026-12-01): private study and practice notes, owner-only.
+  `CREATE TABLE IF NOT EXISTS grimoire_entries (
+    id TEXT PRIMARY KEY, user_id TEXT NOT NULL, entry_date TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL,
+    source_ref TEXT NOT NULL, ritual_id TEXT, sky TEXT NOT NULL, created_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_grimoire_user ON grimoire_entries(user_id)`,
   `CREATE TABLE IF NOT EXISTS admin_log (
     id TEXT PRIMARY KEY, at TEXT NOT NULL, admin_email TEXT NOT NULL, action TEXT NOT NULL, target TEXT)`,
   `CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)`,

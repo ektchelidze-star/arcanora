@@ -65,7 +65,7 @@ export default function CalendarPage() {
   useEffect(() => { const n = new Date(); setStart(new Date(n.getFullYear(), n.getMonth(), n.getDate())); }, []);
   const days = useMemo(() => (start ? calendar(start, 30) : []), [start]);
   return (
-    <main className="container" style={{ paddingBlock: "2rem" }}>
+    <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-4)" }}>
       <p><Link href="/magia">{T.back[lang]}</Link></p>
       <h1>{T.title[lang]}</h1>
       <p className="lead">{T.lead[lang]}</p>
@@ -87,6 +87,6 @@ export default function CalendarPage() {
           );
         })}
       </ol>
-    </main>
+    </div>
   );
 }

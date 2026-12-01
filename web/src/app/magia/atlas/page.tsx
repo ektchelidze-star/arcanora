@@ -36,13 +36,13 @@ export default function AtlasPage() {
   const k = KAMEAS.find((x) => x.planet === sel)!;
   const day = DAY_RULER.indexOf(sel);
   return (
-    <main className="container" style={{ paddingBlock: "2rem" }}>
+    <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-4)" }}>
       <p><Link href="/magia">{T.back[lang]}</Link></p>
       <h1>{T.title[lang]}</h1>
       <p className="lead">{T.lead[lang]}</p>
       <div role="tablist" style={{ display: "flex", gap: ".5rem", flexWrap: "wrap", margin: "1rem 0" }}>
         {CORRESPONDENCES.map((x) => (
-          <button key={x.planet} role="tab" type="button" className="btn" aria-selected={sel === x.planet} onClick={() => setSel(x.planet)}
+          <button key={x.planet} role="tab" type="button" className="btn btn--secondary btn--sm" aria-selected={sel === x.planet} onClick={() => setSel(x.planet)}
             style={sel === x.planet ? { outline: "2px solid var(--accent)" } : undefined}>{PL[x.planet].g} {PL[x.planet].t[lang]}</button>
         ))}
       </div>
@@ -55,6 +55,6 @@ export default function AtlasPage() {
         <p className="caption">{T.src[lang]}: {AGRIPPA_SOURCE}, {c.chapter}, {T.p[lang]} {c.pages}</p>
       </section>
       <p className="caption" style={{ marginTop: "1rem" }}>{T.names[lang]}</p>
-    </main>
+    </div>
   );
 }

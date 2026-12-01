@@ -36,14 +36,14 @@ export default function ArchivePage() {
   const list = RITUALS.filter((r) => cls === "all" || r.cls === cls);
   const classes = [...new Set(RITUALS.map((r) => r.cls))].sort();
   return (
-    <main className="container" style={{ paddingBlock: "2rem" }}>
+    <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-4)" }}>
       <p><Link href="/magia">{T.back[lang]}</Link></p>
       <h1>{T.title[lang]}</h1>
       <p className="lead">{T.lead[lang]}</p>
       <p className="caption">{T.classHelp[lang]}</p>
       <div style={{ display: "flex", gap: ".5rem", flexWrap: "wrap", margin: "1rem 0" }}>
         {(["all", ...classes] as const).map((c) => (
-          <button key={c} type="button" className="btn" aria-pressed={cls === c} onClick={() => setCls(c)}
+          <button key={c} type="button" className="btn btn--secondary btn--sm" aria-pressed={cls === c} onClick={() => setCls(c)}
             style={cls === c ? { outline: "2px solid var(--accent)" } : undefined}>{c === "all" ? T.all[lang] : `${T.cls[lang]} ${c}`}</button>
         ))}
       </div>
@@ -69,6 +69,6 @@ export default function ArchivePage() {
         ))}
       </div>
       <p className="caption" style={{ marginTop: "1.5rem" }}>{T.growing[lang]}</p>
-    </main>
+    </div>
   );
 }

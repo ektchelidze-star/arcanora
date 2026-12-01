@@ -73,7 +73,7 @@ const ROOMS: { t: T3; open?: boolean; href?: string }[] = [
   { t: L("საკრალური კალენდარი", "Sacred Calendar", "Священный календарь"), open: true, href: "/magia/calendar" },
   { t: L("ელექციური დრო", "Electional timing", "Элективное время") },
   { t: L("საკურთხევლის არქიტექტორი", "Altar Architect", "Архитектор алтаря") },
-  { t: L("პირადი გრიმუარი", "Personal Grimoire", "Личный гримуар") },
+  { t: L("პირადი გრიმუარი", "Personal Grimoire", "Личный гримуар"), open: true, href: "/magia/grimoire" },
   { t: L("აკადემია", "Academy", "Академия") },
 ];
 
@@ -96,7 +96,7 @@ export default function MagiaPage() {
   const locate = () => navigator.geolocation?.getCurrentPosition((p) => { setLat(+p.coords.latitude.toFixed(4)); setLon(+p.coords.longitude.toFixed(4)); });
 
   return (
-    <main className="container" style={{ paddingBlock: "2rem" }}>
+    <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-4)" }}>
       <h1>{T.title[lang]}</h1>
       <p className="lead">{T.lead[lang]}</p>
       <p className="caption">{T.classes[lang]}</p>
@@ -107,7 +107,7 @@ export default function MagiaPage() {
         <div style={{ display: "flex", flexWrap: "wrap", gap: ".75rem", alignItems: "end", margin: "1rem 0" }}>
           <label>{T.lat[lang]}<input className="input" type="number" step="0.0001" value={lat} onChange={(e) => setLat(Math.max(-89, Math.min(89, +e.target.value)))} /></label>
           <label>{T.lon[lang]}<input className="input" type="number" step="0.0001" value={lon} onChange={(e) => setLon(Math.max(-180, Math.min(180, +e.target.value)))} /></label>
-          <button className="btn" type="button" onClick={locate}>{T.here[lang]}</button>
+          <button className="btn btn--secondary btn--sm" type="button" onClick={locate}>{T.here[lang]}</button>
         </div>
         {now && !day && <p>{T.polar[lang]}</p>}
         {day && <>
@@ -159,6 +159,6 @@ export default function MagiaPage() {
           {ROOMS.map((r, i) => <li key={i} className="card"><strong>{r.href ? <Link href={r.href}>{r.t[lang]} →</Link> : r.t[lang]}</strong><span className="caption">{r.open ? T.open[lang] : T.soon[lang]}</span></li>)}
         </ul>
       </section>
-    </main>
+    </div>
   );
 }

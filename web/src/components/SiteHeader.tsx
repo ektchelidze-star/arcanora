@@ -36,7 +36,8 @@ const GROUPS = [
   { title: "nav_astrology", items: [{ href: "/astrology-lab", key: "nav_lab_overview", glyph: "✧" }, ...LAB] },
   { title: "nav_group_numbers", items: [{ href: "/numerology", key: "nav_numerology", glyph: "ა" }, { href: "/destiny-matrix", key: "nav_matrix", glyph: "✶" }, { href: "/personal-cycles", key: "nav_cycles", glyph: "◷" }, { href: "/compatibility", key: "nav_compat", glyph: "⚭" }] },
   { title: "nav_group_divination", items: [{ href: "/tarot", key: "nav_tarot", glyph: "☥" }, { href: "/geomancy", key: "nav_geomancy", glyph: "⁘" }, { href: "/runes", key: "nav_runes", glyph: "ᚱ" }, { href: "/lenormand", key: "nav_lenormand", glyph: "♣" }, { href: "/coffee", key: "nav_coffee", glyph: "◎" }] },
-  { title: "nav_group_philosophy", items: [{ href: "/kabbalah", key: "nav_kabbalah", glyph: "⟡" }, { href: "/gematria", key: "nav_gematria", glyph: "א" }, { href: "/magia", key: "nav_magia", glyph: "☿" }] },
+  { title: "nav_group_philosophy", items: [{ href: "/kabbalah", key: "nav_kabbalah", glyph: "⟡" }, { href: "/gematria", key: "nav_gematria", glyph: "א" } ] },
+  { title: "nav_magia_short", items: [{ href: "/magia", key: "nav_magia", glyph: "☿" }, { href: "/magia/archive", key: "nav_magia_archive", glyph: "❧" }, { href: "/magia/atlas", key: "nav_magia_atlas", glyph: "✦" }, { href: "/magia/calendar", key: "nav_magia_calendar", glyph: "☽" }, { href: "/magia/grimoire", key: "nav_magia_grimoire", glyph: "✎" }] },
   { title: "nav_group_knowledge", items: [{ href: "/library", key: "nav_library", glyph: "❦" }, { href: "/calculators", key: "nav_calculators", glyph: "∑" }, { href: "/privacy", key: "nav_privacy", glyph: "§" }] },
 ] as const;
 
@@ -150,6 +151,7 @@ export function SiteHeader() {
             <Link key={n.href} href={n.href} className="hdr-link" aria-current={path?.startsWith(n.href) ? "page" : undefined}>{t(n.key)}</Link>
           ))}
           <LabMenu items={DIV} label="nav_group_divination" extra="" />
+          <Link href="/magia" className="hdr-link" aria-current={path?.startsWith("/magia") ? "page" : undefined}>{t("nav_magia_short")}</Link>
         </nav>
         <div className="hdr__right">
           <LangMenu />
