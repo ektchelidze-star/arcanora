@@ -92,14 +92,23 @@ export default function ElectionsPage() {
     try { setRes(await postJson("/api/elections", { activity, from, days: span, timeZone: tz, bodyPart: medical ? part : undefined })); }
     catch (e) { setError(e); } finally { setBusy(false); }
   }
-  const fmtDay = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString(lang === "ka" ? "ka-GE" : lang, { weekday: "short", day: "numeric", month: "long" });
-  const fmtH = (t: number) => new Date(t).toLocaleTimeString(lang === "ka" ? "ka-GE" : lang, { hour: "2-digit", minute: "2-digit", timeZone: tz });
+  // Own Georgian names: browsers often lack the ka-GE locale data.
+  const KA_M = ["იანვარი", "თებერვალი", "მარტი", "აპრილი", "მაისი", "ივნისი", "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"];
+  const KA_W = ["კვირა", "ორშაბათი", "სამშაბათი", "ოთხშაბათი", "ხუთშაბათი", "პარასკევი", "შაბათი"];
+  const fmtDay = (iso: string) => {
+    const d = new Date(iso + "T12:00:00");
+    return lang === "ka" ? `${KA_W[d.getDay()]}, ${d.getDate()} ${KA_M[d.getMonth()]}` : d.toLocaleDateString(lang, { weekday: "short", day: "numeric", month: "long" });
+  };
+  const fmtH = (t: number, end = false) => {
+    const s = new Date(t).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: tz });
+    return end && s === "00:00" ? "24:00" : s;
+  };
   const best = res ? [...res.days].filter((d) => d.rating === "good").sort((a, b) => b.weight - a.weight).slice(0, 5).sort((a, b) => a.date.localeCompare(b.date)) : [];
 
   const Day = ({ d }: { d: DayResult }) => (
     <li className="el-day" data-r={d.rating}>
       <div className="el-day__head"><b>{fmtDay(d.date)}</b><span className="el-chip">{T[d.rating][lang]}</span></div>
-      {d.window && d.rating !== "poor" && <p className="caption" style={{ margin: 0 }}>{T.hours[lang]}: {fmtH(d.window[0])}–{fmtH(d.window[1])}</p>}
+      {d.window && d.rating !== "poor" && <p className="caption" style={{ margin: 0 }}>{T.hours[lang]}: {fmtH(d.window[0])}–{fmtH(d.window[1], true)}</p>}
       <p className="caption" style={{ margin: 0 }}>{T.moonIn[lang]} {SIGN_NAME[SIGN_IDS[d.best.moonSign]][lang]}
         {d.best.next && <> · {T.next[lang]}: {ASPECT_NAME[d.best.next.aspect][lang]} — {BODY_NAME[d.best.next.planet.toLowerCase()]?.[lang] ?? d.best.next.planet}</>}</p>
       <ul className="el-factors">{d.best.factors.filter((f) => (res!.weights[f] ?? 0) !== 0).map((f) => (
