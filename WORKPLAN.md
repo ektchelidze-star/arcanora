@@ -237,3 +237,8 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Hair rules are folk (marked as such).
   - Medical disclaimer shown.
   - Next: Vedic muhurta variant; caching of the 60-day API.
+- ✅ 2026-12-01: Best days + optional personal chart:
+  - factors: chandrashtama (8th sign from natal Moon), 6th/12th from the Moon, 6th/8th/12th from the Ascendant (needs time and place), Moon to natal Sun/Moon (soft/hard), Moon over natal Mars/Saturn;
+  - verified on the live API;
+  - historical time zones come from the IANA database (Tbilisi 1990 = UTC+5 in summer).
+- ✅ 2026-12-01: Kabbalah: 22 letters (Sefer Yetzirah, Saadia recension, ch. VII–VIII) with the Golden Dawn path shown separately.
