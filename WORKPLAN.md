@@ -281,3 +281,14 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   1. Feng Shui layout consultation (AI photos; reuse the coffee upload pattern).
   2. StepCards for Lenormand, runes and geomancy.
   3. Dreams journal.
+- ✅ 2026-12-01:
+  - Feng Shui photo consultation (`role fengshui` + `knowledge/feng-shui-protocol.md`, /api/fengshui/consult).
+  - Card picker: tap, then "Choose".
+  - Lenormand illustrated steps.
+  - Photo recognition of spreads (/api/recognize; tarot + Lenormand). Tested: 3 Lenormand cards read correctly with high confidence.
+  - Known gap: Lenormand recognition leaves "?" for unclear cards, and the number parser skips them, so positions shift. The person must check.
+- ⏳ Next:
+  1. StepCards and photo recognition for runes and geomancy.
+  2. Dreams journal.
+  3. Georgian translation of the dictionary.
+  4. Voice pass ("შენ").
