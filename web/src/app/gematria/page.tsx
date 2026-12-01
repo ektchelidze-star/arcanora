@@ -8,10 +8,10 @@ import { gematria, HEBREW_LETTERS, LETTER_NAME, letterValue, METHODS, type Gemat
 type T3 = Record<Lang, string>;
 const L = (ka: string, en: string, ru: string): T3 => ({ ka, en, ru });
 const MNAME: Record<GematriaMethod, { name: string; t: T3 }> = {
-  hechrechi: { name: "Mispar Hechrechi", t: L("სტანდარტული მნიშვნელობა: א=1 … ת=400; ბოლო ფორმები ძირითადი ასოს ტოლია.", "Standard value: א=1 … ת=400; final forms equal their base letter.", "Стандартное значение: א=1 … ת=400; конечные формы равны основной букве.") },
-  gadol: { name: "Mispar Gadol", t: L("დიდი მნიშვნელობა: ბოლო ფორმები ך ם ן ף ץ = 500–900.", "Large value: final forms ך ם ן ף ץ = 500–900.", "Большое значение: конечные формы ך ם ן ף ץ = 500–900.") },
+  hechrechi: { name: "Mispar Hechrechi", t: L("სტანდარტული მნიშვნელობა: ⁨א⁩=1 … ⁨ת⁩=400; ბოლო ფორმები ძირითადი ასოს ტოლია.", "Standard value: ⁨א⁩=1 … ⁨ת⁩=400; final forms equal their base letter.", "Стандартное значение: ⁨א⁩=1 … ⁨ת⁩=400; конечные формы равны основной букве.") },
+  gadol: { name: "Mispar Gadol", t: L("დიდი მნიშვნელობა: ბოლო ფორმები ⁨ך ם ן ף ץ⁩ = 500–900.", "Large value: final forms ⁨ך ם ן ף ץ⁩ = 500–900.", "Большое значение: конечные формы ⁨ך ם ן ף ץ⁩ = 500–900.") },
   siduri: { name: "Mispar Siduri", t: L("რიგითი მნიშვნელობა: ასოს ადგილი ანბანში, 1–22 (ბოლო ფორმები — ძირითადი ასოს ადგილი).", "Ordinal value: the letter's place in the alphabet, 1–22 (final forms take their base letter's place).", "Порядковое значение: место буквы в алфавите, 1–22 (конечные формы — место основной буквы).") },
-  katan: { name: "Mispar Katan", t: L("მცირე მნიშვნელობა: სტანდარტული რიცხვი ნულების გარეშე (י=1, ק=1).", "Small value: the standard number without its zeros (י=1, ק=1).", "Малое значение: стандартное число без нулей (י=1, ק=1).") },
+  katan: { name: "Mispar Katan", t: L("მცირე მნიშვნელობა: სტანდარტული რიცხვი ნულების გარეშე (⁨י⁩=1, ⁨ק⁩=1).", "Small value: the standard number without its zeros (⁨י⁩=1, ⁨ק⁩=1).", "Малое значение: стандартное число без нулей (⁨י⁩=1, ⁨ק⁩=1).") },
 };
 const T = {
   title: L("გემატრია", "Gematria", "Гематрия"),
