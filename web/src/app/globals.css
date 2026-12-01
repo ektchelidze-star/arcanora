@@ -559,3 +559,7 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .mg-atlas>div{display:grid;grid-template-columns:minmax(110px,180px) 1fr;gap:.75rem;padding-bottom:.6rem;border-bottom:1px solid color-mix(in srgb,var(--accent) 18%,transparent)}
 .mg-atlas dt{font-weight:600}.mg-atlas dd{margin:0}
 @media (max-width:560px){.mg-atlas>div{grid-template-columns:1fr;gap:.2rem}}
+.mg-cal{list-style:none;padding:0;display:grid;gap:.75rem;margin-top:1rem}
+.mg-cal li p{margin:.3rem 0}
+.mg-cal-head{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.mg-cal-ev{color:var(--accent);font-weight:600}
