@@ -325,6 +325,8 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - [x] Source registry: research/magia/SOURCES.md (A–E classes, what is available as text)
 - [x] Engines: planetary hours, 7 kameas (verified by tests), 28 Arabic mansions (separate from nakshatras)
 - [x] /magia Sanctuary: hours for today, the Moon's mansion, kameas, list of environments ("ეს კარი მალე გაიღება")
-- [ ] Ritual Archive: rituals from PGM, Sepher ha-Razim, Sword of Moses, Arbatel, Key of Solomon — with page and class
-- [ ] Correspondence Atlas, Sacred Calendar, Talisman Atelier, Sigil Studio (kamea sigil lines), Personal Grimoire (private)
+- [x] Ritual Archive /magia/archive: 18 entries (Key of Solomon II.4–6, 9–12; PGM ×3; Sepher ha-Razim ×3; Sword of Moses ×3; Arbatel 21; Heptameron), harmful ones archival only
+- [ ] Archive: Sworn Book of Honorius, Book of Oberon, Grimoire du Pape Honorius; reproduce figures (Key fig. 55–58, 81–84) from the facsimile
+- [x] Correspondence Atlas /magia/atlas (Agrippa I.23–29)
+- [ ] Sacred Calendar, Talisman Atelier, Sigil Studio (kamea sigil lines), Personal Grimoire (private)
 - [ ] Missing from the owner: Agrippa Book II, Picatrix (Greer/Warnock or Attrell/Porreca), Abramelin as text
