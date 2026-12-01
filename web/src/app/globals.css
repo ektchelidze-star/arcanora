@@ -615,3 +615,10 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .fs-natal [data-hot]{color:var(--accent)}
 .fs-natal small{position:absolute;bottom:4px;font-size:.7rem;color:var(--text-muted)}
 .fs-hot-key{color:var(--accent);font-weight:700}
+.fs-plan{position:relative;max-width:560px;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.fs-plan img{display:block;width:100%;height:auto;background:white}
+.fs-plan__grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)}
+.fs-plan__grid>div{border:1px dashed color-mix(in srgb,var(--accent) 70%,transparent);display:grid;place-items:center;align-content:center;gap:2px;background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.fs-plan__grid>div.fs-facing{background:color-mix(in srgb,var(--accent) 16%,transparent)}
+.fs-plan__grid span{background:color-mix(in srgb,var(--surface) 85%,transparent);padding:1px 6px;border-radius:6px;font-size:.9rem;color:var(--text)}
+.fs-plan__grid small{background:color-mix(in srgb,var(--surface) 85%,transparent);padding:0 5px;border-radius:5px;font-size:.7rem;color:var(--text-muted)}

@@ -23,6 +23,45 @@ const T = {
   rule: L("წესები: სკინერი, Flying Star Feng Shui, თ. 9 („სრული მეთოდი“): კენტი ვარსკვლავი 1-ელ ქვესექტორში წინ მიფრინავს, 2-ე და მე-3-ში უკან; ლუწი — პირიქით; 5 პერიოდის ლუწ-კენტობას იღებს. ქვესექტორები — 24 მთა, თითო 15°.", "Rules: Skinner, Flying Star Feng Shui, ch. 9 (“Full Method”): an odd star flies forward in sub-sector 1 and backward in 2 and 3; an even star the reverse; a 5 takes the period's parity. Sub-sectors are the 24 Mountains, 15° each.", "Правила: Скиннер, Flying Star Feng Shui, гл. 9 («полный метод»): нечётная звезда в 1-м подсекторе летит вперёд, во 2-м и 3-м — назад; чётная — наоборот; 5 берёт чётность периода. Подсекторы — 24 Горы по 15°."),
 };
 
+const DIRS8: Dir[] = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"];
+const P = {
+  title: L("ბინის გეგმა ბა-გუით", "Floor plan with the bagua", "План квартиры с багуа"),
+  lead: L("ატვირთე ბინის ან სახლის გეგმა (სურათი რჩება მხოლოდ შენს ბრაუზერში და არსად იგზავნება) და მიუთითე, რომელ მხარეს უყურებს გეგმის ზედა კიდე კომპასით. გეგმაზე დაიდება ცხრა სასახლის ბადე იმავე ვარსკვლავებით. ბადე გეგმის მთელ მართკუთხედზეა გაწელილი — რთული ფორმის ბინაში დახატე ძირითადი მართკუთხედი.", "Upload a floor plan of your flat or house (the image stays in your browser and is sent nowhere) and say which compass direction the top edge of the plan faces. The nine-palace grid with the same stars is laid over the plan. The grid spans the whole rectangle of the image — for an irregular plan, crop to the main rectangle.", "Загрузи план квартиры или дома (изображение остаётся только в твоём браузере и никуда не отправляется) и укажи, куда по компасу смотрит верхний край плана. На план ляжет сетка девяти дворцов с теми же звёздами. Сетка растягивается на весь прямоугольник изображения — для сложной формы обрежь основной прямоугольник."),
+  file: L("გეგმის სურათი", "Plan image", "Изображение плана"), top: L("გეგმის ზედა კიდე უყურებს", "Top edge of the plan faces", "Верхний край плана смотрит на"),
+};
+/** Lo Shu over an uploaded plan: each cell's compass direction follows from the direction the plan's top edge faces. */
+function PlanOverlay({ chart }: { chart: ReturnType<typeof natalChart> }) {
+  const { lang } = useLang();
+  const [url, setUrl] = useState<string | null>(null), [top, setTop] = useState<Dir>("N");
+  const topDeg = DIRS8.indexOf(top) * 45;
+  const cells = [0, 1, 2].flatMap((r) => [0, 1, 2].map((col) => {
+    const dx = col - 1, dy = 1 - r;
+    if (!dx && !dy) return "C" as Palace;
+    const theta = (Math.atan2(dx, dy) * 180) / Math.PI;
+    return DIRS8[Math.round((((topDeg + theta) % 360) + 360) % 360 / 45) % 8] as Palace;
+  }));
+  return (
+    <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)", borderTop: "1px solid var(--border)", paddingTop: "var(--space-4)" }}>
+      <h3 style={{ margin: 0 }}>{P.title[lang]}</h3>
+      <p className="caption" style={{ margin: 0 }}>{P.lead[lang]}</p>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-3)", alignItems: "end" }}>
+        <label className="field"><span className="label">{P.file[lang]}</span>
+          <input type="file" accept="image/*" onChange={(e) => { const f = e.target.files?.[0]; if (f) { if (url) URL.revokeObjectURL(url); setUrl(URL.createObjectURL(f)); } }} /></label>
+        <label className="field" style={{ minWidth: 160 }}><span className="label">{P.top[lang]}</span>
+          <select className="input" value={top} onChange={(e) => setTop(e.target.value as Dir)}>{DIRS8.map((d) => <option key={d} value={d}>{DIR[d][lang]}</option>)}</select></label>
+      </div>
+      {url && <div className="fs-plan">
+        <img src={url} alt="" />
+        <div className="fs-plan__grid">{cells.map((p, i) => (
+          <div key={i} className={p === chart.facing.palace ? "fs-facing" : undefined}>
+            <span><b>{chart.mountain[p]}</b> {chart.base[p]} <b>{chart.water[p]}</b></span>
+            <small>{p === "C" ? "·" : DIR[p as Dir][lang]}</small>
+          </div>))}</div>
+      </div>}
+    </div>
+  );
+}
+
 export function BuildingChart() {
   const { lang } = useLang();
   const [year, setYear] = useState(2005), [deg, setDeg] = useState(180);
@@ -57,6 +96,7 @@ export function BuildingChart() {
           </div>))}</div>
         <p className="caption" style={{ margin: 0 }}><span className="fs-hot-key">9</span> {T.prominent[lang]}</p>
         {notes.map((n, i) => <p key={i} style={{ margin: 0 }}>{n}</p>)}
+        <PlanOverlay chart={c} />
       </>}
       <p className="caption" style={{ margin: 0 }}>{T.rule[lang]}</p>
     </section>
