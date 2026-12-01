@@ -162,7 +162,7 @@ Order (deterministic first; the AI parts wait for the Anthropic key):
 1. ✅ Personal year/month/day: engine and page live on 2026-11-30 (/personal-cycles; no master numbers; stage names marked as a modern convention).
 2. ✅ Chaldean (Cheiro 1926, tested on his own examples) and Pythagorean (Latin + Cyrillic): engine and tabs on /numerology, live 2026-12-01. EN/RU default to Pythagorean. Georgian→Latin is editable.
 3. ✅ Compatibility /compatibility, live 2026-12-01: Cheiro birth-number affinities, equality and parity; no percentages.
-4. Gematria engine (Hechrechi, Gadol, Siduri, Katan) and interactive Tree of Life.
+4. ✅ Gematria /gematria, live 2026-12-01: 4 methods, Hebrew keyboard, compare up to 6 expressions; non-Hebrew text rejected. ⏳ Interactive Tree of Life is next (reuse SEPHIROT in data/correspondences.ts).
 5. Knowledge syntheses from the books.
 6. Dreams form and private journal.
 7. Palmistry atlas and photo upload (AI later).
