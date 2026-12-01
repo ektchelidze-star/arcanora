@@ -1,4 +1,5 @@
 "use client";
+import { MiniBoard, StepCards } from "@/components/diagrams/tarot/StepGuide";
 import { useMemo, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/lib/i18n";
@@ -77,7 +78,24 @@ function Reading({ lang }: { lang: Lang }) {
     <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-5)" }}>
       <section>
         <h2 className="overline" style={{ marginBottom: "var(--space-3)" }}>{T.stepsTitle[lang]}</h2>
-        <ol className="geo-steps">{steps.map((s, i) => <li key={i}><span className="geo-steps__num" aria-hidden>{i + 1}</span><p style={{ margin: 0 }}>{s[lang]}</p></li>)}</ol>
+        {(() => {
+          // Illustrated steps (owner 2026-12-01): slots for the chosen layout, rows coloured, cards numbered.
+          const cols = Lay.cols, rows = Lay.rows + (Lay.extra ? 1 : 0), dx = 100 / cols;
+          const aspect = Math.max(0.42, (rows * dx * 1.55) / 100);
+          const slots = Array.from({ length: Lay.size }, (_, i) => {
+            const main = Lay.rows * Lay.cols, r = i < main ? Math.floor(i / cols) : Lay.rows, c = i < main ? i % cols : (i - main) + (cols - (Lay.extra ?? 0)) / 2;
+            return { x: (c + 0.5) * dx, y: ((r + 0.5) * dx * 1.55) / aspect };
+          });
+          const rowOf = (i: number) => (i < Lay.rows * Lay.cols ? Math.floor(i / cols) : Lay.rows);
+          const mid = Math.floor(Lay.size / 2);
+          const figs = [
+            <MiniBoard key="a" slots={[{ x: 30, y: 50 }, { x: 70, y: 50 }]} aspect={0.42} cells={["down", "down"]} />,
+            <MiniBoard key="b" slots={slots} aspect={aspect} cells={slots.map((_, i) => ({ b: rowOf(i), label: String(i + 1) }))} />,
+            <MiniBoard key="c" slots={slots} aspect={aspect} cells={slots.map((_, i) => (i < 3 ? { b: 1, label: String(i + 1) } : "down"))} />,
+            <MiniBoard key="d" slots={slots} aspect={aspect} cells={slots.map((_, i) => (i === mid ? { b: 4, label: "★" } : Math.abs(rowOf(i) - rowOf(mid)) <= 1 && Math.abs((i % cols) - (mid % cols)) <= 1 ? { b: 0, label: "" } : null))} />,
+          ];
+          return <StepCards steps={steps.map((st, i) => ({ title: `${T.stepsTitle[lang]} · ${i + 1}`, text: st[lang], figure: figs[i] }))} />;
+        })()}
       </section>
 
       <div className="card stack">
