@@ -446,3 +446,5 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .cmp-num { display: grid; gap: 4px; } .cmp-num b { font-family: var(--font-display); font-size: 2.4rem; line-height: 1; color: var(--accent); } .cmp-num span { font-size: var(--fs-small, .9rem); }
 .cmp-notes { grid-column: 1 / -1; margin: 0; padding-left: 1.1rem; display: grid; gap: 4px; }
 @media (max-width: 560px) { .cmp-row { grid-template-columns: 1fr; } }
+.cmp-opts { display: grid; gap: var(--space-4); } .cmp-opt { display: grid; gap: var(--space-2); justify-items: start; }
+.cmp-num { align-content: start; }

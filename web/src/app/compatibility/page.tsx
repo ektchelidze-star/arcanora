@@ -71,15 +71,15 @@ export default function CompatibilityPage() {
       <header className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
         <h1>{T.title[lang]}</h1><p className="lead">{T.lead[lang]}</p>
       </header>
-      <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
-        <span className="label">{T.rel[lang]}</span>
+      <div className="cmp-opts">
+        <div className="cmp-opt"><span className="label">{T.rel[lang]}</span>
         <div className="seg" role="radiogroup" style={{ justifySelf: "start", flexWrap: "wrap" }}>
           {(Object.keys(REL) as (keyof typeof REL)[]).map((r) => <label key={r}><input type="radio" name="rel" checked={rel === r} onChange={() => setRel(r)} />{REL[r].name[lang]}</label>)}
-        </div>
-        <span className="label">{T.method[lang]}</span>
+        </div></div>
+        <div className="cmp-opt"><span className="label">{T.method[lang]}</span>
         <div className="seg" role="radiogroup" style={{ justifySelf: "start" }}>
           {(["georgian", "pythagorean", "chaldean"] as NameMethod[]).map((m) => <label key={m}><input type="radio" name="cm" checked={method === m} onChange={() => setMethod(m)} />{M[m][lang]}</label>)}
-        </div>
+        </div></div>
       </div>
       <div className="cyc-cal">{person("a")}{person("b")}</div>
 
