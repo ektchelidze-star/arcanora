@@ -1,5 +1,6 @@
 import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
+import { streamReading } from "@/lib/ai/stream-reading";
 import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
 import { z } from "zod";
 import { LangSchema, NumerologySchema } from "@/lib/validation";
@@ -36,9 +37,15 @@ export async function POST(req: Request) {
     if (!aiConfigured()) return aiUnavailable();
     if (!(await reserveQuota(user.id))) return quotaResponse();
     reserved = user.id;
+    if (req.headers.get("x-stream") === "1") {
+      const res = streamReading({ userId: user.id, role: "numerology", language: b.language, verifiedData: result, kind: "numerology", title: b.name, input: result });
+      reserved = null; // the stream owns the quota from here
+      return res;
+    }
     const reading = await interpret({ role: "numerology", language: b.language, verifiedData: result });
-    const saved = await safeSave(() => saveReading(user.id, "numerology", b.name, result, reading.text));
-    return NextResponse.json({ result, reading, access: "member", saved });
+    let savedId: string | null = null;
+    const saved = await safeSave(async () => { savedId = await saveReading(user.id, "numerology", b.name, result, reading.text); });
+    return NextResponse.json({ result, reading, access: "member", saved, savedId });
   } catch (e) {
     if (reserved) await releaseQuota(reserved);
     return errorResponse(e);

@@ -2,17 +2,17 @@
 import { useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
+import { AiReadingSection } from "@/components/AiReadingSection";
 import { NumberMeaning } from "@/components/NumberMeaning";
 import { postJson } from "@/lib/client";
 import type { LifePathResult, NameResult } from "@/lib/engines/numerology/georgian";
-import { LoginPrompt } from "@/components/LoginPrompt";
 import { ClassicalNumber } from "@/components/NumberMeaning";
 import { WesternMethods } from "@/components/numerology/WesternMethods";
 
 type Result = { name: NameResult; lifePath: LifePathResult | null };
 
 export default function NumerologyPage() {
-  const { t, lang, user } = useLang();
+  const { t, lang } = useLang();
   const [name, setName] = useState("");
   const [birthDate, setBirthDate] = useState("");
   const [result, setResult] = useState<Result | null>(null);
@@ -88,14 +88,11 @@ export default function NumerologyPage() {
             {result.lifePath && <NumberCard title={t("life_path")} big={String(result.lifePath.lifePath)} path={result.lifePath.reductionPath} n={result.lifePath.lifePath} />}
           </div>
           <p className="caption">{t("num_sources")}</p>
-          {user ? (
-            <div style={{ display: "flex", justifyContent: "center" }}>
-              <button className="btn btn--secondary btn--lg" onClick={() => run(true)} disabled={busy !== null}>{busy === "read" ? t("working") : t("get_ai_reading")}</button>
-            </div>
-          ) : <LoginPrompt />}
+          <AiReadingSection endpoint="/api/numerology" body={{ name, birthDate: birthDate || undefined, language: lang, withReading: true }}
+            title={{ ka: "შენი რიცხვების ერთიანი განმარტება", en: "Your numbers explained as a whole", ru: "Твои числа — единое толкование" }}
+            lead={{ ka: "სახელისა და ცხოვრების გზის რიცხვები ერთ ინდივიდუალურ ანალიზად: რას ნიშნავს თითოეული შენთვის, როგორ ვლინდება ხასიათში და როგორ ერწყმის ერთმანეთს. ანალიზი შენს ანგარიშში შეინახება.", en: "Your name and life-path numbers as one individual analysis: what each means for you, how it shows in character and how they combine. The analysis is saved to your account.", ru: "Числа имени и жизненного пути — в одном индивидуальном анализе: что каждое значит для тебя, как проявляется в характере и как они сочетаются. Анализ сохранится в твоём аккаунте." }} />
         </section>
       )}
-      <ReadingPanel text={reading} error={result ? error : null} loading={busy === "read"} />
       </>}
     </div>
   );

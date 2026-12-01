@@ -2,13 +2,20 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { q } from "./index";
 
-export type ReadingKind = "tarot" | "astrology" | "numerology" | "coffee" | "fengshui";
+export type ReadingKind = "tarot" | "astrology" | "numerology" | "coffee" | "fengshui" | "matrix";
 export interface SavedReading { id: string; kind: ReadingKind; title: string; input_json: string; result_text: string; created_at: string }
 
 /** Saves an AI reading to the client's history. Coffee photos are never stored — only the text. */
-export async function saveReading(userId: string, kind: ReadingKind, title: string, input: unknown, text: string) {
+export async function saveReading(userId: string, kind: ReadingKind, title: string, input: unknown, text: string): Promise<string> {
+  const id = randomUUID();
   await q("INSERT INTO readings (id, user_id, kind, title, input_json, result_text, created_at) VALUES ($1, $2, $3, $4, $5, $6, $7)",
-    [randomUUID(), userId, kind, title || kind, JSON.stringify(input), text, new Date().toISOString()]);
+    [id, userId, kind, title || kind, JSON.stringify(input), text, new Date().toISOString()]);
+  return id;
+}
+
+/** One saved reading, only for its owner. */
+export async function getReading(userId: string, id: string): Promise<SavedReading | null> {
+  return (await q<SavedReading>("SELECT id, kind, title, input_json, result_text, created_at FROM readings WHERE id = $1 AND user_id = $2", [id, userId]))[0] ?? null;
 }
 
 export async function listReadings(userId: string, limit = 50): Promise<SavedReading[]> {

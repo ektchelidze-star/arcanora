@@ -52,8 +52,9 @@ export async function POST(req: Request) {
       ...(kua ? { kua, favourableDirections: directionsOf(kua), kuaSource: "computed by the server (Skinner, Flying Star Feng Shui ch. 12)" } : {}),
     };
     const reading = await interpret({ role: "fengshui", language, question: goal, images, verifiedData });
-    const saved = await safeSave(() => saveReading(user.id, "fengshui", goal?.slice(0, 120) ?? room, { room, direction, kua, photoCount: images.length }, reading.text));
-    return NextResponse.json({ reading, saved });
+    let savedId: string | null = null;
+    const saved = await safeSave(async () => { savedId = await saveReading(user.id, "fengshui", goal?.slice(0, 120) ?? room, { room, direction, kua, photoCount: images.length }, reading.text); });
+    return NextResponse.json({ reading, saved, savedId });
   } catch (e) {
     if (reserved) await releaseQuota(reserved);
     return errorResponse(e);

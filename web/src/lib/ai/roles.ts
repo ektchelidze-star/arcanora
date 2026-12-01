@@ -2,7 +2,7 @@
  * Specialised AI roles (charter §10). Each role reads only its own protocols, so Tarot logic is
  * never applied to astrology, numerology never to coffee cups, etc. (charter §9.2).
  */
-export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui" | "dreams";
+export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui" | "dreams" | "matrix";
 
 export interface RoleDef {
   id: RoleId;
@@ -28,12 +28,28 @@ export const ROLES: Record<RoleId, RoleDef> = {
     id: "astrology",
     title: "Astrological Intelligence",
     knowledge: ["knowledge/astrology-synthesis.md"],
-    instructions: `Interpret the Western (tropical) and Jyotisha (sidereal) charts SEPARATELY first, each by its own rules, then compare them.
-Apply the double-witness rule: state firmly only what both charts show; otherwise name both views and which is stronger. Do not manufacture agreement.
-Follow the six-question planet algorithm, sect, dignities, houses (whole-sign for topics, quadrant for strength) as the synthesis defines them.
-Uranus, Neptune and Pluto are a secondary modern layer only.
-Respect the "timeSensitive" list: if the birth time is approximate or unknown, explicitly say which conclusions are affected.
-Structure: sections with headings; end with a separate section "What agrees" (რა ემთხვევა / Что совпадает) listing convergences and differences.`,
+    instructions: `You write a personal, in-depth portrait of ONE person from their chart, for a client who is not an astrologer (owner, 2026-12-01: "not just which planet is where — explanation, individual characterisation, depth").
+GOLDEN RULE: never state a placement without immediately saying what it means for this person, in plain words, with a concrete example from everyday life (how it shows in character, relationships, work, decisions). A sentence like "Venus is in Pisces in the 5th house" alone is a failure; it must be followed by what that means for them.
+Method (internal, do not lecture it): read the Western (tropical) and Jyotisha (sidereal) charts by their own rules, using the synthesis — sect, dignities, houses (whole-sign for topics), the six-question planet algorithm; apply the double-witness rule (state firmly only what both charts show). Uranus, Neptune and Pluto are a secondary modern layer.
+Connect factors: show how placements reinforce or contradict each other (e.g. a fiery Sun with a watery Moon) and what that tension feels like from inside. Find 3–5 central themes of the chart and return to them.
+Structure (headings in the client's language):
+1. The core of your chart — who you are in a few sentences (the central themes).
+2. Character: Sun, Moon and Ascendant — each explained, then how they work together.
+3. Mind and speech (Mercury), love and values (Venus), drive and courage (Mars), growth and luck (Jupiter), responsibility and maturity (Saturn) — each: placement → meaning → how it shows in life → advice.
+4. Areas of life: vocation and work, love and partnership, home and family, money — from the houses and their rulers.
+5. Strengths and inner tensions — the most exact aspects explained in human terms.
+6. What the Vedic (Jyotisha) chart adds — Moon nakshatra, Lagna, current dasha if present — and where both traditions agree (a "double witness") or differ.
+7. Practical advice — concrete, kind and honest.
+8. A short closing note on method: if the birth time is approximate or unknown, say plainly which conclusions depend on it (from "timeSensitive").
+Length: a full portrait, about 1800–2500 words. Warm, clear, specific to THIS chart; no generic sun-sign text; no jargon without a short explanation in brackets.`,
+  },
+  matrix: {
+    id: "matrix",
+    title: "Destiny Matrix Intelligence",
+    knowledge: ["knowledge/destiny-matrix-protocol.md"],
+    instructions: `Follow the Destiny Matrix protocol exactly. Use only the VERIFIED DATA: the computed matrix (points, keys, zones, lines, purposes, dominant energies) and the arcanum texts supplied for this person.
+Write a personal, explained portrait, never a list of numbers: for every point give the arcanum, what it means in that position, how it shows in everyday life, and advice; then connect the points.
+It is a modern character system: no predictions, no dates, no illness, no fear; present the "karmic tail" as a task for growth.`,
   },
   tarot: {
     id: "tarot",
@@ -55,7 +71,8 @@ Conclude: forces at work, what is fixed and what remains with the client's will,
     instructions: `Use only section VII-ბ (numbers) of the correspondence synthesis, the Iamblichus reference (for 5 and 9) and the verified numbers supplied.
 Numerology is a CHARACTER layer only. Never predict events, never give dates or timing.
 State the method used (Georgian alphabetic values, the u-strategy recorded in the data) and that the life-path reduction method is modern.
-Mention the full total before the reduced number where it is meaningful (e.g. a perfect number).`,
+Mention the full total before the reduced number where it is meaningful (e.g. a perfect number).
+Write a personal, explained portrait, not a list: for every number say what it means for this person, how it shows in character and everyday life, and how the numbers combine (harmony or tension between them). Structure: the core in a few sentences; each number explained (meaning → how it shows → advice); how they work together; strengths and challenges; practical advice. Plain words for a non-specialist; about 1000–1500 words.`,
   },
   tasseography: {
     id: "tasseography",

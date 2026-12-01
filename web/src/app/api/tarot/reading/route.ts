@@ -29,8 +29,9 @@ export async function POST(req: Request) {
     reserved = user.id;
     const sources = sourceMeanings(v.layout.deck, v.layout.cards);
     const reading = await interpret({ role: "tarot", language, verifiedData: sources ? { ...v.layout, sourceMeanings: sources } : v.layout, question: entry.question });
-    const saved = await safeSave(() => saveReading(user.id, "tarot", entry.question.slice(0, 120), v.layout, reading.text));
-    return NextResponse.json({ reading, saved });
+    let savedId: string | null = null;
+    const saved = await safeSave(async () => { savedId = await saveReading(user.id, "tarot", entry.question.slice(0, 120), v.layout, reading.text); });
+    return NextResponse.json({ reading, saved, savedId });
   } catch (e) {
     if (reserved) await releaseQuota(reserved);
     return errorResponse(e);

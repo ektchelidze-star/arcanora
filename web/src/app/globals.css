@@ -583,3 +583,11 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .mg-slots li{display:grid;gap:.15rem;padding:.5rem .75rem;border:1px solid var(--border);border-radius:10px}
 .mg-slots li.mg-best{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .mg-pent-link{display:grid;gap:.35rem;padding:.5rem;border:1px solid var(--border);border-radius:12px;color:var(--text);text-decoration:none}
+
+/* Saved reading page + print (owner 2026-12-01) */
+.reading-actions{display:grid;gap:var(--space-3);border-color:var(--accent)}
+@media print{
+  header,footer,nav,.no-print,.hdr,.site-footer{display:none!important}
+  body{background:white!important;color:black!important}
+  .reading-page{max-width:none!important}
+}

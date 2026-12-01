@@ -9,6 +9,8 @@ import { Sheet } from "@/components/ui/Sheet";
 import { NatalWheel, type WheelChart } from "@/components/diagrams/natal/NatalWheel";
 import { formatDegMin } from "@/components/diagrams/natal/geometry";
 import { postJson, postStream } from "@/lib/client";
+import { splitSaved } from "@/lib/stream";
+import { ReadingActions } from "@/components/ReadingActions";
 import { fmt } from "@/lib/i18n";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 import { PLACES, type Place } from "@/data/places";
@@ -101,6 +103,7 @@ function AstrologyInner() {
   const [error, setError] = useState<unknown>(null);
   const [reading, setReading] = useState<string | null>(null);
   const [readingError, setReadingError] = useState<unknown>(null);
+  const [savedId, setSavedId] = useState<string | null>(null);
   const [selected, setSelected] = useState<Selected>(null);
 
   const errors = {
@@ -151,9 +154,14 @@ function AstrologyInner() {
   async function readAll() {
     setBusy("reading"); setReadingError(null);
     try {
-      setReading(null);
+      setReading(null); setSavedId(null);
+      let first = true;
       await postStream("/api/astrology/reading", { birth, name: name || undefined, language: lang }, (full) => {
-        if (full) { setReading(full); setBusy(null); }
+        const { text, savedId: sid } = splitSaved(full);
+        if (!text) return;
+        setReading(text); setBusy(null);
+        if (sid) setSavedId(sid);
+        if (first) { first = false; setTimeout(() => document.getElementById("full-reading")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60); }
       });
     } catch (err) { setReadingError(err); }
     finally { setBusy(null); }
@@ -214,7 +222,10 @@ function AstrologyInner() {
       {chart && chart.access === "guest" && <LoginPrompt />}
       {chart && <ChartView chart={chart} selected={selected} setSelected={setSelected} onReadAll={readAll} busy={busy === "reading"} />}
       {chart && <LabPanel birth={birth} />}
-      <ReadingPanel text={reading} error={readingError} loading={busy === "reading"} />
+      <div id="full-reading" style={{ scrollMarginTop: "80px" }} className="stack">
+        <ReadingPanel text={reading} error={readingError} loading={busy === "reading"} />
+        <ReadingActions savedId={savedId} />
+      </div>
     </div>
   );
 }

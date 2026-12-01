@@ -3,6 +3,7 @@ import { Suspense, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLang } from "@/components/LangProvider";
 import { LoginPrompt } from "@/components/LoginPrompt";
+import { AiReadingSection } from "@/components/AiReadingSection";
 import { destinyMatrix, type DestinyMatrix } from "@/lib/engines/numerology/destiny-matrix";
 import { TRUMP_ORDER } from "@/data/correspondences";
 import { trumpName, type T3 } from "@/data/names";
@@ -176,6 +177,9 @@ function MatrixInner() {
         </section>
         );
       })()}
+      {m && <AiReadingSection endpoint="/api/destiny-matrix/reading" body={{ birthDate: date, language: lang }}
+        title={{ ka: "შენი მატრიცის ერთიანი განმარტება", en: "Your matrix explained as a whole", ru: "Твоя матрица — единое толкование" }}
+        lead={{ ka: "ყველა წერტილი, გასაღები და დანიშნულება ერთ ინდივიდუალურ ანალიზად: რას ნიშნავს თითოეული შენთვის, როგორ ვლინდება ცხოვრებაში და როგორ უკავშირდება ერთმანეთს. ანალიზი შენს ანგარიშში შეინახება.", en: "All points, keys and purposes as one individual analysis: what each means for you, how it shows in life and how they connect. The analysis is saved to your account.", ru: "Все точки, ключи и предназначения — в одном индивидуальном анализе: что каждое значит для тебя, как проявляется в жизни и как они связаны. Анализ сохранится в твоём аккаунте." }} />}
     </div>
   );
 }

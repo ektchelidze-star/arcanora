@@ -15,7 +15,7 @@ const t0 = Date.now();
 try {
   let first = 0; const r = await interpret({ role: "astrology", language: "ka", verifiedData: chart, onText: () => { if (!first) { first = Date.now(); console.log("first text after", ((first - t0) / 1000).toFixed(1), "s"); } } });
   console.log("seconds:", ((Date.now() - t0) / 1000).toFixed(1), "| stop:", r.stopReason, "| model:", r.model, "| usage:", JSON.stringify(r.usage), "| text chars:", r.text.length);
-  console.log(r.text.slice(0, 400));
+  console.log(r.text.slice(0, 3500)); require("fs").writeFileSync("C:/Users/User/AppData/Local/Temp/claude/bbb6407b33e07ae9/223f4e44-513a-4763-90be-2bba1c4b3959/scratchpad/reading-test.md", r.text);
 } catch (e) {
   console.log("ERROR after", ((Date.now() - t0) / 1000).toFixed(1), "s:", e?.status, e?.message?.slice(0, 500));
 }

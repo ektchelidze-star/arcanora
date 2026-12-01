@@ -8,7 +8,7 @@ import { aiConfigured, interpret } from "@/lib/ai/reader";
 import { aiUnavailable, errorResponse, loginRequired, sameOrigin } from "@/lib/http";
 import { currentUser } from "@/lib/auth/session";
 import { saveReading } from "@/lib/db/readings";
-import { STREAM_ERROR } from "@/lib/stream";
+import { STREAM_ERROR, STREAM_SAVED } from "@/lib/stream";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -35,7 +35,10 @@ export async function POST(req: Request) {
         async start(ctrl) {
           try {
             const r = await interpret({ role: "astrology", language, verifiedData: chart, question, onText: (d) => ctrl.enqueue(enc.encode(d)) });
-            await safeSave(() => saveReading(uid, "astrology", `${birth.date}${birth.time ? " " + birth.time : ""}`, { birth, question }, r.text));
+            let id: string | null = null;
+            await safeSave(async () => { id = await saveReading(uid, "astrology", `${birth.date}${birth.time ? " " + birth.time : ""}`, { birth, question }, r.text); });
+            if (id) ctrl.enqueue(enc.encode(`
+${STREAM_SAVED}${id}]]`));
           } catch (e) {
             await releaseQuota(uid);
             ctrl.enqueue(enc.encode(STREAM_ERROR + (e instanceof Error ? e.message : "error")));

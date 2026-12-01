@@ -78,7 +78,10 @@ export function AccountView({ user, profiles, readings }: {
                   <span>{r.title}</span>
                   <span className="caption tabular">{new Date(r.createdAt).toLocaleDateString(lang === "ka" ? "ka-GE" : lang === "ru" ? "ru-RU" : "en-GB")}</span>
                 </button>
-                <button className="btn btn--ghost btn--sm" style={{ color: "var(--danger)" }} onClick={async () => { await send("/api/readings", "DELETE", { id: r.id }); router.refresh(); }}>{t("delete")}</button>
+                <span style={{ display: "flex", gap: "var(--space-2)" }}>
+                  <Link href={`/readings/${r.id}`} className="btn btn--secondary btn--sm" style={{ textDecoration: "none" }}>{lang === "ka" ? "გახსნა" : lang === "ru" ? "Открыть" : "Open"} ↗</Link>
+                  <button className="btn btn--ghost btn--sm" style={{ color: "var(--danger)" }} onClick={async () => { await send("/api/readings", "DELETE", { id: r.id }); router.refresh(); }}>{t("delete")}</button>
+                </span>
               </div>
               {open === r.id && <div style={{ marginTop: "var(--space-4)" }}><Reading text={r.text} /></div>}
             </li>

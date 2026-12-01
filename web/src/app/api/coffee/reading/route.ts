@@ -50,8 +50,9 @@ export async function POST(req: Request) {
       verifiedData: { photoCount: images.length, readingKind: "new cup — separate reading" },
     });
     // Only the text is kept in the client's history; the photos are discarded with this request.
-    const saved = await safeSave(() => saveReading(user.id, "coffee", question?.slice(0, 120) ?? "", { photoCount: images.length, question }, reading.text));
-    return NextResponse.json({ reading, saved });
+    let savedId: string | null = null;
+    const saved = await safeSave(async () => { savedId = await saveReading(user.id, "coffee", question?.slice(0, 120) ?? "", { photoCount: images.length, question }, reading.text); });
+    return NextResponse.json({ reading, saved, savedId });
   } catch (e) {
     if (reserved) await releaseQuota(reserved);
     return errorResponse(e);
