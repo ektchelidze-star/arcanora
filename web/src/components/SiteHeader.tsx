@@ -34,7 +34,7 @@ const GROUPS = [
   { title: "nav_astrology", items: [{ href: "/astrology-lab", key: "nav_lab_overview", glyph: "✧" }, ...LAB] },
   { title: "nav_group_numbers", items: [{ href: "/numerology", key: "nav_numerology", glyph: "ა" }, { href: "/destiny-matrix", key: "nav_matrix", glyph: "✶" }, { href: "/personal-cycles", key: "nav_cycles", glyph: "◷" }, { href: "/compatibility", key: "nav_compat", glyph: "⚭" }] },
   { title: "nav_group_divination", items: [{ href: "/tarot", key: "nav_tarot", glyph: "☥" }, { href: "/geomancy", key: "nav_geomancy", glyph: "⁘" }, { href: "/runes", key: "nav_runes", glyph: "ᚱ" }, { href: "/lenormand", key: "nav_lenormand", glyph: "♣" }, { href: "/coffee", key: "nav_coffee", glyph: "◎" }] },
-  { title: "nav_group_philosophy", items: [{ href: "/gematria", key: "nav_gematria", glyph: "א" }] },
+  { title: "nav_group_philosophy", items: [{ href: "/kabbalah", key: "nav_kabbalah", glyph: "⟡" }, { href: "/gematria", key: "nav_gematria", glyph: "א" }] },
   { title: "nav_group_knowledge", items: [{ href: "/library", key: "nav_library", glyph: "❦" }, { href: "/calculators", key: "nav_calculators", glyph: "∑" }, { href: "/privacy", key: "nav_privacy", glyph: "§" }] },
 ] as const;
 

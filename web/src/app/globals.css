@@ -472,3 +472,8 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 .el-day[data-r="good"] .el-chip { color: var(--accent); border-color: var(--accent); }
 .el-factors { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: .85rem; }
 .el-factors li::before { content: "✓ "; color: var(--accent); } .el-factors li[data-w="minus"]::before { content: "✗ "; color: var(--danger); }
+/* ── Kabbalah ── */
+.kb-grid { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); align-items: start; }
+@media (max-width: 820px) { .kb-grid { grid-template-columns: 1fr; } }
+.kb-name { margin: 0; font-size: var(--fs-h3); } .kb-name [lang="he"] { font-family: var(--font-symbol); font-size: 2.2rem; color: var(--accent); } .kb-name small { font-size: 1rem; color: var(--text-muted); }
+.kb-hermetic { margin-top: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: 12px; border: 1px dashed var(--border); display: grid; gap: 4px; }

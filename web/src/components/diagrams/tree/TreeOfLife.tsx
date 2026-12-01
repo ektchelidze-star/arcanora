@@ -15,8 +15,9 @@ const Y = (y: number) => 28 + y * 44;
 // Label position along each path (fraction from the upper sephira), adjusted where midpoints would collide.
 const LABEL_T: Record<number, number> = { 25: 0.35 };
 
-export function TreeOfLife({ highlight, system = "gd", deck = "rws", showDaath = false }: {
+export function TreeOfLife({ highlight, system = "gd", deck = "rws", showDaath = false, onSelect }: {
   highlight?: { sephirot?: number[]; paths?: number[] }; system?: PathSystem; deck?: DeckId; showDaath?: boolean;
+  /** Makes each sephira a button (Kabbalah page). */ onSelect?: (n: number) => void;
 }) {
   const { lang } = useLang();
   const [hover, setHover] = useState<number | null>(null);
@@ -51,7 +52,8 @@ export function TreeOfLife({ highlight, system = "gd", deck = "rws", showDaath =
         const side = q.x < 0 ? "end" : "start";
         const lx = q.x < 0 ? X(q.x) - 22 : X(q.x) + 22;
         return (
-          <g key={q.n}>
+          <g key={q.n} {...(onSelect ? { role: "button", tabIndex: 0, className: "svg-focus", style: { cursor: "pointer" }, "aria-label": `${q.n} · ${SEPHIRA_NAME[q.id][lang]}`,
+            onClick: () => onSelect(q.n), onKeyDown: (e: React.KeyboardEvent) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelect(q.n); } } } : {})}>
             <circle cx={X(q.x)} cy={Y(q.y)} r={16} fill={on ? "var(--accent-soft)" : "var(--surface)"} stroke={on ? "var(--accent)" : "var(--chart-line-bold)"} strokeWidth={on ? 1.5 : 1} />
             <text x={X(q.x)} y={Y(q.y)} textAnchor="middle" dominantBaseline="central" fontSize={10} fontWeight={600} className="tabular" fill={on ? "var(--accent)" : "var(--chart-glyph)"}>{q.n}</text>
             <text x={lx} y={Y(q.y)} textAnchor={side} dominantBaseline="central" fontSize={9} fill={on ? "var(--accent)" : "var(--chart-label)"}>{SEPHIRA_NAME[q.id][lang]}</text>
