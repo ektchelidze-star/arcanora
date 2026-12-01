@@ -30,6 +30,7 @@ export interface Ritual {
 }
 
 const PGM = { work: "The Greek Magical Papyri in Translation", edition: "ed. H. D. Betz, Chicago 1986 (translation under copyright — paraphrase only)", publicDomain: false };
+const SHR = { work: "Sepher ha-Razim: The Book of the Mysteries", edition: "tr. M. A. Morgan, Scholars Press 1983 (translation under copyright — paraphrase only)", publicDomain: false };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -243,6 +244,53 @@ export const RITUALS: Ritual[] = [
     ],
     gaps: [
       L("მოხმობის ტექსტი პაპირუსში დაზიანებულია — მხოლოდ ფრაგმენტები და სახელი LAMPSYS იკითხება. დაკარგულ ნაწილს არ ვავსებთ.", "The invocation is damaged in the papyrus — only fragments and the name LAMPSYS survive. We do not fill in what is lost.", "Текст призывания в папирусе повреждён — сохранились лишь фрагменты и имя LAMPSYS. Утраченное мы не дополняем."),
+    ],
+  },
+  {
+    id: "shr-2-123-childbirth", category: "protection", cls: "B",
+    source: { ...SHR, ref: "Second Firmament, eighth step, 2:123–27", pages: "54–55" },
+    title: L("მშობიარის და ახალშობილის დაცვის ამულეტი", "Amulet protecting a woman in childbirth and her child", "Амулет для защиты роженицы и младенца"),
+    purpose: L("„ბოროტი სულის“ განდევნა, რომ არ მიეკაროს მშობიარე ქალს და არ მოკლას ბავშვი.", "To drive off an “evil spirit” so that it does not come to a woman in childbirth or kill her child.", "Отогнать «злого духа», чтобы он не приблизился к роженице и не убил ребёнка."),
+    timing: L("ორსულობამდე — ოქროს ფირფიტა; მშობიარობისას — ოთხი ვერცხლის ფირფიტა.", "Before the pregnancy — the gold lamella; at the time of birth — four silver lamellae.", "До беременности — золотая пластинка; во время родов — четыре серебряные."),
+    materials: L("ოქროს ფირფიტა; ვერცხლის მილისებრი ბუდე; ოთხი ვერცხლის ფირფიტა.", "A gold lamella; a silver tubular case; four silver lamellae.", "Золотая пластинка; серебряный трубчатый футляр; четыре серебряные пластинки."),
+    steps: [
+      L("ორსულობამდე ოქროს ფირფიტაზე დაწერე მეორე ცის მერვე საფეხურის ანგელოზთა სახელები.", "Before the pregnancy, write the names of the angels of the eighth step of the Second Firmament on a gold lamella.", "До беременности напиши на золотой пластинке имена ангелов восьмой ступени Второго небосвода."),
+      L("ჩადე ვერცხლის მილისებრ ბუდეში; ქალი მას ატარებს.", "Place it in a silver tubular case; the woman wears it.", "Помести её в серебряный трубчатый футляр; женщина носит его."),
+      L("მშობიარობისას იგივე სახელები დაწერე ოთხ ვერცხლის ფირფიტაზე და დადე სახლის ოთხ მხარეს.", "At the time of birth, write the same names on four silver lamellae and place them at the four sides of the house.", "Во время родов напиши те же имена на четырёх серебряных пластинках и положи их по четырём сторонам дома."),
+    ],
+    gaps: [
+      L("ანგელოზთა სახელები ებრაულ ტექსტშია; მორგანის თარგმანი დაცულია, ამიტომ სიას არ ვაქვეყნებთ. მთარგმნელის შენიშვნით, მე-16 „სახელი“ შესაძლოა სახელი კი არა, მათი დიდებულების აღწერაა.", "The angels' names are in the Hebrew text; Morgan's translation is under copyright, so we do not publish the list. The translator notes that the 16th “name” may be a description of their majesty rather than a name.", "Имена ангелов — в еврейском тексте; перевод Моргана защищён, поэтому список не публикуем. Переводчик отмечает, что 16-е «имя», возможно, описание их величия, а не имя."),
+      L("„ოთხი მხარე“ — მთარგმნელის აზრით, ალბათ ოთხი კედლის შუა და არა კუთხეები.", "“Four sides” — in the translator's view probably the middle of the four walls, not the corners.", "«Четыре стороны» — по мнению переводчика, вероятно, середина четырёх стен, а не углы."),
+      L("ეს ისტორიული ტექსტია და სამედიცინო დახმარებას არ ცვლის.", "This is a historical text and does not replace medical care.", "Это исторический текст, он не заменяет медицинскую помощь."),
+    ],
+  },
+  {
+    id: "shr-4-43-sun-night", category: "invocation", cls: "B",
+    source: { ...SHR, ref: "Fourth Firmament, 4:43–61", pages: "70–71" },
+    title: L("მზის ხილვა ღამით", "Seeing the Sun at night", "Видение Солнца ночью"),
+    purpose: L("ღამით, ჩრდილოეთით მიმავალი მზის ხილვა და მისთვის კითხვის დასმა „ღრმა საიდუმლოებებზე“.", "To see the Sun at night on his course in the north and to ask him about “the secret of the depths”.", "Увидеть Солнце ночью на его пути на севере и спросить его о «тайне глубин»."),
+    timing: L("სამკვირიანი განწმენდის შემდეგ, ღამის მესამე საათზე.", "After three weeks of purification, in the third hour of the night watches.", "После трёх недель очищения, в третий час ночной стражи."),
+    materials: L("თეთრი სამოსი.", "White garments.", "Белые одежды."),
+    steps: [
+      L("სამი კვირა „დღეებისა“ განიწმინდე ყოველგვარი უწმინდური საჭმლისა და სასმლისგან და ყოველი უწმინდური რამისგან.", "For three weeks of days purify yourself from all impure food and drink and from every unclean thing.", "Три недели дней очищайся от всякой нечистой пищи и питья и от всего нечистого."),
+      L("ღამის მესამე საათზე, თეთრ სამოსში გახვეული, 21-ჯერ წარმოთქვი მზის სახელი და იმ ანგელოზთა სახელები, რომლებიც მას ღამით მიუძღვიან.", "In the third hour of the night, wrapped in white garments, say twenty-one times the name of the Sun and the names of the angels who lead him at night.", "В третий час ночи, облачившись в белое, произнеси двадцать один раз имя Солнца и имена ангелов, ведущих его ночью."),
+      L("შემდეგ წარმოთქვი ფიცით მიმართვა ჰაერში მფრენ ანგელოზებს — ღვთის სახელებით, რომ გიჩვენონ მზე მის ძალაში.", "Then say the adjuration to the angels who fly through the air of the firmament — by the names of God — that they show you the Sun in his power.", "Затем произнеси заклятие к ангелам, летящим в воздухе небосвода, — именами Бога, — чтобы они показали тебе Солнце в его силе."),
+      L("ტექსტის მიხედვით, ამის შემდეგ ჩრდილოეთიდან ქუხილი გაისმის და ელვის მსგავსი სინათლე გამოჩნდება; მხილველი პირქვე ემხობა და ლოცულობს „წმინდა ჰელიოსს“.", "According to the text, a peal of thunder is then heard from the north and something like lightning appears; the seer falls on his face and prays to “Holy Helios”.", "По тексту, затем с севера слышен раскат грома и появляется нечто подобное молнии; видящий падает ниц и молится «Святому Гелиосу»."),
+    ],
+    gaps: [
+      L("მზისა და ღამის ანგელოზთა სახელები წინა სტრიქონებშია; თარგმანი დაცულია და მათ არ ვაქვეყნებთ.", "The names of the Sun and of the night angels are in the preceding lines; the translation is under copyright and we do not publish them.", "Имена Солнца и ночных ангелов — в предыдущих строках; перевод защищён, мы их не публикуем."),
+      L("ლოცვა ჰელიოსისადმი ებრაულ ტექსტში ბერძნულიდანაა გადაწერილი — ეს გვიანანტიკური სინკრეტიზმის ცნობილი მაგალითია.", "The prayer to Helios is transliterated Greek within the Hebrew text — a well-known example of late-antique syncretism.", "Молитва Гелиосу — транслитерированный греческий внутри еврейского текста — известный пример позднеантичного синкретизма."),
+    ],
+  },
+  {
+    id: "shr-1-160-love", category: "invocation", cls: "B", archival: true,
+    source: { ...SHR, ref: "First Firmament, fifth encampment, 1:160–69", pages: "36–37" },
+    title: L("„მთვარესთან და ვარსკვლავებთან ლაპარაკი“ (სასიყვარულო შებოჭვა)", "“Speaking with the Moon and stars” (love binding)", "«Разговор с Луной и звёздами» (любовное привязывание)"),
+    purpose: L("სხვა ადამიანის გულის იძულებითი „მიბმა“ — სათაური „მთვარესთან ლაპარაკია“, შინაარსი კი სასიყვარულო შელოცვა.", "To bind another person's heart against their will — the heading speaks of “speaking with the Moon”, but the content is a love compulsion.", "Принудительно «привязать» сердце другого человека — заголовок говорит о «разговоре с Луной», а содержание — любовное принуждение."),
+    steps: [],
+    gaps: [
+      L("არქივში მხოლოდ ისტორიული ჩანაწერია: რიტუალი სხვა ადამიანის ნებას აიძულებს და ცხოველის მოკვლას მოითხოვს. ასეთი რიტუალების ნაბიჯებს არ ვაქვეყნებთ.", "Kept as a historical record only: the rite seeks to override another person's will and requires killing an animal. We do not publish steps for such rites.", "Только историческая запись: ритуал направлен на подавление воли другого человека и требует убийства животного. Шаги таких ритуалов мы не публикуем."),
+      L("ისტორიულად საინტერესოა, რომ იგივე ტიპის სასიყვარულო შელოცვები ბერძნულ მაგიურ პაპირუსებშიც გვხვდება.", "Historically notable: love compulsions of the same type also appear in the Greek Magical Papyri.", "Исторически примечательно: любовные принуждения того же типа встречаются и в греческих магических папирусах."),
     ],
   },
 ];

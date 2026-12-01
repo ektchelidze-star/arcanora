@@ -22,7 +22,7 @@ const T = {
   classHelp: L("A — ძველი პირველწყარო · B — გვიანდელი ასლი/გამოცემა · C — ფსევდოეპიგრაფული გრიმუარი · D — XIX–XX ს. რეკონსტრუქცია · E — თანამედროვე/გადაუმოწმებელი",
     "A — ancient primary source · B — later copy/edition · C — pseudepigraphic grimoire · D — 19th–20th c. reconstruction · E — modern/unverified",
     "A — древний первоисточник · B — поздняя копия/издание · C — псевдоэпиграфический гримуар · D — реконструкция XIX–XX вв. · E — современное/непроверенное"),
-  growing: L("არქივი ივსება: შემდეგია ბერძნული მაგიური პაპირუსები, „სეფერ ჰა-რაზიმი“, „მოსეს მახვილი“, „არბატელი“.", "The archive is growing: next come the Greek Magical Papyri, Sepher ha-Razim, the Sword of Moses, the Arbatel.", "Архив пополняется: далее — греческие магические папирусы, «Сефер ха-Разим», «Меч Моисея», «Арбатель»."),
+  growing: L("არქივი ივსება: შემდეგია „მოსეს მახვილი“, „არბატელი“, ჰეპტამერონი და „ჰონორიუსის ნაფიცი წიგნი“.", "The archive is growing: next come the Sword of Moses, the Arbatel, the Heptameron and the Sworn Book of Honorius.", "Архив пополняется: далее — «Меч Моисея», «Арбатель», Гептамерон и «Клятвенная книга Гонория»."),
 };
 const CAT: Record<RitualCategory, T3> = {
   purification: L("განწმენდა", "Purification", "Очищение"), preparation: L("მომზადება", "Preparation", "Подготовка"),
