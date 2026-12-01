@@ -44,3 +44,15 @@ Harmful rituals (harm, coercion of a person, necromancy for injury) go to the ar
 - **Planetary hours:** unequal hours; Chaldean order; the day starts at sunrise (Heptameron; Agrippa II.34).
 - **The seven kameas:** checked by tests (15, 34, 65, 111, 175, 260, 369). The arrangement still needs checking against a Book II facsimile.
 - **28 Arabic mansions:** equal 12°51′26″ arcs from 0° Aries. These are separate from the Indian nakshatras. The names follow the Agrippa II.33 spelling and need verification.
+
+## Added by the owner, 2026-12-01 evening
+| File | What it is | Usable |
+|---|---|---|
+| bookofsacredmagi00abra.pdf | *Book of the Sacred Magic of Abramelin*, tr. Mathers 1898 (Internet Archive) | yes, text, public domain (class B) |
+| Henry Cornelius Agrippa … Book 3.pdf | Agrippa, *Three Books*, **Book III** (English) | yes, text |
+| Three Books Of Occult Philosophy PDF.pdf | **Bookey summary** (about 150 pp.), NOT Tyson's edition | no (secondary summary) |
+| Picatrix … غاية الحكيم.pdf | Arabic original, scanned images (218 pp.) | needs Arabic OCR; no translation |
+| cu31924028928236 (1).pdf | duplicate of Agrippa Book I | — |
+| Ambrogio.pdf, Towards A Scientific Understanding Of Fengshui.pdf | feng shui articles (wrong folder) | move to the feng shui folder |
+
+**Still missing:** Agrippa **Book II** (kameas II.22, seals and sigils, mansions II.33, hours II.34). A Picatrix translation (Greer & Warnock, or Attrell & Porreca).

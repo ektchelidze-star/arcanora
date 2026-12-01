@@ -28,12 +28,15 @@ const CAT: Record<RitualCategory, T3> = {
   purification: L("განწმენდა", "Purification", "Очищение"), preparation: L("მომზადება", "Preparation", "Подготовка"),
   consecration: L("კურთხევა", "Consecration", "Освящение"), divination: L("მკითხაობა", "Divination", "Гадание"),
   protection: L("დაცვა", "Protection", "Защита"), invocation: L("მოხმობა", "Invocation", "Призывание"),
+  favour: L("წარმატება და კეთილგანწყობა", "Success and favour", "Успех и благосклонность"), love: L("სიყვარული", "Love", "Любовь"),
 };
 
 export default function ArchivePage() {
   const { lang } = useLang();
   const [cls, setCls] = useState<RitualClass | "all">("all");
-  const list = RITUALS.filter((r) => cls === "all" || r.cls === cls);
+  const [cat, setCat] = useState<RitualCategory | "all">("all");
+  const list = RITUALS.filter((r) => (cls === "all" || r.cls === cls) && (cat === "all" || r.category === cat));
+  const cats = [...new Set(RITUALS.map((r) => r.category))];
   const classes = [...new Set(RITUALS.map((r) => r.cls))].sort();
   return (
     <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-4)" }}>
@@ -45,6 +48,12 @@ export default function ArchivePage() {
         {(["all", ...classes] as const).map((c) => (
           <button key={c} type="button" className="btn btn--secondary btn--sm" aria-pressed={cls === c} onClick={() => setCls(c)}
             style={cls === c ? { outline: "2px solid var(--accent)" } : undefined}>{c === "all" ? T.all[lang] : `${T.cls[lang]} ${c}`}</button>
+        ))}
+      </div>
+      <div style={{ display: "flex", gap: ".5rem", flexWrap: "wrap" }}>
+        {(["all", ...cats] as const).map((c) => (
+          <button key={c} type="button" className="btn btn--secondary btn--sm" aria-pressed={cat === c} onClick={() => setCat(c)}
+            style={cat === c ? { outline: "2px solid var(--accent)" } : undefined}>{c === "all" ? T.all[lang] : CAT[c][lang]}</button>
         ))}
       </div>
       <div style={{ display: "grid", gap: "1.25rem" }}>

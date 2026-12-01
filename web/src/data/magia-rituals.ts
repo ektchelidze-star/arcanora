@@ -10,7 +10,7 @@ type T3 = Record<Lang, string>;
 const L = (ka: string, en: string, ru: string): T3 => ({ ka, en, ru });
 
 export type RitualClass = "A" | "B" | "C" | "D" | "E";
-export type RitualCategory = "purification" | "preparation" | "consecration" | "divination" | "protection" | "invocation";
+export type RitualCategory = "purification" | "preparation" | "consecration" | "divination" | "protection" | "invocation" | "favour" | "love";
 
 export interface Ritual {
   id: string;
@@ -33,6 +33,7 @@ const PGM = { work: "The Greek Magical Papyri in Translation", edition: "ed. H. 
 const SHR = { work: "Sepher ha-Razim: The Book of the Mysteries", edition: "tr. M. A. Morgan, Scholars Press 1983 (translation under copyright — paraphrase only)", publicDomain: false };
 const SWORD = { work: "Ḥarba de-Moshe (The Sword of Moses)", edition: "tr. M. Gaster, London 1896 (digital edition with editorial notes)", publicDomain: true };
 const ARB = { work: "Arbatel of Magick (Arbatel De Magia Veterum, Basel 1575)", edition: "tr. Robert Turner, London 1655 (in Agrippa's Fourth Book; Askin facsimile)", publicDomain: true };
+const ALB = { work: "The Secrets of Albertus Magnus (pseudo-Albertus, De virtutibus herbarum, lapidum et animalium)", edition: "English edition, printed by R. Cotes, London, 17th c. (black-letter scan; OCR uncertain)", publicDomain: true };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -377,6 +378,72 @@ export const RITUALS: Ritual[] = [
       L("დღეების ანგელოზები, ფერები, მეტალები და შელოცვები ჰეპტამერონის შემდეგ თავებშია; წრის შედგენა — წინა თავში. აქ ჯერ არ არის გადმოტანილი.", "The angels, colours, metals and conjurations of each day are in the following chapters of the Heptameron; the composition of the Circle in the preceding one. Not yet reproduced here.", "Ангелы, цвета, металлы и заклинания каждого дня — в следующих главах Гептамерона; построение Круга — в предыдущей. Здесь пока не воспроизведены."),
       L("„სულიწმიდის მესა“ ხმალზე — კათოლიკური ლიტურგიის ელემენტია; ტექსტი არ აზუსტებს, ვინ და როგორ აღავლენს მას.", "The “Mass of the Holy Ghost” said over the sword is a Catholic liturgical element; the text does not specify who says it or how.", "«Месса Святого Духа» над мечом — элемент католической литургии; текст не уточняет, кто и как её служит."),
       L("მიკუთვნება პეტრე აბანოელისადმი (1250–1317) სადავოა: გამოცემის რედაქტორი მას შესაძლებლად თვლის, ბევრი მკვლევარი — ფსევდოეპიგრაფად. რედაქტორის თქმით, ტექსტი შესაძლოა პირველად ვენეციაში, 1496 წელს დაიბეჭდა, 1565 წლიდან კი აგრიპასთან ერთად გამოდიოდა.", "The attribution to Peter of Abano (1250–1317) is disputed: the edition's editor thinks it possible, many scholars treat it as pseudepigraphic. According to the editor, it may first have been printed at Venice in 1496, and from 1565 it was bound with Agrippa.", "Атрибуция Петру Абанскому (1250–1317) спорна: редактор издания считает её возможной, многие исследователи — псевдоэпиграфической. По словам редактора, текст, возможно, впервые напечатан в Венеции в 1496 году, а с 1565 года издавался вместе с Агриппой."),
+    ],
+  },
+  {
+    id: "pgm-vii-215-aphrodite", category: "favour", cls: "A",
+    source: { ...PGM, ref: "PGM VII. 215–18 (tr. H. Martin, Jr.)", pages: "PDF p. 167" },
+    title: L("აფროდიტეს „სტელა“: მეგობრობა, კეთილგანწყობა, წარმატება", "The “Stele” of Aphrodite: friendship, favour, success", "«Стела» Афродиты: дружба, благосклонность, успех"),
+    purpose: L("მეგობრობის, კეთილგანწყობის, წარმატებისა და მეგობრების მოპოვება.", "To gain friendship, favour, success and friends.", "Обрести дружбу, благосклонность, успех и друзей."),
+    materials: L("კალის ფირფიტა; ბრინჯაოს საჭრეთელი.", "A strip of tin; a bronze stylus.", "Оловянная пластинка; бронзовый стилус."),
+    steps: [
+      L("კალის ფირფიტაზე ბრინჯაოს საჭრეთელით ამოკვეთე პაპირუსში მოცემული ნიშნები.", "Engrave the characters given in the papyrus on a strip of tin with a bronze stylus.", "Вырежи на оловянной пластинке бронзовым стилусом знаки, данные в папирусе."),
+      L("ატარე თან; ტექსტის მოთხოვნით, ტარებისას „სუფთა“ უნდა იყო.", "Carry it with you; the text requires that you be “pure” while carrying it.", "Носи с собой; текст требует, чтобы ты был «чист», нося её."),
+    ],
+    gaps: [
+      L("ნიშნები პაპირუსში ნახატადაა და თარგმანში ტექსტად არ არის გადმოცემული — ჯერ არ გვაქვს. „სიწმინდე“ არ არის დაზუსტებული.", "The characters are a drawing in the papyrus and are not given as text in the translation — we do not have them yet. “Purity” is not specified.", "Знаки в папирусе даны рисунком и в переводе не переданы текстом — у нас их пока нет. «Чистота» не уточнена."),
+      L("კალა ტრადიციულად იუპიტერის მეტალია (იხ. ატლასი), მაგრამ პაპირუსი ამ ფირფიტას აფროდიტეს უკავშირებს.", "Tin is traditionally Jupiter's metal (see the Atlas), yet the papyrus ties this plate to Aphrodite.", "Олово традиционно — металл Юпитера (см. Атлас), но папирус связывает эту пластинку с Афродитой."),
+    ],
+  },
+  {
+    id: "sword-ii-9-favour", category: "favour", cls: "B",
+    source: { ...SWORD, ref: "Part II, no. 9", pages: "PDF p. 23" },
+    title: L("დიდ ადამიანთან მისვლა: ვარდის ზეთი", "Going before a great man: rose oil", "Идти к великому человеку: розовое масло"),
+    purpose: L("რომ „დიდმა ადამიანმა“ (მმართველმა, მოსამართლემ, უფროსმა) მოგისმინოს.", "That a “great man” (a ruler, judge or superior) will hearken to you.", "Чтобы «великий человек» (правитель, судья, начальник) тебя выслушал."),
+    materials: L("ვარდის ზეთი.", "Rose oil.", "Розовое масло."),
+    steps: [
+      L("აიღე ვარდის ზეთი და მასზე წარმოთქვი „მახვილი“.", "Take rose oil and repeat the “Sword” over it.", "Возьми розовое масло и произнеси над ним «Меч»."),
+      L("ზეთი წაისვი ხელებსა და სახეზე და ისე წადი.", "Anoint your hands and face with it, and go.", "Помажь им руки и лицо — и иди."),
+    ],
+    words: [{ label: L("ტექსტი (გასტერი)", "Text (Gaster)", "Текст (Гастер)"), text: "If thou wishest to go to a great man, take rose-oil, repeat the \"Sword\" over the oil, and anoint thy hands and face with it, and he will hearken unto thee." }],
+    gaps: [
+      L("„მახვილი“ ღვთის სახელების გრძელი ფორმულაა, რომლის სრული ტექსტი გამოცემაში არ არის; წინაპირობაა სამდღიანი მომზადება (იხ. ზემოთ).", "The “Sword” is a long formula of divine names whose full text is not in the edition; the three-day preparation (above) is its precondition.", "«Меч» — длинная формула божественных имён, полного текста которой нет в издании; условие — трёхдневная подготовка (выше)."),
+    ],
+  },
+  {
+    id: "albertus-aetites-love", category: "love", cls: "C",
+    source: { ...ALB, ref: "Book of stones: “If thou wilt engender love between any two”", pages: "PDF p. 46" },
+    title: L("არწივის ქვა: სიყვარული ცოლ-ქმარს შორის", "The eagle-stone: love between husband and wife", "Орлиный камень: любовь между мужем и женой"),
+    purpose: L("სიყვარულის გაძლიერება ცოლსა და ქმარს შორის — ორმხრივი, უკვე არსებულ კავშირში.", "To strengthen love between husband and wife — mutual, within an existing bond.", "Укрепить любовь между мужем и женой — взаимную, в уже существующем союзе."),
+    materials: L("აეტიტი („არწივის ქვა“) — წყაროს აღწერით, მეწამული ფერის ქვა, რომლის შიგნითაც სხვა ქვა ჟღარუნებს.", "Aetites (the “eagle-stone”) — in the source's description, a purple stone with another stone rattling inside it.", "Аэтит («орлиный камень») — по описанию источника, пурпурный камень, внутри которого гремит другой камень."),
+    steps: [
+      L("წყაროს მიხედვით, ქვა მარცხენა მხარზე ჩამოკიდებული უნდა ატარონ — ეს „აგროვებს სიყვარულს ქმარსა და ცოლს შორის“.", "According to the source, the stone is hung on the left shoulder — this “gathers love between the husband and the wife”.", "По источнику, камень подвешивают на левое плечо — это «собирает любовь между мужем и женой»."),
+    ],
+    gaps: [
+      L("ტექსტი გოთური შრიფტის სკანიდანაა და OCR ცუდად იკითხება — ფაქსიმილესთან შესამოწმებელია.", "The text comes from a black-letter scan and the OCR is poor — to be checked against the facsimile.", "Текст из скана готическим шрифтом, OCR плохой — нужно сверить с факсимиле."),
+      L("იქვე წყარო ქვას ორსულებისთვის „სასარგებლოდ“ თვლის — ეს შუა საუკუნეების რწმენაა და არა სამედიცინო რჩევა.", "The same passage calls the stone “profitable” to pregnant women — a medieval belief, not medical advice.", "Там же источник называет камень «полезным» беременным — это средневековое поверье, а не медицинский совет."),
+    ],
+  },
+  {
+    id: "albertus-favour-honour", category: "favour", cls: "C",
+    source: { ...ALB, ref: "Book of stones: “If thou wilt have favour and honour”", pages: "PDF p. 40" },
+    title: L("ქვა კეთილგანწყობისა და პატივისთვის", "A stone for favour and honour", "Камень для благосклонности и почёта"),
+    purpose: L("კეთილგანწყობა, პატივი და — „ძველი ფილოსოფოსების“ თქმით — მჭევრმეტყველება.", "Favour, honour and — according to “the ancient philosophers” — eloquence.", "Благосклонность, почёт и — по словам «древних философов» — красноречие."),
+    steps: [
+      L("წყარო ასახელებს ქვას, რომელიც კეთილგანწყობასა და პატივს „აძლევს“ მის მატარებელს.", "The source names a stone that “gives” favour and honour to whoever carries it.", "Источник называет камень, который «даёт» благосклонность и почёт носящему его."),
+    ],
+    gaps: [
+      L("ქვის სახელი სკანში ამოუკითხავია, ამიტომ მას არ ვასახელებთ — ფაქსიმილესთან შემოწმებამდე ეს ჩანაწერი არასრულია.", "The stone's name is illegible in the scan, so we do not name it — until checked against the facsimile this entry is incomplete.", "Название камня в скане неразборчиво, поэтому мы его не называем — до сверки с факсимиле запись неполна."),
+    ],
+  },
+  {
+    id: "shr-1-170-kindness", category: "favour", cls: "B", archival: true,
+    source: { ...SHR, ref: "First Firmament, fifth encampment, 1:170–75", pages: "38" },
+    title: L("„სიკეთის გამოწვევა“: კეთილგანწყობა ყველას თვალში", "“Acts of kindness”: favour in the eyes of every man", "«Акты доброты»: благосклонность в глазах каждого"),
+    purpose: L("ადამიანების კეთილგანწყობა, სიკეთე და პატივი.", "Favour, kindness and honour from people.", "Благосклонность, доброта и почёт со стороны людей."),
+    steps: [],
+    gaps: [
+      L("მიზანი უწყინარია, მაგრამ რიტუალი წინა რიტუალის ნარჩენ კვერს იყენებს, რომელიც მამლის დაკვლით მზადდება — ამიტომ ნაბიჯებს არ ვაქვეყნებთ. ცხრა დღის განმავლობაში ყოველ განთიადზე სახის დაბანა ღვინით ტექსტის ნაწილია.", "The aim is harmless, but the rite uses the remaining cake of the previous rite, prepared by killing a cock — so we do not publish the steps. Washing the face at dawn for nine days with wine is part of the text.", "Цель безобидна, но ритуал использует оставшуюся лепёшку предыдущего обряда, приготовленную с убийством петуха, — поэтому шаги не публикуем. Омовение лица вином на рассвете девять дней — часть текста."),
     ],
   },
   {
