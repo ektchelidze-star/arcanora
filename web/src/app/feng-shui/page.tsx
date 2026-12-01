@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useLang } from "@/components/LangProvider";
 import { ReadingPanel } from "@/components/ReadingPanel";
+import { Consult } from "./Consult";
 import { postJson } from "@/lib/client";
 import type { Lang } from "@/lib/i18n";
 import type { Dir, Mansion, Palace } from "@/lib/engines/fengshui/fengshui";
@@ -63,9 +64,9 @@ const T = {
   south: L("ჩინური ტრადიციით სამხრეთი ზემოთაა.", "By Chinese convention South is at the top.", "По китайской традиции юг вверху."),
   stars: L("ცხრა ვარსკვლავი (მე-9 პერიოდი, 2024–2043)", "The nine stars (Period 9, 2024–2043)", "Девять звёзд (9-й период, 2024–2043)"),
   soon: L("ეს კარი მალე გაიღება", "This door opens soon", "Эта дверь скоро откроется"),
-  soonList: L("სივრცის ანალიზი ფოტოებით (ხელოვნური ინტელექტი) · ავეჯის განლაგების კონსულტაცია · ბინის ინტერაქტიული გეგმა ბა-გუით · შენობის მფრინავი ვარსკვლავების რუკა · ფენ შუის აკადემია",
-    "Space analysis from photos (AI) · furniture layout consultation · interactive floor plan with the bagua · the building's Flying Star chart · Feng Shui Academy",
-    "Анализ пространства по фото (ИИ) · консультация по расстановке мебели · интерактивный план с багуа · карта летящих звёзд здания · Академия фэн-шуй"),
+  soonList: L("ბინის ინტერაქტიული გეგმა ბა-გუით · შენობის მფრინავი ვარსკვლავების რუკა · ფენ შუის აკადემია",
+    "Interactive floor plan with the bagua · the building's Flying Star chart · Feng Shui Academy",
+    "Интерактивный план с багуа · карта летящих звёзд здания · Академия фэн-шуй"),
   src: L("წყარო: სტივენ სკინერი, „Flying Star Feng Shui“, მე-12 თავი და ცხრილი 2.5 (წლის, თვისა და პირადი ვარსკვლავები; პერიოდები). ფენ შუის ტრადიციული ცნებები (ცი, ხელსაყრელი მიმართულება) ტრადიციის ენაა და არა მეცნიერულად გაზომილი ძალა.",
     "Source: Stephen Skinner, Flying Star Feng Shui, ch. 12 and table 2.5 (annual, monthly and personal stars; periods). Traditional notions (qi, favourable direction) are the tradition's language, not scientifically measured forces.",
     "Источник: Стивен Скиннер, «Flying Star Feng Shui», гл. 12 и табл. 2.5 (звёзды года, месяца и личные; периоды). Традиционные понятия (ци, благоприятное направление) — язык традиции, а не научно измеренные силы."),
@@ -152,6 +153,8 @@ export default function FengShuiPage() {
             <ul className="fs-stars">{Object.entries(STAR).map(([n, s]) => <li key={n} data-star={n}><b>{n}</b> {s.colour[lang]} · {s.element[lang]} — {s.p9[lang]}</li>)}</ul></div>
         </section>
       )}
+
+      <Consult kua={res?.personal?.kua.value ?? null} />
 
       <section className="card"><p className="overline">{T.soon[lang]}</p><p style={{ margin: 0 }}>{T.soonList[lang]}</p></section>
       <p className="caption">{T.src[lang]}</p>

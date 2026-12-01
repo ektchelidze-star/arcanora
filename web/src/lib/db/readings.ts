@@ -2,7 +2,7 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { q } from "./index";
 
-export type ReadingKind = "tarot" | "astrology" | "numerology" | "coffee";
+export type ReadingKind = "tarot" | "astrology" | "numerology" | "coffee" | "fengshui";
 export interface SavedReading { id: string; kind: ReadingKind; title: string; input_json: string; result_text: string; created_at: string }
 
 /** Saves an AI reading to the client's history. Coffee photos are never stored — only the text. */

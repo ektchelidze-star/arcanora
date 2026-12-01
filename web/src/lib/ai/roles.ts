@@ -2,7 +2,7 @@
  * Specialised AI roles (charter §10). Each role reads only its own protocols, so Tarot logic is
  * never applied to astrology, numerology never to coffee cups, etc. (charter §9.2).
  */
-export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography";
+export type RoleId = "astrology" | "tarot" | "numerology" | "tasseography" | "fengshui";
 
 export interface RoleDef {
   id: RoleId;
@@ -65,6 +65,15 @@ Mention the full total before the reduced number where it is meaningful (e.g. a 
 Use only the photographs in this message as evidence. If the handle is not visible, assume it is on the right.
 First list observations by zone (rim, walls, bottom, centre) — clear symbols separately from ambiguous shapes. Never invent visual details; never call an ambiguous stain a definite figure.
 Only then interpret, through position, neighbouring symbols, density and direction, and synthesise one narrative. Focus on the client's question if one is given.`,
+  },
+  fengshui: {
+    id: "fengshui",
+    title: "Feng Shui Spatial Intelligence",
+    knowledge: ["knowledge/feng-shui-protocol.md"],
+    instructions: `Follow the Feng Shui consultation protocol exactly. Use only the photographs in this message and the VERIFIED DATA (room type, the client's goal, and — only if present — a measured compass direction and the client's kua with its favourable directions).
+Observations first, clearly separated from interpretation; never invent anything outside the frame; never infer compass directions from photos.
+Then what already works, then prioritised recommendations — each with: what, where, how, why, the school, the information used, an alternative, limits — then the four-group implementation plan and a short synthesis.
+No promises of wealth, health or relationships; no pushing of remedies or purchases; nothing unsafe. Use clear headings.`,
   },
 };
 
