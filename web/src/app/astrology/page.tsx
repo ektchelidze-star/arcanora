@@ -76,6 +76,7 @@ import {
 import { ANGULARITY_NAME, ASPECT_NAME, BODY_NAME, DIGNITY_NAME, FACULTY_NAME, SIGN_NAME, trumpName } from "@/data/names";
 import { DIGNITY_IMAGE, HOUSE_TOPIC, SOLAR_PHASE_TEXT } from "@/data/astro-texts";
 import { ASC_IN, MOON_IN, SUN_IN, type PlacementText } from "@/data/big-three";
+import { aspectText, HOUSE_TEXT, PLANET_KA, placementText } from "@/data/placement-texts";
 
 type Selected = { kind: "body"; id: BodyId } | { kind: "metric"; id: "lifePath" | "nameNumber" | "hourLord" | "chartRuler" } | null;
 
@@ -538,7 +539,43 @@ function ChartTexts({ chart }: { chart: DualChart }) {
           </ul>
         </article>
       ))}
+      {lang === "ka" && <PlanetTexts chart={chart} />}
       <Link href="/library" className="chart-texts__more">{L.more[lang]}</Link>
     </section>
+  );
+}
+
+/** Planets in signs and houses + the tightest major aspects (Georgian first; owner 2026-12-01). */
+function PlanetTexts({ chart }: { chart: DualChart }) {
+  const w = chart.western;
+  const timed = w.angles != null;
+  const placements = ["mercury", "venus", "mars", "jupiter", "saturn"].map((id) => {
+    const p = w.planets.find((x) => lowerId(x.name) === id);
+    return p ? placementText({ id, sign: SIGN_IDS[Math.floor(p.lon / 30)], house: timed ? p.wholeSignHouse : null, retrograde: p.retrograde, dignity: p.dignity }) : null;
+  }).filter((x): x is NonNullable<typeof x> => !!x);
+  const lights = timed ? (["sun", "moon"] as const).map((id) => {
+    const p = w.planets.find((x) => lowerId(x.name) === id);
+    return p?.wholeSignHouse ? `${PLANET_KA[id]} ${HOUSE_TEXT[p.wholeSignHouse]}` : null;
+  }).filter((x): x is string => !!x) : [];
+  const aspects = w.aspects.filter((a) => (a as { layer?: string }).layer !== "minor")
+    .map((a) => ({ ...a, a: lowerId(a.a), b: lowerId(a.b) }))
+    .filter((a) => PLANET_KA[a.a] && PLANET_KA[a.b])
+    .sort((x, y) => x.orb - y.orb).slice(0, 6)
+    .map((a) => aspectText(a)).filter((x): x is NonNullable<typeof x> => !!x);
+  return (
+    <>
+      <details className="chart-text">
+        <summary style={{ cursor: "pointer" }}><h3 style={{ display: "inline" }}>პლანეტები ნიშნებსა {timed ? "და სახლებში" : ""}</h3></summary>
+        {lights.length > 0 && <article><h4>მნათობები სახლებში</h4>{lights.map((t, i) => <p key={i}>{t}</p>)}</article>}
+        {placements.map((x) => <article key={x.title}><h4>{x.title}</h4>{x.body.map((b, i) => <p key={i}>{b}</p>)}</article>)}
+        {!timed && <p className="caption">დაბადების დრო უცნობია, ამიტომ სახლები არ ჩანს.</p>}
+        {timed && chart.access === "guest" && <p className="caption">სახლები და პლანეტების ღირსებები (სახლში, ამაღლებაში, ზიანში თუ დაცემაში დგას) ანგარიშით შესვლის შემდეგ გამოჩნდება — უფასოდ.</p>}
+      </details>
+      {aspects.length > 0 && <details className="chart-text">
+        <summary style={{ cursor: "pointer" }}><h3 style={{ display: "inline" }}>მთავარი ასპექტები</h3></summary>
+        <p className="caption">ყველაზე ზუსტი ექვსი ძირითადი ასპექტი. რაც უფრო მცირეა ორბი (გრადუსი ზუსტი კუთხიდან), მით უფრო ძლიერად მოქმედებს.</p>
+        {aspects.map((x) => <article key={x.title}><h4>{x.title}</h4><p>{x.body}</p></article>)}
+      </details>}
+    </>
   );
 }

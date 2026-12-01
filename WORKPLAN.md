@@ -297,7 +297,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Feng Shui overview: what it covers, sub-option cards with anchors, five-phases table, fuller explanations.
   - Best-days chip wraps; mansion rows aligned.
 - Owner preference: when interrupted mid-task, do the new request, then resume the unfinished one (tracked here).
-- ⏳ 2026-12-02 05:00 (owner): start embedding the astrology texts (planets in signs and houses, aspects) into the chart page.
+- ✅ 2026-12-01: astrology texts on the chart page (ka): Mercury–Saturn in signs + houses + dignity + retrograde, Sun/Moon in houses, 6 tightest major aspects (data/placement-texts.ts, block-built from the synthesis). Guests: signs only (houses/dignities need an account). EN/RU after owner review.
 - ⏳ Pending, in order:
   1. StepCards and photo recognition for runes and geomancy.
   2. Dreams journal.
