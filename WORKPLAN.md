@@ -258,3 +258,10 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - ⏳ Owner requests (2026-12-01):
   - (a) Clicking a spread enlarges its diagram, and a detailed side panel opens: how to shuffle and cut, how to choose the significator, what to hold in mind, how to lay out.
   - (b) More spread styles and standards from the old books (Mathers 1888, Papus, Etteilla, de Laurence, Golden Dawn). "Thoth not visible" → make it prominent; the deck selector already has Thoth.
+- ✅ 2026-12-01 (Tarot):
+  - Focused spread guide: diagram enlarged and step-by-step preparation (Waite pp. 111–123; Crowley p. 123).
+  - Wirth's cross (1927, pp. 266–268), with the automatic synthesis arcanum; repeats allowed via `SpreadDef.allowRepeats`.
+- Still to mine for spreads:
+  - Etteilla (Cahier, old French OCR with long s);
+  - Van Rensselaer;
+  - Mathers 1888 (not in the library).
