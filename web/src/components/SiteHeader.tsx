@@ -39,7 +39,7 @@ const GROUPS = [
   { title: "nav_group_divination", items: [{ href: "/tarot", key: "nav_tarot", glyph: "☥" }, { href: "/geomancy", key: "nav_geomancy", glyph: "⁘" }, { href: "/runes", key: "nav_runes", glyph: "ᚱ" }, { href: "/lenormand", key: "nav_lenormand", glyph: "♣" }, { href: "/coffee", key: "nav_coffee", glyph: "◎" }, { href: "/palmistry", key: "nav_palmistry", glyph: "☞" }] },
   { title: "nav_group_philosophy", items: [{ href: "/kabbalah", key: "nav_kabbalah", glyph: "⟡" }, { href: "/gematria", key: "nav_gematria", glyph: "א" }, { href: "/hermeticism", key: "nav_hermeticism", glyph: "☿" } ] },
   { title: "nav_magia_short", items: [{ href: "/magia", key: "nav_magia", glyph: "☿" }, { href: "/magia/archive", key: "nav_magia_archive", glyph: "❧" }, { href: "/magia/pentacles", key: "nav_magia_pentacles", glyph: "✡" }, { href: "/magia/talismans", key: "nav_magia_talismans", glyph: "◈" }, { href: "/magia/atelier", key: "nav_magia_atelier", glyph: "⚒" }, { href: "/magia/atlas", key: "nav_magia_atlas", glyph: "✦" }, { href: "/magia/calendar", key: "nav_magia_calendar", glyph: "☽" }, { href: "/magia/grimoire", key: "nav_magia_grimoire", glyph: "✎" }] },
-  { title: "nav_group_knowledge", items: [{ href: "/library", key: "nav_library", glyph: "❦" }, { href: "/calculators", key: "nav_calculators", glyph: "∑" }, { href: "/privacy", key: "nav_privacy", glyph: "§" }] },
+  { title: "nav_group_knowledge", items: [{ href: "/academy", key: "nav_academy", glyph: "✎" }, { href: "/library", key: "nav_library", glyph: "❦" }, { href: "/calculators", key: "nav_calculators", glyph: "∑" }, { href: "/privacy", key: "nav_privacy", glyph: "§" }] },
 ] as const;
 
 /** Closes a <details> menu on navigation and on outside click. */

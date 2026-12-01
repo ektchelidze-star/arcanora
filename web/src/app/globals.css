@@ -597,3 +597,11 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .palm-chips{display:flex;flex-wrap:wrap;gap:.4rem}
 .palm-types{display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
 @media (max-width:720px){.palm-map{grid-template-columns:1fr}}
+.acad-bar{height:6px;border-radius:99px;background:var(--bg-sunken);overflow:hidden}
+.acad-bar span{display:block;height:100%;background:var(--accent);transition:width .3s}
+.acad-levels{display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}
+.acad-level{padding:var(--space-3);border:1px solid var(--border);border-radius:12px}
+.acad-level ul{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.45rem}
+.acad-level li{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;font-size:.92rem}
+.acad-level li.acad-done span{text-decoration:line-through;color:var(--text-muted)}
+.acad-level li a{white-space:nowrap;font-size:.85rem}

@@ -27,6 +27,7 @@ const dict = d({
   nav_bazi: { ka: "ბა-ძი — ოთხი სვეტი", en: "BaZi — Four Pillars", ru: "Ба-цзы — четыре столпа" },
   nav_matrix: { ka: "ბედის მატრიცა", en: "Destiny Matrix", ru: "Матрица судьбы" },
   nav_elections: { ka: "საუკეთესო დღეები", en: "Best days", ru: "Лучшие дни" },
+  nav_academy: { ka: "აკადემია", en: "Academy", ru: "Академия" },
   nav_palmistry: { ka: "ქირომანტია", en: "Palmistry", ru: "Хиромантия" },
   nav_hermeticism: { ka: "ჰერმეტიზმი — სასწავლო გზა", en: "Hermeticism — study path", ru: "Герметизм — путь изучения" },
   nav_magia_short: { ka: "მაგია", en: "Magia", ru: "Магия" },
