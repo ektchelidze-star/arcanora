@@ -34,3 +34,15 @@ describe("placement texts", () => {
     expect(aspectText({ a: "sun", b: "northnode", type: "square", orb: 1, applying: false })).toBeNull();
   });
 });
+
+describe("placement texts in English and Russian", () => {
+  it("titles and house phrases", () => {
+    const en = placementText({ id: "venus", sign: "pisces", house: 5, retrograde: false, dignity: { ...none, exaltation: true } }, "en")!;
+    expect(en.title).toBe("Venus in Pisces · 5th house");
+    expect(en.body[0]).toContain("exalted");
+    const ru = placementText({ id: "mars", sign: "leo", house: 2, retrograde: true, dignity: none }, "ru")!;
+    expect(ru.title).toBe("Марс во Льве · 2-й дом");
+    expect(ru.body[0]).toContain("ретроградна");
+    expect(aspectText({ a: "sun", b: "moon", type: "trine", orb: 2, applying: false }, "ru")!.title).toBe("Солнце — трин — Луна (2.0°)");
+  });
+});

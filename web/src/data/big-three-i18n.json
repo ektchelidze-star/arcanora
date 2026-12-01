@@ -1,0 +1,794 @@
+{
+ "SUN_IN|aries": {
+  "en": {
+   "title": "Sun in Aries: The Energy of Beginnings",
+   "body": [
+    "The Sun in your chart is your core: what you live by and what you strive for. Aries is the first sign of the zodiac: fiery, cardinal, and ruled by Mars. That is why a person born with this placement takes the first step themselves and does not wait for anyone's permission.",
+    "The Sun is exalted in Aries. This is one of its strongest placements, and it strengthens vitality, courage and directness. Such a person is energized by a new project, a competition or a challenge, while routine and long waiting wear them out quickly."
+   ],
+   "plus": "Initiative, courage, sincerity",
+   "minus": "Impatience, hasty decisions, abandoning what was started",
+   "advice": "Add one step toward completion to your energy of beginnings: bring one project all the way to the end before you take on a new one."
+  },
+  "ru": {
+   "title": "Солнце в Овне — энергия начала",
+   "body": [
+    "Солнце в карте — твоё ядро: то, чем ты живёшь и к чему стремишься. Овен — первый знак зодиака, огненный, кардинальный, находящийся под управлением Марса. Поэтому человек, рождённый с таким положением, сам делает первый шаг и не ждёт чужого разрешения.",
+    "В Овне Солнце находится в экзальтации — это одно из его самых сильных положений, усиливающее жизненную силу, смелость и прямоту. Такого человека заряжают новое дело, соревнование и вызов, а рутина и долгое ожидание быстро его утомляют."
+   ],
+   "plus": "Инициативность, храбрость, искренность",
+   "minus": "Нетерпеливость, поспешные решения, брошенные на полпути дела",
+   "advice": "Добавь к своей энергии начала один шаг к завершению: сначала доведи одно дело до конца, а потом берись за новое."
+  }
+ },
+ "SUN_IN|taurus": {
+  "en": {
+   "title": "Sun in Taurus: The Power of Steadiness",
+   "body": [
+    "Taurus is a fixed earth sign ruled by Venus. Here the Sun builds slowly but firmly: your strength lies in patience and loyalty. Whatever you once began and love, you keep and grow for years.",
+    "Such a person needs tangible results: a home, an income, a tastefully arranged environment. Pleasure of the body and the senses matters to them, while sudden changes and pressure provoke defensive stubbornness. Their trust is won slowly, but it is solid."
+   ],
+   "plus": "Reliability, practicality, a sense of aesthetics",
+   "minus": "Stubbornness, resistance to change, attachment to possessions",
+   "advice": "Leave one window open for the new in your solid foundation: choose one small change yourself before life forces it on you."
+  },
+  "ru": {
+   "title": "Солнце в Тельце — сила устойчивости",
+   "body": [
+    "Телец — фиксированный знак стихии Земли, находящийся под управлением Венеры. Здесь Солнце строит медленно, но прочно: твоя сила — в терпении и верности. То, что ты однажды начал и любишь, ты годами сохраняешь и растишь.",
+    "Такому человеку нужен осязаемый результат: дом, доход, обустроенная со вкусом среда. Удовольствие для тела и чувств для него важно, а внезапные перемены и давление вызывают защитное упрямство. Его доверие завоёвывается медленно, но оно прочно."
+   ],
+   "plus": "Надёжность, практичность, чувство эстетики",
+   "minus": "Упрямство, сопротивление переменам, привязанность к вещам",
+   "advice": "Оставь в своём прочном фундаменте одно окно для нового: выбери одну небольшую перемену сам, прежде чем жизнь заставит тебя."
+  }
+ },
+ "SUN_IN|gemini": {
+  "en": {
+   "title": "Sun in Gemini: The Curious Mind",
+   "body": [
+    "Gemini is a mutable air sign ruled by Mercury. Here the Sun lives through the mind: what matters most to you is information, conversation and connections. Being interested in several subjects at once is natural for you.",
+    "Such a person learns quickly, adapts easily to a new environment and explains complex matters well in simple words. Boredom is their main enemy. Depth comes when curiosity stays on one subject long enough."
+   ],
+   "plus": "Flexibility, sociability, quick thinking",
+   "minus": "Scatteredness, superficiality, postponing decisions",
+   "advice": "Choose one topic to follow for the whole year: this is how curiosity turns into knowledge."
+  },
+  "ru": {
+   "title": "Солнце в Близнецах — любознательный ум",
+   "body": [
+    "Близнецы — мутабельный знак стихии Воздуха, находящийся под управлением Меркурия. Здесь Солнце живёт умом: для тебя главное — информация, разговор и связи. Интересоваться сразу несколькими темами для тебя естественно.",
+    "Такой человек быстро учится, легко приспосабливается к новой среде и хорошо объясняет сложные вещи простыми словами. Скука — его главный враг. Глубина приходит тогда, когда любознательность задерживается на одном предмете достаточно долго."
+   ],
+   "plus": "Гибкость, коммуникабельность, быстрое мышление",
+   "minus": "Рассеянность, поверхностность, откладывание решений",
+   "advice": "Выбери одну тему, которой будешь следовать весь год: так любознательность превращается в знание."
+  }
+ },
+ "SUN_IN|cancer": {
+  "en": {
+   "title": "Sun in Cancer: The Caring Heart",
+   "body": [
+    "Cancer is a cardinal water sign ruled by the Moon. Here the Sun acts through feeling: your strength lies in care, memory and protecting your loved ones. Home and family are your foundation.",
+    "Such a person senses the atmosphere sharply and often notices other people's moods before their own. On the outside they may seem reserved, but for those close to them they give everything. Their goals often serve the creation of a safe, warm environment."
+   ],
+   "plus": "Empathy, loyalty, memory",
+   "minus": "Holding on to grievances, excessive caution, changeable moods",
+   "advice": "When caring for others, include yourself in the circle of those you protect."
+  },
+  "ru": {
+   "title": "Солнце в Раке — заботливое сердце",
+   "body": [
+    "Рак — кардинальный знак стихии Воды, находящийся под управлением Луны. Здесь Солнце действует через чувство: твоя сила — в заботе, памяти и защите близких. Дом и семья для тебя — опора.",
+    "Такой человек остро чувствует атмосферу и часто замечает настроение других раньше своего. Снаружи он может казаться сдержанным, но для близких отдаёт себя без остатка. Его цели нередко служат созданию безопасной, тёплой среды."
+   ],
+   "plus": "Эмпатия, верность, память",
+   "minus": "Хранение обид, чрезмерная осторожность, переменчивость настроения",
+   "advice": "Заботясь о других, включи в круг тех, кого ты защищаешь, и себя."
+  }
+ },
+ "SUN_IN|leo": {
+  "en": {
+   "title": "Sun in Leo — Creative Light",
+   "body": [
+    "Leo is a fixed sign of fire and the Sun's own domicile — here the Sun expresses its nature fully. Your strength lies in creativity, generosity and encouraging others.",
+    "Such a person needs work in which their heart and talent are visible. They naturally take the center, often lead, and give courage to others as well. Recognition matters to them, while being overlooked is felt as painful."
+   ],
+   "plus": "Generosity, leadership, creativity",
+   "minus": "Proud stubbornness, dependence on recognition, drama",
+   "advice": "Shine in a way that leaves the stage to others too — a true king helps other people's light grow as well."
+  },
+  "ru": {
+   "title": "Солнце во Льве — творческий свет",
+   "body": [
+    "Лев — фиксированный знак огня и обитель Солнца: здесь Солнце полностью выражает свою природу. Твоя сила — в творчестве, щедрости и умении вдохновлять других.",
+    "Такому человеку нужно дело, в котором видны его сердце и талант. Он естественно занимает центр, часто становится лидером и дарит смелость другим. Признание для него важно, а невнимание переживается болезненно."
+   ],
+   "plus": "Щедрость, лидерство, творческое начало",
+   "minus": "Гордое упрямство, зависимость от признания, склонность к драматизации",
+   "advice": "Сияй так, чтобы оставлять сцену и другим: настоящий царь помогает расти и чужому свету."
+  }
+ },
+ "SUN_IN|virgo": {
+  "en": {
+   "title": "Sun in Virgo — The Craftsman's Precision",
+   "body": [
+    "Virgo is a mutable sign of earth, ruled by Mercury. Here the Sun lives in the details: your strength lies in analysis, precision and useful work. What others overlook, you notice.",
+    "Such a person takes pleasure in well-done work and an orderly system. They often help others in practical ways, without grand words. A strict inner critic is their companion — it raises the quality of their work, but can also take away their peace."
+   ],
+   "plus": "Responsibility, precision, ability to help",
+   "minus": "Perfectionism, self-criticism, excessive worry",
+   "advice": "\"Good enough\" is sometimes the best choice — finish first, then improve."
+  },
+  "ru": {
+   "title": "Солнце в Деве — точность мастера",
+   "body": [
+    "Дева — мутабельный знак земли под управлением Меркурия. Здесь Солнце живёт в деталях: твоя сила — в анализе, точности и полезном деле. То, что другие упускают, ты замечаешь.",
+    "Такому человеку доставляют удовольствие хорошо выполненная работа и упорядоченная система. Он часто помогает другим практически, без громких слов. Его спутник — строгий внутренний критик: он повышает качество, но может отнимать покой."
+   ],
+   "plus": "Ответственность, точность, умение помогать",
+   "minus": "Перфекционизм, самокритика, чрезмерная тревожность",
+   "advice": "«Достаточно хорошо» — иногда лучший выбор: сначала завершай, потом улучшай."
+  }
+ },
+ "SUN_IN|libra": {
+  "en": {
+   "title": "Sun in Libra — The Search for Balance",
+   "body": [
+    "Libra is a cardinal sign of air, ruled by Venus. Traditionally the Sun is in fall here: its sense of \"I\" is sought through relationship with others. Your strength lies in diplomacy, a sense of justice and the creation of harmony.",
+    "Such a person sees both sides well and naturally brings people together. Beauty and courtesy matter to them. The challenge is stating their own position — while taking others' opinions into account, their own voice can get lost."
+   ],
+   "plus": "Diplomacy, fairness, taste",
+   "minus": "Indecision, avoidance of conflict, dependence on others' opinions",
+   "advice": "Harmony does not mean silence — speaking your mind is also part of the scales."
+  },
+  "ru": {
+   "title": "Солнце в Весах — поиск равновесия",
+   "body": [
+    "Весы — кардинальный знак воздуха под управлением Венеры. Традиционно здесь Солнце в падении: его «я» ищется в отношениях с другим. Твоя сила — в дипломатии, чувстве справедливости и создании гармонии.",
+    "Такой человек хорошо видит обе стороны и естественно объединяет людей. Красота и учтивость для него важны. Вызов — обозначить собственную позицию: принимая во внимание мнения других, можно потерять свой голос."
+   ],
+   "plus": "Дипломатия, справедливость, вкус",
+   "minus": "Нерешительность, избегание конфликтов, зависимость от чужого мнения",
+   "advice": "Гармония не означает молчания: высказать своё мнение — тоже часть Весов."
+  }
+ },
+ "SUN_IN|scorpio": {
+  "en": {
+   "title": "Sun in Scorpio — The Power of Depth",
+   "body": [
+    "Scorpio is a fixed sign of water, traditionally ruled by Mars. Here the Sun is not satisfied with the surface: your strength lies in depth, endurance and transformation. What is hidden draws you in.",
+    "Such a person feels strongly and rarely shows everything. They are loyal to the end and find it hard to forget betrayal. In a crisis they are often the calmest, because they do not shy away from difficult situations. Major changes in their life are a source of growth."
+   ],
+   "plus": "Endurance, intuition, loyalty",
+   "minus": "Jealousy, desire for control, holding grudges",
+   "advice": "Trust is a risk, but without it depth turns into loneliness — let at least one person see you."
+  },
+  "ru": {
+   "title": "Солнце в Скорпионе — сила глубины",
+   "body": [
+    "Скорпион — фиксированный знак воды, традиционно под управлением Марса. Здесь Солнце не довольствуется поверхностью: твоя сила — в глубине, выносливости и трансформации. Тебя притягивает то, что скрыто.",
+    "Такой человек сильно чувствует и редко показывает всё. Он предан до конца и с трудом забывает предательство. В кризис он часто спокойнее всех, потому что не избегает трудных ситуаций. Большие перемены в его жизни — источник роста."
+   ],
+   "plus": "Выносливость, интуиция, верность",
+   "minus": "Ревность, стремление к контролю, затаённая обида",
+   "advice": "Доверие — это риск, но без него глубина превращается в одиночество: позволь хотя бы одному человеку увидеть тебя."
+  }
+ },
+ "SUN_IN|sagittarius": {
+  "en": {
+   "title": "Sun in Sagittarius: The Search for Meaning",
+   "body": [
+    "Sagittarius is a mutable fire sign ruled by Jupiter. Here the Sun seeks meaning and freedom: your strength lies in optimism, a broad outlook and a love of learning.",
+    "Such a person is drawn to travel, both on the road and in ideas, philosophy and belief. They are sincere, sometimes to a fault, and they give others hope. Restrictions and small details bore them, so their grand plans sometimes lack practical steps."
+   ],
+   "plus": "Optimism, sincerity, thirst for knowledge",
+   "minus": "Impatience with details, excessive promises, restlessness",
+   "advice": "Pair every big goal with a small daily step. The arrow reaches its target only when the bow is held firmly."
+  },
+  "ru": {
+   "title": "Солнце в Стрельце — поиск смысла",
+   "body": [
+    "Стрелец — мутабельный знак огня, управляемый Юпитером. Здесь Солнце ищет смысл и свободу: твоя сила в оптимизме, широком взгляде и любви к учению.",
+    "Такого человека влечёт путешествие — и в дороге, и в идеях, философии и вере. Он искренен, порой даже чрезмерно, и дарит другим надежду. Ограничения и мелкие детали ему быстро надоедают, поэтому в его грандиозных планах порой недостаёт практических шагов."
+   ],
+   "plus": "Оптимизм, искренность, жажда знаний",
+   "minus": "Нетерпеливость к деталям, излишние обещания, беспокойство",
+   "advice": "Дополни большую цель небольшим ежедневным шагом: стрела попадает в цель только тогда, когда лук держат твёрдо."
+  }
+ },
+ "SUN_IN|capricorn": {
+  "en": {
+   "title": "Sun in Capricorn: Master of the Ascent",
+   "body": [
+    "Capricorn is a cardinal earth sign ruled by Saturn. Here the Sun climbs slowly but with purpose: your strength lies in discipline, responsibility and long-term planning.",
+    "Such a person often matures early and takes duty seriously. What matters to them is achievement that stands the test of time: reputation, structure, mastery. With the years they often become freer and more cheerful, because the foundation has already been built."
+   ],
+   "plus": "Discipline, ambition, reliability",
+   "minus": "Excessive severity, withdrawing into work, hiding emotions",
+   "advice": "On the way up the mountain, stop from time to time and take joy in the distance you have already covered."
+  },
+  "ru": {
+   "title": "Солнце в Козероге — мастер восхождения",
+   "body": [
+    "Козерог — кардинальный знак земли, управляемый Сатурном. Здесь Солнце поднимается медленно, но целеустремлённо: твоя сила в дисциплине, ответственности и долгосрочном планировании.",
+    "Такой человек нередко взрослеет рано и относится к долгу серьёзно. Для него важны достижения, которые выдерживают испытание временем: репутация, структура, мастерство. С годами он часто становится свободнее и веселее, ведь фундамент уже построен."
+   ],
+   "plus": "Дисциплина, амбициозность, надёжность",
+   "minus": "Чрезмерная строгость, уход с головой в работу, сокрытие эмоций",
+   "advice": "Поднимаясь к вершине, время от времени останавливайся и радуйся тому, что уже пройдено."
+  }
+ },
+ "SUN_IN|aquarius": {
+  "en": {
+   "title": "Sun in Aquarius: Free Thought",
+   "body": [
+    "Aquarius is a fixed air sign, traditionally ruled by Saturn. Here the Sun stands opposite its own sign (in detriment), and its \"I\" dissolves into the group and the idea. Your strength lies in independent thinking and a vision of the future.",
+    "Such a person wonders how the world could be better organized. They value friendship and equality and often refuse to follow set patterns. They may seem cold from the outside, yet their care is often broad and principled."
+   ],
+   "plus": "Originality, humanism, independence",
+   "minus": "Emotional distance, stubbornness in ideas, detachment",
+   "advice": "Along with your love for humanity, show warmth to at least one person close to you."
+  },
+  "ru": {
+   "title": "Солнце в Водолее — свободная мысль",
+   "body": [
+    "Водолей — фиксированный знак воздуха, традиционно управляемый Сатурном. Здесь Солнце находится в знаке, противоположном своему (в изгнании), и его «я» растворяется в группе и идее. Твоя сила в независимом мышлении и видении будущего.",
+    "Такого человека интересует, как можно лучше устроить мир. Он ценит дружбу и равенство и часто не подчиняется шаблонам. Со стороны он может казаться холодным, однако его забота нередко широка и принципиальна."
+   ],
+   "plus": "Оригинальность, гуманизм, независимость",
+   "minus": "Эмоциональная дистанция, упрямство в идеях, отстранённость",
+   "advice": "Вместе с любовью к человечеству покажи тепло хотя бы одному близкому человеку."
+  }
+ },
+ "SUN_IN|pisces": {
+  "en": {
+   "title": "Sun in Pisces: The Sensitivity of the Sea",
+   "body": [
+    "Pisces is a mutable water sign, traditionally ruled by Jupiter. Here the Sun dissolves boundaries: your strength lies in compassion, imagination and spiritual depth.",
+    "Such a person feels the pain and joy of others as their own. Art, music, prayer or meditation is their natural language. Life's strict rules can be exhausting, so they need a place to rest and people who will protect their gentle nature."
+   ],
+   "plus": "Compassion, creative imagination, intuition",
+   "minus": "Lack of boundaries, escaping from reality, shifting decisions onto others",
+   "advice": "Kindness needs boundaries. Saying \"no\" is also a form of love."
+  },
+  "ru": {
+   "title": "Солнце в Рыбах — чуткость моря",
+   "body": [
+    "Рыбы — мутабельный знак воды, традиционно управляемый Юпитером. Здесь Солнце раздвигает границы: твоя сила в сострадании, воображении и духовной глубине.",
+    "Такой человек чувствует чужую боль и радость как свои собственные. Искусство, музыка, молитва или медитация — его естественный язык. Жёсткие правила жизни могут утомлять, поэтому ему нужно место для отдыха и люди, которые бережно отнесутся к его нежной натуре."
+   ],
+   "plus": "Сострадание, творческое воображение, интуиция",
+   "minus": "Отсутствие границ, бегство от реальности, перекладывание решений на других",
+   "advice": "Доброте нужны границы: сказать «нет» — тоже форма любви."
+  }
+ },
+ "MOON_IN|aries": {
+  "en": {
+   "title": "Moon in Aries — Swift Feelings",
+   "body": [
+    "The Moon in the chart is your inner world: how you feel, what soothes you, and what you look for in order to feel safe. In Aries, the Moon's emotions flare up quickly and die down just as quickly, like a spark of fire.",
+    "Action calms such a person: when something troubles them, they would rather do something than think about it for a long time. They say plainly what they feel, and anger does not stay in them for long. Patience and waiting are the hardest things for them emotionally."
+   ],
+   "plus": "Sincerity, quick recovery, courage",
+   "minus": "Impulsiveness, impatience, flashes of anger",
+   "advice": "When an emotion flares up, count to ten, then act."
+  },
+  "ru": {
+   "title": "Луна в Овне — быстрые чувства",
+   "body": [
+    "Луна в карте — это твой внутренний мир: как ты чувствуешь, что тебя успокаивает и что ты ищешь ради ощущения безопасности. В Овне эмоции Луны быстро вспыхивают и так же быстро гаснут — как искра огня.",
+    "Такого человека успокаивает действие: когда что-то его тревожит, ему лучше что-то сделать, чем долго размышлять. Он прямо говорит о том, что чувствует, и гнев в нём надолго не задерживается. Терпение и ожидание даются ему эмоционально тяжелее всего."
+   ],
+   "plus": "Искренность, быстрое восстановление, смелость",
+   "minus": "Импульсивность, нетерпеливость, мгновенная злость",
+   "advice": "Когда эмоция вспыхивает, сосчитай до десяти — и только потом действуй."
+  }
+ },
+ "MOON_IN|taurus": {
+  "en": {
+   "title": "Moon in Taurus — Calm Roots",
+   "body": [
+    "In Taurus the Moon is exalted, which makes this one of its calmest placements. Emotions here are stable, slow and deep, like fertile soil.",
+    "Such a person is soothed by a familiar environment, tasty food, nature, physical comfort and people they have known for a long time. Their loyalty is strong, while adapting to change takes them time. Being near them calms others as well."
+   ],
+   "plus": "Emotional stability, loyalty, calm",
+   "minus": "Fear of change, stubbornness, attachment to comfort",
+   "advice": "Your security lies within you, not only in things. Practice with small changes."
+  },
+  "ru": {
+   "title": "Луна в Тельце — спокойные корни",
+   "body": [
+    "В Тельце Луна в экзальтации — это одно из её самых спокойных положений. Эмоции здесь устойчивы, медленны и глубоки, как плодородная земля.",
+    "Такого человека успокаивают привычная обстановка, вкусная еда, природа, физический комфорт и люди, которых он знает давно. Его верность сильна, а на привыкание к переменам ему нужно время. Находиться рядом с ним успокаивает и других."
+   ],
+   "plus": "Эмоциональная устойчивость, верность, спокойствие",
+   "minus": "Страх перемен, упрямство, привязанность к комфорту",
+   "advice": "Безопасность — в тебе самом, а не только в вещах. Тренируйся на небольших переменах."
+  }
+ },
+ "MOON_IN|gemini": {
+  "en": {
+   "title": "Moon in Gemini — Feelings Put into Words",
+   "body": [
+    "The Moon in Gemini processes feelings through words. Such a person is soothed by conversation, writing, new information and lively contact with others.",
+    "Emotions here change quickly and often pass through the filter of the mind: first they analyze, then they feel. Boredom and silence wear them out. They need a close person to whom they can tell everything, someone who will understand their many sides."
+   ],
+   "plus": "Sociability, a light temperament, adaptability",
+   "minus": "Restlessness, analyzing a feeling instead of experiencing it",
+   "advice": "Sometimes don't explain, just feel. Silence has its own language too."
+  },
+  "ru": {
+   "title": "Луна в Близнецах — чувство, выраженное словом",
+   "body": [
+    "Луна в Близнецах перерабатывает чувства через слова. Такого человека успокаивают разговор, письмо, новая информация и живое общение.",
+    "Эмоции здесь быстро меняются и часто проходят через фильтр ума: сначала он анализирует, потом чувствует. Скука и молчание его утомляют. Ему нужен близкий человек, которому можно всё рассказать и который поймёт его многогранность."
+   ],
+   "plus": "Коммуникабельность, лёгкий характер, адаптивность",
+   "minus": "Беспокойство, анализ чувства вместо его проживания",
+   "advice": "Иногда не объясняй, просто почувствуй — у тишины тоже есть свой язык."
+  }
+ },
+ "MOON_IN|cancer": {
+  "en": {
+   "title": "Moon in Cancer — The Heart of the Home",
+   "body": [
+    "Cancer is the Moon's domicile, and here it is at full strength. Feelings are deep and caring, and strongly bound to family, home and memories.",
+    "Such a person is soothed by a warm home and the closeness of loved ones. They intuitively sense the needs of others and care for them naturally. Sensitivity is both their gift and their vulnerability: hurt lingers for a long time, so they need a safe place where they can open their heart."
+   ],
+   "plus": "Caring, intuition, family loyalty",
+   "minus": "Excessive sensitivity, attachment to the past, withdrawal",
+   "advice": "Take care of yourself the way you take care of your loved ones."
+  },
+  "ru": {
+   "title": "Луна в Раке — сердце дома",
+   "body": [
+    "Рак — обитель Луны, и здесь она в полной силе. Чувства глубоки, заботливы и сильно связаны с семьёй, домом и воспоминаниями.",
+    "Такого человека успокаивают тёплый дом и близость родных. Он интуитивно чувствует нужды других и естественно о них заботится. Чувствительность — и его дар, и его уязвимость: обида долго не уходит, поэтому ему нужно безопасное место, где можно открыть сердце."
+   ],
+   "plus": "Забота, интуиция, семейная верность",
+   "minus": "Чрезмерная чувствительность, привязанность к прошлому, замкнутость",
+   "advice": "Заботься и о себе так, как ты заботишься о близких."
+  }
+ },
+ "MOON_IN|leo": {
+  "en": {
+   "title": "Moon in Leo — A Warm Heart",
+   "body": [
+    "The Moon in Leo has warm, generous and expressive emotions. Such a person needs their feelings to be seen and appreciated.",
+    "They are calmed by creativity, play, laughter and people who greet them with enthusiasm. They are a loyal and protective friend. When they feel unnoticed, they may take offense or behave dramatically — in reality, they are simply seeking warmth."
+   ],
+   "plus": "Warmth, generosity, loyalty",
+   "minus": "Dependence on recognition, offense born of pride",
+   "advice": "Begin valuing yourself from within — then you will wait less for recognition from others."
+  },
+  "ru": {
+   "title": "Луна во Льве — тёплое сердце",
+   "body": [
+    "Луна во Льве наделяет эмоции теплом, щедростью и выразительностью. Такому человеку необходимо, чтобы его чувства замечали и ценили.",
+    "Его успокаивают творчество, игра, смех и люди, которые встречают его с энтузиазмом. Он верный и заботливый друг, готовый защитить. Когда он чувствует, что его не замечают, он может обидеться или повести себя драматично — на самом деле он просто ищет тепла."
+   ],
+   "plus": "Тепло, щедрость, верность",
+   "minus": "Зависимость от признания, обида, вызванная гордостью",
+   "advice": "Начни ценить себя изнутри — тогда ты будешь меньше ждать признания от других."
+  }
+ },
+ "MOON_IN|virgo": {
+  "en": {
+   "title": "Moon in Virgo — Calm Through Order",
+   "body": [
+    "The Moon in Virgo expresses feelings in a practical way: it shows love through care, help and attention to small details.",
+    "Such a person is calmed by order, a plan and useful work. Chaos and uncertainty increase their anxiety. They often analyze their own feelings and may be harsh with themselves. Caring for the body, nutrition and a healthy routine restores their emotional balance."
+   ],
+   "plus": "Care expressed in deeds, precision, reliability",
+   "minus": "Anxiety, self-criticism, overthinking",
+   "advice": "Not everything needs fixing — sometimes it is enough simply to be."
+  },
+  "ru": {
+   "title": "Луна в Деве — спокойствие через порядок",
+   "body": [
+    "Луна в Деве выражает чувства практично: любовь проявляется через заботу, помощь и внимание к мелочам.",
+    "Такого человека успокаивают порядок, план и полезное дело. Хаос и неопределённость усиливают его тревогу. Он часто анализирует собственные чувства и может быть слишком строг к себе. Забота о теле, питании и здоровой рутине возвращает ему эмоциональное равновесие."
+   ],
+   "plus": "Забота в действиях, точность, надёжность",
+   "minus": "Тревожность, самокритика, излишние размышления",
+   "advice": "Не всё нуждается в исправлении — иногда достаточно просто быть."
+  }
+ },
+ "MOON_IN|libra": {
+  "en": {
+   "title": "Moon in Libra — The Need for Harmony",
+   "body": [
+    "The Moon in Libra seeks emotional peace in relationships. Such a person is calmed by harmony, a beautiful environment and fair, warm connections.",
+    "They sense others' moods well and often try to soothe conflict. Loneliness is hard for them, and rudeness is painful. The challenge is not to hide their own feelings for the sake of peace."
+   ],
+   "plus": "Diplomacy, courtesy, a gift for partnership",
+   "minus": "Fear of conflict, forgetting their own needs",
+   "advice": "True harmony exists when your feelings are on the scales too."
+  },
+  "ru": {
+   "title": "Луна в Весах — потребность в гармонии",
+   "body": [
+    "Луна в Весах ищет эмоционального спокойствия в отношениях. Такого человека успокаивают гармония, красивая обстановка и справедливые, тёплые отношения.",
+    "Он хорошо чувствует настроение других и часто пытается смягчить конфликт. Одиночество даётся ему тяжело, а грубость причиняет боль. Его задача — не прятать собственные чувства ради мира."
+   ],
+   "plus": "Дипломатичность, вежливость, талант к партнёрству",
+   "minus": "Страх конфликта, забвение собственных потребностей",
+   "advice": "Настоящая гармония существует тогда, когда на весах лежат и твои чувства."
+  }
+ },
+ "MOON_IN|scorpio": {
+  "en": {
+   "title": "Moon in Scorpio — Deep Waters",
+   "body": [
+    "The Moon in Scorpio is traditionally in fall — here emotions are intense and often hidden. Such a person feels strongly but rarely shows everything.",
+    "They are calmed by trust, depth and sincerity; superficial relationships do not satisfy them. Betrayal stays in their memory for a long time. Yet their strength comes precisely from this depth: the ability to endure a crisis and to stand beside others in a difficult moment."
+   ],
+   "plus": "Depth, loyalty, emotional resilience",
+   "minus": "Suspicion, jealousy, hiding feelings",
+   "advice": "A strong feeling is eased by words — trust one person and tell them."
+  },
+  "ru": {
+   "title": "Луна в Скорпионе — глубокие воды",
+   "body": [
+    "Луна в Скорпионе традиционно находится в падении — здесь эмоции интенсивны и часто скрыты. Такой человек сильно чувствует, но редко показывает всё до конца.",
+    "Его успокаивают доверие, глубина и искренность; поверхностные отношения его не удовлетворяют. Предательство надолго остаётся в его памяти. Однако именно из этой глубины приходит его сила: способность пережить кризис и поддержать других в трудный момент."
+   ],
+   "plus": "Глубина, верность, эмоциональная стойкость",
+   "minus": "Подозрительность, ревность, скрывание чувств",
+   "advice": "Сильное чувство облегчается словом — доверься одному человеку и расскажи."
+  }
+ },
+ "MOON_IN|sagittarius": {
+  "en": {
+   "title": "Moon in Sagittarius: The Free Spirit",
+   "body": [
+    "In Sagittarius, the Moon finds emotional calm in freedom and in thought. Such a person is soothed by travel, study, nature and big ideas.",
+    "They are optimistic and look for hope even in a difficult moment. Confinement, routine and excessive control suffocate them. Sometimes they avoid heavy feelings, with a joke or a new adventure, instead of living through them fully."
+   ],
+   "plus": "Optimism, sincerity, love of life",
+   "minus": "Restlessness, running away from heavy feelings",
+   "advice": "Even a heavy feeling carries a lesson. Stay with it a little while before you move on."
+  },
+  "ru": {
+   "title": "Луна в Стрельце — свободный дух",
+   "body": [
+    "В Стрельце Луна обретает эмоциональное спокойствие в свободе и в мысли. Такого человека успокаивают путешествия, учёба, природа и большие идеи.",
+    "Он оптимистичен и ищет надежду даже в трудный момент. Замкнутость, рутина и чрезмерный контроль его душат. Иногда он уходит от тяжёлых чувств — шуткой или новым приключением — вместо того, чтобы прожить их до конца."
+   ],
+   "plus": "Оптимизм, искренность, любовь к жизни",
+   "minus": "Беспокойство, бегство от тяжёлых чувств",
+   "advice": "Даже в тяжёлом чувстве есть урок — побудь с ним немного, прежде чем идти дальше."
+  }
+ },
+ "MOON_IN|capricorn": {
+  "en": {
+   "title": "Moon in Capricorn: Restrained Strength",
+   "body": [
+    "In Capricorn, the Moon is traditionally in detriment, in the place opposite its own. Here the emotions are cautious and restrained. Such a person expresses feelings through responsibility and action.",
+    "They are calmed by structure, a goal and the knowledge that everything is under control. Often they learn early to rely on themselves. From the outside they may seem cold, yet their care is very dependable: they express love not in words but through constant support."
+   ],
+   "plus": "Reliability, self-control, endurance",
+   "minus": "Suppressing emotions, excessive seriousness, carrying burdens alone",
+   "advice": "Asking for help is not weakness. It is also part of being responsible."
+  },
+  "ru": {
+   "title": "Луна в Козероге — сдержанная сила",
+   "body": [
+    "В Козероге Луна традиционно находится в изгнании, в месте, противоположном её собственному. Здесь эмоции осторожны и сдержанны. Такой человек выражает чувства через ответственность и дело.",
+    "Его успокаивают структура, цель и знание того, что всё под контролем. Часто он рано учится полагаться на себя. Снаружи он может казаться холодным, однако его забота очень надёжна: любовь он выражает не словами, а постоянной поддержкой."
+   ],
+   "plus": "Надёжность, самоконтроль, выносливость",
+   "minus": "Подавление эмоций, чрезмерная серьёзность, привычка нести груз в одиночку",
+   "advice": "Просить о помощи — не слабость. Это тоже часть ответственности."
+  }
+ },
+ "MOON_IN|aquarius": {
+  "en": {
+   "title": "Moon in Aquarius: Friendly Distance",
+   "body": [
+    "In Aquarius, the Moon looks at feelings through the mind and from a bit of a distance. Such a person is calmed by freedom, friendship and a shared idea.",
+    "They are a good friend: open, equal and unconventional. Emotional closeness and intense feelings can confuse them or push them into too much distance. It matters to them not to lose themselves in a relationship."
+   ],
+   "plus": "Objectivity, friendship, originality",
+   "minus": "Emotional distance, fear of closeness",
+   "advice": "Closeness is not a loss of freedom. The two can exist together."
+  },
+  "ru": {
+   "title": "Луна в Водолее — дружеская дистанция",
+   "body": [
+    "В Водолее Луна смотрит на чувства через разум и немного со стороны. Такого человека успокаивают свобода, дружба и общая идея.",
+    "Он хороший друг: открытый, равный и неординарный. Эмоциональная близость и сильные чувства могут его смутить или увести в чрезмерную дистанцию. Для него важно не потерять себя в отношениях."
+   ],
+   "plus": "Объективность, дружелюбие, оригинальность",
+   "minus": "Эмоциональная дистанция, страх близости",
+   "advice": "Близость — это не потеря свободы. Одно можно совмещать с другим."
+  }
+ },
+ "MOON_IN|pisces": {
+  "en": {
+   "title": "Moon in Pisces: The Heart of the Ocean",
+   "body": [
+    "In Pisces, the Moon is boundlessly sensitive. Such a person absorbs other people's moods like a sponge and often senses exactly what remains unspoken.",
+    "They are calmed by music, water, art, prayer or meditation. Compassion is their nature, but without boundaries they can sink into someone else's pain. They need time alone to tell their own feelings apart from those of others."
+   ],
+   "plus": "Compassion, intuition, creativity",
+   "minus": "Sinking into other people's emotions, escaping from reality",
+   "advice": "Spend a little time alone every day. That is how you will learn which feeling is yours."
+  },
+  "ru": {
+   "title": "Луна в Рыбах — сердце океана",
+   "body": [
+    "В Рыбах Луна безгранично чувствительна. Такой человек впитывает чужое настроение, как губка, и часто точно ощущает то, что не высказано вслух.",
+    "Его успокаивают музыка, вода, искусство, молитва или медитация. Сострадание — его природа, но без границ он может утонуть в чужой боли. Ему нужно время наедине с собой, чтобы отличать собственные чувства от чужих."
+   ],
+   "plus": "Сострадание, интуиция, творческое начало",
+   "minus": "Погружение в чужие эмоции, бегство от реальности",
+   "advice": "Каждый день оставайся немного наедине с собой — так ты поймёшь, какое чувство твоё."
+  }
+ },
+ "ASC_IN|aries": {
+  "en": {
+   "title": "Ascendant in Aries — A Direct Start",
+   "body": [
+    "The Ascendant is the sign that was rising on the eastern horizon at the moment of birth. It shows how you enter a new situation and how others see you at a first meeting. With an Aries Ascendant, a person comes across as energetic and direct.",
+    "Such a person acts quickly, does not shy away from a challenge and is often the first to speak. The chart ruler is Mars — its position shows you where this energy is directed."
+   ],
+   "plus": "Courage, vitality, sincerity",
+   "minus": "Impatience, directness that is perceived as rudeness",
+   "advice": "Before you move into action, take a moment to listen to others as well."
+  },
+  "ru": {
+   "title": "Асцендент в Овне — прямой старт",
+   "body": [
+    "Асцендент — это знак, который в момент рождения восходил на восточном горизонте. Он показывает, как ты входишь в новую ситуацию и как тебя видят при первой встрече. С Асцендентом в Овне человек выглядит энергичным и прямым.",
+    "Такой человек действует быстро, не боится вызова и часто первым берёт слово. Управитель карты — Марс: его положение показывает тебе, куда направляется эта энергия."
+   ],
+   "plus": "Смелость, жизнестойкость, искренность",
+   "minus": "Нетерпеливость, прямота, которую воспринимают как грубость",
+   "advice": "Прежде чем перейти к действию, на секунду выслушай и других."
+  }
+ },
+ "ASC_IN|taurus": {
+  "en": {
+   "title": "Ascendant in Taurus — A Calm, Solid Impression",
+   "body": [
+    "With a Taurus Ascendant, a person appears calm, reliable and often pleasant. They enter a new situation slowly: first they observe, then they act.",
+    "Comfort, quality and beauty matter to them. The chart ruler is Venus — its position shows you where you seek pleasure and value."
+   ],
+   "plus": "Patience, reliability, good taste",
+   "minus": "Stubbornness, slow adaptation to change",
+   "advice": "Your slow pace is your strength — just don't let it turn into fear."
+  },
+  "ru": {
+   "title": "Асцендент в Тельце — спокойное, прочное впечатление",
+   "body": [
+    "С Асцендентом в Тельце человек выглядит спокойным, надёжным и часто приятным. В новую ситуацию он входит медленно: сначала наблюдает, потом действует.",
+    "Для него важны комфорт, качество и красота. Управитель карты — Венера: её положение показывает тебе, где ты ищешь удовольствие и ценность."
+   ],
+   "plus": "Терпение, надёжность, вкус",
+   "minus": "Упрямство, медленное привыкание к переменам",
+   "advice": "Твой неспешный темп — твоя сила; просто не позволяй ему превратиться в страх."
+  }
+ },
+ "ASC_IN|gemini": {
+  "en": {
+   "title": "Ascendant in Gemini — A Lively Mind",
+   "body": [
+    "With a Gemini Ascendant, a person appears curious, mobile and youthful. They start conversations easily and quickly find a common language with others.",
+    "In a new situation, their first tools are the word and the question. The chart ruler is Mercury — its position shows you where your mind works most actively."
+   ],
+   "plus": "Sociability, flexibility, humor",
+   "minus": "Scatteredness, nervousness",
+   "advice": "Among your many interests, choose the main one — that way your energy won't be scattered."
+  },
+  "ru": {
+   "title": "Асцендент в Близнецах — живой ум",
+   "body": [
+    "С Асцендентом в Близнецах человек выглядит любознательным, подвижным и молодым. Он легко начинает разговор и быстро находит общий язык.",
+    "В новой ситуации его первые инструменты — слово и вопрос. Управитель карты — Меркурий: его положение показывает тебе, где твой ум работает активнее всего."
+   ],
+   "plus": "Коммуникабельность, гибкость, юмор",
+   "minus": "Рассеянность, нервозность",
+   "advice": "Из множества интересов выбери главный — так твоя энергия не рассеется."
+  }
+ },
+ "ASC_IN|cancer": {
+  "en": {
+   "title": "Ascendant in Cancer — Cautious Warmth",
+   "body": [
+    "With a Cancer Ascendant, a person appears warm, caring and a little reserved. In an unfamiliar environment they first stay \"in the shell,\" and once trust is established they become very close.",
+    "They sense the atmosphere keenly. The chart ruler is the Moon — its position and phase significantly shape your character and mood."
+   ],
+   "plus": "Care, intuition, protectiveness",
+   "minus": "Sensitivity, changeable moods",
+   "advice": "Your shell is protection, not a fortress — open a window from time to time."
+  },
+  "ru": {
+   "title": "Асцендент в Раке — осторожное тепло",
+   "body": [
+    "С Асцендентом в Раке человек выглядит тёплым, заботливым и немного сдержанным. В незнакомой обстановке он сначала остаётся «в раковине», а после того как появляется доверие, становится очень близким.",
+    "Он остро чувствует атмосферу. Управитель карты — Луна: её положение и фаза во многом определяют твой характер и настроение."
+   ],
+   "plus": "Забота, интуиция, умение защищать",
+   "minus": "Ранимость, переменчивость настроения",
+   "advice": "Твоя раковина — это защита, а не крепость; время от времени открывай окно."
+  }
+ },
+ "ASC_IN|leo": {
+  "en": {
+   "title": "Ascendant in Leo — Visible Warmth",
+   "body": [
+    "With a Leo Ascendant, a person appears noticeably warm and self-assured. When they walk into a room, attention often shifts to them.",
+    "They want their heart and talent to be seen. The ruler of the chart is the Sun: its sign and house show where you shine the brightest."
+   ],
+   "plus": "Charisma, generosity, self-confidence",
+   "minus": "Pride, a need for recognition",
+   "advice": "Other people's praise is an echo of your light, but not its source."
+  },
+  "ru": {
+   "title": "Асцендент во Льве — заметное тепло",
+   "body": [
+    "С Асцендентом во Льве человек выглядит заметно тёплым и уверенным в себе. Когда он входит в комнату, внимание часто переключается на него.",
+    "Такому человеку хочется, чтобы его сердце и талант были заметны. Управитель карты — Солнце: его знак и дом показывают, где ты сияешь ярче всего."
+   ],
+   "plus": "Харизма, щедрость, уверенность в себе",
+   "minus": "Гордость, потребность в признании",
+   "advice": "Похвала других — это отзвук твоего света, но не его источник."
+  }
+ },
+ "ASC_IN|virgo": {
+  "en": {
+   "title": "Ascendant in Virgo — Precise Observation",
+   "body": [
+    "With a Virgo Ascendant, a person appears orderly, modest and attentive. They first analyze a new situation and notice its details.",
+    "They love useful work and a job well done. The ruler of the chart is Mercury: its position shows where your craftsmanship emerges."
+   ],
+   "plus": "Precision, ability to help, practicality",
+   "minus": "Excessive criticism, anxiety",
+   "advice": "Your eye spots a mistake easily — learn to see what is good with the same precision."
+  },
+  "ru": {
+   "title": "Асцендент в Деве — точное наблюдение",
+   "body": [
+    "С Асцендентом в Деве человек выглядит собранным, скромным и внимательным. Новую ситуацию он сначала анализирует и подмечает детали.",
+    "Он любит полезное дело и хорошо выполненную работу. Управитель карты — Меркурий: его положение показывает, где проявляется твоё мастерство."
+   ],
+   "plus": "Точность, умение помогать, практичность",
+   "minus": "Чрезмерная критичность, тревожность",
+   "advice": "Твой глаз легко замечает ошибку — научись видеть хорошее с той же точностью."
+  }
+ },
+ "ASC_IN|libra": {
+  "en": {
+   "title": "Ascendant in Libra — Charming Balance",
+   "body": [
+    "With a Libra Ascendant, a person appears polite, charming and refined. They naturally try to keep relationships pleasant and fair.",
+    "Beauty and harmony matter to them, while rudeness and injustice distress them deeply. A large part of life unfolds through partnership. The ruler of the chart is Venus: its position shows where you seek balance and connection."
+   ],
+   "plus": "Diplomacy, aesthetics, cooperation",
+   "minus": "Indecision, adapting too much to others",
+   "advice": "A good relationship has room for honesty too — don't be afraid to say \"no.\""
+  },
+  "ru": {
+   "title": "Асцендент в Весах — обаятельный баланс",
+   "body": [
+    "С Асцендентом в Весах человек выглядит вежливым, обаятельным и утончённым. Он естественным образом стремится к тому, чтобы отношения были приятными и справедливыми.",
+    "Для него важны красота и гармония, а грубость и несправедливость глубоко ранят его. Большая часть жизни развивается через партнёрство. Управитель карты — Венера: её положение показывает, где ты ищешь равновесие и общение."
+   ],
+   "plus": "Дипломатия, эстетика, сотрудничество",
+   "minus": "Нерешительность, чрезмерная подстройка под других",
+   "advice": "В хороших отношениях есть место и искренности — не бойся говорить «нет»."
+  }
+ },
+ "ASC_IN|scorpio": {
+  "en": {
+   "title": "Ascendant in Scorpio — Magnetic Depth",
+   "body": [
+    "With a Scorpio Ascendant, a person appears serious, intense and often mysterious. Their gaze is deep, and they don't say much about themselves.",
+    "They can't stand superficiality and instinctively \"read\" people. The ruler of the chart is traditionally Mars: its position shows where you display strength and willpower."
+   ],
+   "plus": "Intuition, willpower, endurance",
+   "minus": "Suspicion, being closed off, desire for control",
+   "advice": "Don't test everyone — some people deserve trust from the very start."
+  },
+  "ru": {
+   "title": "Асцендент в Скорпионе — магнетическая глубина",
+   "body": [
+    "С Асцендентом в Скорпионе человек выглядит серьёзным, интенсивным и часто загадочным. Взгляд его глубок, а о себе он говорит немного.",
+    "Он не выносит поверхностности и инстинктивно «читает» людей. Управитель карты традиционно — Марс: его положение показывает, где ты проявляешь силу и волю."
+   ],
+   "plus": "Интуиция, сила воли, выносливость",
+   "minus": "Подозрительность, замкнутость, стремление к контролю",
+   "advice": "Не проверяй всех подряд — некоторые люди заслуживают доверия с самого начала."
+  }
+ },
+ "ASC_IN|sagittarius": {
+  "en": {
+   "title": "Ascendant in Sagittarius — An Open Horizon",
+   "body": [
+    "With a Sagittarius Ascendant, a person comes across as friendly, optimistic and free-spirited. They get to know people easily and welcome new experiences with pleasure.",
+    "They are drawn to travel, knowledge and big ideas. The chart ruler is Jupiter — its position shows where you seek meaning and growth."
+   ],
+   "plus": "Optimism, sincerity, love of freedom",
+   "minus": "Impatience, excessive bluntness",
+   "advice": "A big plan needs a small step — begin today."
+  },
+  "ru": {
+   "title": "Асцендент в Стрельце — открытый горизонт",
+   "body": [
+    "С Асцендентом в Стрельце человек выглядит дружелюбным, оптимистичным и свободным. Он легко знакомится с людьми и с удовольствием встречает новый опыт.",
+    "Его привлекают путешествия, знания и большие идеи. Управитель карты — Юпитер: его положение показывает, где ты ищешь смысл и рост."
+   ],
+   "plus": "Оптимизм, искренность, любовь к свободе",
+   "minus": "Нетерпеливость, излишняя прямолинейность",
+   "advice": "Большому плану нужен маленький шаг — начни сегодня."
+  }
+ },
+ "ASC_IN|capricorn": {
+  "en": {
+   "title": "Ascendant in Capricorn — A Serious Foundation",
+   "body": [
+    "With a Capricorn Ascendant, a person comes across as serious, reserved and reliable. They are often perceived as older than their years, and become freer as the years go by.",
+    "They approach a new situation in a practical and cautious way. The chart ruler is Saturn — its position shows where the main work and mastery await you."
+   ],
+   "plus": "Responsibility, discipline, reliability",
+   "minus": "Excessive strictness, pessimism",
+   "advice": "Your steadiness gives others something to lean on — allow others to support you too."
+  },
+  "ru": {
+   "title": "Асцендент в Козероге — серьёзный фундамент",
+   "body": [
+    "С Асцендентом в Козероге человек выглядит серьёзным, сдержанным и надёжным. Его часто воспринимают старше его лет, а с годами он становится свободнее.",
+    "К новой ситуации он подходит практично и осторожно. Управитель карты — Сатурн: его положение показывает, где тебя ждут главный труд и мастерство."
+   ],
+   "plus": "Ответственность, дисциплина, надёжность",
+   "minus": "Излишняя строгость, пессимизм",
+   "advice": "Твоя устойчивость даёт другим опору — позволь и другим поддержать тебя."
+  }
+ },
+ "ASC_IN|aquarius": {
+  "en": {
+   "title": "Ascendant in Aquarius — A Different Vision",
+   "body": [
+    "With an Aquarius Ascendant, a person comes across as friendly, yet a little distant and often unconventional. They choose their own path and do not easily submit to templates.",
+    "Freedom, ideas and friendship matter to them. The chart ruler is traditionally Saturn — its position shows where you build your own system and principles."
+   ],
+   "plus": "Originality, objectivity, humanism",
+   "minus": "Distance, stubbornness in principles",
+   "advice": "Being different is your strength; expressing warmth will only strengthen it."
+  },
+  "ru": {
+   "title": "Асцендент в Водолее — иной взгляд",
+   "body": [
+    "С Асцендентом в Водолее человек выглядит дружелюбным, но немного отстранённым и часто необычным. Он выбирает свой путь и нелегко поддаётся шаблонам.",
+    "Для него важны свобода, идеи и дружба. Управитель карты традиционно — Сатурн: его положение показывает, где ты выстраиваешь свою систему и свои принципы."
+   ],
+   "plus": "Оригинальность, объективность, гуманизм",
+   "minus": "Дистанция, упрямство в принципах",
+   "advice": "Непохожесть — твоя сила; проявление тепла лишь укрепит её."
+  }
+ },
+ "ASC_IN|pisces": {
+  "en": {
+   "title": "Ascendant in Pisces — Gentle Receptivity",
+   "body": [
+    "With a Pisces Ascendant, a person comes across as soft, dreamy and compassionate. They easily mirror the moods of others and often act on intuition.",
+    "Art, music and spiritual seeking come naturally to them. The chart ruler is traditionally Jupiter — its position shows where you find faith and inspiration."
+   ],
+   "plus": "Compassion, imagination, intuition",
+   "minus": "Weak boundaries, indecisiveness",
+   "advice": "Give your dream an address — one concrete undertaking that turns it into reality."
+  },
+  "ru": {
+   "title": "Асцендент в Рыбах — нежная восприимчивость",
+   "body": [
+    "С Асцендентом в Рыбах человек выглядит мягким, мечтательным и сочувствующим. Он легко отражает настроение других и часто действует интуитивно.",
+    "Искусство, музыка и духовные поиски естественны для него. Управитель карты традиционно — Юпитер: его положение показывает, где ты находишь веру и вдохновение."
+   ],
+   "plus": "Сострадание, фантазия, интуиция",
+   "minus": "Слабые границы, неопределённость",
+   "advice": "Дай мечте адрес — одно конкретное дело, которое превратит её в реальность."
+  }
+ }
+}
