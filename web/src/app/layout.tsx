@@ -1,5 +1,6 @@
 import { DeviceId } from "@/components/DeviceId";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { cookies, headers } from "next/headers";
 import { clientIpFrom, defaultLang } from "@/lib/geo-lang";
 import "./fonts.css"; // self-hosted Google Fonts (scripts/vendor-fonts.mjs): builds no longer download fonts
@@ -37,6 +38,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   const lang = (["ka", "en", "ru"].includes(saved) ? saved
     : defaultLang(clientIpFrom(h.get("x-forwarded-for"), h.get("x-real-ip")), h.get("accept-language"))) as Lang;
   const theme = (jar.get("mm-theme")?.value === "light" ? "light" : "dark") as Theme;
+  // Inside the Telegram mini app only (cookie set by /api/auth/telegram): Telegram's WebApp script, needed for Stars payments.
+  const inTelegram = jar.get("mm-tg")?.value === "1";
 
   // Bind the theme's font tokens to the self-hosted next/font families (same order as theme.css).
   const fontTokens = {
@@ -55,6 +58,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           <main id="main" className="container" style={{ paddingBlock: "var(--space-7)", minHeight: "70vh" }}><SiteState>{children}</SiteState></main>
           <Footer />
         </LangProvider>
+        {inTelegram && <Script id="tg-webapp" src="https://telegram.org/js/telegram-web-app.js" strategy="afterInteractive" />}
       </body>
     </html>
   );

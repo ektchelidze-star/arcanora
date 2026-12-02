@@ -1,6 +1,8 @@
 import "server-only";
-import { createHash } from "node:crypto";
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { q } from "@/lib/db";
+import { applyCallback, getPayment } from "@/lib/billing/payments";
+import { activeSubscription } from "@/lib/billing/subscription";
 import { bodyPosition, norm360 } from "@/lib/engines/astro/ephemeris";
 import { SIGN_IDS, type SignId, type TrumpId } from "@/data/correspondences";
 import { BODY_NAME, SIGN_NAME, trumpName } from "@/data/names";
@@ -19,6 +21,44 @@ export const webhookSecret = () => createHash("sha256").update("arcanora-tg-webh
 
 const SITE = () => (process.env.APP_URL || "https://arcanora.online").replace(/\/+$/, "");
 export const siteRu = () => `${SITE()}/ru`;
+/** Entry page of the ARCANORA mini app inside Telegram. */
+export const miniAppUrl = () => `${SITE()}/tg`;
+
+export interface TgUser { id: number; first_name?: string; last_name?: string; username?: string; language_code?: string }
+
+/**
+ * Verifies Telegram Mini App init data (core.telegram.org/bots/webapps#validating-data-received-via-the-mini-app):
+ * HMAC-SHA256 of the sorted "key=value" lines with the key HMAC-SHA256("WebAppData", bot token). Fresh for 24 hours.
+ */
+export function verifyInitData(initData: string, token = tgToken(), now = Date.now()): TgUser | null {
+  if (!token || !initData || initData.length > 4096) return null;
+  const params = new URLSearchParams(initData);
+  const hash = params.get("hash") ?? "";
+  params.delete("hash");
+  const check = [...params.entries()].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)).map(([k, v]) => `${k}=${v}`).join("\n");
+  const secret = createHmac("sha256", "WebAppData").update(token).digest();
+  const want = createHmac("sha256", secret).update(check).digest("hex");
+  if (hash.length !== want.length || !timingSafeEqual(Buffer.from(hash), Buffer.from(want))) return null;
+  const authDate = Number(params.get("auth_date") ?? 0) * 1000;
+  if (!authDate || now - authDate > 24 * 3600_000 || authDate - now > 300_000) return null;
+  try {
+    const u = JSON.parse(params.get("user") ?? "null") as TgUser | null;
+    return u && Number.isSafeInteger(u.id) && u.id > 0 ? u : null;
+  } catch { return null; }
+}
+
+const PLAN_RU = { m1: "1 месяц", m3: "3 месяца", m6: "6 месяцев" } as const;
+export const invoiceTitle = (plan: keyof typeof PLAN_RU) => `ARCANORA — ${PLAN_RU[plan]}`;
+
+/** Invoice link for a Stars payment (currency XTR, no payment provider token). */
+export async function starsInvoiceLink(orderId: string, plan: keyof typeof PLAN_RU, stars: number): Promise<string | null> {
+  const r = await tg("createInvoiceLink", {
+    title: invoiceTitle(plan),
+    description: `Подписка на академию ARCANORA: ${PLAN_RU[plan]}, до 20 ИИ-толкований в день. Разовая оплата без автопродления.`,
+    payload: orderId, currency: "XTR", prices: [{ label: PLAN_RU[plan], amount: stars }],
+  });
+  return r.ok && typeof r.result === "string" ? r.result : null;
+}
 
 export async function tg(method: string, body: Record<string, unknown>): Promise<{ ok: boolean; result?: unknown; description?: string }> {
   const r = await fetch(`https://api.telegram.org/bot${tgToken()}/${method}`, {
@@ -79,9 +119,17 @@ export function dailyPostText(when = new Date()) {
 export const mainKeyboard = () => ({
   inline_keyboard: [
     [{ text: "🃏 Моя карта дня", callback_data: "card" }, { text: "🌙 Небо сегодня", callback_data: "sky" }],
-    [{ text: "✨ Открыть ARCANORA", url: siteRu() }],
+    [{ text: "✨ Открыть ARCANORA", web_app: { url: miniAppUrl() } }],
   ],
 });
+
+export const PAY_SUPPORT = [
+  "Поддержка по оплате ARCANORA.",
+  "",
+  "Если оплата прошла, а подписка не включилась, или ты хочешь вернуть платёж, напиши на arcanora.online@gmail.com и укажи дату платежа и свой Telegram-ник. Мы ответим в течение 3 рабочих дней.",
+  "",
+  "Подписка — разовая оплата за 1, 3 или 6 месяцев, без автоматического продления.",
+].join("\n");
 
 export const WELCOME = [
   "Привет! Я бот академии <b>ARCANORA</b> — таро, астрология и символические системы.",
@@ -90,18 +138,41 @@ export const WELCOME = [
   "🃏 /card — твоя личная карта дня",
   "🌙 /sky — небо сегодня: фаза и знак Луны",
   "✨ /site — открыть академию",
+  "⭐ /paysupport — помощь с оплатой",
   "",
   "Мы учим читать символы, а не предсказываем судьбу. Решения всегда остаются за тобой.",
 ].join("\n");
 
 interface TgChat { id: number; type?: string }
+interface SuccessfulPayment { currency: string; total_amount: number; invoice_payload: string; telegram_payment_charge_id: string }
 export interface TgUpdate {
-  message?: { chat?: TgChat; from?: { id: number }; text?: string };
+  message?: { chat?: TgChat; from?: { id: number }; text?: string; successful_payment?: SuccessfulPayment };
   callback_query?: { id: string; data?: string; from?: { id: number }; message?: { chat?: TgChat } };
+  pre_checkout_query?: { id: string; from?: { id: number }; currency: string; total_amount: number; invoice_payload: string };
+}
+
+/** Telegram asks before charging: only a known, unpaid Stars order with the exact amount is accepted (answer within 10 s). */
+async function preCheckout(pq: NonNullable<TgUpdate["pre_checkout_query"]>) {
+  const p = await getPayment(pq.invoice_payload);
+  const ok = !!p && p.currency === "XTR" && pq.currency === "XTR" && p.amount === pq.total_amount && p.status === "created";
+  await tg("answerPreCheckoutQuery", ok ? { pre_checkout_query_id: pq.id, ok: true }
+    : { pre_checkout_query_id: pq.id, ok: false, error_message: "Этот счёт устарел. Открой страницу подписки и попробуй снова." });
+}
+
+/** Stars received: grant the plan (idempotent per order) and confirm in the chat. */
+async function paid(chat: number, sp: SuccessfulPayment) {
+  const res = await applyCallback({ order_id: sp.invoice_payload, order_status: "approved", amount: sp.total_amount, currency: sp.currency, payment_id: sp.telegram_payment_charge_id }, "stars");
+  if (res !== "ok") { console.warn(`[telegram] stars payment not applied: ${res}`); return; }
+  const p = await getPayment(sp.invoice_payload);
+  const sub = p ? await activeSubscription(p.user_id) : null;
+  const until = sub ? new Date(sub.endsAt).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" }) : "";
+  await tg("sendMessage", { chat_id: chat, text: `⭐ Спасибо! Оплата получена.${until ? ` Подписка активна до ${until}.` : ""}`, reply_markup: mainKeyboard() });
 }
 
 /** Reply to one update (a private message or a button press). */
 export async function handleUpdate(u: TgUpdate): Promise<void> {
+  if (u.pre_checkout_query) return preCheckout(u.pre_checkout_query);
+  if (u.message?.successful_payment && u.message.chat?.id) return paid(u.message.chat.id, u.message.successful_payment);
   if (u.callback_query) {
     const cq = u.callback_query;
     await tg("answerCallbackQuery", { callback_query_id: cq.id });
@@ -112,14 +183,15 @@ export async function handleUpdate(u: TgUpdate): Promise<void> {
   const msg = u.message;
   if (!msg?.chat?.id || msg.chat.type !== "private") return;
   const cmd = String(msg.text ?? "").trim().split(/[\s@]/)[0].toLowerCase();
-  const kind = cmd === "/card" ? "card" : cmd === "/sky" ? "sky" : cmd === "/site" ? "site" : "start";
+  const kind = cmd === "/card" ? "card" : cmd === "/sky" ? "sky" : cmd === "/site" ? "site" : cmd === "/paysupport" ? "paysupport" : "start";
   await reply(msg.chat.id, kind, msg.from?.id);
 }
 
-async function reply(chat: number, kind: "card" | "sky" | "site" | "start", userId?: number) {
+async function reply(chat: number, kind: "card" | "sky" | "site" | "start" | "paysupport", userId?: number) {
   const text = kind === "card" ? arcanumText(arcanumFor(`user:${userId ?? chat}:${ruDay()}`), "Твоя карта дня")
     : kind === "sky" ? skyText()
     : kind === "site" ? `Академия ARCANORA: ${siteRu()}`
+    : kind === "paysupport" ? PAY_SUPPORT
     : WELCOME;
   await tg("sendMessage", { chat_id: chat, text, parse_mode: "HTML", reply_markup: mainKeyboard(), link_preview_options: { is_disabled: true } });
 }

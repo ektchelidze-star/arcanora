@@ -29,7 +29,7 @@ export function addMonths(from: Date, months: number): Date {
  * Adds a period to the user's access: it starts when the current subscription ends (no lost days when renewing early).
  * Idempotent per order id: a repeated payment callback never adds a second period.
  */
-export async function grantSubscription(userId: string, plan: PlanId, source: "flitt" | "admin", orderId: string | null, now = new Date()) {
+export async function grantSubscription(userId: string, plan: PlanId, source: "flitt" | "admin" | "stars", orderId: string | null, now = new Date()) {
   const cur = await activeSubscription(userId, now);
   const start = cur ? new Date(cur.endsAt) : now;
   const end = addMonths(start, PLANS[plan].months);

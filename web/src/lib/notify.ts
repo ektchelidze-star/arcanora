@@ -7,7 +7,7 @@ import { q } from "@/lib/db";
  * delivers from onboarding@resend.dev to the Resend account's own address — which is exactly the owner's inbox.
  * Plain text only (the display name is user input). Never throws and never delays the sign-up response.
  */
-export type SignupMethod = "email" | "google" | "facebook";
+export type SignupMethod = "email" | "google" | "facebook" | "telegram";
 
 export function notifyNewUser(u: { email: string; displayName: string; method: SignupMethod }): void {
   const key = process.env.RESEND_API_KEY;
@@ -18,7 +18,7 @@ export function notifyNewUser(u: { email: string; displayName: string; method: S
       const to = process.env.NOTIFY_EMAIL || "arcanora.online@gmail.com";
       const from = process.env.NOTIFY_FROM || "ARCANORA <onboarding@resend.dev>";
       const site = (process.env.APP_URL || "https://arcanora.online").replace(/\/+$/, "");
-      const via = { email: "ელფოსტით", google: "Google-ით", facebook: "Facebook-ით" }[u.method];
+      const via = { email: "ელფოსტით", google: "Google-ით", facebook: "Facebook-ით", telegram: "Telegram-ით" }[u.method];
       const when = new Date().toLocaleString("ka-GE", { timeZone: "Asia/Tbilisi" });
       const text = [
         "ARCANORA-ზე ახალი მომხმარებელი დარეგისტრირდა.",

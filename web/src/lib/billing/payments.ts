@@ -21,7 +21,7 @@ export async function getPayment(orderId: string): Promise<PaymentRow | null> {
  * Applies a verified Flitt callback. The amount and currency must match what we asked for; only "approved" grants
  * access, and a repeated callback for the same order never grants a second period.
  */
-export async function applyCallback(body: Record<string, unknown>): Promise<"ok" | "unknown_order" | "mismatch"> {
+export async function applyCallback(body: Record<string, unknown>, source: "flitt" | "stars" = "flitt"): Promise<"ok" | "unknown_order" | "mismatch"> {
   const orderId = String(body.order_id ?? "");
   const p = await getPayment(orderId);
   if (!p) return "unknown_order";
@@ -30,9 +30,9 @@ export async function applyCallback(body: Record<string, unknown>): Promise<"ok"
   if (p.status !== "approved") {
     // Placeholders in text order: the SQLite fallback binds them positionally.
     await q("UPDATE payments SET status = $1, payment_id = $2, updated_at = $3 WHERE order_id = $4",
-      [status, String(body.payment_id ?? "").slice(0, 40) || null, new Date().toISOString(), orderId]);
+      [status, String(body.payment_id ?? "").slice(0, 120) || null, new Date().toISOString(), orderId]);
   }
-  if (status === "approved" && isPlan(p.plan)) await grantSubscription(p.user_id, p.plan, "flitt", orderId);
+  if (status === "approved" && isPlan(p.plan)) await grantSubscription(p.user_id, p.plan, source, orderId);
   return "ok";
 }
 

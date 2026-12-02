@@ -216,11 +216,12 @@ type Prices = { m1: number | null; m3: number | null; m6: number | null };
 function Settings() {
   const [ann, setAnn] = useState<Ann | null>(null); const [disabled, setDisabled] = useState<string[]>([]); const [mods, setMods] = useState<string[]>([]);
   const [prices, setPrices] = useState<Prices>({ m1: null, m3: null, m6: null });
+  const [stars, setStars] = useState<Prices>({ m1: null, m3: null, m6: null });
   const [msg, setMsg] = useState("");
-  useEffect(() => { get<{ announcement: Ann; disabled: string[]; modules: string[]; prices: Prices }>("settings").then((r) => { setAnn(r.announcement); setDisabled(r.disabled); setMods(r.modules); setPrices(r.prices); }).catch(() => {}); }, []);
+  useEffect(() => { get<{ announcement: Ann; disabled: string[]; modules: string[]; prices: Prices; starsPrices: Prices }>("settings").then((r) => { setAnn(r.announcement); setDisabled(r.disabled); setMods(r.modules); setPrices(r.prices); setStars(r.starsPrices); }).catch(() => {}); }, []);
   async function save() {
     setMsg("");
-    const r = await fetch("/api/admin/settings", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ announcement: ann, disabled, prices }) });
+    const r = await fetch("/api/admin/settings", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ announcement: ann, disabled, prices, starsPrices: stars }) });
     setMsg(r.ok ? "Saved. Visitors see the change within about 15 seconds." : `Failed (${r.status}).`);
   }
   if (!ann) return <p className="caption">Loading…</p>;
@@ -243,6 +244,17 @@ function Settings() {
             <div key={k} className="field"><label className="label" htmlFor={`pr-${k}`}>{k === "m1" ? "1 month" : k === "m3" ? "3 months" : "6 months"}</label>
               <input id={`pr-${k}`} className="input" type="number" min="0" step="0.01" inputMode="decimal" value={prices[k] ?? ""}
                 onChange={(e) => setPrices({ ...prices, [k]: e.target.value === "" ? null : Math.max(0, Number(e.target.value)) || null })} /></div>
+          ))}
+        </div>
+      </section>
+      <section className="card stack">
+        <h2 className="adm-h">Telegram Stars prices ⭐</h2>
+        <p className="caption" style={{ margin: 0 }}>Whole stars. Shown only inside the Telegram app (ARCANORA mini app); this is how people in Russia can pay. Leave empty to keep a plan off sale in Stars.</p>
+        <div className="adm-tiles" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(10rem, 1fr))" }}>
+          {(["m1", "m3", "m6"] as const).map((k) => (
+            <div key={k} className="field"><label className="label" htmlFor={`st-${k}`}>{k === "m1" ? "1 month" : k === "m3" ? "3 months" : "6 months"}</label>
+              <input id={`st-${k}`} className="input" type="number" min="1" step="1" inputMode="numeric" value={stars[k] ?? ""}
+                onChange={(e) => setStars({ ...stars, [k]: e.target.value === "" ? null : Math.max(1, Math.round(Number(e.target.value))) || null })} /></div>
           ))}
         </div>
       </section>

@@ -9,9 +9,11 @@ export type ModuleId = (typeof MODULES)[number];
 export interface Announcement { enabled: boolean; ka: string; en: string; ru: string }
 /** Subscription prices in GEL, set by the owner in /admin. null = that plan is not on sale yet. */
 export interface Prices { m1: number | null; m3: number | null; m6: number | null }
-export interface SiteSettings { announcement: Announcement; disabled: ModuleId[]; prices: Prices }
+/** Same plans priced in Telegram Stars (whole stars) for payment inside Telegram (2026-12-02). null = not on sale in Stars. */
+export type StarsPrices = Prices;
+export interface SiteSettings { announcement: Announcement; disabled: ModuleId[]; prices: Prices; starsPrices: StarsPrices }
 
-const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [], prices: { m1: null, m3: null, m6: null } };
+const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [], prices: { m1: null, m3: null, m6: null }, starsPrices: { m1: null, m3: null, m6: null } };
 let cache: { at: number; v: SiteSettings } | null = null;
 
 export async function getSettings(): Promise<SiteSettings> {
@@ -23,6 +25,7 @@ export async function getSettings(): Promise<SiteSettings> {
     announcement: { ...DEFAULTS.announcement, ...parse("announcement", DEFAULTS.announcement) },
     disabled: parse<string[]>("disabled", []).filter((m): m is ModuleId => (MODULES as readonly string[]).includes(m)),
     prices: cleanPrices(parse<Partial<Prices>>("prices", DEFAULTS.prices)),
+    starsPrices: cleanStars(parse<Partial<StarsPrices>>("starsPrices", DEFAULTS.starsPrices)),
   };
   cache = { at: Date.now(), v };
   return v;
@@ -30,6 +33,8 @@ export async function getSettings(): Promise<SiteSettings> {
 
 const okPrice = (v: unknown) => (typeof v === "number" && Number.isFinite(v) && v > 0 && v <= 10000 ? Math.round(v * 100) / 100 : null);
 const cleanPrices = (p: Partial<Prices>): Prices => ({ m1: okPrice(p.m1), m3: okPrice(p.m3), m6: okPrice(p.m6) });
+const okStars = (v: unknown) => (typeof v === "number" && Number.isInteger(v) && v >= 1 && v <= 100000 ? v : null);
+const cleanStars = (p: Partial<StarsPrices>): StarsPrices => ({ m1: okStars(p.m1), m3: okStars(p.m3), m6: okStars(p.m6) });
 
 export async function saveSettings(next: Partial<SiteSettings>, adminEmail: string) {
   const now = new Date().toISOString();
