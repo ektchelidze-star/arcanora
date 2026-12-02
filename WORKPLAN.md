@@ -304,7 +304,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   3. Georgian translation of the tarot dictionary.
   4. Voice pass ("შენ") across the site.
   5. Home page texts from site-texts.md.
-  6. Domain arcanora.online: done 2026-12-02 (Namecheap A @ 216.24.57.1, CNAME www → arcanora.onrender.com; Render verified).
+  6. Domain arcanora.online: done 2026-12-02 (Namecheap A @ 216.24.57.1, CNAME www → arcanora.onrender.com; Render verified). APP_URL switched to https://arcanora.online; owner added Google+Facebook callbacks; both providers accept the new redirect URI.
 - ✅ 2026-12-01 late:
   - Astrology explanations: life path, name number with how to read each layer, hour lord, and the 8 lab modules.
   - Runes: illustrated steps and photo recognition.
