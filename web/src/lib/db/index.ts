@@ -66,6 +66,8 @@ const SCHEMA = [
     id TEXT PRIMARY KEY, user_id TEXT NOT NULL, plan TEXT NOT NULL, starts_at TEXT NOT NULL, ends_at TEXT NOT NULL,
     source TEXT NOT NULL, order_id TEXT UNIQUE, created_at TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS idx_subs_user ON subscriptions(user_id, ends_at)`,
+  // Telegram channel (2026-12-02): one row per posted day, so the daily post is sent at most once.
+  `CREATE TABLE IF NOT EXISTS tg_posts (day TEXT PRIMARY KEY, chat TEXT NOT NULL, message_id TEXT, created_at TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)`,
   `CREATE INDEX IF NOT EXISTS idx_profiles_user ON birth_profiles(user_id)`,
   `CREATE INDEX IF NOT EXISTS idx_readings_user ON readings(user_id, created_at)`,

@@ -1,0 +1,14 @@
+# Daily post to the ARCANORA Russian Telegram channel (free: GitHub Actions schedule).
+# The endpoint posts at most once per day and only after 09:00 Moscow time, so the extra runs are harmless retries.
+name: telegram-daily
+on:
+  schedule:
+    - cron: "5 6 * * *"   # 09:05 Moscow / 10:05 Tbilisi
+    - cron: "35 6 * * *"  # retry if the first run hit a sleeping server
+  workflow_dispatch: {}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl -fsS --retry 5 --retry-delay 20 --retry-all-errors -X POST https://arcanora.online/api/telegram/daily
