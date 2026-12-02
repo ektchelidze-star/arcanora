@@ -48,6 +48,24 @@ const SCHEMA = [
   `CREATE INDEX IF NOT EXISTS idx_grimoire_user ON grimoire_entries(user_id)`,
   `CREATE TABLE IF NOT EXISTS admin_log (
     id TEXT PRIMARY KEY, at TEXT NOT NULL, admin_email TEXT NOT NULL, action TEXT NOT NULL, target TEXT)`,
+  // Billing (2026-12-02, owner decisions): 3 free AI generations per account, then one-time 1/3/6-month subscriptions via Flitt.
+  // Device/IP values are stored only as keyed hashes (lib/billing/device.ts), never raw.
+  `CREATE TABLE IF NOT EXISTS ai_trial (
+    user_id TEXT PRIMARY KEY, used INTEGER NOT NULL, device_hash TEXT, fp_hash TEXT, created_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_trial_device ON ai_trial(device_hash)`,
+  `CREATE INDEX IF NOT EXISTS idx_trial_fp ON ai_trial(fp_hash)`,
+  `CREATE TABLE IF NOT EXISTS signup_log (
+    id TEXT PRIMARY KEY, user_id TEXT NOT NULL, device_hash TEXT, ip_hash TEXT, created_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_signup_device ON signup_log(device_hash)`,
+  `CREATE INDEX IF NOT EXISTS idx_signup_ip ON signup_log(ip_hash, created_at)`,
+  `CREATE TABLE IF NOT EXISTS payments (
+    order_id TEXT PRIMARY KEY, user_id TEXT NOT NULL, plan TEXT NOT NULL, amount INTEGER NOT NULL, currency TEXT NOT NULL,
+    status TEXT NOT NULL, payment_id TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_payments_user ON payments(user_id, created_at)`,
+  `CREATE TABLE IF NOT EXISTS subscriptions (
+    id TEXT PRIMARY KEY, user_id TEXT NOT NULL, plan TEXT NOT NULL, starts_at TEXT NOT NULL, ends_at TEXT NOT NULL,
+    source TEXT NOT NULL, order_id TEXT UNIQUE, created_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_subs_user ON subscriptions(user_id, ends_at)`,
   `CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)`,
   `CREATE INDEX IF NOT EXISTS idx_profiles_user ON birth_profiles(user_id)`,
   `CREATE INDEX IF NOT EXISTS idx_readings_user ON readings(user_id, created_at)`,
@@ -72,7 +90,7 @@ function sqlite(file: string): Backend {
       const stmt = db.prepare(text.replace(/\$\d+/g, "?"));
       const bound = params.map((p) => (typeof p === "boolean" ? (p ? 1 : 0) : p)) as (string | number | null)[];
       // node:sqlite returns null-prototype rows: copy to plain objects (safe for React/JSON).
-      return /^\s*(select|with)/i.test(text) ? stmt.all(...bound).map((r) => ({ ...(r as Row) })) : (stmt.run(...bound), []);
+      return /^\s*(select|with)/i.test(text) || /\breturning\b/i.test(text) ? stmt.all(...bound).map((r) => ({ ...(r as Row) })) : (stmt.run(...bound), []);
     },
   };
 }

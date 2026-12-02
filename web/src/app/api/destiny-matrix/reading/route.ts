@@ -1,7 +1,7 @@
 import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { reserveQuota, releaseQuota, quotaResponse } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota } from "@/lib/ai/usage";
 import { LangSchema } from "@/lib/validation";
 import { aiConfigured } from "@/lib/ai/reader";
 import { streamReading } from "@/lib/ai/stream-reading";
@@ -34,7 +34,7 @@ export async function POST(req: Request) {
     if (!aiConfigured()) return aiUnavailable();
     const [y, m, d] = birthDate.split("-").map(Number);
     const matrix = destinyMatrix(y, m, d);
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveAi(user.id, req); if (denied) return denied; }
     reserved = user.id;
     const used = [...new Set(numbers(matrix))].filter((n) => n >= 1 && n <= 22).sort((a, b) => a - b);
     const counts = new Map<number, number>(); numbers(matrix).forEach((n) => counts.set(n, (counts.get(n) ?? 0) + 1));

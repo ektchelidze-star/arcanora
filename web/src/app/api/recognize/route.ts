@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { reserveQuota, releaseQuota, quotaResponse } from "@/lib/ai/usage";
+import { reserveHelper, releaseHelper } from "@/lib/ai/usage";
 import { IMAGE_TYPES, MAX_IMAGE_BYTES } from "@/lib/validation";
 import { aiConfigured } from "@/lib/ai/reader";
 import { recognizeCards } from "@/lib/ai/recognize";
@@ -33,7 +33,7 @@ export async function POST(req: Request) {
     const user = await currentUser();
     if (!user) return loginRequired();
     if (!aiConfigured()) return aiUnavailable();
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveHelper(user.id); if (denied) return denied; }
     reserved = user.id;
     const form = await req.formData();
     const kind = z.enum(["tarot", "lenormand", "runes"]).parse(form.get("kind"));
@@ -72,7 +72,7 @@ export async function POST(req: Request) {
     }
     return NextResponse.json({ cards });
   } catch (e) {
-    if (reserved) await releaseQuota(reserved);
+    if (reserved) await releaseHelper(reserved);
     return errorResponse(e);
   }
 }

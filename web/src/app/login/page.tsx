@@ -19,7 +19,7 @@ function ExternalSignIn({ next }: { next: string }) {
   if (!providers.length && !error) return null;
   return (
     <div className="stack" style={{ ["--stack-gap" as string]: "var(--space-3)" }}>
-      {error && <p role="alert" style={{ color: "var(--danger)", margin: 0 }}>{t("err_external")}</p>}
+      {error && <p role="alert" style={{ color: "var(--danger)", margin: 0 }}>{error === "too_many_accounts" ? t("err_device_limit") : t("err_external")}</p>}
       {providers.map((p) => (
         <a key={p} href={`/api/auth/oauth/${p}/start?next=${encodeURIComponent(next)}`} className="auth-social">
           <span className="auth-social__mark" aria-hidden>{p === "google" ? "G" : "f"}</span>
@@ -52,7 +52,7 @@ function LoginForm() {
       router.push(safeNext); router.refresh();
     } catch (err) {
       const code = err instanceof ApiError ? err.code : "";
-      setError(code === "invalid_credentials" ? t("err_credentials") : code === "email_taken" ? t("err_email_taken") : code === "too_many_attempts" ? t("err_too_many") : t("err_form"));
+      setError(code === "invalid_credentials" ? t("err_credentials") : code === "email_taken" ? t("err_email_taken") : code === "too_many_attempts" ? t("err_too_many") : code === "too_many_accounts_device" ? t("err_device_limit") : code === "too_many_signups" ? t("err_signup_limit") : t("err_form"));
     } finally { setBusy(false); }
   }
 

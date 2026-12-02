@@ -3,7 +3,7 @@ import { z } from "zod";
 import { currentUser } from "@/lib/auth/session";
 import { getDream, setDreamReading } from "@/lib/db/dreams";
 import { aiConfigured, interpret } from "@/lib/ai/reader";
-import { reserveQuota, releaseQuota, quotaResponse } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota } from "@/lib/ai/usage";
 import { LangSchema } from "@/lib/validation";
 import { aiUnavailable, errorResponse, loginRequired, sameOrigin } from "@/lib/http";
 
@@ -21,7 +21,7 @@ export async function POST(req: Request) {
     const b = z.object({ id: z.string().uuid(), language: LangSchema, associations: z.string().max(1500).optional() }).parse(await req.json());
     const d = await getDream(u.id, b.id);
     if (!d) return NextResponse.json({ error: "not_found" }, { status: 404 });
-    if (!(await reserveQuota(u.id))) return quotaResponse();
+    { const denied = await reserveAi(u.id, req); if (denied) return denied; }
     reserved = u.id;
     const reading = await interpret({ role: "dreams", language: b.language, verifiedData: {
       dream: d.body, title: d.title, date: d.dream_date, symbols: JSON.parse(d.symbols), emotions: JSON.parse(d.emotions), recurring: Boolean(d.recurring),

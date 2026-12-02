@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { randomBytes } from "node:crypto";
 import { authorizeUrl, enabledProviders, exchangeAndFetch, isProvider, newFlow } from "@/lib/auth/oauth";
 import { startSession } from "@/lib/auth/session";
+import { logSignup, signupBlocked } from "@/lib/billing/signup";
 import { createUser, getUserWithHash, linkOAuth, userForOAuth } from "@/lib/db/users";
 
 export const runtime = "nodejs";
@@ -51,8 +52,10 @@ export async function GET(req: Request, { params }: { params: Promise<{ provider
         if (existing) user = existing;
         else {
           if (!ext.email) return fail("no_email");
+          if (await signupBlocked(req)) return fail("too_many_accounts");
           // Accounts created through Google/Facebook have no password (unusable marker).
           user = await createUser(ext.email, `oauth$${randomBytes(16).toString("hex")}`, ext.name.slice(0, 60) || "ARCANORA", "ka");
+          await logSignup(req, user.id);
         }
         await linkOAuth(provider, ext.subject, user.id);
       }

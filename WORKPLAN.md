@@ -346,3 +346,11 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - ✅ 2026-12-01: Tarot, six spreads from the books: Gypsy Seven, Astrological Circle, Council, Lucky Thirteen, Fan (Buckland), Etteilla line of seven (Papus).
 - ✅ 2026-12-02 (night, auto-continuation): BaZi x Feng Shui on /feng-shui (Day Master strength by season + Favourable Element, Yap Destiny Code; Later Heaven directions crossed with the kua); Abramelin II.XIII, XIV-XVIII, XX + Book III harmful chapters (archival); /palmistry photo AI reading (character only, palmistry-protocol.md; not yet tested signed-in - needs the owner); Use of the Psalms (Selig/Moses 1880: Ps 4, 5, 8+47, 17, 57); Honorius protection prayer + divining rod, sacrifice/pact archival.
 - [ ] Grand Grimoire (French) - we do not have it: grandgrimore00clym is Clymer 1910; "Grand Grimoire Content.pdf" is Grimoirium Verum (Legard 1999 PDF). A PD French Grand Grimoire or Waite 1898 (Book of Black Magic) would help.
+
+- ✅ 2026-12-02 morning — Billing foundation (owner decisions: 3 free AI per account, Flitt one-time 1/3/6 months, 20/day for subscribers, per-device sign-up limit):
+  - New tables (additive): ai_trial, signup_log, payments, subscriptions. Device id cookie + fingerprint header; only keyed hashes stored.
+  - Sign-up: max 2 accounts per device, 5 per IP per day (email and Google/Facebook). Free generations belong to the first account on a device (cookie, or fingerprint + network).
+  - /pricing page (draft texts), /api/billing/* (Flitt checkout, signed callback with amount check, idempotent grant), admin: prices + manual grant.
+  - Photo recognition uses only the daily cap, not the free generations.
+  - Verified: 295 tests; local QA on SQLite with Flitt TEST merchant (checkout page opens in test mode; forged/wrong-amount callbacks refused; real one grants once).
+  - ⏳ Owner: Flitt contract → FLITT_MERCHANT_ID / FLITT_SECRET_KEY on Render; prices in /admin; texts (pricing, terms, privacy: device id + hashed IP); then FREE_TRIAL_ENFORCED=1.

@@ -6,6 +6,7 @@ import { createUser, getUserWithHash } from "@/lib/db/users";
 import { errorResponse, sameOrigin } from "@/lib/http";
 import { LangSchema } from "@/lib/validation";
 import { enabledProviders } from "@/lib/auth/oauth";
+import { logSignup, signupBlocked } from "@/lib/billing/signup";
 
 export const runtime = "nodejs";
 
@@ -30,7 +31,10 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
     if (action === "register") {
       const b = Register.parse(await req.json());
       if (await getUserWithHash(b.email)) return NextResponse.json({ error: "email_taken" }, { status: 409 });
+      const blocked = await signupBlocked(req);
+      if (blocked) return NextResponse.json({ error: blocked }, { status: 429 });
       const user = await createUser(b.email, await hashPassword(b.password), b.displayName, b.language);
+      await logSignup(req, user.id);
       await startSession(user);
       return NextResponse.json({ user: publicUser(user) });
     }

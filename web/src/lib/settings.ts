@@ -7,9 +7,11 @@ import { q } from "@/lib/db";
 export const MODULES = ["astrology", "jyotish", "bazi", "numerology", "destiny-matrix", "tarot", "lenormand", "runes", "geomancy", "coffee", "library"] as const;
 export type ModuleId = (typeof MODULES)[number];
 export interface Announcement { enabled: boolean; ka: string; en: string; ru: string }
-export interface SiteSettings { announcement: Announcement; disabled: ModuleId[] }
+/** Subscription prices in GEL, set by the owner in /admin. null = that plan is not on sale yet. */
+export interface Prices { m1: number | null; m3: number | null; m6: number | null }
+export interface SiteSettings { announcement: Announcement; disabled: ModuleId[]; prices: Prices }
 
-const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [] };
+const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [], prices: { m1: null, m3: null, m6: null } };
 let cache: { at: number; v: SiteSettings } | null = null;
 
 export async function getSettings(): Promise<SiteSettings> {
@@ -20,10 +22,14 @@ export async function getSettings(): Promise<SiteSettings> {
   const v: SiteSettings = {
     announcement: { ...DEFAULTS.announcement, ...parse("announcement", DEFAULTS.announcement) },
     disabled: parse<string[]>("disabled", []).filter((m): m is ModuleId => (MODULES as readonly string[]).includes(m)),
+    prices: cleanPrices(parse<Partial<Prices>>("prices", DEFAULTS.prices)),
   };
   cache = { at: Date.now(), v };
   return v;
 }
+
+const okPrice = (v: unknown) => (typeof v === "number" && Number.isFinite(v) && v > 0 && v <= 10000 ? Math.round(v * 100) / 100 : null);
+const cleanPrices = (p: Partial<Prices>): Prices => ({ m1: okPrice(p.m1), m3: okPrice(p.m3), m6: okPrice(p.m6) });
 
 export async function saveSettings(next: Partial<SiteSettings>, adminEmail: string) {
   const now = new Date().toISOString();

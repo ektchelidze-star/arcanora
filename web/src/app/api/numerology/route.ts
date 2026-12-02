@@ -1,7 +1,7 @@
 import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
 import { streamReading } from "@/lib/ai/stream-reading";
-import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota, safeSave } from "@/lib/ai/usage";
 import { z } from "zod";
 import { LangSchema, NumerologySchema } from "@/lib/validation";
 import { lifePath, nameNumber } from "@/lib/engines/numerology/georgian";
@@ -35,7 +35,7 @@ export async function POST(req: Request) {
     if (!b.withReading) return NextResponse.json({ result, access: user ? "member" : "guest" });
     if (!user) return loginRequired();
     if (!aiConfigured()) return aiUnavailable();
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveAi(user.id, req); if (denied) return denied; }
     reserved = user.id;
     if (req.headers.get("x-stream") === "1") {
       const res = streamReading({ userId: user.id, role: "numerology", language: b.language, verifiedData: result, kind: "numerology", title: b.name, input: result });

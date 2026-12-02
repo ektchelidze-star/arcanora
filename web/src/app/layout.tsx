@@ -1,3 +1,4 @@
+import { DeviceId } from "@/components/DeviceId";
 import type { Metadata } from "next";
 import { cookies, headers } from "next/headers";
 import { clientIpFrom, defaultLang } from "@/lib/geo-lang";
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
     <html lang={lang} data-theme={theme} style={fontTokens}>
       <body>
         <LangProvider initialLang={lang} initialTheme={theme} initialUser={sessionUser}>
+          <DeviceId />
           <a href="#main" className="visually-hidden">Skip to content</a>
           <SiteHeader />
           <main id="main" className="container" style={{ paddingBlock: "var(--space-7)", minHeight: "70vh" }}><SiteState>{children}</SiteState></main>

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota, safeSave } from "@/lib/ai/usage";
 import { IMAGE_TYPES, LangSchema, MAX_CUP_IMAGES, MAX_IMAGE_BYTES, QuestionSchema } from "@/lib/validation";
 import { aiConfigured, interpret } from "@/lib/ai/reader";
 import { aiUnavailable, errorResponse, loginRequired, sameOrigin } from "@/lib/http";
@@ -27,7 +27,7 @@ export async function POST(req: Request) {
     const user = await currentUser();
     if (!user) return loginRequired();
     if (!aiConfigured()) return aiUnavailable();
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveAi(user.id, req); if (denied) return denied; }
     reserved = user.id;
     const form = await req.formData();
     const language = LangSchema.parse(form.get("language"));

@@ -316,6 +316,12 @@ const dict = d({
   no_account: { ka: "ჯერ არ გაქვთ ანგარიში?", en: "No account yet?", ru: "Ещё нет учётной записи?" },
   err_credentials: { ka: "ელფოსტა ან პაროლი არასწორია.", en: "The email or password is incorrect.", ru: "Неверная эл. почта или пароль." },
   err_email_taken: { ka: "ამ ელფოსტით ანგარიში უკვე არსებობს. სცადე შესვლა.", en: "An account with this email already exists. Try signing in.", ru: "Учётная запись с этой почтой уже есть. Попробуйте войти." },
+  err_device_limit: { ka: "ამ მოწყობილობიდან უკვე შექმნილია ანგარიშების დასაშვები რაოდენობა. შედი არსებული ანგარიშით.", en: "The allowed number of accounts has already been created from this device. Please sign in to your existing account.", ru: "С этого устройства уже создано допустимое число аккаунтов. Войдите в существующий аккаунт." },
+  err_signup_limit: { ka: "ამ ქსელიდან დღეს ძალიან ბევრი ანგარიში შეიქმნა. სცადე ხვალ.", en: "Too many accounts were created from this network today. Please try again tomorrow.", ru: "Из этой сети сегодня создано слишком много аккаунтов. Попробуйте завтра." },
+  ai_trial_exhausted: { ka: "3 უფასო AI წაკითხვა გამოყენებულია. გასაგრძელებლად აირჩიე გამოწერა.", en: "Your 3 free AI readings are used. Choose a subscription to continue.", ru: "3 бесплатных ИИ-толкования использованы. Чтобы продолжить, выберите подписку." },
+  ai_trial_device: { ka: "უფასო წაკითხვები ამ მოწყობილობაზე უკვე სხვა ანგარიშმა გამოიყენა. გასაგრძელებლად აირჩიე გამოწერა.", en: "The free readings on this device were already used by another account. Choose a subscription to continue.", ru: "Бесплатные толкования на этом устройстве уже использованы другим аккаунтом. Чтобы продолжить, выберите подписку." },
+  ai_device_unverified: { ka: "ბრაუზერმა მოწყობილობა ვერ დაადასტურა. ჩართე cookies და განაახლე გვერდი.", en: "Your browser could not confirm the device. Enable cookies and reload the page.", ru: "Браузер не смог подтвердить устройство. Включите cookies и обновите страницу." },
+  see_plans: { ka: "გამოწერის ვარიანტები", en: "See subscription plans", ru: "Варианты подписки" },
   err_too_many: { ka: "ძალიან ბევრი მცდელობა. სცადე 15 წუთში.", en: "Too many attempts. Try again in 15 minutes.", ru: "Слишком много попыток. Повторите через 15 минут." },
   err_form: { ka: "შეამოწმე მონიშნული ველები.", en: "Please check the highlighted fields.", ru: "Проверьте отмеченные поля." },
   guest_note: {

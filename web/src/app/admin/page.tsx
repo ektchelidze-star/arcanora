@@ -8,7 +8,8 @@ type Stats = {
   readingsByKind: { kind: string; count: number }[]; signInsByProvider: { provider: string; count: number }[]; signupsPerDay: { day: string; count: number }[];
 };
 type UserRow = { id: string; email: string; display_name: string; lang: string; created_at: string; profiles: number; readings: number; providers: string; admin: boolean };
-type Detail = { user: UserRow; admin: boolean; readings: { id: string; kind: string; title: string; created_at: string }[]; profiles: { id: string; label: string; created_at: string }[]; providers: string[]; activeSessions: number };
+type Detail = { user: UserRow; admin: boolean; readings: { id: string; kind: string; title: string; created_at: string }[]; profiles: { id: string; label: string; created_at: string }[]; providers: string[]; activeSessions: number;
+  billing?: { subscription: { plan: string; endsAt: string } | null; free: { limit: number; used: number } } };
 type Tab = "overview" | "users" | "readings" | "settings" | "log" | "library" | "system";
 
 const get = async <T,>(a: string, qs = ""): Promise<T> => { const r = await fetch(`/api/admin/${a}${qs}`); if (!r.ok) throw new Error(String(r.status)); return r.json(); };
@@ -99,6 +100,11 @@ function Users() {
     if (!window.confirm(text)) return;
     try { await post(a, u.id); setMsg(a === "delete-user" ? `Deleted ${u.email}.` : `Signed out ${u.email}.`); setSel(null); load(); } catch (e) { setMsg(`Failed (${(e as Error).message}).`); }
   }
+  async function grant(u: UserRow, plan: "m1" | "m3" | "m6") {
+    if (!window.confirm(`Give ${u.email} a free ${plan === "m1" ? "1-month" : plan === "m3" ? "3-month" : "6-month"} subscription (e.g. after a bank transfer)?`)) return;
+    const r = await fetch("/api/admin/grant-subscription", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: u.id, plan }) });
+    setMsg(r.ok ? `Subscription added for ${u.email}.` : `Failed (${r.status}).`); open(u.id);
+  }
   return (
     <div className="stack">
       <div className="field" style={{ maxWidth: "26rem" }}><label className="label" htmlFor="aq">Search by e-mail or name</label><input id="aq" className="input" value={qtext} onChange={(e) => setQ(e.target.value)} /></div>
@@ -125,6 +131,11 @@ function Users() {
             </dl>
             <div><strong className="small">Readings ({sel.readings.length})</strong>
               <ul className="adm-list">{sel.readings.slice(0, 20).map((r) => <li key={r.id}><span className="badge">{r.kind}</span> {r.title} <span className="caption">{day(r.created_at)}</span></li>)}</ul></div>
+            {sel.billing && <div className="small">
+              <strong>Subscription:</strong> {sel.billing.subscription ? `until ${day(sel.billing.subscription.endsAt)}` : "none"} · <strong>Free AI used:</strong> {sel.billing.free.used} / {sel.billing.free.limit}
+              <div style={{ display: "flex", gap: "var(--space-2)", flexWrap: "wrap", marginTop: "var(--space-2)" }}>
+                {(["m1", "m3", "m6"] as const).map((p) => <button key={p} type="button" className="btn btn--secondary btn--sm" onClick={() => grant(sel.user, p)}>+ {p === "m1" ? "1 month" : p === "m3" ? "3 months" : "6 months"}</button>)}
+              </div></div>}
             {!sel.admin && (
               <div style={{ display: "flex", gap: "var(--space-2)", flexWrap: "wrap" }}>
                 <button type="button" className="btn btn--secondary btn--sm" onClick={() => act("signout-user", sel.user)}>Sign out everywhere</button>
@@ -201,13 +212,15 @@ function System() {
 }
 
 type Ann = { enabled: boolean; ka: string; en: string; ru: string };
+type Prices = { m1: number | null; m3: number | null; m6: number | null };
 function Settings() {
   const [ann, setAnn] = useState<Ann | null>(null); const [disabled, setDisabled] = useState<string[]>([]); const [mods, setMods] = useState<string[]>([]);
+  const [prices, setPrices] = useState<Prices>({ m1: null, m3: null, m6: null });
   const [msg, setMsg] = useState("");
-  useEffect(() => { get<{ announcement: Ann; disabled: string[]; modules: string[] }>("settings").then((r) => { setAnn(r.announcement); setDisabled(r.disabled); setMods(r.modules); }).catch(() => {}); }, []);
+  useEffect(() => { get<{ announcement: Ann; disabled: string[]; modules: string[]; prices: Prices }>("settings").then((r) => { setAnn(r.announcement); setDisabled(r.disabled); setMods(r.modules); setPrices(r.prices); }).catch(() => {}); }, []);
   async function save() {
     setMsg("");
-    const r = await fetch("/api/admin/settings", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ announcement: ann, disabled }) });
+    const r = await fetch("/api/admin/settings", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ announcement: ann, disabled, prices }) });
     setMsg(r.ok ? "Saved. Visitors see the change within about 15 seconds." : `Failed (${r.status}).`);
   }
   if (!ann) return <p className="caption">Loading…</p>;
@@ -221,6 +234,17 @@ function Settings() {
           <div key={l} className="field"><label className="label" htmlFor={`an-${l}`}>{l === "ka" ? "Georgian" : l === "en" ? "English" : "Russian"}</label>
             <input id={`an-${l}`} className="input" maxLength={400} value={ann[l]} onChange={(e) => set(l, e.target.value)} /></div>
         ))}
+      </section>
+      <section className="card stack">
+        <h2 className="adm-h">Subscription prices (GEL)</h2>
+        <p className="caption" style={{ margin: 0 }}>Leave a field empty to keep that plan off sale. Payments also need FLITT_MERCHANT_ID and FLITT_SECRET_KEY on the server.</p>
+        <div className="adm-tiles" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(10rem, 1fr))" }}>
+          {(["m1", "m3", "m6"] as const).map((k) => (
+            <div key={k} className="field"><label className="label" htmlFor={`pr-${k}`}>{k === "m1" ? "1 month" : k === "m3" ? "3 months" : "6 months"}</label>
+              <input id={`pr-${k}`} className="input" type="number" min="0" step="0.01" inputMode="decimal" value={prices[k] ?? ""}
+                onChange={(e) => setPrices({ ...prices, [k]: e.target.value === "" ? null : Math.max(0, Number(e.target.value)) || null })} /></div>
+          ))}
+        </div>
       </section>
       <section className="card stack">
         <h2 className="adm-h">Modules</h2>

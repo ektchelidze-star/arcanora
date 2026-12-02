@@ -1,6 +1,6 @@
 import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
-import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota, safeSave } from "@/lib/ai/usage";
 import { LangSchema } from "@/lib/validation";
 import { ManualSpreadSchema, validateManualSpread } from "@/lib/tarot/manual";
 import { aiConfigured, interpret } from "@/lib/ai/reader";
@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     const v = validateManualSpread(entry);
     if (!v.ok) return NextResponse.json({ error: "invalid_spread", issues: v.errors }, { status: 400 });
     if (!aiConfigured()) return aiUnavailable();
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveAi(user.id, req); if (denied) return denied; }
     reserved = user.id;
     const sources = sourceMeanings(v.layout.deck, v.layout.cards);
     const reading = await interpret({ role: "tarot", language, verifiedData: sources ? { ...v.layout, sourceMeanings: sources } : v.layout, question: entry.question });

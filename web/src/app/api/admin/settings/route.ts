@@ -9,6 +9,7 @@ const T = z.string().max(400);
 const Body = z.object({
   announcement: z.object({ enabled: z.boolean(), ka: T, en: T, ru: T }).optional(),
   disabled: z.array(z.enum(MODULES)).optional(),
+  prices: z.object({ m1: z.number().positive().max(10000).nullable(), m3: z.number().positive().max(10000).nullable(), m6: z.number().positive().max(10000).nullable() }).optional(),
 });
 
 export async function GET() {

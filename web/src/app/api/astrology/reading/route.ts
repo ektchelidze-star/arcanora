@@ -1,6 +1,6 @@
 import { moduleClosed } from "@/lib/settings";
 import { NextResponse } from "next/server";
-import { reserveQuota, releaseQuota, quotaResponse, safeSave } from "@/lib/ai/usage";
+import { reserveAi, releaseQuota, safeSave } from "@/lib/ai/usage";
 import { z } from "zod";
 import { BirthSchema, LangSchema, QuestionSchema } from "@/lib/validation";
 import { computeDualChart } from "@/lib/services/astrology";
@@ -24,7 +24,7 @@ export async function POST(req: Request) {
     if (!user) return loginRequired();
     const { birth, name, language, question } = Body.parse(await req.json());
     if (!aiConfigured()) return aiUnavailable();
-    if (!(await reserveQuota(user.id))) return quotaResponse();
+    { const denied = await reserveAi(user.id, req); if (denied) return denied; }
     reserved = user.id;
     // The chart is always recomputed here: the AI never sees client-supplied positions.
     const chart = computeDualChart(birth, { name });
