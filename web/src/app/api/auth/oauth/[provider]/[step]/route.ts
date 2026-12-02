@@ -21,7 +21,11 @@ const origin = (req: Request) => {
 export async function GET(req: Request, { params }: { params: Promise<{ provider: string; step: string }> }) {
   const { provider, step } = await params;
   const base = origin(req);
-  const fail = (code: string) => NextResponse.redirect(`${base}/login?error=${code}`);
+  const fail = (code: string, detail = "") => {
+    // Diagnostic line for the server log: provider, step and reason only (no codes, tokens or personal data).
+    console.warn(`[oauth] ${provider}/${step} failed: ${code}${detail ? ` (${detail})` : ""}`);
+    return NextResponse.redirect(`${base}/login?error=${code}`);
+  };
   if (!isProvider(provider) || !enabledProviders().includes(provider)) return fail("provider_unavailable");
   const redirectUri = `${base}/api/auth/oauth/${provider}/callback`;
   const jar = await cookies();
@@ -41,9 +45,9 @@ export async function GET(req: Request, { params }: { params: Promise<{ provider
     jar.delete(FLOW_COOKIE);
     if (!raw) return fail("expired");
     const flow = JSON.parse(raw) as { state: string; verifier: string; provider: string; next: string };
-    if (flow.provider !== provider || url.searchParams.get("state") !== flow.state) return fail("state");
+    if (flow.provider !== provider || url.searchParams.get("state") !== flow.state) return fail("state", flow.provider !== provider ? "provider" : "mismatch");
     const code = url.searchParams.get("code");
-    if (!code) return fail("denied");
+    if (!code) return fail("denied", url.searchParams.get("error")?.slice(0, 60) ?? "");
     try {
       const ext = await exchangeAndFetch(provider, code, redirectUri, flow.verifier);
       let user = await userForOAuth(provider, ext.subject);
@@ -61,8 +65,8 @@ export async function GET(req: Request, { params }: { params: Promise<{ provider
       }
       await startSession(user);
       return NextResponse.redirect(`${base}${flow.next}`);
-    } catch {
-      return fail("oauth_failed");
+    } catch (e) {
+      return fail("oauth_failed", e instanceof Error ? e.message.slice(0, 200) : "unknown");
     }
   }
   return NextResponse.json({ error: "not_found" }, { status: 404 });

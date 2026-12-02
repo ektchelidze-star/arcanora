@@ -53,12 +53,16 @@ export async function exchangeAndFetch(p: Provider, code: string, redirectUri: s
   const c = CONF[p];
   const body = new URLSearchParams({ client_id: c.id!, client_secret: c.secret!, code, redirect_uri: redirectUri, code_verifier: verifier, grant_type: "authorization_code" });
   const tokenRes = await fetch(c.tokenUrl, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body });
-  if (!tokenRes.ok) throw new Error(`token exchange failed (${tokenRes.status})`);
+  if (!tokenRes.ok) {
+    // The provider's error code (e.g. invalid_grant, redirect_uri_mismatch) — never contains secrets.
+    const err = await tokenRes.json().catch(() => ({})) as { error?: unknown; error_description?: unknown };
+    throw new Error(`token exchange failed (${tokenRes.status} ${String(err.error ?? "")} ${String(err.error_description ?? "").slice(0, 80)})`);
+  }
   const token = (await tokenRes.json()) as { access_token?: string };
   if (!token.access_token) throw new Error("no access token");
   if (p === "google") {
     const r = await fetch("https://openidconnect.googleapis.com/v1/userinfo", { headers: { authorization: `Bearer ${token.access_token}` } });
-    if (!r.ok) throw new Error("userinfo failed");
+    if (!r.ok) throw new Error(`userinfo failed (${r.status})`);
     const u = (await r.json()) as { sub: string; email?: string; email_verified?: boolean; name?: string };
     return { subject: u.sub, email: u.email ?? null, emailVerified: u.email_verified === true, name: u.name ?? (u.email ?? "").split("@")[0] };
   }
