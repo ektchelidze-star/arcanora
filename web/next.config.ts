@@ -25,6 +25,19 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: path.resolve(__dirname, ".."),
   outputFileTracingIncludes: { "/**": RUNTIME_FILES },
   outputFileTracingExcludes: { "/**": ["../books/**", "../research/**/text/**", "../research/**/text-decoded/**", "../tools/**"] },
+  // Baseline security headers (full-suite test 2026-12-02). No CSP yet: inline theme/JSON-LD scripts would need nonces.
+  async headers() {
+    return [{
+      source: "/:path*",
+      headers: [
+        { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+        { key: "X-Content-Type-Options", value: "nosniff" },
+        { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(self), payment=()" },
+      ],
+    }];
+  },
 };
 
 export default nextConfig;
