@@ -192,9 +192,9 @@ function System() {
         <h2 className="adm-h">Sign-in redirect addresses</h2>
         <p className="small" style={{ margin: 0 }}>Each must be listed exactly in the provider&apos;s console:</p>
         <code className="small">http://localhost:3100/api/auth/oauth/google/callback</code>
-        <code className="small">https://arcanora.com/api/auth/oauth/google/callback</code>
+        <code className="small">https://arcanora.online/api/auth/oauth/google/callback</code>
         <code className="small">http://localhost:3100/api/auth/oauth/facebook/callback</code>
-        <code className="small">https://arcanora.com/api/auth/oauth/facebook/callback</code>
+        <code className="small">https://arcanora.online/api/auth/oauth/facebook/callback</code>
       </section>
     </div>
   );

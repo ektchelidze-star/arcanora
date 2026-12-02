@@ -19,11 +19,11 @@ import type { Lang } from "@/lib/i18n";
 const glaho = localFont({ src: "../fonts/BPG_Glaho_GPL_2011.ttf", weight: "400", style: "normal", display: "swap", fallback: ["Noto Serif Georgian", "serif"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://arcanora.com"),
+  metadataBase: new URL("https://arcanora.online"),
   title: { default: "ARCANORA", template: "%s · ARCANORA" },
   description: "Computable esoteric systems, historical grimoires and deep astrological analysis: Astrology Lab, Esoteric Calculators, Grimoire & Occult Library.",
   icons: { icon: "/icon.svg" },
-  openGraph: { title: "ARCANORA", siteName: "ARCANORA", url: "https://arcanora.com", type: "website" },
+  openGraph: { title: "ARCANORA", siteName: "ARCANORA", url: "https://arcanora.online", type: "website" },
 };
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

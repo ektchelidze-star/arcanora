@@ -9,7 +9,7 @@ const UPDATED = "2026-11-30";
 const TEXT: Record<Lang, { title: string; lead: string; updated: string; sections: S[] }> = {
   en: {
     title: "Privacy Policy",
-    lead: "This policy explains what information ARCANORA (arcanora.com) collects, why, and what choices you have.",
+    lead: "This policy explains what information ARCANORA (arcanora.online) collects, why, and what choices you have.",
     updated: "Last updated",
     sections: [
       { h: "1. Information we collect", p: [
@@ -45,7 +45,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
   },
   ka: {
     title: "კონფიდენციალურობის პოლიტიკა",
-    lead: "ეს პოლიტიკა განმარტავს, რა ინფორმაციას აგროვებს ARCANORA (arcanora.com), რა მიზნით და რა არჩევანი გაქვს.",
+    lead: "ეს პოლიტიკა განმარტავს, რა ინფორმაციას აგროვებს ARCANORA (arcanora.online), რა მიზნით და რა არჩევანი გაქვს.",
     updated: "ბოლო განახლება",
     sections: [
       { h: "1. რა ინფორმაციას ვაგროვებთ", p: [
@@ -81,7 +81,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
   },
   ru: {
     title: "Политика конфиденциальности",
-    lead: "Эта политика объясняет, какие данные собирает ARCANORA (arcanora.com), зачем, и какой у вас есть выбор.",
+    lead: "Эта политика объясняет, какие данные собирает ARCANORA (arcanora.online), зачем, и какой у вас есть выбор.",
     updated: "Последнее обновление",
     sections: [
       { h: "1. Какие данные мы собираем", p: [
@@ -118,7 +118,7 @@ const TEXT: Record<Lang, { title: string; lead: string; updated: string; section
 };
 
 /** Privacy contact (audit 2026-11-30): set NEXT_PUBLIC_CONTACT_EMAIL; until then the fallback mailbox on the domain is shown. */
-const CONTACT = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "privacy@arcanora.com";
+const CONTACT = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "arcanora.online@gmail.com";
 
 export default function PrivacyPage() {
   const { lang } = useLang();

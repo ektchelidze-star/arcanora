@@ -10,7 +10,7 @@ export function Footer() {
       <div className="container" style={{ paddingBlock: "var(--space-5)", display: "flex", flexWrap: "wrap", gap: "var(--space-3)", justifyContent: "space-between" }}>
         <span style={{ display: "flex", alignItems: "center", gap: "var(--space-2)", color: "var(--text-muted)" }}>
           <LogoMark size={22} /> <span style={{ fontFamily: "var(--font-display)", letterSpacing: "0.22em" }}>ARCANORA</span>
-          <span className="caption">· arcanora.com</span>
+          <span className="caption">· arcanora.online</span>
         </span>
         <span className="caption" style={{ maxWidth: "var(--measure)" }}>{t("disclaimer")}</span>
         <nav aria-label="Footer" className="caption" style={{ display: "flex", gap: "var(--space-4)" }}>

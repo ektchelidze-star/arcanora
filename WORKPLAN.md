@@ -4,7 +4,7 @@ The owner is NOT present during the autonomous run: work in priority order, veri
 (tests, build, screenshots), report in plain, short **English** at the end (owner's request, saves credits). Do not make paid decisions; list them instead.
 
 ## Owner decisions in this message
-- **Brand: ARCANORA**, domain **arcanora.com** (owner bought it). Rename the site everywhere (UI, metadata, emails, design docs). Keep the knowledge base content.
+- **Brand: ARCANORA**, domain **arcanora.online** (owner bought it on Namecheap; arcanora.com is NOT ours). Contact email arcanora.online@gmail.com. Rename the site everywhere (UI, metadata, emails, design docs). Keep the knowledge base content.
 - **Logo** needed, and it must **rotate/animate on entry** (intro animation when the site opens; respect `prefers-reduced-motion`; one-time per visit, not looping forever — design-system rule "nothing loops").
 - **Positioning:** not a catalogue of esoteric topics but ONE platform of **computable esoteric systems, historical grimoires and deep astrological analysis**. Three pillars:
   1. **Astrology Lab** — maximally developed astrological calculations (see spec below).
@@ -304,7 +304,7 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   3. Georgian translation of the tarot dictionary.
   4. Voice pass ("შენ") across the site.
   5. Home page texts from site-texts.md.
-  6. Domain arcanora.com.
+  6. Domain arcanora.online: done 2026-12-02 (Namecheap A @ 216.24.57.1, CNAME www → arcanora.onrender.com; Render verified).
 - ✅ 2026-12-01 late:
   - Astrology explanations: life path, name number with how to read each layer, hour lord, and the 8 lab modules.
   - Runes: illustrated steps and photo recognition.

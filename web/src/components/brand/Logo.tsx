@@ -4,7 +4,7 @@
  * `spin`: entry turn, then the orbit keeps rotating slowly while the page is open (owner 2026-11-29);
  * prefers-reduced-motion is handled globally in theme.css.
  */
-export const BRAND = { name: "ARCANORA", domain: "arcanora.com" } as const;
+export const BRAND = { name: "ARCANORA", domain: "arcanora.online" } as const;
 
 export function LogoMark({ size = 28, spin = false, title }: { size?: number; spin?: boolean; title?: string }) {
   return (
