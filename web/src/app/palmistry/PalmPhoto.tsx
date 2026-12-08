@@ -22,7 +22,6 @@ const T = {
   qHint: L("მაგ.: რა არის ჩემი ძლიერი მხარე სამსახურში?", "E.g.: what is my strength at work?", "Напр.: в чём моя сила в работе?"),
   read: L("წაკითხვა", "Read my palm", "Прочитать ладонь"),
   privacy: L("ფოტო მხოლოდ ამ წაკითხვისთვის იგზავნება და არ ინახება; შენს ანგარიშში მხოლოდ ტექსტი შეინახება.", "The photo is sent for this reading only and is not stored; only the text is kept in your account.", "Фото отправляется только для этого чтения и не хранится; в твоём аккаунте сохраняется лишь текст."),
-  scope: L("მხოლოდ ხასიათი და მიდრეკილებები: ჯანმრთელობაზე, სიცოცხლის ხანგრძლივობაზე ან სიკვდილზე არაფერს ვამბობთ, ძველი წიგნები რაც არ უნდა წერდნენ.", "Character and inclinations only: we say nothing about health, lifespan or death, whatever old books may claim.", "Только характер и склонности: о здоровье, продолжительности жизни или смерти мы ничего не говорим, что бы ни писали старые книги."),
   bad: L("ფაილი უნდა იყოს JPG, PNG ან WEBP, 5 მბ-მდე.", "The file must be JPG, PNG or WEBP, up to 5 MB.", "Файл должен быть JPG, PNG или WEBP, до 5 МБ."),
   login: L("ფოტოთი წაკითხვისთვის შედი ანგარიშში.", "Sign in to get a reading from a photo.", "Войди в аккаунт, чтобы получить чтение по фото."),
 };
@@ -81,7 +80,6 @@ export function PalmPhoto() {
       <label className="field"><span className="label">{T.question[lang]}</span>
         <input className="input" maxLength={300} value={question} placeholder={T.qHint[lang]} onChange={(e) => setQuestion(e.target.value)} /></label>
       <p className="caption" style={{ margin: 0, color: "var(--success)" }}>{T.privacy[lang]}</p>
-      <p className="caption" style={{ margin: 0 }}>{T.scope[lang]}</p>
       {user ? <div className="form-actions"><button className="btn btn--primary btn--lg" disabled={!count || busy} onClick={read}>{T.read[lang]}</button></div>
         : <LoginPrompt text={T.login[lang]} />}
       <ReadingPanel text={reading} error={error} loading={busy} />

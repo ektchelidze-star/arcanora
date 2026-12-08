@@ -35,9 +35,6 @@ const T = {
   method: L("მეთოდი: თანამედროვე პითაგორასეული, კალენდარული წლით. წელი 1 იანვარს იცვლება. ყველა ჯამი 1–9-მდე მცირდება, ოსტატის რიცხვების (11, 22) გარეშე — ისევე, როგორც ცხოვრების გზის რიცხვში. ეტაპების სახელები მე-20 საუკუნის კონვენციაა და არა ძველი წესი.",
     "Method: modern Pythagorean, calendar year. The year changes on 1 January. Every total is reduced to 1–9 without master numbers (11, 22), as in the life path. Stage names are a 20th-century convention, not an ancient rule.",
     "Метод: современный пифагорейский, по календарному году. Год меняется 1 января. Все суммы сводятся к 1–9 без мастер-чисел (11, 22), как и число жизненного пути. Названия этапов — условность XX века, а не древнее правило."),
-  note: L("ეს რიცხვები ფიქრის თემებს გთავაზობს და არა მოვლენების პროგნოზს. მნიშვნელოვანი ფინანსური, სამართლებრივი ან სამედიცინო გადაწყვეტილება მათზე ნუ დააფუძნე.",
-    "These numbers offer themes to reflect on, not forecasts of events. Do not base important financial, legal or medical decisions on them.",
-    "Эти числа предлагают темы для размышления, а не прогноз событий. Не основывай на них важные финансовые, юридические или медицинские решения."),
   invalid: L("შეიყვანე სწორი თარიღები.", "Enter valid dates.", "Введи корректные даты."),
 };
 const MONTHS: T3[] = [L("იან", "Jan", "Янв"), L("თებ", "Feb", "Фев"), L("მარ", "Mar", "Мар"), L("აპრ", "Apr", "Апр"), L("მაი", "May", "Май"), L("ივნ", "Jun", "Июн"),
@@ -104,7 +101,6 @@ export default function PersonalCyclesPage() {
 
           <p className="caption tabular">{T.universal[lang]}: {res.universal.year} · {res.universal.month} · {res.universal.day}</p>
           <p className="caption">{T.method[lang]}</p>
-          <p className="caption">{T.note[lang]}</p>
         </>
       )}
     </div>

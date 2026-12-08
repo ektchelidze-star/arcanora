@@ -66,7 +66,7 @@ export async function postStream(url: string, body: unknown, onText: (full: stri
     if (done) break;
     full += dec.decode(value, { stream: true });
     const i = full.indexOf(STREAM_ERROR);
-    if (i >= 0) { onText(full.slice(0, i)); throw new ApiError("stream_error", full.slice(i + STREAM_ERROR.length) || "error"); }
+    if (i >= 0) { onText(full.slice(0, i)); { const msg = full.slice(i + STREAM_ERROR.length) || "error"; throw new ApiError(msg === "ai_busy" ? "ai_busy" : "stream_error", msg); } }
     onText(full);
   }
   return full;

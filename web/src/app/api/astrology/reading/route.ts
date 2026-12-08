@@ -1,4 +1,5 @@
 import { moduleClosed } from "@/lib/settings";
+import { aiProviderDown } from "@/lib/http";
 import { NextResponse } from "next/server";
 import { reserveAi, releaseQuota, safeSave } from "@/lib/ai/usage";
 import { z } from "zod";
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
 ${STREAM_SAVED}${id}]]`));
           } catch (e) {
             await releaseQuota(uid);
-            ctrl.enqueue(enc.encode(STREAM_ERROR + (e instanceof Error ? e.message : "error")));
+            ctrl.enqueue(enc.encode(STREAM_ERROR + (aiProviderDown(e) ? "ai_busy" : e instanceof Error ? e.message : "error")));
           }
           ctrl.close();
         },

@@ -372,6 +372,7 @@ const dict = d({
   prep_4: { ka: "კიდეზე ჩამოსული წვეთები მოწმინდე.", en: "Wipe drips off the rim.", ru: "Сотрите потёки с края." },
   prep_why: { ka: "რატომ? წაკითხვის ხარისხი ფოტოების ხარისხზეა დამოკიდებული: AI მხოლოდ იმას კითხულობს, რაც კადრში ჩანს.", en: "Why? Reading quality depends on photo quality: the reader only reads what is visible in the frame.", ru: "Почему? Качество толкования зависит от качества фото: чтец читает только то, что видно в кадре." },
   photos: { ka: "ფინჯნის ფოტოები", en: "Cup photos", ru: "Фото чашки" },
+  ai_busy: { ka: "AI-წაკითხვა დროებით მიუწვდომელია. სცადე ცოტა ხანში — შენი ლიმიტი არ დახარჯულა.", en: "AI readings are temporarily unavailable. Please try again a little later — your limit was not used.", ru: "ИИ-толкования временно недоступны. Попробуй чуть позже — твой лимит не израсходован." },
   ai_quota: { ka: "დღევანდელი წაკითხვების ლიმიტი ამოიწურა. სცადე ხვალ.", en: "Today's reading limit is reached. Please try again tomorrow.", ru: "Дневной лимит толкований исчерпан. Попробуйте завтра." },
   rej_title: { ka: "ეს ფაილები არ დაემატა:", en: "These files were not added:", ru: "Эти файлы не добавлены:" },
   rej_type: { ka: "მხოლოდ JPG, PNG ან WEBP", en: "only JPG, PNG or WEBP", ru: "только JPG, PNG или WEBP" },

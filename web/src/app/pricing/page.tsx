@@ -33,6 +33,7 @@ const T = {
   buyStars: L("გადახდა", "Pay", "Оплатить"),
   starsCancel: L("გადახდა გაუქმდა.", "Payment cancelled.", "Оплата отменена."),
   soon: L("მალე", "Coming soon", "Скоро"),
+  refund: L("თანხის დაბრუნება ხორციელდება 3–5 სამუშაო დღეში. კითხვებისთვის: arcanora.online@gmail.com", "Refunds are processed within 3–5 business days. Questions: arcanora.online@gmail.com", "Возврат средств осуществляется в течение 3–5 рабочих дней. Вопросы: arcanora.online@gmail.com"),
   payOff: L("ონლაინ გადახდა მალე ჩაირთვება.", "Online payment will be available soon.", "Онлайн-оплата скоро будет доступна."),
   free: L("უფასო წაკითხვები", "Free readings", "Бесплатные толкования"),
   active: L("გამოწერა აქტიურია", "Subscription active until", "Подписка активна до"),
@@ -130,6 +131,7 @@ function Pricing() {
       </div>
       {cancelled && <p className="caption" style={{ margin: 0 }}>{T.starsCancel[lang]}</p>}
       {s && !tg && !s.payments_enabled && <p className="caption" style={{ margin: 0 }}>{T.payOff[lang]}</p>}
+      <p className="caption" style={{ margin: 0, fontSize: "0.75rem", opacity: 0.8 }}>{T.refund[lang]}</p>
       {err && <p role="alert" style={{ color: "var(--danger)", margin: 0 }}>{T.err[lang]}</p>}
       {!user && <LoginPrompt text={T.login[lang]} />}
     </div>

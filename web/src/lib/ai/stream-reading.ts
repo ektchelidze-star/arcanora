@@ -1,4 +1,5 @@
 import "server-only";
+import { aiProviderDown } from "@/lib/http";
 import { interpret, type Lang } from "./reader";
 import type { RoleId } from "./roles";
 import { releaseQuota, safeSave } from "./usage";
@@ -25,7 +26,7 @@ export function streamReading(o: {
         if (id) ctrl.enqueue(enc.encode(`\n${STREAM_SAVED}${id}]]`));
       } catch (e) {
         await releaseQuota(o.userId);
-        ctrl.enqueue(enc.encode(STREAM_ERROR + (e instanceof Error ? e.message : "error")));
+        ctrl.enqueue(enc.encode(STREAM_ERROR + (aiProviderDown(e) ? "ai_busy" : e instanceof Error ? e.message : "error")));
       }
       ctrl.close();
     },

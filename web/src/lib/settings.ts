@@ -13,7 +13,14 @@ export interface Prices { m1: number | null; m3: number | null; m6: number | nul
 export type StarsPrices = Prices;
 export interface SiteSettings { announcement: Announcement; disabled: ModuleId[]; prices: Prices; starsPrices: StarsPrices }
 
-const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [], prices: { m1: null, m3: null, m6: null }, starsPrices: { m1: null, m3: null, m6: null } };
+/**
+ * Starting prices (owner 2026-12-08: "think of the prices"): 29 / 75 / 135 GEL, and the same value in Stars
+ * (~$0.013 paid out per star). Used while nothing is saved in /admin, or when all three are empty there.
+ */
+const DEFAULT_PRICES: Prices = { m1: 29, m3: 75, m6: 135 };
+const DEFAULT_STARS: StarsPrices = { m1: 800, m3: 2000, m6: 3600 };
+const DEFAULTS: SiteSettings = { announcement: { enabled: false, ka: "", en: "", ru: "" }, disabled: [], prices: DEFAULT_PRICES, starsPrices: DEFAULT_STARS };
+const orDefault = <T extends Prices>(p: T, d: T): T => (p.m1 === null && p.m3 === null && p.m6 === null ? d : p);
 let cache: { at: number; v: SiteSettings } | null = null;
 
 export async function getSettings(): Promise<SiteSettings> {
@@ -24,8 +31,8 @@ export async function getSettings(): Promise<SiteSettings> {
   const v: SiteSettings = {
     announcement: { ...DEFAULTS.announcement, ...parse("announcement", DEFAULTS.announcement) },
     disabled: parse<string[]>("disabled", []).filter((m): m is ModuleId => (MODULES as readonly string[]).includes(m)),
-    prices: cleanPrices(parse<Partial<Prices>>("prices", DEFAULTS.prices)),
-    starsPrices: cleanStars(parse<Partial<StarsPrices>>("starsPrices", DEFAULTS.starsPrices)),
+    prices: orDefault(cleanPrices(parse<Partial<Prices>>("prices", DEFAULTS.prices)), DEFAULT_PRICES),
+    starsPrices: orDefault(cleanStars(parse<Partial<StarsPrices>>("starsPrices", DEFAULTS.starsPrices)), DEFAULT_STARS),
   };
   cache = { at: Date.now(), v };
   return v;

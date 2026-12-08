@@ -43,3 +43,21 @@ export function notifyNewUser(u: { email: string; displayName: string; method: S
     }
   })();
 }
+
+/** Last alert time per topic (per server process): one e-mail per topic every 6 hours at most. */
+const lastAlert = new Map<string, number>();
+
+/** Plain-text alert to the owner (e.g. the Claude API credit has run out). Throttled; never throws. */
+export function notifyOwner(topic: string, subject: string, text: string): void {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return;
+  const now = Date.now();
+  if (now - (lastAlert.get(topic) ?? 0) < 6 * 3600_000) return;
+  lastAlert.set(topic, now);
+  void fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
+    body: JSON.stringify({ from: process.env.NOTIFY_FROM || "ARCANORA <onboarding@resend.dev>", to: [process.env.NOTIFY_EMAIL || "arcanora.online@gmail.com"], subject, text }),
+    signal: AbortSignal.timeout(8000),
+  }).then((r) => { if (!r.ok) console.warn(`[notify] resend ${r.status}`); }).catch(() => console.warn("[notify] owner alert failed"));
+}
