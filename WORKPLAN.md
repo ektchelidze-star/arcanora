@@ -354,3 +354,5 @@ Books in `books/ფენ შუის ლაბორატორია/`:
   - Photo recognition uses only the daily cap, not the free generations.
   - Verified: 295 tests; local QA on SQLite with Flitt TEST merchant (checkout page opens in test mode; forged/wrong-amount callbacks refused; real one grants once).
   - ⏳ Owner: Flitt contract → FLITT_MERCHANT_ID / FLITT_SECRET_KEY on Render; prices in /admin; texts (pricing, terms, privacy: device id + hashed IP); then FREE_TRIAL_ENFORCED=1.
+
+- ✅ 2026-12-08: Site audit (41 pages 200, no console errors, no sideways scroll at 375 px, 308 tests, tsc clean). Payments: code ready; waiting for Flitt keys, prices and terms/refund text. Magia archive +12 entries from the Key of Solomon (I.13, I.15, II.2, II.7, II.8, II.14, II.17-21; animal chapters archival).
