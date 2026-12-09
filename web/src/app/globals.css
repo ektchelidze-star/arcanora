@@ -625,3 +625,15 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 
 .palm-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-4); }
 .palm-photos__img { width: 100%; max-height: 280px; object-fit: contain; border-radius: var(--radius-md, 8px); border: 1px solid var(--border); background: var(--surface-2, transparent); }
+/* Tarot Academy lessons (2026-12-09) */
+.ta-list{margin:0;padding-inline-start:1.4rem;display:grid;gap:.5rem}
+.ta-list li{display:flex;justify-content:space-between;gap:.75rem;align-items:baseline}
+.ta-list li .caption{white-space:nowrap}
+.ta-list li.ta-done a{color:var(--text-muted)}
+.ta-quiz{border:1px solid var(--border);border-radius:12px;padding:var(--space-3) var(--space-4);margin:0;display:grid;gap:.5rem}
+.ta-quiz legend{padding:0 .3rem;font-weight:600}
+.ta-opt{text-align:start;font:inherit;color:inherit;background:var(--bg-sunken);border:1px solid var(--border);border-radius:10px;padding:.55rem .8rem;cursor:pointer}
+.ta-opt:hover:not(:disabled){border-color:var(--accent)}
+.ta-opt:disabled{cursor:default}
+.ta-opt[data-state="ok"]{border-color:var(--success);background:color-mix(in oklab,var(--success) 14%,transparent)}
+.ta-opt[data-state="bad"]{border-color:var(--danger);background:color-mix(in oklab,var(--danger) 12%,transparent)}

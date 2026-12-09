@@ -3,6 +3,7 @@
  * study page on the site; progress is kept per browser for now (to move to the account later).
  */
 import type { Lang } from "@/lib/i18n";
+import { LEVELS, TAROT_LESSONS } from "@/data/tarot-academy";
 type T3 = Record<Lang, string>;
 const L = (ka: string, en: string, ru: string): T3 => ({ ka, en, ru });
 
@@ -13,28 +14,11 @@ export interface Department { id: string; glyph: string; title: T3; lead: T3; le
 export const ACADEMY: Department[] = [
   {
     id: "tarot", glyph: "☥", title: L("ტაროს აკადემია", "Tarot Academy", "Академия Таро"),
-    lead: L("ხუთი დონე — საფუძვლებიდან დამოუკიდებელ პრაქტიკამდე (ქარტიის §5.2).", "Five levels — from foundations to independent practice (charter §5.2).", "Пять уровней — от основ к самостоятельной практике (устав §5.2)."),
-    levels: [
-      { title: L("I. საფუძვლები", "I. Foundations", "I. Основы"), lessons: [
-        { id: "t-dict", title: L("78 ბარათი: ლექსიკონი (უეიტი, კროული)", "The 78 cards: dictionary (Waite, Crowley)", "78 карт: словарь (Уэйт, Кроули)"), href: "/tarot/dictionary" },
-        { id: "t-single", title: L("ერთი ბარათი: კითხვის ჩამოყალიბება", "One card: forming a question", "Одна карта: формулировка вопроса"), href: "/tarot" },
-      ] },
-      { title: L("II. სიმბოლური წაკითხვა", "II. Symbolic interpretation", "II. Символическое толкование"), lessons: [
-        { id: "t-kab", title: L("22 ასო და სიცოცხლის ხე", "The 22 letters and the Tree of Life", "22 буквы и Древо жизни"), href: "/kabbalah" },
-        { id: "t-atlas", title: L("პლანეტები და შესაბამისობები", "Planets and correspondences", "Планеты и соответствия"), href: "/magia/atlas" },
-      ] },
-      { title: L("III. წაკითხვის ტექნიკა", "III. Reading techniques", "III. Техники чтения"), lessons: [
-        { id: "t-ppf", title: L("წარსული · აწმყო · მომავალი", "Past · Present · Future", "Прошлое · Настоящее · Будущее"), href: "/tarot" },
-        { id: "t-celtic", title: L("კელტური ჯვარი", "The Celtic Cross", "Кельтский крест"), href: "/tarot" },
-      ] },
-      { title: L("IV. ღრმა წაკითხვა", "IV. Advanced reading", "IV. Глубокое чтение"), lessons: [
-        { id: "t-key", title: L("გასაღების გახსნა (Golden Dawn)", "The Opening of the Key (Golden Dawn)", "Открытие Ключа (Золотая Заря)"), href: "/tarot/opening-of-the-key" },
-        { id: "t-42", title: L("უეიტის 42-ბარათიანი მეთოდი", "Waite's 42-card method", "Метод Уэйта на 42 карты"), href: "/tarot" },
-      ] },
-      { title: L("V. დამოუკიდებელი პრაქტიკა", "V. Independent practice", "V. Самостоятельная практика"), lessons: [
-        { id: "t-own", title: L("შენი დასტით გაშლა და AI-ს უკუკავშირი", "A spread with your own deck and AI feedback", "Расклад своей колодой и отклик ИИ"), href: "/tarot" },
-      ] },
-    ],
+    lead: L("16 გაკვეთილი ხუთ დონეზე, სავარჯიშოებით და ტესტებით.", "16 lessons in five levels, with exercises and tests.", "16 уроков на пяти уровнях, с упражнениями и тестами."),
+    levels: ([1, 2, 3, 4, 5] as const).map((lv) => ({
+      title: LEVELS[lv],
+      lessons: TAROT_LESSONS.filter((x) => x.level === lv).map((x) => ({ id: `ta-${x.id}`, title: x.title, href: `/academy/tarot/${x.id}` })),
+    })),
   },
   {
     id: "astrology", glyph: "☉", title: L("ასტროლოგია", "Astrology", "Астрология"),
