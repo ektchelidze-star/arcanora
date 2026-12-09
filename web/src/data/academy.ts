@@ -14,7 +14,7 @@ export interface Department { id: string; glyph: string; title: T3; lead: T3; le
 export const ACADEMY: Department[] = [
   {
     id: "tarot", glyph: "☥", title: L("ტაროს აკადემია", "Tarot Academy", "Академия Таро"),
-    lead: L("16 გაკვეთილი ხუთ დონეზე, სავარჯიშოებით და ტესტებით.", "16 lessons in five levels, with exercises and tests.", "16 уроков на пяти уровнях, с упражнениями и тестами."),
+    lead: L("ხუთი დონე, სავარჯიშოებით და ტესტებით.", "Five levels, with exercises and tests.", "Пять уровней, с упражнениями и тестами."),
     levels: ([1, 2, 3, 4, 5] as const).map((lv) => ({
       title: LEVELS[lv],
       lessons: TAROT_LESSONS.filter((x) => x.level === lv).map((x) => ({ id: `ta-${x.id}`, title: x.title, href: `/academy/tarot/${x.id}` })),

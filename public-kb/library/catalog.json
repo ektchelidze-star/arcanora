@@ -302,8 +302,8 @@
    "pages": 399,
    "textLayer": "text",
    "textQuality": "very little text; needs OCR",
-   "researchStatus": "new",
-   "related": [],
+   "researchStatus": "synthesized",
+   "related": ["knowledge/wirth-tarot-imagiers.md", "knowledge/tarot-synthesis.md"],
    "domain": "tarot",
    "researchFolder": "research/tarot/wirth-tarot-imagiers"
   },

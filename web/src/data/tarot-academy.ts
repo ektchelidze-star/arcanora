@@ -1,5 +1,5 @@
 /**
- * Tarot Academy (charter §5.2): 16 lessons in five levels. Content is drawn from the project's tarot syntheses
+ * Tarot Academy (charter §5.2): 17 lessons in five levels. Content is drawn from the project's tarot syntheses
  * (public-kb/knowledge/tarot-synthesis.md, tarot-reading-protocol.md and the per-book notes: Waite, Papus, Lévi, Etteilla,
  * Buckland, Reed, Dean, Crowley). Lessons teach reasoning; quizzes are deterministic (answer index stored here).
  */
@@ -214,8 +214,13 @@ export const TAROT_LESSONS: TarotLesson[] = [
         L("ორმაგი ასოს ბარათი ორ პოლუსს შორის დგას: მაგი — სიცოცხლე/სიკვდილი, ბორბალი — სიმდიდრე/სიღარიბე, სამყარო — ბატონობა/მონობა. კარგ მდგომარეობაში რბილი პოლუსი ჟღერს, ცუდში — მყარი.", "A double-letter card stands between two poles: Magician — life/death, Wheel — wealth/poverty, World — dominion/servitude. In a good position the soft pole sounds; in a bad one, the hard pole.", "Карта двойной буквы стоит между двумя полюсами: Маг — жизнь/смерть, Колесо — богатство/бедность, Мир — господство/рабство. В хорошем положении звучит мягкий полюс, в плохом — жёсткий."),
         L("ყურადღება: ფრანგულ სკოლაში (პაპიუსი) შეშლილი 21-ე ადგილზეა და ასოები სხვაგვარადაა განაწილებული. ეს ალტერნატიული ხედვაა — რაიდერსა და თოთში ოქროს განთიადის განაწილებას იყენებ.", "Note: in the French school (Papus) the Fool is in 21st place and the letters fall differently. That is an alternative view; with Rider and Thoth use the Golden Dawn attribution.", "Внимание: во французской школе (Папюс) Шут стоит на 21-м месте и буквы распределены иначе. Это альтернативный взгляд; с Райдером и Тотом используй распределение Золотой Зари."),
       ] },
+      { h: L("ვირტის თერთმეტი წყვილი", "Wirth's eleven pairs", "Одиннадцать пар Вирта"), p: [
+        L("ოსვალდ ვირტი (1927) 22 არკანას ორ რიგად ალაგებს და აწყვილებს ბარათებს, რომელთა ნომრების ჯამი 23-ია (შეშლილი = 22). წყვილი ერთი თემის ორი პოლუსია: იმპერატორი (4) — შინაგანი ნათელი და ნება, მზე (19) — უნივერსალური ნათელი; ეტლი (7) — ტრიუმფი, კოშკი (16) — თავდაჯერებულობის დაცემა; ძალა (11) — რეალიზებადი იდეა, ჩამოკიდებული (12) — უტოპია.", "Oswald Wirth (1927) lays the 22 arcana in two rows and pairs the cards whose numbers add to 23 (Fool = 22). A pair is two poles of one theme: the Emperor (4) — inner light and will, the Sun (19) — universal light; the Chariot (7) — triumph, the Tower (16) — the fall of presumption; Strength (11) — the achievable idea, the Hanged Man (12) — utopia.", "Освальд Вирт (1927) раскладывает 22 аркана в два ряда и объединяет в пары карты с суммой номеров 23 (Шут = 22). Пара — два полюса одной темы: Император (4) — внутренний свет и воля, Солнце (19) — вселенский свет; Колесница (7) — триумф, Башня (16) — падение самонадеянности; Сила (11) — осуществимая идея, Повешенный (12) — утопия."),
+        L("წაკითხვაში წყვილი ბარათის „ჩრდილს“ აჩვენებს: ეტლის წარმატება კოშკის რისკს ატარებს, თუ თავდაჯერებულობად იქცევა. ვირტი მარსელის ნომრებს იყენებს: 8 = სამართლიანობა (წყვილი — ეშმაკი), 11 = ძალა.", "In a reading the pair shows the card's “shadow”: the Chariot's success carries the Tower's risk if it turns into presumption. Wirth uses Marseille numbers: 8 = Justice (paired with the Devil), 11 = Strength.", "В чтении пара показывает «тень» карты: успех Колесницы несёт риск Башни, если превращается в самонадеянность. Вирт использует марсельские номера: 8 = Справедливость (пара — Дьявол), 11 = Сила."),
+      ] },
     ],
     keys: [
+      L("ვირტის წყვილი: ნომრების ჯამი 23 (შეშლილი = 22) — ბარათი და მისი ჩრდილი.", "Wirth's pair: numbers adding to 23 (Fool = 22) — a card and its shadow.", "Пара Вирта: сумма номеров 23 (Шут = 22) — карта и её тень."),
       L("1–7 გონება · 8–14 არჩევანი · 15–21 მატერია.", "1–7 mind · 8–14 choice · 15–21 matter.", "1–7 ум · 8–14 выбор · 15–21 материя."),
       L("3 დედა, 7 ორმაგი, 12 მარტივი ასო = ელემენტი, პლანეტა, ნიშანი.", "3 mothers, 7 doubles, 12 simples = element, planet, sign.", "3 матери, 7 двойных, 12 простых = стихия, планета, знак."),
       L("ორმაგი ასოს ბარათი ორ პოლუსს შორის ირხევა — კონტექსტი ირჩევს.", "A double-letter card swings between two poles — context chooses.", "Карта двойной буквы колеблется между полюсами — выбирает контекст."),
@@ -228,6 +233,9 @@ export const TAROT_LESSONS: TarotLesson[] = [
       { q: L("რომელი ბარათია „დედა ასოს“ ბარათი?", "Which card is a “mother letter” card?", "Какая карта — карта «буквы-матери»?"),
         options: [L("ჩამოკიდებული", "The Hanged Man", "Повешенный"), L("იმპერატორი", "The Emperor", "Император"), L("მზე", "The Sun", "Солнце")], answer: 0,
         why: L("დედა ასოები: შეშლილი (ალეფი), ჩამოკიდებული (მემი), განკითხვა (შინი).", "The mothers: Fool (Aleph), Hanged Man (Mem), Judgement (Shin).", "Матери: Шут (Алеф), Повешенный (Мем), Суд (Шин).") },
+      { q: L("ვირტის მიხედვით, რომელია იმპერატრიცას (3) წყვილი?", "According to Wirth, which card pairs with the Empress (3)?", "По Вирту, какая карта в паре с Императрицей (3)?"),
+        options: [L("განკითხვა (20)", "Judgement (20)", "Суд (20)"), L("იმპერატორი (4)", "The Emperor (4)", "Император (4)"), L("სამყარო (21)", "The World (21)", "Мир (21)")], answer: 0,
+        why: L("3 + 20 = 23: დაკვირვება და სწავლა ↔ შთაგონება და ენთუზიაზმი.", "3 + 20 = 23: observation and study ↔ inspiration and enthusiasm.", "3 + 20 = 23: наблюдение и учёба ↔ вдохновение и энтузиазм.") },
     ],
     links: [{ href: "/kabbalah", label: L("სიცოცხლის ხე და 22 ასო", "The Tree of Life and the 22 letters", "Древо жизни и 22 буквы") }],
   },
@@ -403,6 +411,36 @@ export const TAROT_LESSONS: TarotLesson[] = [
         options: [L("შემთხვევითობაა, ყურადღება არ ღირს", "Chance, ignore it", "Случайность, не обращай внимания"), L("ძლიერი ნიშანია: მისი თემა ახლა მთავარია", "A strong sign: its theme is central now", "Сильный знак: её тема сейчас главная")], answer: 1,
         why: L("გამეორება ხაზგასმაა (ბაკლენდი, პრაქტიკა).", "Repetition is emphasis (Buckland, practice).", "Повтор — это акцент (Бакленд, практика).") },
     ],
+  },
+  {
+    id: "wirth-cross", level: 4, minutes: 8, sources: "Wirth, Le Tarot des imagiers du Moyen Âge (1927), pp. 266–274",
+    title: L("ვირტის ჯვარი: მომხრე, მოწინააღმდეგე, მსაჯული", "Wirth's cross: for, against, judge", "Крест Вирта: за, против, судья"),
+    sections: [
+      { h: L("მეთოდი", "The method", "Метод"), p: [
+        L("ოსვალდ ვირტმა ეს მეთოდი სტანისლას დე გუაიტასგან მიიღო, გუაიტამ კი — ჟოზეფენ პელადანისგან. მხოლოდ 22 დიდი არკანა გამოიყენება. ოთხი ბარათი სათითაოდ ამოდის, ყოველ ჯერზე დასტის ხელახლა არევით: 1) მომხრე — რა არის საქმის სასარგებლოდ; 2) მოწინააღმდეგე — რა არის წინააღმდეგ; 3) მსაჯული — რა განიხილავს დავას; 4) განაჩენი — როგორ წყდება.", "Oswald Wirth received this method from Stanislas de Guaita, who had it from Joséphin Péladan. Only the 22 Majors are used. Four cards come out one by one, the deck reshuffled each time: 1) For — what favours the matter; 2) Against — what opposes it; 3) Judge — what weighs the dispute; 4) Sentence — how it is resolved.", "Освальд Вирт получил этот метод от Станисласа де Гуайты, а тот — от Жозефена Пеладана. Используются только 22 старших аркана. Четыре карты выходят по одной, колода каждый раз перемешивается: 1) За — что в пользу дела; 2) Против — что против; 3) Судья — что разбирает спор; 4) Приговор — как он решается."),
+        L("მეხუთე ბარათი — სინთეზი — არ ამოდის: ის გამოითვლება. შეკრიბე ოთხი ბარათის ნომრები (შეშლილი = 22). თუ ჯამი 22-ზე მეტია, მისი ციფრები შეკრიბე. ეს არის „ის, რაზეც ყველაფერი დამოკიდებულია“. განლაგება ჯვარია: მომხრე მარცხნივ, მოწინააღმდეგე მარჯვნივ, მსაჯული ზემოთ, განაჩენი ქვემოთ, სინთეზი ცენტრში.", "The fifth card — the Synthesis — is not drawn: it is computed. Add the four cards' numbers (Fool = 22). If the total exceeds 22, add its digits. This is “what everything depends on”. The layout is a cross: For on the left, Against on the right, Judge above, Sentence below, Synthesis in the centre.", "Пятая карта — Синтез — не вытягивается, а вычисляется. Сложи номера четырёх карт (Шут = 22). Если сумма больше 22, сложи её цифры. Это «то, от чего зависит всё». Расклад — крест: За слева, Против справа, Судья сверху, Приговор снизу, Синтез в центре."),
+      ] },
+      { h: L("როგორ იკითხება", "How to read it", "Как читать"), p: [
+        L("ვირტი ამას „განტოლებას“ უწოდებს: ჯერ გაიგე, რით ეწინააღმდეგება მოწინააღმდეგე მომხრეს; შემდეგ — როგორ ხსნის მსაჯული ამ დავას; ბოლოს — როგორ ირეკლება სინთეზი დანარჩენ ოთხში. „მოწინააღმდეგე“ პოზიციაზე ბარათის ნაკლოვანი მხარე ჩანს.", "Wirth calls it an “equation”: first see how Against opposes For; then how the Judge settles the dispute; finally how the Synthesis echoes in the other four. In the Against position a card shows its faulty side.", "Вирт называет это «уравнением»: сначала пойми, чем Против противостоит За; затем — как Судья разрешает спор; наконец — как Синтез отражается в остальных четырёх. В позиции «Против» карта показывает свою слабую сторону."),
+        L("ვირტის მაგალითი: კითხვა „რა ვურჩიოთ დამწყებ მკითხავს?“ ამოვიდა იმპერატორი (4, მომხრე), მთვარე (18, მოწინააღმდეგე), ქურუმი ქალი (2, მსაჯული), ზომიერება (14, განაჩენი). 4 + 18 + 2 + 14 = 38 → 3 + 8 = 11 → ძალა. წაკითხვა: წარმოსახვა (მთვარე) საფრთხეა, თუ ნებამ და ლოგიკამ (იმპერატორი) არ დაიმორჩილა; ინტუიცია (ქურუმი ქალი) ორივეს არიგებს; შედეგი — სიმშვიდე (ზომიერება); ყველაფერი მორალურ ძალაზეა დამოკიდებული (ძალა).", "Wirth's example: the question “What should we advise a beginner reader?” The Emperor (4, For), the Moon (18, Against), the High Priestess (2, Judge), Temperance (14, Sentence). 4 + 18 + 2 + 14 = 38 → 3 + 8 = 11 → Strength. Reading: imagination (Moon) is a danger unless tamed by will and logic (Emperor); intuition (Priestess) reconciles them; the outcome is calm (Temperance); everything depends on moral strength (Strength).", "Пример Вирта: вопрос «Что посоветовать начинающему гадателю?» Император (4, За), Луна (18, Против), Папесса (2, Судья), Умеренность (14, Приговор). 4 + 18 + 2 + 14 = 38 → 3 + 8 = 11 → Сила. Прочтение: воображение (Луна) опасно, если его не укротили воля и логика (Император); интуиция (Папесса) примиряет их; итог — спокойствие (Умеренность); всё зависит от нравственной силы (Сила)."),
+        L("ვირტის რჩევა: ბუნდოვან პასუხს ნუ ჩაეჭიდები — კითხვა უფრო ზუსტად ჩამოაყალიბე და ხელახლა იკითხე; მეორე პასუხი ხშირად პირველს ხსნის.", "Wirth's advice: do not cling to an unclear answer — phrase the question more precisely and ask again; the second answer often explains the first.", "Совет Вирта: не цепляйся за неясный ответ — сформулируй вопрос точнее и спроси снова; второй ответ часто объясняет первый."),
+      ] },
+    ],
+    keys: [
+      L("მხოლოდ 22 დიდი არკანა; არევა ყოველი ბარათის წინ.", "Only the 22 Majors; reshuffle before each card.", "Только 22 старших аркана; перемешивать перед каждой картой."),
+      L("სინთეზი = ნომრების ჯამი (შეშლილი = 22), 22-ზე მეტის შემთხვევაში ციფრების ჯამი.", "Synthesis = sum of the numbers (Fool = 22), digit sum if over 22.", "Синтез = сумма номеров (Шут = 22), при сумме больше 22 — сумма цифр."),
+      L("„მოწინააღმდეგე“ პოზიციაზე ბარათი თავის ნაკლს აჩვენებს.", "In the Against position a card shows its fault.", "В позиции «Против» карта показывает свой недостаток."),
+    ],
+    exercise: L("დასვი კითხვა აწმყოში (მაგ. „ღირს თუ არა ამ პროექტის გაგრძელება?“) და გაშალე ვირტის ჯვარი შენი დასტის 22 დიდი არკანით. გამოთვალე სინთეზი და დაწერე „განტოლება“ სამ წინადადებად.", "Ask a question in the present (e.g. “Is this project worth continuing?”) and lay Wirth's cross with your deck's 22 Majors. Compute the Synthesis and write the “equation” in three sentences.", "Задай вопрос в настоящем (например, «Стоит ли продолжать этот проект?») и разложи крест Вирта 22 старшими арканами своей колоды. Вычисли Синтез и запиши «уравнение» в трёх предложениях."),
+    quiz: [
+      { q: L("ამოვიდა: მაგი (1), შეშლილი, მზე (19), სამყარო (21). რა არის სინთეზი?", "Drawn: the Magician (1), the Fool, the Sun (19), the World (21). What is the Synthesis?", "Вышли: Маг (1), Шут, Солнце (19), Мир (21). Каков Синтез?"),
+        options: [L("ჯამი 63 → 6 + 3 = 9 → განდეგილი", "Total 63 → 6 + 3 = 9 → the Hermit", "Сумма 63 → 6 + 3 = 9 → Отшельник"), L("ჯამი 41 → 5 → პაპი", "Total 41 → 5 → the Pope", "Сумма 41 → 5 → Папа"), L("შეშლილი = 0, ამიტომ ჯამი 41", "Fool = 0, so the total is 41", "Шут = 0, поэтому сумма 41")], answer: 0,
+        why: L("ვირტის ჯვარში შეშლილი = 22: 1 + 22 + 19 + 21 = 63 → 9.", "In Wirth's cross the Fool = 22: 1 + 22 + 19 + 21 = 63 → 9.", "В кресте Вирта Шут = 22: 1 + 22 + 19 + 21 = 63 → 9.") },
+      { q: L("რომელი პოზიცია განსაზღვრავს, რაზეა ყველაფერი დამოკიდებული?", "Which position shows what everything depends on?", "Какая позиция показывает, от чего зависит всё?"),
+        options: [L("მსაჯული", "The Judge", "Судья"), L("სინთეზი", "The Synthesis", "Синтез"), L("მომხრე", "For", "За")], answer: 1,
+        why: L("ვირტი: სინთეზი „იმას ეხება, რაზეც ყველაფერია დამოკიდებული“.", "Wirth: the Synthesis concerns “that on which everything depends”.", "Вирт: Синтез касается «того, от чего зависит всё».") },
+    ],
+    links: [{ href: "/tarot", label: L("ვირტის ჯვარი საიტზე", "Wirth's cross on the site", "Крест Вирта на сайте") }],
   },
   {
     id: "opening-key", level: 4, minutes: 6, sources: "Golden Dawn (Book T); Crowley, The Book of Thoth",

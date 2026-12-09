@@ -10,9 +10,9 @@ const L = (ka: string, en: string, ru: string): T3 => ({ ka, en, ru });
 const T = {
   back: L("← აკადემია", "← Academy", "← Академия"),
   title: L("ტაროს აკადემია", "Tarot Academy", "Академия Таро"),
-  lead: L("16 გაკვეთილი, ხუთი დონე: დასტის აგებულებიდან დამოუკიდებელ წაკითხვამდე. ყოველ გაკვეთილს აქვს სავარჯიშო და მოკლე ტესტი. გაკვეთილები ჩვენს ბიბლიოთეკაზეა დაფუძნებული: ლევი, პაპიუსი, ეტეია, უეიტი, კროული, ბაკლენდი, რიდი, დინი.",
-    "16 lessons, five levels: from the structure of the deck to independent reading. Every lesson has an exercise and a short test. The lessons are built on our library: Lévi, Papus, Etteilla, Waite, Crowley, Buckland, Reed, Dean.",
-    "16 уроков, пять уровней: от строения колоды до самостоятельного чтения. В каждом уроке есть упражнение и короткий тест. Уроки опираются на нашу библиотеку: Леви, Папюс, Эттейла, Уэйт, Кроули, Бакленд, Рид, Дин."),
+  lead: L("ხუთი დონე: დასტის აგებულებიდან დამოუკიდებელ წაკითხვამდე. ყოველ გაკვეთილს აქვს სავარჯიშო და მოკლე ტესტი. გაკვეთილები ჩვენს ბიბლიოთეკაზეა დაფუძნებული: ლევი, პაპიუსი, ეტეია, უეიტი, კროული, ბაკლენდი, რიდი, დინი, ვირტი.",
+    "Five levels: from the structure of the deck to independent reading. Every lesson has an exercise and a short test. The lessons are built on our library: Lévi, Papus, Etteilla, Waite, Crowley, Buckland, Reed, Dean, Wirth.",
+    "Пять уровней: от строения колоды до самостоятельного чтения. В каждом уроке есть упражнение и короткий тест. Уроки опираются на нашу библиотеку: Леви, Папюс, Эттейла, Уэйт, Кроули, Бакленд, Рид, Дин, Вирт."),
   progress: L("პროგრესი", "Progress", "Прогресс"),
   min: L("წთ", "min", "мин"),
 };
