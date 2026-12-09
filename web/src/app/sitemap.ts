@@ -6,7 +6,7 @@ const PATHS = ["", "/academy", "/academy/tarot", "/astrology", "/astrology-lab",
   "/compatibility", "/destiny-matrix", "/elections", "/feng-shui", "/gematria", "/kabbalah", "/hermeticism", "/tarot",
   "/tarot/dictionary", "/tarot/opening-of-the-key", "/lenormand", "/runes", "/geomancy", "/coffee", "/palmistry", "/dreams",
   "/diagrams", "/library", "/magia", "/magia/atlas", "/magia/calendar", "/magia/grimoire", "/magia/archive", "/magia/pentacles",
-  "/magia/talismans", "/magia/atelier", "/pricing", "/privacy"];
+  "/magia/talismans", "/magia/atelier", "/magia/sigil", "/pricing", "/privacy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const all = [...PATHS, ...TAROT_LESSONS.map((l) => `/academy/tarot/${l.id}`)];

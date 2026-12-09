@@ -637,3 +637,14 @@ input[type="date"].input::-webkit-date-and-time-value, input[type="time"].input:
 .ta-opt:disabled{cursor:default}
 .ta-opt[data-state="ok"]{border-color:var(--success);background:color-mix(in oklab,var(--success) 14%,transparent)}
 .ta-opt[data-state="bad"]{border-color:var(--danger);background:color-mix(in oklab,var(--danger) 12%,transparent)}
+
+/* Sigil Studio */
+.mg-sig-svg { color: var(--accent); }
+.mg-sig-svg line { stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; fill: none; }
+.mg-sig-marks { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.mg-sig-marks li { display: flex; flex-direction: column; align-items: center; gap: .15rem; min-width: 3.4rem; }
+.mg-sig-joined { width: 100%; max-width: 520px; height: auto; max-height: 160px; }
+.mg-sig-grid { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 420px; }
+.mg-sig-grid > div { display: flex; flex-direction: column; align-items: center; padding: .6rem .3rem; text-align: center; }
+.mg-sig-grid > div:nth-child(-n+6) { border-bottom: 2px solid var(--accent); }
+.mg-sig-grid > div:not(:nth-child(3n)) { border-right: 2px solid var(--accent); }
