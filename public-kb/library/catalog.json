@@ -225,7 +225,7 @@
    "language": "fr",
    "pages": 470,
    "textLayer": "text",
-   "researchStatus": "partial",
+   "researchStatus": "synthesized",
    "related": [
     "knowledge/levi-dogme-rituel.md"
    ],
@@ -284,7 +284,7 @@
    "language": "en",
    "pages": 188,
    "textLayer": "text",
-   "researchStatus": "new",
+   "researchStatus": "duplicate", "note": "Reprint of Waite, The Pictorial Key to the Tarot (1910) under de Laurence's name: 76% of its 8-word phrases are identical to Waite (checked 2026-12-09). Use Waite.",
    "related": [],
    "domain": "tarot",
    "researchFolder": "research/tarot/de-laurence-illustrated-key"
