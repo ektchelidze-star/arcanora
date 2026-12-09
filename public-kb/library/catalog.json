@@ -319,7 +319,7 @@
    "language": "fr",
    "pages": 296,
    "textLayer": "scan",
-   "researchStatus": "new",
+   "researchStatus": "invalid-file", "note": "Checked 2026-12-09: this is Tome III (Histoire naturelle de la parole, origine du langage et de l'écriture), not Tome VIII, and the download is truncated (46 of 296 pages, no PDF trailer). The Tarot essays (Court de Gébelin; Comte de Mellet) are in Tome VIII (1781) — needed.",
    "related": [],
    "domain": "tarot"
   },
