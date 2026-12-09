@@ -10,6 +10,7 @@ import { CardPicker } from "@/components/diagrams/tarot/CardPicker";
 import { SpreadGuide } from "@/components/diagrams/tarot/SpreadGuide";
 import { PhotoRecognize } from "@/components/PhotoRecognize";
 import { wirthSynthesis } from "@/lib/engines/tarot/wirth";
+import { deanVerdict } from "@/lib/engines/tarot/dean-yesno";
 import { TreeOfLifeFigure } from "@/components/diagrams/tree/TreeOfLife";
 import { postJson } from "@/lib/client";
 import { spreadSummary } from "@/lib/tarot/summary";
@@ -165,6 +166,20 @@ export default function TarotPage() {
           <SpreadBoard def={def} keys={keys} entries={entries} deck={deck} selected={slot} onSlot={setSlot}
             significator={def.significator ? significator : null} startMonth={startMonth} />
         </div>
+        {spreadId === "dean-three-times" && filled.length === 3 && (() => {
+          const d = deanVerdict(filled.map((e) => ({ cardId: e.cardId, reversed: e.reversed })));
+          const A: Record<string, Record<string, string>> = {
+            yes: { ka: "დიახ", en: "yes", ru: "да" }, "yes-fight": { ka: "დიახ, ბრძოლით", en: "yes, with a fight", ru: "да, с борьбой" },
+            no: { ka: "არა", en: "no", ru: "нет" }, neutral: { ka: "ნეიტრალური", en: "neutral", ru: "нейтрально" }, unknown: { ka: "ჯერ უცნობია", en: "not yet known", ru: "пока неизвестно" },
+          };
+          const V: Record<string, Record<string, string>> = {
+            certainly: { ka: "დიახ — დანამდვილებით", en: "Yes — certainly", ru: "Да — наверняка" },
+            probably: { ka: "სავარაუდოდ დიახ, მაგრამ დრო დასჭირდება", en: "Probably yes, but it will take time", ru: "Вероятно да, но потребуется время" },
+            no: { ka: "არა", en: "No", ru: "Нет" },
+          };
+          return <p className="card" style={{ margin: 0 }}><strong>{({ ka: "დინის ვერდიქტი", en: "Dean's verdict", ru: "Вердикт Дин" } as Record<string, string>)[lang]}: {V[d.verdict][lang]}</strong>{" "}
+            <span className="caption">({d.answers.map((a) => A[a][lang]).join(" · ")})</span></p>;
+        })()}
         {spreadId === "wirth-cross" && filled.length === 4 && (() => {
           const w = wirthSynthesis(filled.map((e) => e.cardId));
           return <p className="card" style={{ margin: 0 }}><strong>{({ ka: "სინთეზი (ცენტრი)", en: "Synthesis (centre)", ru: "Синтез (центр)" } as Record<string, string>)[lang]}:</strong>{" "}

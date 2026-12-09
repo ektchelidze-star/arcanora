@@ -189,6 +189,54 @@ const SPREADS_RAW = {
     readingOrder: [7, 6, 5, 4, 3, 2, 1],
     layout: Array.from({ length: 7 }, (_, i) => ({ x: round(8 + i * 14), y: 50 })),
   },
+  "dean-three-times": {
+    id: "dean-three-times", minutes: 4, reversals: true, aspect: 0.5,
+    source: "dean-ultimate-guide-tarot.md §3 — 'Ask three times': three cards drawn one at a time while repeating the question, laid left, centre, right; 3 yes = certainly, 2 yes = probably but it takes time, otherwise no (Dean's yes/no/neutral list; reversed = no)",
+    groups: [{ pool: "full", positions: pos("yn", 3) }],
+    layout: [{ x: 20, y: 50 }, { x: 50, y: 50 }, { x: 80, y: 50 }],
+  },
+  "dean-tree-of-life": {
+    id: "dean-tree-of-life", minutes: 15, reversals: true, aspect: 1.5,
+    source: "dean-ultimate-guide-tarot.md §3 — Tree of Life spread: 10 cards on the ten sephiroth, divinatory meanings 1–10 (Reed's Qabalah deepens each position)",
+    groups: [{ pool: "full", positions: pos("tree", 10) }],
+    layout: [{ x: 50, y: 7 }, { x: 76, y: 19 }, { x: 24, y: 19 }, { x: 76, y: 38 }, { x: 24, y: 38 }, { x: 50, y: 49 }, { x: 76, y: 61 }, { x: 24, y: 61 }, { x: 50, y: 76 }, { x: 50, y: 92 }],
+  },
+  "dean-chakras": {
+    id: "dean-chakras", minutes: 10, reversals: true, aspect: 1.6,
+    source: "dean-ultimate-guide-tarot.md §3 — Chakra spread: 7 cards laid from the bottom (root) to the top (crown)",
+    groups: [{ pool: "full", positions: pos("chakra", 7) }],
+    layout: Array.from({ length: 7 }, (_, i) => ({ x: i % 2 ? 58 : 42, y: round(92 - i * 14) })),
+  },
+  "dean-week": {
+    id: "dean-week", minutes: 8, reversals: true, aspect: 0.32,
+    source: "dean-ultimate-guide-tarot.md §3 — Week ahead: one card for each day (the book's non-chronological figure is not legible in our copy, so the cards are laid in day order)",
+    groups: [{ pool: "full", positions: pos("day", 7) }],
+    layout: Array.from({ length: 7 }, (_, i) => ({ x: round(8 + i * 14), y: 50 })),
+  },
+  "dean-month": {
+    id: "dean-month", minutes: 10, reversals: true, aspect: 0.75,
+    source: "dean-ultimate-guide-tarot.md §3 — Month ahead: two cards side by side for each of the four weeks",
+    groups: [{ pool: "full", positions: Array.from({ length: 8 }, (_, i) => `week-${Math.floor(i / 2) + 1}-${(i % 2) + 1}`) }],
+    layout: Array.from({ length: 8 }, (_, i) => ({ x: round(14 + Math.floor(i / 2) * 24), y: i % 2 ? 72 : 28 })),
+  },
+  "buckland-sevens": {
+    id: "buckland-sevens", minutes: 12, reversals: false, aspect: 1.3,
+    source: "buckland-romani-tarot-method.md §3.2 — 'Sevens': every 7th card into a line of 11, then: 7th from the left = past forces (above the significator), leftmost = hopes, rightmost = fears, the next 7th = influence, the middle three of the last seven = final outcome, the other four = forces now at work. Enter the cards in their final places.",
+    groups: [{ pool: "full", positions: ["sev-past", "sev-hopes", "sev-fears", "sev-influence", "sev-present-1", "sev-present-2", "sev-present-3", "sev-present-4", "sev-outcome-1", "sev-outcome-2", "sev-outcome-3"] }],
+    layout: [{ x: 50, y: 8 }, { x: 26, y: 33 }, { x: 74, y: 33 }, { x: 50, y: 48 }, { x: 20, y: 68 }, { x: 40, y: 68 }, { x: 60, y: 68 }, { x: 80, y: 68 }, { x: 32, y: 90 }, { x: 50, y: 90 }, { x: 68, y: 90 }],
+  },
+  "buckland-romani-star": {
+    id: "buckland-romani-star", minutes: 15, reversals: false, aspect: 1,
+    source: "buckland-romani-tarot-method.md §3.10 — Romani Star: 16 cards as a cross around the centre (1/2 sideways right/left, 3/4 upright above/below, outwards 5–12), 13–16 in the quarters, then the 4 set-aside cards 17–20; read in pairs 1+2, 3+4, 5+9, 6+10, 7+11, 8+12, 13+15, 14+16; nearer the centre = stronger or sooner; 17+19 and 18+20 = final outcome",
+    groups: [{ pool: "full", positions: pos("rstar", 20) }],
+    layout: [
+      { x: 62, y: 50, rotate: 90 }, { x: 38, y: 50, rotate: 90 }, { x: 50, y: 36 }, { x: 50, y: 64 },
+      { x: 74, y: 50 }, { x: 26, y: 50 }, { x: 50, y: 22, rotate: 90 }, { x: 50, y: 78, rotate: 90 },
+      { x: 88, y: 50, rotate: 90 }, { x: 12, y: 50, rotate: 90 }, { x: 50, y: 8 }, { x: 50, y: 92 },
+      { x: 76, y: 28 }, { x: 24, y: 28 }, { x: 24, y: 72 }, { x: 76, y: 72 },
+      { x: 76, y: 11, rotate: 90 }, { x: 24, y: 11, rotate: 90 }, { x: 24, y: 89, rotate: 90 }, { x: 76, y: 89, rotate: 90 },
+    ],
+  },
 } satisfies Record<string, SpreadDef>;
 
 export type SpreadId = keyof typeof SPREADS_RAW;

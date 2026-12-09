@@ -359,3 +359,4 @@ Books in `books/ფენ შუის ლაბორატორია/`:
 - ✅ 2026-12-09: Tarot Academy: 16 lessons in 5 levels (/academy/tarot), each with text from the syntheses, key points, exercise and self-test; progress shared with /academy; sitemap + content test.
 - ✅ 2026-12-09: Wirth, Le Tarot des imagiers (1927) studied: knowledge/wirth-tarot-imagiers.md (eleven pairs, three-level reading, cross method + ethics), tarot-synthesis §XI, catalog → synthesized; academy: Wirth pairs in the Majors lesson + new lesson 'Wirth's cross'.
 - ✅ 2026-12-09: Lévi Rituel ch. XXII (22 keys) added to levi-dogme-rituel.md §4, catalog → synthesized; de Laurence = reprint of Waite (76% identical phrases), catalog → duplicate.
+- ✅ 2026-12-09: 7 new tarot spreads from the books: Dean (ask three times with automatic yes/no verdict, Tree of Life, chakras, week, month), Buckland (Sevens, Romani Star). Papus/Etteilla 26/17/11 (54 cards) skipped: too many cards for manual entry.
