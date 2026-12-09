@@ -37,6 +37,7 @@ const ALB = { work: "The Secrets of Albertus Magnus (pseudo-Albertus, De virtuti
 const ABRA = { work: "The Book of the Sacred Magic of Abra-Melin the Mage (15th c., attributed to Abraham of Worms)", edition: "tr. S. L. MacGregor Mathers, London 1898", publicDomain: true };
 const PSALMS = { work: "Sepher Schimmusch Tehillim, or Use of the Psalms (in The Sixth and Seventh Books of Moses)", edition: "tr. Godfrey Selig 1788; English edition, New York 1880", publicDomain: true };
 const HON = { work: "Grimoire du Pape Honorius, avec un recueil des plus rares secrets (with material shared with the Grand Grimoire)", edition: "French chapbook dated “Rome 1760” (the date is fictitious; printed c. 1800), scan b33028308", publicDomain: true };
+const AGR3 = { work: "Henry Cornelius Agrippa, Three Books of Occult Philosophy, Book III (De occulta philosophia, Cologne 1533)", edition: "tr. J. F. [John French], London 1651 (Peterson transcription with editorial brackets)", publicDomain: true };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -438,6 +439,48 @@ export const RITUALS: Ritual[] = [
     steps: [],
     gaps: [
       L("ინსტრუქციებს არ ვიძლევით. თავად მატერსიც II.16-ის შენიშვნაში წერს, რომ სისხლის გამოყენება შავ მაგიას უკავშირდება და თავიდან უნდა იქნას აცილებული.", "We give no instructions. Mathers himself, in his note to II.16, says the use of blood is connected with Black Magic and should be avoided.", "Инструкций не даём. Сам Мазерс в примечании к II.16 пишет, что использование крови связано с чёрной магией и его следует избегать."),
+    ],
+  },
+  {
+    id: "agrippa-iii-53-oracles", category: "preparation", cls: "B",
+    source: { ...AGR3, ref: "Book III, ch. LIII–LVI", pages: "108–113" },
+    title: L("როგორ მოემზადო ორაკულის მისაღებად", "How to prepare to receive oracles", "Как подготовиться к принятию оракулов"),
+    purpose: L("გონებისა და სხეულის განწმენდა, რომ „უფრო ჭეშმარიტი და ქმედითი“ ორაკული მიიღო — სიზმრით, წილისყრით თუ სხვა გზით.", "Purifying mind and body so as to receive “truer and more efficacious” oracles — by dream, by lots or otherwise.", "Очищение ума и тела, чтобы получать «более истинные и действенные» оракулы — во сне, жребием или иначе."),
+    steps: [
+      L("თანდათანობით: აგრიპას მიხედვით, გონება სინათლეს ნაბიჯ-ნაბიჯ ეჩვევა; დამწყები ყველაფერს ერთბაშად ვერ მიიღებს.", "Gradually: for Agrippa the mind grows used to the light step by step; a beginner cannot receive everything at once.", "Постепенно: по Агриппе, ум привыкает к свету шаг за шагом; новичок не может принять всё сразу."),
+      L("სისუფთავე (LIV): სისუფთავე საკვებში, საქმეებში და განწყობებში. პითაგორელები მდინარეში ბანაობდნენ, თეთრ სელის სამოსს იცვამდნენ და სუფთა ოთახში ცხოვრობდნენ.", "Cleanness (LIV): in food, in works and in affections. The Pythagoreans washed in a river, put on white linen and lived in a pure chamber.", "Чистота (LIV): в пище, в делах и в чувствах. Пифагорейцы омывались в реке, надевали белый лён и жили в чистой комнате."),
+      L("თავშეკავება (LV): ზომიერი, „მშრალი“ საკვები, ზედმეტის გარეშე; ერიდე სიხარბეს, შურს, უსაქმურობასა და ფუფუნებას.", "Abstinence (LV): moderate, “dry” food, nothing superfluous; avoid covetousness, envy, idleness and luxury.", "Воздержание (LV): умеренная, «сухая» пища, без излишеств; избегай алчности, зависти, праздности и роскоши."),
+      L("სიმშვიდე: დააწყნარე ვნებები — სიხარული, შიში, მწუხარება და იმედი (ბოეციუსის ლექსი ქვემოთ); აგრიპა მარტოობასაც ურჩევს, როგორც გზას აზრის გასაწმენდად.", "Tranquillity: calm the passions — joy, fear, grief and hope (Boethius' verse below); Agrippa also recommends solitude as a way to clear the mind.", "Спокойствие: усмири страсти — радость, страх, печаль и надежду (стих Боэция ниже); Агриппа советует и уединение, чтобы очистить ум."),
+      L("სინანული და მოწყალება (LVI): აგრიპა მათ „განწმენდის უდიდეს ნაწილად“ თვლის.", "Penitence and alms (LVI): Agrippa counts them “the greatest part of purgations”.", "Покаяние и милостыня (LVI): Агриппа считает их «величайшей частью очищений»."),
+    ],
+    words: [
+      { label: L("ბოეციუსი (აგრიპასთან, LV)", "Boethius (in Agrippa, LV)", "Боэций (у Агриппы, LV)"), text: "If truth thou wouldst discover with clear sight, And walk in the right path, then from thee quit Joy, fear, grief, hope expel; for where these raign, The mind is dark, and bound." },
+      { label: L("ჰესიოდე (აგრიპასთან, LIV)", "Hesiod (in Agrippa, LIV)", "Гесиод (у Агриппы, LIV)"), text: "None dare with hands unwashed unto Jove Wine pour forth, nor unto the gods above; For then they do refuse for to be heard, Though being pray'd unto." },
+    ],
+    gaps: [
+      L("ეს ფილოსოფიური მომზადებაა და არა ეტაპობრივი რიტუალი; კონკრეტული საშუალებები — სიზმრები (LI) და წილისყრა (LII) — ცალკე თავებშია.", "This is a philosophical preparation, not a step-by-step rite; the concrete means — dreams (LI) and lots (LII) — are in separate chapters.", "Это философская подготовка, а не пошаговый обряд; конкретные средства — сны (LI) и жребий (LII) — в отдельных главах."),
+      L("LVII-ის ზოგი „განწმენდის“ საშუალება (ცხოველის ნაწილები) არ გადმოგვაქვს.", "Some of the “expiation” means in LVII (animal parts) are not reproduced.", "Некоторые средства «очищения» из LVII (части животных) не воспроизводим."),
+    ],
+  },
+  {
+    id: "agrippa-iii-62-consecration", category: "consecration", cls: "B",
+    source: { ...AGR3, ref: "Book III, ch. LXII", pages: "121–123" },
+    title: L("კურთხევის მეთოდი: „გახსენება“", "The method of consecration: “commemoration”", "Метод освящения: «воспоминание»"),
+    purpose: L("ნებისმიერი საგნის — წყლის, ცეცხლის, ზეთის, ადგილის, წიგნის, ხმლის — კურთხევის ზოგადი წესი.", "A general rule for consecrating anything — water, fire, oil, a place, a book, a sword.", "Общее правило освящения любой вещи — воды, огня, масла, места, книги, меча."),
+    steps: [
+      L("აგრიპას მიხედვით, კურთხევის ძალა ორ რამეზეა დამოკიდებული: მაკურთხებლის სიწმინდესა და რწმენაზე, და ლოცვის ძალაზე.", "For Agrippa the power of a consecration rests on two things: the holiness and faith of the one consecrating, and the power of the prayer.", "По Агриппе, сила освящения держится на двух вещах: святости и вере освящающего и силе молитвы."),
+      L("ლოცვაში „გაიხსენე“ ის წმინდა ამბები, რომლებიც საგანს ეხმიანება, და უწოდე ღმერთს შესაბამისი სახელით.", "In the prayer “commemorate” the sacred histories that echo the thing, and call God by fitting names.", "В молитве «вспомни» священные истории, созвучные вещи, и назови Бога подходящими именами."),
+      L("წყალი: მყარი წყლებს შორის, სამოთხის წყარო, წითელი ზღვა, იორდანე, წყალი კლდიდან; სახელები: „ცოცხალი წყარო, ცოცხალი წყალი, ცოცხალი მდინარე“.", "Water: the firmament amid the waters, the fountain of paradise, the Red Sea, the Jordan, water from the rock; names: “living fountain, living water, living river”.", "Вода: твердь среди вод, источник рая, Красное море, Иордан, вода из скалы; имена: «живой источник, живая вода, живая река»."),
+      L("ცეცხლი: მოსეს ანთებული მაყვლოვანი, ცეცხლის სვეტი, აღთქმის კარვის ჩაუქრობელი ცეცხლი; სახელები: „მშთანთქმელი ცეცხლი, ღვთის ნათელი, ღვთის ბრწყინვალება“.", "Fire: Moses' burning bush, the pillar of fire, the unquenchable fire of the tabernacle; names: “a consuming fire, the light of God, the brightness of God”.", "Огонь: неопалимая купина Моисея, огненный столп, неугасимый огонь скинии; имена: «огнь поядающий, свет Божий, сияние Божие»."),
+      L("ადგილი: სინას მთა, აღთქმის კარავი, სოლომონის ტაძარი, თაბორის მთა; სახელები: „ღვთის ტახტი, ღვთის საკურთხეველი, ღვთის სამყოფელი“. წიგნი: მცნებების ფილები, „სიცოცხლის წიგნი“, „ღვთის სიბრძნე“.", "A place: Mount Sinai, the tabernacle, Solomon's temple, Mount Tabor; names: “the throne of God, the altar of God, the habitation of God”. A book: the tablets of the commandments, “the book of life”, “the wisdom of God”.", "Место: гора Синай, скиния, храм Соломона, гора Фавор; имена: «престол Божий, алтарь Божий, обитель Божия». Книга: скрижали заповедей, «книга жизни», «премудрость Божия»."),
+      L("სხვა საგნებისთვის იმავე პრინციპით მოძებნე წმინდა წერილში შესაბამისი ამბები და სახელები.", "For other things, look in holy writ for fitting histories and names on the same principle.", "Для других вещей по тому же принципу ищи в Писании подходящие истории и имена."),
+    ],
+    words: [
+      { label: L("წყლის სახელები", "Names for water", "Имена для воды"), text: "a living fountain, living water, a living river" },
+      { label: L("ცეცხლის სახელები", "Names for fire", "Имена для огня"), text: "a consuming fire, and a melting fire … the shining of God, the light of God, the brightness of God" },
+    ],
+    gaps: [
+      L("აგრიპა მზა ლოცვის ტექსტს არ იძლევა — მხოლოდ მეთოდს და მაგალითებს; ლოცვას თავად აწყობ.", "Agrippa gives no ready prayer text — only the method and examples; you compose the prayer yourself.", "Агриппа не даёт готового текста молитвы — только метод и примеры; молитву составляешь сам."),
     ],
   },
   {
