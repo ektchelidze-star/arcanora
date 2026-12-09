@@ -38,6 +38,7 @@ const ABRA = { work: "The Book of the Sacred Magic of Abra-Melin the Mage (15th 
 const PSALMS = { work: "Sepher Schimmusch Tehillim, or Use of the Psalms (in The Sixth and Seventh Books of Moses)", edition: "tr. Godfrey Selig 1788; English edition, New York 1880", publicDomain: true };
 const HON = { work: "Grimoire du Pape Honorius, avec un recueil des plus rares secrets (with material shared with the Grand Grimoire)", edition: "French chapbook dated “Rome 1760” (the date is fictitious; printed c. 1800), scan b33028308", publicDomain: true };
 const AGR3 = { work: "Henry Cornelius Agrippa, Three Books of Occult Philosophy, Book III (De occulta philosophia, Cologne 1533)", edition: "tr. J. F. [John French], London 1651 (Peterson transcription with editorial brackets)", publicDomain: true };
+const SWORN = { work: "Liber Iuratus Honorii (The Sworn Book of Honorius, 13th–14th c.)", edition: "ed. & tr. J. H. Peterson, Ibis Press 2016 (Latin text quoted; the English translation is under copyright — paraphrase only)", publicDomain: false };
 const KEY = { work: "Clavicula Salomonis (The Key of Solomon the King)", edition: "S. L. MacGregor Mathers, London 1889", publicDomain: true };
 
 export const RITUALS: Ritual[] = [
@@ -481,6 +482,40 @@ export const RITUALS: Ritual[] = [
     ],
     gaps: [
       L("აგრიპა მზა ლოცვის ტექსტს არ იძლევა — მხოლოდ მეთოდს და მაგალითებს; ლოცვას თავად აწყობ.", "Agrippa gives no ready prayer text — only the method and examples; you compose the prayer yourself.", "Агриппа не даёт готового текста молитвы — только метод и примеры; молитву составляешь сам."),
+    ],
+  },
+  {
+    id: "sworn-li-16-court", category: "favour", cls: "B",
+    source: { ...SWORN, ref: "ch. LI.16–17", pages: "128–131" },
+    title: L("თხოვნა მნიშვნელოვანი სასამართლო საქმის წინ", "A request before a major case in court", "Просьба перед важным делом в суде"),
+    purpose: L("წიგნის მიხედვით — სიბრძნე და მჭევრმეტყველება საკუთარი საქმის წარდგენისას, როცა საქმის დასასრული განუსაზღვრელია.", "According to the book — wisdom and eloquence in presenting one's own case, when its outcome cannot be foreseen.", "По книге — мудрость и красноречие при изложении своего дела, когда его исход нельзя предвидеть."),
+    timing: L("წინა დღე და საქმის წარდგენის დღე.", "The day before and the day of pleading the case.", "Накануне и в день изложения дела."),
+    steps: [
+      L("სასამართლოში წასვლის წინა დღეს იმარხე პურითა და წყლით.", "On the day before you go to court, fast on bread and water.", "Накануне похода в суд постись на хлебе и воде."),
+      L("შემდეგ ჩუმად, ორჯერ წარმოთქვი სამი ლოცვა თანმიმდევრობით: XXXIX, XL და XLI — „Semoht gechel …“, „Omnipotens, sempiterne Deus …“, „Semoht lamen …“.", "Then quietly say three prayers twice, in order: XXXIX, XL and XLI — “Semoht gechel …”, “Omnipotens, sempiterne Deus …”, “Semoht lamen …”.", "Затем тихо прочти дважды три молитвы по порядку: XXXIX, XL и XLI — «Semoht gechel …», «Omnipotens, sempiterne Deus …», «Semoht lamen …»."),
+      L("წიგნის პირობა: უნდა იყო „სუფთა და უბიწო“.", "The book's condition: you must be “clean and chaste”.", "Условие книги: нужно быть «чистым и целомудренным»."),
+    ],
+    gaps: [
+      L("ლოცვების სრული ტექსტი წიგნის XXXIX–XLI თავებშია; აქ მხოლოდ დასაწყისებია, რადგან გამოცემა საავტორო უფლებითაა დაცული.", "The full prayers are in chapters XXXIX–XLI of the book; here we give only their openings, and the translation is under copyright.", "Полные тексты молитв — в главах XXXIX–XLI книги; здесь даны только начала, а перевод защищён авторским правом."),
+      L("რას ნიშნავს „სიწმინდე“ ამ შემთხვევაში, წიგნი ცალკე არ აზუსტებს.", "The book does not say separately what “cleanness” involves here.", "Что здесь означает «чистота», книга отдельно не уточняет."),
+    ],
+  },
+  {
+    id: "sworn-cxxxix-cxl-wand-whistle", category: "preparation", cls: "B",
+    source: { ...SWORN, ref: "ch. CXXXIX.6–7, CXL.2–6", pages: "295–297" },
+    title: L("ჯოხი და სასტვენი", "The wand and the whistle", "Жезл и свисток"),
+    purpose: L("„ფიცის წიგნის“ ორი ინსტრუმენტის დამზადება ჰაერის სულებთან სამუშაოდ (III წიგნი).", "Making two instruments of the Sworn Book for the work with the spirits of the air (Book III).", "Изготовление двух инструментов «Клятвенной книги» для работы с духами воздуха (книга III)."),
+    materials: L("ჯოხი (წინა თავებში — თხილის); სასტვენისთვის: თეთრი სპილენძი, ვერცხლი, ოქრო ან თხილის ხე.", "A wand (hazel, per the earlier chapters); for the whistle: white copper, silver, gold or hazel wood.", "Жезл (по предыдущим главам — ореховый); для свистка: белая медь, серебро, золото или орешник."),
+    steps: [
+      L("ჯოხი ოთხწახნაგა უნდა იყოს. ოთხ გვერდზე დაწერე: Adonay, Sabaoth, Hiskiros, Emanuel, შუაში გამოსახე სოლომონის ხუთკუთხედი, ხელის დასაჭერ ადგილას — ჯვარი.", "The wand must have four sides. Write on its four sides: Adonay, Sabaoth, Hiskiros, Emanuel, draw Solomon's pentagon in the middle, and a cross where it is held.", "Жезл должен быть четырёхгранным. На четырёх гранях напиши: Adonay, Sabaoth, Hiskiros, Emanuel, посередине изобрази пятиугольник Соломона, в месте хвата — крест."),
+      L("სასტვენი შვიდწახნაგა უნდა იყოს, ზომით — როგორც გინდა, სიგრძით — სამი თითის სიგანე.", "The whistle must be seven-sided, as thick as you like, three finger-breadths long.", "Свисток — семигранный, толщиной по желанию, длиной в три пальца."),
+      L("ზედა ბოლოზე ამოკვეთე „On“, ქვედაზე — „Beel“; შვიდ გვერდზე, ნახვრეტების გვერდიდან დაწყებული, ჰაერის შვიდი მეფე აღმოსავლეთიდან ჩრდილოეთამდე: Barthan, Formione, Yammax, Sarabocres, Harthan, Abaa, Maymon.", "Engrave “On” on the top end and “Beel” on the lower end; on the seven sides, beginning with the side of the finger holes, the seven kings of the air, east to north: Barthan, Formione, Yammax, Sarabocres, Harthan, Abaa, Maymon.", "На верхнем конце вырежи «On», на нижнем — «Beel»; на семи гранях, начиная с грани с отверстиями, — семь королей воздуха от востока к северу: Barthan, Formione, Yammax, Sarabocres, Harthan, Abaa, Maymon."),
+      L("სასტვენი იმავე ლოცვით იკურთხება, რომლითაც ბეჭდის მელანი; შეცვლილი სიტყვები: „მოგიწოდა, ახმიანდე სულთა მოსახმობად“.", "The whistle is blessed with the same prayer as the ink of the seal, with changed words: “commanded you to sound in calling the spirits”.", "Свисток освящается той же молитвой, что и чернила печати, с изменёнными словами: «повелел тебе звучать, призывая духов»."),
+      L("წიგნის წესი: როცა კეთილ ანგელოზებს უხმობ, სასტვენი, ჯოხი და მახვილები არ უნდა გქონდეს და წრის გარეთ დგახარ.", "The book's rule: when good angels are called, you must not have the whistle, the wand or the swords, and you stand outside the circle.", "Правило книги: когда призывают добрых ангелов, у тебя не должно быть ни свистка, ни жезла, ни мечей, и ты стоишь вне круга."),
+    ],
+    gaps: [
+      L("ბეჭდის მელნის კურთხევა (CXXXVII) სისხლს ეხება, ამიტომ მის ტექსტს აქ არ ვიძლევით.", "The blessing of the seal's ink (CXXXVII) concerns blood, so we do not give its text here.", "Освящение чернил печати (CXXXVII) касается крови, поэтому его текст здесь не приводим."),
+      L("„Beel“ — გაურკვეველია, ღვთის სახელია თუ სულისა; ხელნაწერებში ვარიანტიცაა („bael“).", "“Beel” is unclear — a name of God or of a spirit; the manuscripts also read “bael”.", "«Beel» неясно — имя Бога или духа; в рукописях есть и вариант «bael»."),
     ],
   },
   {

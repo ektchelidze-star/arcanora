@@ -24,7 +24,7 @@ Harmful rituals (harm, coercion of a person, necromancy for injury) go to the ar
 | cu31924006718757 | Agrippa *Fourth Book* + Heptameron + Arbatel | Turner 1655 (scan) | partly | C (Heptameron), B (Arbatel) |
 | Arbatel | *Arbatel* | Peterson | yes | B |
 | cu31924028928236 | Agrippa, *Three Books*, **Book I only** | 1898 | yes | B |
-| Book of Oberon | *Book of Oberon* | Harms, Clark, Peterson 2015 | yes | B |
+| ilide.info-…book-of-oberon… | *Book of Oberon* | Harms, Clark, Peterson 2015 | **no: a preview (contents + 2 pp. of intro) padded with junk text and an advert; a real copy is needed** | B |
 | b33028308 | *Grimoire du Pape Honorius* | French | yes | C |
 | Grimoirium Verum / Grand Grimoire | — | — | yes | C |
 | Black Pullet | — | — | yes | C/E |
@@ -65,3 +65,4 @@ Harmful rituals (harm, coercion of a person, necromancy for injury) go to the ar
 - 2026-12-08: Key of Solomon (Mathers 1889, PD), 11 more chapters: I.13 Magic Carpet (pp. 49-50), I.15 Favour and Love (53-54), II.2 Master (75-77), II.7 place (84-86), II.8 wand/staff/sword/burin (86-89; knives with animal blood omitted), II.14 pen and ink (97-98), II.17 parchment, simpler method only (100-103), II.18 wax and earth (103-104), II.19-20 needle and silk (104-105), II.21 characters and consecration of the Book (106-107). Archival: II.16 bat's blood, II.17 unborn parchment, II.22 sacrifices. II.3 (disciples) not reproduced: it involves a child.
 - 2026-12-09: Agrippa Book III (Freake 1651, Peterson transcription): ch. LIII–LVI preparation for oracles, ch. LXII method of consecration (commemoration). III.XXX 'nine chambers' (Aiq Bekar) noted for a future Sigil Studio. LVII animal parts not used.
 - 2026-12-09: Sigil Studio (/magia/sigil) built from Agrippa III.XXX nine chambers. Owner-approved Georgian adaptation: thousands = 4 points, ჵ = 5, უ → ო + ჳ; joined figure = marks set edge to edge (our convention, the book gives no rule).
+- 2026-12-09: Sworn Book of Honorius (Peterson 2016): LI.16–17 request before a court case; CXXXIX.6–7 and CXL the wand and the whistle. The CXXXVII ink blessing is about blood: text not given. Words are kept inside the steps (the edition is under copyright).
